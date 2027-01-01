@@ -11001,3 +11001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [The Owner–Renter Income Gap in Ada, OK: 2.20 times](owner-renter-income-gap-ada-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ada-ok>
 - [The Owner–Renter Income Gap in Adair County, MO: 2.44 times](owner-renter-income-gap-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adair-county-mo>
 - [The Owner–Renter Income Gap in Adams County, CO: 1.89 times](owner-renter-income-gap-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adams-county-co>
+- [The Owner–Renter Income Gap in Adams County, IL: 2.24 times](owner-renter-income-gap-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adams-county-il>
+- [The Owner–Renter Income Gap in Adams County, OH: 2.55 times](owner-renter-income-gap-adams-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adams-county-oh>
+- [The Owner–Renter Income Gap in Adams County, WA: 1.66 times](owner-renter-income-gap-adams-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adams-county-wa>
+- [The Owner–Renter Income Gap in Adamsville, AL: 1.17 times](owner-renter-income-gap-adamsville-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adamsville-al>
+- [The Owner–Renter Income Gap in Afton, WY: 2.17 times](owner-renter-income-gap-afton-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/afton-wy>
+- [The Owner–Renter Income Gap in Agawam Town, MA: 2.07 times](owner-renter-income-gap-agawam-town-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/agawam-town-ma>
+- [The Owner–Renter Income Gap in Ahuimanu, HI: 1.26 times](owner-renter-income-gap-ahuimanu-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ahuimanu-hi>
+- [The Owner–Renter Income Gap in Aiea, HI: 1.21 times](owner-renter-income-gap-aiea-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/aiea-hi>
+- [The Owner–Renter Income Gap in Aiken County, SC: 1.96 times](owner-renter-income-gap-aiken-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/aiken-county-sc>
+- [The Owner–Renter Income Gap in Ainaloa, HI: 2.19 times](owner-renter-income-gap-ainaloa-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ainaloa-hi>
+- [The Owner–Renter Income Gap in Aitkin County, MN: 2.27 times](owner-renter-income-gap-aitkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/aitkin-county-mn>
+- [The Owner–Renter Income Gap in Akron, OH: 1.99 times](owner-renter-income-gap-akron-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/akron-oh>
+- [The Owner–Renter Income Gap in Alabaster, AL: 1.78 times](owner-renter-income-gap-alabaster-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alabaster-al>
+- [The Owner–Renter Income Gap in Alafaya, FL: 1.65 times](owner-renter-income-gap-alafaya-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alafaya-fl>
+- [The Owner–Renter Income Gap in Alameda County, CA: 2.06 times](owner-renter-income-gap-alameda-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alameda-county-ca>
+- [The Owner–Renter Income Gap in Alamosa, CO: 1.19 times](owner-renter-income-gap-alamosa-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alamosa-co>
+- [The Owner–Renter Income Gap in Albertville, AL: 2.43 times](owner-renter-income-gap-albertville-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/albertville-al>
+- [The Owner–Renter Income Gap in Alcona County, MI: 1.70 times](owner-renter-income-gap-alcona-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alcona-county-mi>
+- [The Owner–Renter Income Gap in Aleutians West Census Area, AK: 0.88 times](owner-renter-income-gap-aleutians-west-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/aleutians-west-census-area-ak>
+- [The Owner–Renter Income Gap in Alexander County, IL: 1.82 times](owner-renter-income-gap-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alexander-county-il>
+- [The Owner–Renter Income Gap in Alexandria, LA: 2.27 times](owner-renter-income-gap-alexandria-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alexandria-la>
+- [The Owner–Renter Income Gap in Alexandria, VA: 2.00 times](owner-renter-income-gap-alexandria-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alexandria-va>
+- [The Owner–Renter Income Gap in Allegan County, MI: 2.10 times](owner-renter-income-gap-allegan-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/allegan-county-mi>
+- [The Owner–Renter Income Gap in Allegany County, MD: 2.12 times](owner-renter-income-gap-allegany-county-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/allegany-county-md>
+- [The Owner–Renter Income Gap in Alleghany County, NC: 2.20 times](owner-renter-income-gap-alleghany-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alleghany-county-nc>
+- [The Owner–Renter Income Gap in Alpharetta, GA: 2.58 times](owner-renter-income-gap-alpharetta-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/alpharetta-ga>
+- [The Owner–Renter Income Gap in Altavista, VA: 0.96 times](owner-renter-income-gap-altavista-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/altavista-va>
+- [The Owner–Renter Income Gap in Altoona, PA: 2.07 times](owner-renter-income-gap-altoona-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/altoona-pa>
+- [The Owner–Renter Income Gap in Amador County, CA: 1.52 times](owner-renter-income-gap-amador-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/amador-county-ca>
+- [The Owner–Renter Income Gap in Amarillo, TX: 1.90 times](owner-renter-income-gap-amarillo-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/amarillo-tx>
+- [The Owner–Renter Income Gap in Ames, IA: 2.69 times](owner-renter-income-gap-ames-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ames-ia>
+- [The Owner–Renter Income Gap in Amherst County, VA: 1.84 times](owner-renter-income-gap-amherst-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/amherst-county-va>
+- [The Owner–Renter Income Gap in Ammon, ID: 1.86 times](owner-renter-income-gap-ammon-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ammon-id>
+- [The Owner–Renter Income Gap in Anaconda-Deer Lodge County, MT: 1.67 times](owner-renter-income-gap-anaconda-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/anaconda-deer-lodge-county-mt>
+- [The Owner–Renter Income Gap in Anchorage Municipality, AK: 2.03 times](owner-renter-income-gap-anchorage-municipality-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/anchorage-municipality-ak>
+- [The Owner–Renter Income Gap in Anderson County, SC: 2.00 times](owner-renter-income-gap-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/anderson-county-sc>
+- [The Owner–Renter Income Gap in Andover, KS: 1.68 times](owner-renter-income-gap-andover-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/andover-ks>
+- [The Owner–Renter Income Gap in Ankeny, IA: 2.03 times](owner-renter-income-gap-ankeny-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ankeny-ia>
+- [The Owner–Renter Income Gap in Annapolis, MD: 2.15 times](owner-renter-income-gap-annapolis-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/annapolis-md>
+- [The Owner–Renter Income Gap in Anniston, AL: 2.88 times](owner-renter-income-gap-anniston-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/anniston-al>
+- [The Owner–Renter Income Gap in Ansonia, CT: 1.54 times](owner-renter-income-gap-ansonia-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ansonia-ct>
+- [The Owner–Renter Income Gap in Anthem, AZ: 1.60 times](owner-renter-income-gap-anthem-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/anthem-az>
+- [The Owner–Renter Income Gap in Antioch, CA: 1.72 times](owner-renter-income-gap-antioch-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/antioch-ca>
+- [The Owner–Renter Income Gap in Antrim County, MI: 1.71 times](owner-renter-income-gap-antrim-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/antrim-county-mi>
+- [The Owner–Renter Income Gap in Apache Junction, AZ: 1.55 times](owner-renter-income-gap-apache-junction-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/apache-junction-az>
+- [The Owner–Renter Income Gap in Apple Valley, MN: 1.78 times](owner-renter-income-gap-apple-valley-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/apple-valley-mn>
+- [The Owner–Renter Income Gap in Appomattox County, VA: 1.52 times](owner-renter-income-gap-appomattox-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/appomattox-county-va>
+- [The Owner–Renter Income Gap in Aransas County, TX: 1.87 times](owner-renter-income-gap-aransas-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/aransas-county-tx>
+- [The Owner–Renter Income Gap in Arcadia, WI: 1.25 times](owner-renter-income-gap-arcadia-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/arcadia-wi>
+- [The Owner–Renter Income Gap in Arlington County, VA: 1.96 times](owner-renter-income-gap-arlington-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/arlington-county-va>
+- [The Owner–Renter Income Gap in Arlington, MA: 1.99 times](owner-renter-income-gap-arlington-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/arlington-ma>
+- [The Owner–Renter Income Gap in Arlington, VA: 1.96 times](owner-renter-income-gap-arlington-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/arlington-va>
+- [The Owner–Renter Income Gap in Arnold, MD: 1.75 times](owner-renter-income-gap-arnold-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/arnold-md>
+- [The Owner–Renter Income Gap in Ashland, KY: 2.56 times](owner-renter-income-gap-ashland-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ashland-ky>
+- [The Owner–Renter Income Gap in Ashland, MO: 1.25 times](owner-renter-income-gap-ashland-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ashland-mo>
+- [The Owner–Renter Income Gap in Atchison County, MO: 1.86 times](owner-renter-income-gap-atchison-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/atchison-county-mo>
+- [The Owner–Renter Income Gap in Atlantic County, NJ: 2.24 times](owner-renter-income-gap-atlantic-county-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/atlantic-county-nj>
+- [The Owner–Renter Income Gap in Attica, IN: 1.19 times](owner-renter-income-gap-attica-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/attica-in>
+- [The Owner–Renter Income Gap in Auburn, ME: 2.46 times](owner-renter-income-gap-auburn-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/auburn-me>
+- [The Owner–Renter Income Gap in Auburn, NY: 2.34 times](owner-renter-income-gap-auburn-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/auburn-ny>
+- [The Owner–Renter Income Gap in Audubon County, IA: 2.23 times](owner-renter-income-gap-audubon-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/audubon-county-ia>
+- [The Owner–Renter Income Gap in Augusta-Richmond County, GA: 2.01 times](owner-renter-income-gap-augusta-richmond-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/augusta-richmond-county-ga>
+- [The Owner–Renter Income Gap in Aurora, CO: 1.82 times](owner-renter-income-gap-aurora-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/aurora-co>
+- [The Owner–Renter Income Gap in Aurora County, SD: 1.41 times](owner-renter-income-gap-aurora-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/aurora-county-sd>
+- [The Owner–Renter Income Gap in Austin County, TX: 2.30 times](owner-renter-income-gap-austin-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/austin-county-tx>
+- [The Owner–Renter Income Gap in Austintown, OH: 1.91 times](owner-renter-income-gap-austintown-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/austintown-oh>
+- [The Owner–Renter Income Gap in Autauga County, AL: 1.64 times](owner-renter-income-gap-autauga-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/autauga-county-al>
+- [The Owner–Renter Income Gap in Avery County, NC: 1.93 times](owner-renter-income-gap-avery-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/avery-county-nc>
+- [The Owner–Renter Income Gap in Avon Lake, OH: 1.61 times](owner-renter-income-gap-avon-lake-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/avon-lake-oh>
+- [The Owner–Renter Income Gap in Avondale Estates, GA: 3.12 times](owner-renter-income-gap-avondale-estates-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/avondale-estates-ga>
+- [The Owner–Renter Income Gap in Bacon County, GA: 2.13 times](owner-renter-income-gap-bacon-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bacon-county-ga>
+- [The Owner–Renter Income Gap in Badger, AK: 1.40 times](owner-renter-income-gap-badger-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/badger-ak>
+- [The Owner–Renter Income Gap in Baker County, FL: 1.70 times](owner-renter-income-gap-baker-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/baker-county-fl>
+- [The Owner–Renter Income Gap in Bakersfield, CA: 2.03 times](owner-renter-income-gap-bakersfield-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bakersfield-ca>
+- [The Owner–Renter Income Gap in Baldwin, PA: 2.16 times](owner-renter-income-gap-baldwin-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/baldwin-pa>
+- [The Owner–Renter Income Gap in Baldwyn, MS: 1.47 times](owner-renter-income-gap-baldwyn-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/baldwyn-ms>
+- [The Owner–Renter Income Gap in Ballard County, KY: 1.61 times](owner-renter-income-gap-ballard-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ballard-county-ky>
+- [The Owner–Renter Income Gap in Ballenger Creek, MD: 1.70 times](owner-renter-income-gap-ballenger-creek-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ballenger-creek-md>
+- [The Owner–Renter Income Gap in Baltimore, MD: 2.03 times](owner-renter-income-gap-baltimore-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/baltimore-md>
+- [The Owner–Renter Income Gap in Bamberg County, SC: 1.41 times](owner-renter-income-gap-bamberg-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bamberg-county-sc>
+- [The Owner–Renter Income Gap in Bandera County, TX: 1.44 times](owner-renter-income-gap-bandera-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bandera-county-tx>
+- [The Owner–Renter Income Gap in Bangor, ME: 2.30 times](owner-renter-income-gap-bangor-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bangor-me>
+- [The Owner–Renter Income Gap in Bar Harbor, ME: 2.17 times](owner-renter-income-gap-bar-harbor-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bar-harbor-me>
+- [The Owner–Renter Income Gap in Baraga County, MI: 2.23 times](owner-renter-income-gap-baraga-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/baraga-county-mi>
+- [The Owner–Renter Income Gap in Barbour County, WV: 1.17 times](owner-renter-income-gap-barbour-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/barbour-county-wv>
+- [The Owner–Renter Income Gap in Bardstown, KY: 1.89 times](owner-renter-income-gap-bardstown-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bardstown-ky>
+- [The Owner–Renter Income Gap in Barnwell County, SC: 2.89 times](owner-renter-income-gap-barnwell-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/barnwell-county-sc>
+- [The Owner–Renter Income Gap in Barnwell, SC: 3.71 times](owner-renter-income-gap-barnwell-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/barnwell-sc>
+- [The Owner–Renter Income Gap in Barre, VT: 1.97 times](owner-renter-income-gap-barre-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/barre-vt>
+- [The Owner–Renter Income Gap in Barren County, KY: 2.17 times](owner-renter-income-gap-barren-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/barren-county-ky>
+- [The Owner–Renter Income Gap in Barry County, MO: 1.90 times](owner-renter-income-gap-barry-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/barry-county-mo>
+- [The Owner–Renter Income Gap in Bartholomew County, IN: 1.95 times](owner-renter-income-gap-bartholomew-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bartholomew-county-in>
+- [The Owner–Renter Income Gap in Bartlett, TN: 1.58 times](owner-renter-income-gap-bartlett-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bartlett-tn>
+- [The Owner–Renter Income Gap in Bastrop County, TX: 1.34 times](owner-renter-income-gap-bastrop-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bastrop-county-tx>
+- [The Owner–Renter Income Gap in Bath County, KY: 3.48 times](owner-renter-income-gap-bath-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bath-county-ky>
+- [The Owner–Renter Income Gap in Baxley, GA: 1.08 times](owner-renter-income-gap-baxley-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/baxley-ga>
+- [The Owner–Renter Income Gap in Bay City, MI: 2.15 times](owner-renter-income-gap-bay-city-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bay-city-mi>
+- [The Owner–Renter Income Gap in Bay St. Louis, MS: 1.78 times](owner-renter-income-gap-bay-st-louis-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bay-st-louis-ms>
+- [The Owner–Renter Income Gap in Beach City, TX: 5.19 times](owner-renter-income-gap-beach-city-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beach-city-tx>
+- [The Owner–Renter Income Gap in Bear, DE: 1.03 times](owner-renter-income-gap-bear-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bear-de>
+- [The Owner–Renter Income Gap in Beaufort County, SC: 1.78 times](owner-renter-income-gap-beaufort-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beaufort-county-sc>
+- [The Owner–Renter Income Gap in Beaver County, UT: 1.42 times](owner-renter-income-gap-beaver-county-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beaver-county-ut>
+- [The Owner–Renter Income Gap in Beavercreek, OH: 1.69 times](owner-renter-income-gap-beavercreek-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beavercreek-oh>
+- [The Owner–Renter Income Gap in Beckham County, OK: 1.73 times](owner-renter-income-gap-beckham-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beckham-county-ok>
+- [The Owner–Renter Income Gap in Bedford County, PA: 2.32 times](owner-renter-income-gap-bedford-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bedford-county-pa>
+- [The Owner–Renter Income Gap in Bedford, IN: 2.91 times](owner-renter-income-gap-bedford-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bedford-in>
+- [The Owner–Renter Income Gap in Bedford, VA: 2.69 times](owner-renter-income-gap-bedford-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bedford-va>
+- [The Owner–Renter Income Gap in Beebe, AR: 2.93 times](owner-renter-income-gap-beebe-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beebe-ar>
+- [The Owner–Renter Income Gap in Beecher, MI: 1.14 times](owner-renter-income-gap-beecher-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beecher-mi>
+- [The Owner–Renter Income Gap in Bel Air North, MD: 3.01 times](owner-renter-income-gap-bel-air-north-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bel-air-north-md>
+- [The Owner–Renter Income Gap in Belfast, ME: 2.17 times](owner-renter-income-gap-belfast-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/belfast-me>
+- [The Owner–Renter Income Gap in Belle Plaine, IA: 1.32 times](owner-renter-income-gap-belle-plaine-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/belle-plaine-ia>
+- [The Owner–Renter Income Gap in Belleville, IL: 2.00 times](owner-renter-income-gap-belleville-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/belleville-il>
+- [The Owner–Renter Income Gap in Bellevue, WA: 1.53 times](owner-renter-income-gap-bellevue-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bellevue-wa>
+- [The Owner–Renter Income Gap in Bellevue, WI: 1.48 times](owner-renter-income-gap-bellevue-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bellevue-wi>
+- [The Owner–Renter Income Gap in Beloit, WI: 1.72 times](owner-renter-income-gap-beloit-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beloit-wi>
+- [The Owner–Renter Income Gap in Benewah County, ID: 1.62 times](owner-renter-income-gap-benewah-county-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benewah-county-id>
+- [The Owner–Renter Income Gap in Benson County, ND: 2.61 times](owner-renter-income-gap-benson-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benson-county-nd>
+- [The Owner–Renter Income Gap in Bensville, MD: 1.12 times](owner-renter-income-gap-bensville-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bensville-md>
+- [The Owner–Renter Income Gap in Bent County, CO: 1.48 times](owner-renter-income-gap-bent-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bent-county-co>
+- [The Owner–Renter Income Gap in Benton, AR: 1.74 times](owner-renter-income-gap-benton-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benton-ar>
+- [The Owner–Renter Income Gap in Benton County, MN: 2.13 times](owner-renter-income-gap-benton-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benton-county-mn>
+- [The Owner–Renter Income Gap in Benton County, MS: 1.41 times](owner-renter-income-gap-benton-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benton-county-ms>
+- [The Owner–Renter Income Gap in Benton County, TN: 1.79 times](owner-renter-income-gap-benton-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benton-county-tn>
+- [The Owner–Renter Income Gap in Benton County, WA: 1.99 times](owner-renter-income-gap-benton-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benton-county-wa>
+- [The Owner–Renter Income Gap in Benzie County, MI: 1.90 times](owner-renter-income-gap-benzie-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benzie-county-mi>
+- [The Owner–Renter Income Gap in Berea, KY: 2.11 times](owner-renter-income-gap-berea-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/berea-ky>
+- [The Owner–Renter Income Gap in Berlin, MD: 3.44 times](owner-renter-income-gap-berlin-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/berlin-md>
+- [The Owner–Renter Income Gap in Berlin, NH: 2.38 times](owner-renter-income-gap-berlin-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/berlin-nh>
+- [The Owner–Renter Income Gap in Berne, IN: 2.86 times](owner-renter-income-gap-berne-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/berne-in>
+- [The Owner–Renter Income Gap in Berrien County, MI: 2.24 times](owner-renter-income-gap-berrien-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/berrien-county-mi>
+- [The Owner–Renter Income Gap in Berwyn, PA: 6.98 times](owner-renter-income-gap-berwyn-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/berwyn-pa>
+- [The Owner–Renter Income Gap in Bethel, AK: 1.54 times](owner-renter-income-gap-bethel-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bethel-ak>
+- [The Owner–Renter Income Gap in Bethel Census Area, AK: 1.02 times](owner-renter-income-gap-bethel-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bethel-census-area-ak>
+- [The Owner–Renter Income Gap in Bethel, OH: 3.66 times](owner-renter-income-gap-bethel-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bethel-oh>
+- [The Owner–Renter Income Gap in Bethlehem, WV: 0.97 times](owner-renter-income-gap-bethlehem-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bethlehem-wv>
+- [The Owner–Renter Income Gap in Bettendorf, IA: 2.25 times](owner-renter-income-gap-bettendorf-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bettendorf-ia>
+- [The Owner–Renter Income Gap in Beulah, ND: 2.39 times](owner-renter-income-gap-beulah-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/beulah-nd>
+- [The Owner–Renter Income Gap in Bexar County, TX: 1.92 times](owner-renter-income-gap-bexar-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bexar-county-tx>
+- [The Owner–Renter Income Gap in Bibb County, GA: 2.31 times](owner-renter-income-gap-bibb-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bibb-county-ga>
+- [The Owner–Renter Income Gap in Big Stone County, MN: 2.49 times](owner-renter-income-gap-big-stone-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/big-stone-county-mn>
+- [The Owner–Renter Income Gap in Bigfork, MT: 2.93 times](owner-renter-income-gap-bigfork-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bigfork-mt>
+- [The Owner–Renter Income Gap in Binghamton, NY: 2.47 times](owner-renter-income-gap-binghamton-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/binghamton-ny>
+- [The Owner–Renter Income Gap in Bismarck, ND: 1.99 times](owner-renter-income-gap-bismarck-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bismarck-nd>
+- [The Owner–Renter Income Gap in Black Hawk County, IA: 2.08 times](owner-renter-income-gap-black-hawk-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/black-hawk-county-ia>
+- [The Owner–Renter Income Gap in Bladen County, NC: 2.32 times](owner-renter-income-gap-bladen-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bladen-county-nc>
+- [The Owner–Renter Income Gap in Blaine County, MT: 1.91 times](owner-renter-income-gap-blaine-county-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/blaine-county-mt>
+- [The Owner–Renter Income Gap in Bleckley County, GA: 3.46 times](owner-renter-income-gap-bleckley-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bleckley-county-ga>
+- [The Owner–Renter Income Gap in Bloomington, IL: 2.06 times](owner-renter-income-gap-bloomington-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bloomington-il>
+- [The Owner–Renter Income Gap in Blue Earth County, MN: 2.03 times](owner-renter-income-gap-blue-earth-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/blue-earth-county-mn>
+- [The Owner–Renter Income Gap in Bluffton, SC: 1.24 times](owner-renter-income-gap-bluffton-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bluffton-sc>
+- [The Owner–Renter Income Gap in Boiling Springs, SC: 1.59 times](owner-renter-income-gap-boiling-springs-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/boiling-springs-sc>
+- [The Owner–Renter Income Gap in Boise City, ID: 1.80 times](owner-renter-income-gap-boise-city-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/boise-city-id>
+- [The Owner–Renter Income Gap in Bolivar Peninsula, TX: 0.65 times](owner-renter-income-gap-bolivar-peninsula-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bolivar-peninsula-tx>
+- [The Owner–Renter Income Gap in Bollinger County, MO: 2.61 times](owner-renter-income-gap-bollinger-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bollinger-county-mo>
+- [The Owner–Renter Income Gap in Bon Homme County, SD: 1.72 times](owner-renter-income-gap-bon-homme-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bon-homme-county-sd>
+- [The Owner–Renter Income Gap in Boone County, AR: 1.78 times](owner-renter-income-gap-boone-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/boone-county-ar>
+- [The Owner–Renter Income Gap in Boone County, IL: 2.26 times](owner-renter-income-gap-boone-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/boone-county-il>
+- [The Owner–Renter Income Gap in Boone County, KY: 1.77 times](owner-renter-income-gap-boone-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/boone-county-ky>
+- [The Owner–Renter Income Gap in Bossier Parish, LA: 2.04 times](owner-renter-income-gap-bossier-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bossier-parish-la>
+- [The Owner–Renter Income Gap in Bothell, WA: 1.88 times](owner-renter-income-gap-bothell-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bothell-wa>
+- [The Owner–Renter Income Gap in Boulder, CO: 3.23 times](owner-renter-income-gap-boulder-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/boulder-co>
+- [The Owner–Renter Income Gap in Bourbon County, KS: 2.12 times](owner-renter-income-gap-bourbon-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bourbon-county-ks>
+- [The Owner–Renter Income Gap in Bowling Green, KY: 2.20 times](owner-renter-income-gap-bowling-green-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bowling-green-ky>
+- [The Owner–Renter Income Gap in Bowling Green, OH: 2.94 times](owner-renter-income-gap-bowling-green-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bowling-green-oh>
+- [The Owner–Renter Income Gap in Bowman County, ND: 2.22 times](owner-renter-income-gap-bowman-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bowman-county-nd>
+- [The Owner–Renter Income Gap in Boyd County, KY: 2.36 times](owner-renter-income-gap-boyd-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/boyd-county-ky>
+- [The Owner–Renter Income Gap in Boyd County, NE: 1.80 times](owner-renter-income-gap-boyd-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/boyd-county-ne>
+- [The Owner–Renter Income Gap in Bracken County, KY: 2.17 times](owner-renter-income-gap-bracken-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bracken-county-ky>
+- [The Owner–Renter Income Gap in Brambleton, VA: 2.49 times](owner-renter-income-gap-brambleton-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brambleton-va>
+- [The Owner–Renter Income Gap in Brandenburg, KY: 3.20 times](owner-renter-income-gap-brandenburg-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brandenburg-ky>
+- [The Owner–Renter Income Gap in Brandon, FL: 1.56 times](owner-renter-income-gap-brandon-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brandon-fl>
+- [The Owner–Renter Income Gap in Brantley County, GA: 1.88 times](owner-renter-income-gap-brantley-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brantley-county-ga>
+- [The Owner–Renter Income Gap in Braxton County, WV: 1.86 times](owner-renter-income-gap-braxton-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/braxton-county-wv>
+- [The Owner–Renter Income Gap in Brevard County, FL: 1.67 times](owner-renter-income-gap-brevard-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brevard-county-fl>
+- [The Owner–Renter Income Gap in Brewer, ME: 2.77 times](owner-renter-income-gap-brewer-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brewer-me>
+- [The Owner–Renter Income Gap in Bridgeport, WV: 2.02 times](owner-renter-income-gap-bridgeport-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bridgeport-wv>
+- [The Owner–Renter Income Gap in Bridgeville, DE: 1.72 times](owner-renter-income-gap-bridgeville-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bridgeville-de>
+- [The Owner–Renter Income Gap in Bridgewater Town, MA: 1.82 times](owner-renter-income-gap-bridgewater-town-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bridgewater-town-ma>
+- [The Owner–Renter Income Gap in Bristol city, VA: 1.96 times](owner-renter-income-gap-bristol-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bristol-city-va>
+- [The Owner–Renter Income Gap in Broadwater County, MT: 2.32 times](owner-renter-income-gap-broadwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/broadwater-county-mt>
+- [The Owner–Renter Income Gap in Brooke County, WV: 1.83 times](owner-renter-income-gap-brooke-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brooke-county-wv>
+- [The Owner–Renter Income Gap in Brookhaven, MS: 2.42 times](owner-renter-income-gap-brookhaven-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brookhaven-ms>
+- [The Owner–Renter Income Gap in Brookings, SD: 2.15 times](owner-renter-income-gap-brookings-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brookings-sd>
+- [The Owner–Renter Income Gap in Brooks County, GA: 2.20 times](owner-renter-income-gap-brooks-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brooks-county-ga>
+- [The Owner–Renter Income Gap in Brown County, KS: 2.33 times](owner-renter-income-gap-brown-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brown-county-ks>
+- [The Owner–Renter Income Gap in Brunswick, ME: 1.81 times](owner-renter-income-gap-brunswick-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brunswick-me>
+- [The Owner–Renter Income Gap in Brunswick, OH: 2.07 times](owner-renter-income-gap-brunswick-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brunswick-oh>
+- [The Owner–Renter Income Gap in Bryant, AR: 1.94 times](owner-renter-income-gap-bryant-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bryant-ar>
+- [The Owner–Renter Income Gap in Buchanan County, IA: 2.01 times](owner-renter-income-gap-buchanan-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/buchanan-county-ia>
+- [The Owner–Renter Income Gap in Buckeye, AZ: 1.24 times](owner-renter-income-gap-buckeye-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/buckeye-az>
+- [The Owner–Renter Income Gap in Buckhall, VA: 1.83 times](owner-renter-income-gap-buckhall-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/buckhall-va>
+- [The Owner–Renter Income Gap in Buckingham County, VA: 1.87 times](owner-renter-income-gap-buckingham-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/buckingham-county-va>
+- [The Owner–Renter Income Gap in Bucks County, PA: 2.19 times](owner-renter-income-gap-bucks-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bucks-county-pa>
+- [The Owner–Renter Income Gap in Bucksport, ME: 3.01 times](owner-renter-income-gap-bucksport-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bucksport-me>
+- [The Owner–Renter Income Gap in Buena Vista city, VA: 1.45 times](owner-renter-income-gap-buena-vista-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/buena-vista-city-va>
+- [The Owner–Renter Income Gap in Buies Creek, NC: 5.12 times](owner-renter-income-gap-buies-creek-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/buies-creek-nc>
+- [The Owner–Renter Income Gap in Bull Mountain, OR: 2.66 times](owner-renter-income-gap-bull-mountain-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bull-mountain-or>
+- [The Owner–Renter Income Gap in Bullhead City, AZ: 1.39 times](owner-renter-income-gap-bullhead-city-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bullhead-city-az>
+- [The Owner–Renter Income Gap in Bunk Foss, WA: 0.92 times](owner-renter-income-gap-bunk-foss-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bunk-foss-wa>
+- [The Owner–Renter Income Gap in Bunkie, LA: 1.26 times](owner-renter-income-gap-bunkie-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bunkie-la>
+- [The Owner–Renter Income Gap in Bureau County, IL: 2.04 times](owner-renter-income-gap-bureau-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bureau-county-il>
+- [The Owner–Renter Income Gap in Burke, VA: 1.47 times](owner-renter-income-gap-burke-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/burke-va>
+- [The Owner–Renter Income Gap in Burleson County, TX: 1.51 times](owner-renter-income-gap-burleson-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/burleson-county-tx>
+- [The Owner–Renter Income Gap in Burlington County, NJ: 1.89 times](owner-renter-income-gap-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/burlington-county-nj>
+- [The Owner–Renter Income Gap in Burlington, IA: 2.30 times](owner-renter-income-gap-burlington-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/burlington-ia>
+- [The Owner–Renter Income Gap in Burnet, TX: 4.16 times](owner-renter-income-gap-burnet-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/burnet-tx>
+- [The Owner–Renter Income Gap in Burnsville, MN: 1.73 times](owner-renter-income-gap-burnsville-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/burnsville-mn>
+- [The Owner–Renter Income Gap in Burt County, NE: 2.16 times](owner-renter-income-gap-burt-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/burt-county-ne>
+- [The Owner–Renter Income Gap in Butler County, KS: 2.05 times](owner-renter-income-gap-butler-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/butler-county-ks>
+- [The Owner–Renter Income Gap in Butler County, PA: 2.17 times](owner-renter-income-gap-butler-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/butler-county-pa>
+- [The Owner–Renter Income Gap in Butte County, ID: 2.08 times](owner-renter-income-gap-butte-county-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/butte-county-id>
+- [The Owner–Renter Income Gap in Butte County, SD: 2.37 times](owner-renter-income-gap-butte-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/butte-county-sd>
+- [The Owner–Renter Income Gap in Byram, MS: 1.07 times](owner-renter-income-gap-byram-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/byram-ms>
+- [The Owner–Renter Income Gap in Caldwell County, TX: 1.74 times](owner-renter-income-gap-caldwell-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/caldwell-county-tx>
+- [The Owner–Renter Income Gap in Caldwell Parish, LA: 2.71 times](owner-renter-income-gap-caldwell-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/caldwell-parish-la>
+- [The Owner–Renter Income Gap in Calhoun County, GA: 3.79 times](owner-renter-income-gap-calhoun-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/calhoun-county-ga>
+- [The Owner–Renter Income Gap in Calhoun County, IL: 1.72 times](owner-renter-income-gap-calhoun-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/calhoun-county-il>
+- [The Owner–Renter Income Gap in Calloway County, KY: 1.89 times](owner-renter-income-gap-calloway-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/calloway-county-ky>
+- [The Owner–Renter Income Gap in Camas, WA: 1.98 times](owner-renter-income-gap-camas-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/camas-wa>
+- [The Owner–Renter Income Gap in Cambridge, MA: 1.61 times](owner-renter-income-gap-cambridge-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cambridge-ma>
+- [The Owner–Renter Income Gap in Camden County, NC: 1.45 times](owner-renter-income-gap-camden-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/camden-county-nc>
+- [The Owner–Renter Income Gap in Camden, DE: 1.88 times](owner-renter-income-gap-camden-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/camden-de>
+- [The Owner–Renter Income Gap in Camden, TN: 2.80 times](owner-renter-income-gap-camden-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/camden-tn>
+- [The Owner–Renter Income Gap in Camilla, GA: 3.18 times](owner-renter-income-gap-camilla-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/camilla-ga>
+- [The Owner–Renter Income Gap in Camp County, TX: 2.17 times](owner-renter-income-gap-camp-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/camp-county-tx>
+- [The Owner–Renter Income Gap in Canadian County, OK: 1.75 times](owner-renter-income-gap-canadian-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/canadian-county-ok>
+- [The Owner–Renter Income Gap in Canadian Lakes, MI: 4.39 times](owner-renter-income-gap-canadian-lakes-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/canadian-lakes-mi>
+- [The Owner–Renter Income Gap in Candler County, GA: 1.99 times](owner-renter-income-gap-candler-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/candler-county-ga>
+- [The Owner–Renter Income Gap in Cannon County, TN: 1.67 times](owner-renter-income-gap-cannon-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cannon-county-tn>
+- [The Owner–Renter Income Gap in Cañon City, CO: 1.79 times](owner-renter-income-gap-canon-city-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/canon-city-co>
+- [The Owner–Renter Income Gap in Canton, NY: 4.97 times](owner-renter-income-gap-canton-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/canton-ny>
+- [The Owner–Renter Income Gap in Canyon County, ID: 1.56 times](owner-renter-income-gap-canyon-county-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/canyon-county-id>
+- [The Owner–Renter Income Gap in Cape Girardeau, MO: 2.19 times](owner-renter-income-gap-cape-girardeau-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cape-girardeau-mo>
+- [The Owner–Renter Income Gap in Carbon County, MT: 1.54 times](owner-renter-income-gap-carbon-county-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carbon-county-mt>
+- [The Owner–Renter Income Gap in Carbon County, PA: 1.82 times](owner-renter-income-gap-carbon-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carbon-county-pa>
+- [The Owner–Renter Income Gap in Carbon County, WY: 1.76 times](owner-renter-income-gap-carbon-county-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carbon-county-wy>
+- [The Owner–Renter Income Gap in Caribou, ME: 2.50 times](owner-renter-income-gap-caribou-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/caribou-me>
+- [The Owner–Renter Income Gap in Carlisle, PA: 2.29 times](owner-renter-income-gap-carlisle-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carlisle-pa>
+- [The Owner–Renter Income Gap in Carlsbad, CA: 1.66 times](owner-renter-income-gap-carlsbad-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carlsbad-ca>
+- [The Owner–Renter Income Gap in Carnot-Moon, PA: 2.01 times](owner-renter-income-gap-carnot-moon-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carnot-moon-pa>
+- [The Owner–Renter Income Gap in Carol Stream, IL: 1.81 times](owner-renter-income-gap-carol-stream-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carol-stream-il>
+- [The Owner–Renter Income Gap in Caroline County, VA: 1.80 times](owner-renter-income-gap-caroline-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/caroline-county-va>
+- [The Owner–Renter Income Gap in Carrboro, NC: 3.20 times](owner-renter-income-gap-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carrboro-nc>
+- [The Owner–Renter Income Gap in Carroll County, IA: 2.20 times](owner-renter-income-gap-carroll-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carroll-county-ia>
+- [The Owner–Renter Income Gap in Carroll County, MS: 1.35 times](owner-renter-income-gap-carroll-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carroll-county-ms>
+- [The Owner–Renter Income Gap in Carroll County, TN: 1.70 times](owner-renter-income-gap-carroll-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carroll-county-tn>
+- [The Owner–Renter Income Gap in Carroll County, VA: 1.79 times](owner-renter-income-gap-carroll-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carroll-county-va>
+- [The Owner–Renter Income Gap in Carroll, IA: 2.83 times](owner-renter-income-gap-carroll-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carroll-ia>
+- [The Owner–Renter Income Gap in Carson City, NV: 1.76 times](owner-renter-income-gap-carson-city-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carson-city-nv>
+- [The Owner–Renter Income Gap in Carteret, NJ: 1.51 times](owner-renter-income-gap-carteret-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carteret-nj>
+- [The Owner–Renter Income Gap in Cartersville, GA: 2.05 times](owner-renter-income-gap-cartersville-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cartersville-ga>
+- [The Owner–Renter Income Gap in Carthage, MO: 2.38 times](owner-renter-income-gap-carthage-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carthage-mo>
+- [The Owner–Renter Income Gap in Carthage, NC: 4.46 times](owner-renter-income-gap-carthage-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carthage-nc>
+- [The Owner–Renter Income Gap in Carver County, MN: 2.14 times](owner-renter-income-gap-carver-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carver-county-mn>
+- [The Owner–Renter Income Gap in Carver, MN: 4.64 times](owner-renter-income-gap-carver-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carver-mn>
+- [The Owner–Renter Income Gap in Casas Adobes, AZ: 1.43 times](owner-renter-income-gap-casas-adobes-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/casas-adobes-az>
+- [The Owner–Renter Income Gap in Cass County, IL: 2.19 times](owner-renter-income-gap-cass-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cass-county-il>
+- [The Owner–Renter Income Gap in Cass County, MO: 1.99 times](owner-renter-income-gap-cass-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cass-county-mo>
+- [The Owner–Renter Income Gap in Cassia County, ID: 1.96 times](owner-renter-income-gap-cassia-county-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cassia-county-id>
+- [The Owner–Renter Income Gap in Castle Pines, CO: 3.72 times](owner-renter-income-gap-castle-pines-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/castle-pines-co>
+- [The Owner–Renter Income Gap in Caswell County, NC: 1.81 times](owner-renter-income-gap-caswell-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/caswell-county-nc>
+- [The Owner–Renter Income Gap in Catoosa County, GA: 1.86 times](owner-renter-income-gap-catoosa-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/catoosa-county-ga>
+- [The Owner–Renter Income Gap in Cave Spring, VA: 1.64 times](owner-renter-income-gap-cave-spring-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cave-spring-va>
+- [The Owner–Renter Income Gap in Cedar County, IA: 2.17 times](owner-renter-income-gap-cedar-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cedar-county-ia>
+- [The Owner–Renter Income Gap in Cedar County, MO: 1.95 times](owner-renter-income-gap-cedar-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cedar-county-mo>
+- [The Owner–Renter Income Gap in Cedar Mill, OR: 2.80 times](owner-renter-income-gap-cedar-mill-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cedar-mill-or>
+- [The Owner–Renter Income Gap in Centennial, CO: 1.71 times](owner-renter-income-gap-centennial-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/centennial-co>
+- [The Owner–Renter Income Gap in Central, LA: 2.34 times](owner-renter-income-gap-central-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/central-la>
+- [The Owner–Renter Income Gap in Cerro Gordo County, IA: 1.97 times](owner-renter-income-gap-cerro-gordo-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cerro-gordo-county-ia>
+- [The Owner–Renter Income Gap in Chadron, NE: 1.68 times](owner-renter-income-gap-chadron-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chadron-ne>
+- [The Owner–Renter Income Gap in Chaffee County, CO: 1.50 times](owner-renter-income-gap-chaffee-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chaffee-county-co>
+- [The Owner–Renter Income Gap in Chambers County, AL: 1.59 times](owner-renter-income-gap-chambers-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chambers-county-al>
+- [The Owner–Renter Income Gap in Chambers County, TX: 1.45 times](owner-renter-income-gap-chambers-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chambers-county-tx>
+- [The Owner–Renter Income Gap in Chambersburg, PA: 1.59 times](owner-renter-income-gap-chambersburg-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chambersburg-pa>
+- [The Owner–Renter Income Gap in Champaign, IL: 3.44 times](owner-renter-income-gap-champaign-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/champaign-il>
+- [The Owner–Renter Income Gap in Champion Heights, OH: 1.15 times](owner-renter-income-gap-champion-heights-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/champion-heights-oh>
+- [The Owner–Renter Income Gap in Champlin, MN: 2.25 times](owner-renter-income-gap-champlin-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/champlin-mn>
+- [The Owner–Renter Income Gap in Chandler, AZ: 1.60 times](owner-renter-income-gap-chandler-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chandler-az>
+- [The Owner–Renter Income Gap in Chantilly, VA: 1.96 times](owner-renter-income-gap-chantilly-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chantilly-va>
+- [The Owner–Renter Income Gap in Chanute, KS: 2.82 times](owner-renter-income-gap-chanute-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chanute-ks>
+- [The Owner–Renter Income Gap in Chaparral, NM: 1.50 times](owner-renter-income-gap-chaparral-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chaparral-nm>
+- [The Owner–Renter Income Gap in Chapel Hill, NC: 3.59 times](owner-renter-income-gap-chapel-hill-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chapel-hill-nc>
+- [The Owner–Renter Income Gap in Charles City, IA: 2.61 times](owner-renter-income-gap-charles-city-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/charles-city-ia>
+- [The Owner–Renter Income Gap in Charles Mix County, SD: 2.14 times](owner-renter-income-gap-charles-mix-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/charles-mix-county-sd>
+- [The Owner–Renter Income Gap in Charleston County, SC: 2.03 times](owner-renter-income-gap-charleston-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/charleston-county-sc>
+- [The Owner–Renter Income Gap in Charleston, SC: 2.15 times](owner-renter-income-gap-charleston-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/charleston-sc>
+- [The Owner–Renter Income Gap in Charlevoix, MI: 3.94 times](owner-renter-income-gap-charlevoix-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/charlevoix-mi>
+- [The Owner–Renter Income Gap in Charlotte County, FL: 1.62 times](owner-renter-income-gap-charlotte-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/charlotte-county-fl>
+- [The Owner–Renter Income Gap in Charlotte County, VA: 2.42 times](owner-renter-income-gap-charlotte-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/charlotte-county-va>
+- [The Owner–Renter Income Gap in Chatham County, NC: 2.02 times](owner-renter-income-gap-chatham-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chatham-county-nc>
+- [The Owner–Renter Income Gap in Chattanooga, TN: 1.91 times](owner-renter-income-gap-chattanooga-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chattanooga-tn>
+- [The Owner–Renter Income Gap in Chaves County, NM: 1.97 times](owner-renter-income-gap-chaves-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chaves-county-nm>
+- [The Owner–Renter Income Gap in Cheatham County, TN: 1.91 times](owner-renter-income-gap-cheatham-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cheatham-county-tn>
+- [The Owner–Renter Income Gap in Cheektowaga, NY: 1.81 times](owner-renter-income-gap-cheektowaga-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cheektowaga-ny>
+- [The Owner–Renter Income Gap in Chelsea, AL: 1.33 times](owner-renter-income-gap-chelsea-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chelsea-al>
+- [The Owner–Renter Income Gap in Chena Ridge, AK: 2.34 times](owner-renter-income-gap-chena-ridge-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chena-ridge-ak>
+- [The Owner–Renter Income Gap in Cherokee County, IA: 2.87 times](owner-renter-income-gap-cherokee-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cherokee-county-ia>
+- [The Owner–Renter Income Gap in Cherokee County, SC: 1.79 times](owner-renter-income-gap-cherokee-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cherokee-county-sc>
+- [The Owner–Renter Income Gap in Cherokee County, TX: 1.57 times](owner-renter-income-gap-cherokee-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cherokee-county-tx>
+- [The Owner–Renter Income Gap in Cherokee Village, AR: 0.89 times](owner-renter-income-gap-cherokee-village-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cherokee-village-ar>
+- [The Owner–Renter Income Gap in Chesapeake, VA: 2.12 times](owner-renter-income-gap-chesapeake-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chesapeake-va>
+- [The Owner–Renter Income Gap in Chester County, PA: 2.12 times](owner-renter-income-gap-chester-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chester-county-pa>
+- [The Owner–Renter Income Gap in Chester County, TN: 2.48 times](owner-renter-income-gap-chester-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chester-county-tn>
+- [The Owner–Renter Income Gap in Chester, VA: 1.64 times](owner-renter-income-gap-chester-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chester-va>
+- [The Owner–Renter Income Gap in Chesterbrook, PA: 0.72 times](owner-renter-income-gap-chesterbrook-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chesterbrook-pa>
+- [The Owner–Renter Income Gap in Cheyenne County, KS: 1.09 times](owner-renter-income-gap-cheyenne-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cheyenne-county-ks>
+- [The Owner–Renter Income Gap in Chicago, IL: 1.98 times](owner-renter-income-gap-chicago-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chicago-il>
+- [The Owner–Renter Income Gap in Chickasaw County, IA: 1.91 times](owner-renter-income-gap-chickasaw-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chickasaw-county-ia>
+- [The Owner–Renter Income Gap in Chickasaw County, MS: 1.42 times](owner-renter-income-gap-chickasaw-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chickasaw-county-ms>
+- [The Owner–Renter Income Gap in Childress County, TX: 1.88 times](owner-renter-income-gap-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/childress-county-tx>
+- [The Owner–Renter Income Gap in Chilton County, AL: 1.73 times](owner-renter-income-gap-chilton-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chilton-county-al>
+- [The Owner–Renter Income Gap in Chilton, WI: 3.35 times](owner-renter-income-gap-chilton-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chilton-wi>
+- [The Owner–Renter Income Gap in Chinle, AZ: 0.86 times](owner-renter-income-gap-chinle-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chinle-az>
+- [The Owner–Renter Income Gap in Chippewa County, MN: 2.44 times](owner-renter-income-gap-chippewa-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chippewa-county-mn>
+- [The Owner–Renter Income Gap in Christian County, MO: 1.92 times](owner-renter-income-gap-christian-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/christian-county-mo>
+- [The Owner–Renter Income Gap in Christopher, IL: 3.91 times](owner-renter-income-gap-christopher-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/christopher-il>
+- [The Owner–Renter Income Gap in Cincinnati, OH: 2.61 times](owner-renter-income-gap-cincinnati-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cincinnati-oh>
+- [The Owner–Renter Income Gap in Citrus County, FL: 1.60 times](owner-renter-income-gap-citrus-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/citrus-county-fl>
+- [The Owner–Renter Income Gap in Clallam County, WA: 1.77 times](owner-renter-income-gap-clallam-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clallam-county-wa>
+- [The Owner–Renter Income Gap in Clark County, AR: 2.36 times](owner-renter-income-gap-clark-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clark-county-ar>
+- [The Owner–Renter Income Gap in Clark County, IN: 1.77 times](owner-renter-income-gap-clark-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clark-county-in>
+- [The Owner–Renter Income Gap in Clark County, KY: 2.17 times](owner-renter-income-gap-clark-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clark-county-ky>
+- [The Owner–Renter Income Gap in Clark County, NV: 1.79 times](owner-renter-income-gap-clark-county-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clark-county-nv>
+- [The Owner–Renter Income Gap in Clark County, WI: 1.64 times](owner-renter-income-gap-clark-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clark-county-wi>
+- [The Owner–Renter Income Gap in Clarke County, VA: 3.37 times](owner-renter-income-gap-clarke-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clarke-county-va>
+- [The Owner–Renter Income Gap in Clatsop County, OR: 1.90 times](owner-renter-income-gap-clatsop-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clatsop-county-or>
+- [The Owner–Renter Income Gap in Clay Center, KS: 3.66 times](owner-renter-income-gap-clay-center-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clay-center-ks>
+- [The Owner–Renter Income Gap in Clay County, AL: 2.18 times](owner-renter-income-gap-clay-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clay-county-al>
+- [The Owner–Renter Income Gap in Clay County, IL: 1.61 times](owner-renter-income-gap-clay-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clay-county-il>
+- [The Owner–Renter Income Gap in Clay County, KY: 2.34 times](owner-renter-income-gap-clay-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clay-county-ky>
+- [The Owner–Renter Income Gap in Clay County, SD: 3.23 times](owner-renter-income-gap-clay-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clay-county-sd>
+- [The Owner–Renter Income Gap in Clayton County, GA: 1.66 times](owner-renter-income-gap-clayton-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clayton-county-ga>
+- [The Owner–Renter Income Gap in Clayton County, IA: 2.12 times](owner-renter-income-gap-clayton-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clayton-county-ia>
+- [The Owner–Renter Income Gap in Clayton, DE: 2.05 times](owner-renter-income-gap-clayton-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clayton-de>
+- [The Owner–Renter Income Gap in Clemson, SC: 3.45 times](owner-renter-income-gap-clemson-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clemson-sc>
+- [The Owner–Renter Income Gap in Clermont County, OH: 1.94 times](owner-renter-income-gap-clermont-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clermont-county-oh>
+- [The Owner–Renter Income Gap in Cleveland County, NC: 1.99 times](owner-renter-income-gap-cleveland-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cleveland-county-nc>
+- [The Owner–Renter Income Gap in Cliffside Park, NJ: 1.58 times](owner-renter-income-gap-cliffside-park-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cliffside-park-nj>
+- [The Owner–Renter Income Gap in Clifton, CO: 1.50 times](owner-renter-income-gap-clifton-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clifton-co>
+- [The Owner–Renter Income Gap in Clinch County, GA: 2.28 times](owner-renter-income-gap-clinch-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clinch-county-ga>
+- [The Owner–Renter Income Gap in Clinton County, IN: 1.74 times](owner-renter-income-gap-clinton-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clinton-county-in>
+- [The Owner–Renter Income Gap in Clinton County, KY: 1.77 times](owner-renter-income-gap-clinton-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clinton-county-ky>
+- [The Owner–Renter Income Gap in Clinton County, MI: 2.14 times](owner-renter-income-gap-clinton-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clinton-county-mi>
+- [The Owner–Renter Income Gap in Clinton County, OH: 2.31 times](owner-renter-income-gap-clinton-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clinton-county-oh>
+- [The Owner–Renter Income Gap in Clinton County, PA: 2.03 times](owner-renter-income-gap-clinton-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clinton-county-pa>
+- [The Owner–Renter Income Gap in Clovis, NM: 1.95 times](owner-renter-income-gap-clovis-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clovis-nm>
+- [The Owner–Renter Income Gap in Coal County, OK: 1.68 times](owner-renter-income-gap-coal-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coal-county-ok>
+- [The Owner–Renter Income Gap in Cobb County, GA: 1.91 times](owner-renter-income-gap-cobb-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cobb-county-ga>
+- [The Owner–Renter Income Gap in Cochise County, AZ: 1.62 times](owner-renter-income-gap-cochise-county-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cochise-county-az>
+- [The Owner–Renter Income Gap in Cochran County, TX: 1.69 times](owner-renter-income-gap-cochran-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cochran-county-tx>
+- [The Owner–Renter Income Gap in Coffeyville, KS: 1.71 times](owner-renter-income-gap-coffeyville-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coffeyville-ks>
+- [The Owner–Renter Income Gap in Cokato, MN: 3.43 times](owner-renter-income-gap-cokato-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cokato-mn>
+- [The Owner–Renter Income Gap in Cold Springs, NV: 0.75 times](owner-renter-income-gap-cold-springs-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cold-springs-nv>
+- [The Owner–Renter Income Gap in Cole County, MO: 2.09 times](owner-renter-income-gap-cole-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cole-county-mo>
+- [The Owner–Renter Income Gap in Coleman County, TX: 1.73 times](owner-renter-income-gap-coleman-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coleman-county-tx>
+- [The Owner–Renter Income Gap in Colesville, MD: 3.65 times](owner-renter-income-gap-colesville-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/colesville-md>
+- [The Owner–Renter Income Gap in Colfax County, NM: 1.60 times](owner-renter-income-gap-colfax-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/colfax-county-nm>
+- [The Owner–Renter Income Gap in College Park, MD: 3.65 times](owner-renter-income-gap-college-park-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/college-park-md>
+- [The Owner–Renter Income Gap in Collierville, TN: 1.80 times](owner-renter-income-gap-collierville-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/collierville-tn>
+- [The Owner–Renter Income Gap in Collin County, TX: 2.02 times](owner-renter-income-gap-collin-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/collin-county-tx>
+- [The Owner–Renter Income Gap in Collingsworth County, TX: 1.29 times](owner-renter-income-gap-collingsworth-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/collingsworth-county-tx>
+- [The Owner–Renter Income Gap in Colonial Heights city, VA: 1.93 times](owner-renter-income-gap-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/colonial-heights-city-va>
+- [The Owner–Renter Income Gap in Colorado Springs, CO: 1.79 times](owner-renter-income-gap-colorado-springs-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/colorado-springs-co>
+- [The Owner–Renter Income Gap in Colquitt County, GA: 2.06 times](owner-renter-income-gap-colquitt-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/colquitt-county-ga>
+- [The Owner–Renter Income Gap in Columbia County, GA: 1.94 times](owner-renter-income-gap-columbia-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/columbia-county-ga>
+- [The Owner–Renter Income Gap in Columbia County, OR: 1.78 times](owner-renter-income-gap-columbia-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/columbia-county-or>
+- [The Owner–Renter Income Gap in Columbia County, WA: 1.69 times](owner-renter-income-gap-columbia-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/columbia-county-wa>
+- [The Owner–Renter Income Gap in Columbia, MS: 1.80 times](owner-renter-income-gap-columbia-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/columbia-ms>
+- [The Owner–Renter Income Gap in Columbiana County, OH: 2.22 times](owner-renter-income-gap-columbiana-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/columbiana-county-oh>
+- [The Owner–Renter Income Gap in Columbus, IN: 2.04 times](owner-renter-income-gap-columbus-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/columbus-in>
+- [The Owner–Renter Income Gap in Commerce City, CO: 2.19 times](owner-renter-income-gap-commerce-city-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/commerce-city-co>
+- [The Owner–Renter Income Gap in Concord, NH: 1.96 times](owner-renter-income-gap-concord-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/concord-nh>
+- [The Owner–Renter Income Gap in Concordia Parish, LA: 2.04 times](owner-renter-income-gap-concordia-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/concordia-parish-la>
+- [The Owner–Renter Income Gap in Conejos County, CO: 1.73 times](owner-renter-income-gap-conejos-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/conejos-county-co>
+- [The Owner–Renter Income Gap in Conning Towers-Nautilus Park, CT: 1.35 times](owner-renter-income-gap-conning-towers-nautilus-park-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/conning-towers-nautilus-park-ct>
+- [The Owner–Renter Income Gap in Conrad, MT: 1.33 times](owner-renter-income-gap-conrad-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/conrad-mt>
+- [The Owner–Renter Income Gap in Contra Costa County, CA: 1.91 times](owner-renter-income-gap-contra-costa-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/contra-costa-county-ca>
+- [The Owner–Renter Income Gap in Conway County, AR: 2.66 times](owner-renter-income-gap-conway-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/conway-county-ar>
+- [The Owner–Renter Income Gap in Cook County, MN: 1.44 times](owner-renter-income-gap-cook-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cook-county-mn>
+- [The Owner–Renter Income Gap in Cooper County, MO: 2.03 times](owner-renter-income-gap-cooper-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cooper-county-mo>
+- [The Owner–Renter Income Gap in Coos County, OR: 2.04 times](owner-renter-income-gap-coos-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coos-county-or>
+- [The Owner–Renter Income Gap in Copiah County, MS: 1.93 times](owner-renter-income-gap-copiah-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/copiah-county-ms>
+- [The Owner–Renter Income Gap in Coral Springs, FL: 1.80 times](owner-renter-income-gap-coral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coral-springs-fl>
+- [The Owner–Renter Income Gap in Coralville, IA: 2.96 times](owner-renter-income-gap-coralville-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coralville-ia>
+- [The Owner–Renter Income Gap in Coram, NY: 1.60 times](owner-renter-income-gap-coram-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coram-ny>
+- [The Owner–Renter Income Gap in Corbin, KY: 3.23 times](owner-renter-income-gap-corbin-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/corbin-ky>
+- [The Owner–Renter Income Gap in Corona, CA: 1.72 times](owner-renter-income-gap-corona-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/corona-ca>
+- [The Owner–Renter Income Gap in Corpus Christi, TX: 1.70 times](owner-renter-income-gap-corpus-christi-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/corpus-christi-tx>
+- [The Owner–Renter Income Gap in Cortland County, NY: 2.02 times](owner-renter-income-gap-cortland-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cortland-county-ny>
+- [The Owner–Renter Income Gap in Corvallis, OR: 3.33 times](owner-renter-income-gap-corvallis-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/corvallis-or>
+- [The Owner–Renter Income Gap in Coryell County, TX: 1.62 times](owner-renter-income-gap-coryell-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coryell-county-tx>
+- [The Owner–Renter Income Gap in Cos Cob, CT: 2.02 times](owner-renter-income-gap-cos-cob-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cos-cob-ct>
+- [The Owner–Renter Income Gap in Cottonwood Heights, UT: 1.73 times](owner-renter-income-gap-cottonwood-heights-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cottonwood-heights-ut>
+- [The Owner–Renter Income Gap in Covington County, AL: 2.25 times](owner-renter-income-gap-covington-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/covington-county-al>
+- [The Owner–Renter Income Gap in Covington, TN: 2.97 times](owner-renter-income-gap-covington-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/covington-tn>
+- [The Owner–Renter Income Gap in Coweta County, GA: 1.89 times](owner-renter-income-gap-coweta-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coweta-county-ga>
+- [The Owner–Renter Income Gap in Coweta, OK: 2.21 times](owner-renter-income-gap-coweta-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/coweta-ok>
+- [The Owner–Renter Income Gap in Cowley County, KS: 2.10 times](owner-renter-income-gap-cowley-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cowley-county-ks>
+- [The Owner–Renter Income Gap in Cozad, NE: 1.61 times](owner-renter-income-gap-cozad-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cozad-ne>
+- [The Owner–Renter Income Gap in Craighead County, AR: 2.27 times](owner-renter-income-gap-craighead-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/craighead-county-ar>
+- [The Owner–Renter Income Gap in Crane County, TX: 0.82 times](owner-renter-income-gap-crane-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crane-county-tx>
+- [The Owner–Renter Income Gap in Cranston, RI: 2.05 times](owner-renter-income-gap-cranston-ri.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cranston-ri>
+- [The Owner–Renter Income Gap in Crawford County, AR: 1.80 times](owner-renter-income-gap-crawford-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crawford-county-ar>
+- [The Owner–Renter Income Gap in Crawford County, IL: 1.80 times](owner-renter-income-gap-crawford-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crawford-county-il>
+- [The Owner–Renter Income Gap in Crescent City, CA: 3.29 times](owner-renter-income-gap-crescent-city-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crescent-city-ca>
+- [The Owner–Renter Income Gap in Crestwood Village, NJ: 0.50 times](owner-renter-income-gap-crestwood-village-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crestwood-village-nj>
+- [The Owner–Renter Income Gap in Crisp County, GA: 2.42 times](owner-renter-income-gap-crisp-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crisp-county-ga>
+- [The Owner–Renter Income Gap in Crockett County, TN: 1.96 times](owner-renter-income-gap-crockett-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crockett-county-tn>
+- [The Owner–Renter Income Gap in Crosby County, TX: 1.89 times](owner-renter-income-gap-crosby-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crosby-county-tx>
+- [The Owner–Renter Income Gap in Cross County, AR: 2.45 times](owner-renter-income-gap-cross-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cross-county-ar>
+- [The Owner–Renter Income Gap in Crouch Mesa, NM: 1.34 times](owner-renter-income-gap-crouch-mesa-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crouch-mesa-nm>
+- [The Owner–Renter Income Gap in Crow Wing County, MN: 2.07 times](owner-renter-income-gap-crow-wing-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crow-wing-county-mn>
+- [The Owner–Renter Income Gap in Crown Point, IN: 1.71 times](owner-renter-income-gap-crown-point-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crown-point-in>
+- [The Owner–Renter Income Gap in Crystal, MN: 1.92 times](owner-renter-income-gap-crystal-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/crystal-mn>
+- [The Owner–Renter Income Gap in Cumberland County, TN: 1.66 times](owner-renter-income-gap-cumberland-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cumberland-county-tn>
+- [The Owner–Renter Income Gap in Cuming County, NE: 1.79 times](owner-renter-income-gap-cuming-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cuming-county-ne>
+- [The Owner–Renter Income Gap in Cushing, OK: 1.41 times](owner-renter-income-gap-cushing-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cushing-ok>
+- [The Owner–Renter Income Gap in Custer County, MT: 2.08 times](owner-renter-income-gap-custer-county-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/custer-county-mt>
+- [The Owner–Renter Income Gap in Custer County, SD: 1.07 times](owner-renter-income-gap-custer-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/custer-county-sd>
+- [The Owner–Renter Income Gap in Cuyahoga County, OH: 2.20 times](owner-renter-income-gap-cuyahoga-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cuyahoga-county-oh>
+- [The Owner–Renter Income Gap in Dahlonega, GA: 4.13 times](owner-renter-income-gap-dahlonega-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dahlonega-ga>
+- [The Owner–Renter Income Gap in Dallam County, TX: 1.21 times](owner-renter-income-gap-dallam-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dallam-county-tx>
+- [The Owner–Renter Income Gap in Dallas, OR: 2.49 times](owner-renter-income-gap-dallas-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dallas-or>
+- [The Owner–Renter Income Gap in Dallas, TX: 1.74 times](owner-renter-income-gap-dallas-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dallas-tx>
+- [The Owner–Renter Income Gap in Daniels Farm, CT: 1.08 times](owner-renter-income-gap-daniels-farm-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/daniels-farm-ct>
+- [The Owner–Renter Income Gap in Danville, VA: 1.55 times](owner-renter-income-gap-danville-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/danville-va>
+- [The Owner–Renter Income Gap in Darlington County, SC: 2.13 times](owner-renter-income-gap-darlington-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/darlington-county-sc>
+- [The Owner–Renter Income Gap in Darlington, SC: 3.28 times](owner-renter-income-gap-darlington-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/darlington-sc>
+- [The Owner–Renter Income Gap in Davenport, IA: 2.07 times](owner-renter-income-gap-davenport-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/davenport-ia>
+- [The Owner–Renter Income Gap in David City, NE: 2.60 times](owner-renter-income-gap-david-city-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/david-city-ne>
+- [The Owner–Renter Income Gap in Davie, FL: 1.95 times](owner-renter-income-gap-davie-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/davie-fl>
+- [The Owner–Renter Income Gap in Davis, CA: 3.56 times](owner-renter-income-gap-davis-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/davis-ca>
+- [The Owner–Renter Income Gap in Dawes County, NE: 2.08 times](owner-renter-income-gap-dawes-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dawes-county-ne>
+- [The Owner–Renter Income Gap in Dawson County, GA: 1.57 times](owner-renter-income-gap-dawson-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dawson-county-ga>
+- [The Owner–Renter Income Gap in Dayton, NV: 1.31 times](owner-renter-income-gap-dayton-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dayton-nv>
+- [The Owner–Renter Income Gap in De Baca County, NM: 3.04 times](owner-renter-income-gap-de-baca-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/de-baca-county-nm>
+- [The Owner–Renter Income Gap in De Pere, WI: 1.35 times](owner-renter-income-gap-de-pere-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/de-pere-wi>
+- [The Owner–Renter Income Gap in De Queen, AR: 1.29 times](owner-renter-income-gap-de-queen-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/de-queen-ar>
+- [The Owner–Renter Income Gap in Deaf Smith County, TX: 1.22 times](owner-renter-income-gap-deaf-smith-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/deaf-smith-county-tx>
+- [The Owner–Renter Income Gap in Decatur County, GA: 1.84 times](owner-renter-income-gap-decatur-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/decatur-county-ga>
+- [The Owner–Renter Income Gap in Decatur County, KS: 1.48 times](owner-renter-income-gap-decatur-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/decatur-county-ks>
+- [The Owner–Renter Income Gap in Decatur, IL: 1.88 times](owner-renter-income-gap-decatur-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/decatur-il>
+- [The Owner–Renter Income Gap in Decorah, IA: 2.27 times](owner-renter-income-gap-decorah-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/decorah-ia>
+- [The Owner–Renter Income Gap in Deer Lodge, MT: 1.68 times](owner-renter-income-gap-deer-lodge-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/deer-lodge-mt>
+- [The Owner–Renter Income Gap in Deerfield Beach, FL: 1.47 times](owner-renter-income-gap-deerfield-beach-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/deerfield-beach-fl>
+- [The Owner–Renter Income Gap in DeKalb, IL: 2.94 times](owner-renter-income-gap-dekalb-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dekalb-il>
+- [The Owner–Renter Income Gap in Delaware County, IA: 2.36 times](owner-renter-income-gap-delaware-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/delaware-county-ia>
+- [The Owner–Renter Income Gap in Delaware County, IN: 2.22 times](owner-renter-income-gap-delaware-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/delaware-county-in>
+- [The Owner–Renter Income Gap in Delaware County, OH: 2.29 times](owner-renter-income-gap-delaware-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/delaware-county-oh>
+- [The Owner–Renter Income Gap in Delaware County, OK: 1.70 times](owner-renter-income-gap-delaware-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/delaware-county-ok>
+- [The Owner–Renter Income Gap in Delaware County, PA: 2.33 times](owner-renter-income-gap-delaware-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/delaware-county-pa>
+- [The Owner–Renter Income Gap in Delray Beach, FL: 1.41 times](owner-renter-income-gap-delray-beach-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/delray-beach-fl>
+- [The Owner–Renter Income Gap in Delta County, TX: 1.37 times](owner-renter-income-gap-delta-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/delta-county-tx>
+- [The Owner–Renter Income Gap in Denham Springs, LA: 1.64 times](owner-renter-income-gap-denham-springs-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/denham-springs-la>
+- [The Owner–Renter Income Gap in Denton County, TX: 2.14 times](owner-renter-income-gap-denton-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/denton-county-tx>
+- [The Owner–Renter Income Gap in Denton, TX: 2.33 times](owner-renter-income-gap-denton-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/denton-tx>
+- [The Owner–Renter Income Gap in Dentsville, SC: 1.57 times](owner-renter-income-gap-dentsville-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dentsville-sc>
+- [The Owner–Renter Income Gap in Derry, NH: 1.93 times](owner-renter-income-gap-derry-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/derry-nh>
+- [The Owner–Renter Income Gap in Deschutes County, OR: 1.64 times](owner-renter-income-gap-deschutes-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/deschutes-county-or>
+- [The Owner–Renter Income Gap in Desert Aire, WA: 1.06 times](owner-renter-income-gap-desert-aire-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/desert-aire-wa>
+- [The Owner–Renter Income Gap in DeSoto County, MS: 1.87 times](owner-renter-income-gap-desoto-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/desoto-county-ms>
+- [The Owner–Renter Income Gap in Destrehan, LA: 2.73 times](owner-renter-income-gap-destrehan-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/destrehan-la>
+- [The Owner–Renter Income Gap in Detroit, MI: 1.67 times](owner-renter-income-gap-detroit-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/detroit-mi>
+- [The Owner–Renter Income Gap in Devils Lake, ND: 2.70 times](owner-renter-income-gap-devils-lake-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/devils-lake-nd>
+- [The Owner–Renter Income Gap in Devola, OH: 0.89 times](owner-renter-income-gap-devola-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/devola-oh>
+- [The Owner–Renter Income Gap in Dewey County, OK: 1.64 times](owner-renter-income-gap-dewey-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dewey-county-ok>
+- [The Owner–Renter Income Gap in DeWitt County, TX: 1.42 times](owner-renter-income-gap-dewitt-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dewitt-county-tx>
+- [The Owner–Renter Income Gap in Diamond, IL: 0.97 times](owner-renter-income-gap-diamond-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/diamond-il>
+- [The Owner–Renter Income Gap in Diamondhead, MS: 2.03 times](owner-renter-income-gap-diamondhead-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/diamondhead-ms>
+- [The Owner–Renter Income Gap in Dillon County, SC: 2.02 times](owner-renter-income-gap-dillon-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dillon-county-sc>
+- [The Owner–Renter Income Gap in District of Columbia, DC: 2.28 times](owner-renter-income-gap-district-of-columbia-dc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/district-of-columbia-dc>
+- [The Owner–Renter Income Gap in Divide County, ND: 1.63 times](owner-renter-income-gap-divide-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/divide-county-nd>
+- [The Owner–Renter Income Gap in Dodge County, WI: 1.83 times](owner-renter-income-gap-dodge-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dodge-county-wi>
+- [The Owner–Renter Income Gap in Doniphan County, KS: 1.95 times](owner-renter-income-gap-doniphan-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/doniphan-county-ks>
+- [The Owner–Renter Income Gap in Doral, FL: 1.48 times](owner-renter-income-gap-doral-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/doral-fl>
+- [The Owner–Renter Income Gap in Dougherty County, GA: 1.81 times](owner-renter-income-gap-dougherty-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dougherty-county-ga>
+- [The Owner–Renter Income Gap in Douglas County, OR: 1.68 times](owner-renter-income-gap-douglas-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/douglas-county-or>
+- [The Owner–Renter Income Gap in Douglas County, WI: 2.54 times](owner-renter-income-gap-douglas-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/douglas-county-wi>
+- [The Owner–Renter Income Gap in Dover-Foxcroft, ME: 1.56 times](owner-renter-income-gap-dover-foxcroft-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dover-foxcroft-me>
+- [The Owner–Renter Income Gap in Dover, NH: 2.04 times](owner-renter-income-gap-dover-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dover-nh>
+- [The Owner–Renter Income Gap in Drexel Hill, PA: 2.27 times](owner-renter-income-gap-drexel-hill-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/drexel-hill-pa>
+- [The Owner–Renter Income Gap in Dubuque County, IA: 2.37 times](owner-renter-income-gap-dubuque-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dubuque-county-ia>
+- [The Owner–Renter Income Gap in Dukes County, MA: 2.93 times](owner-renter-income-gap-dukes-county-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dukes-county-ma>
+- [The Owner–Renter Income Gap in Dulce, NM: 1.08 times](owner-renter-income-gap-dulce-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dulce-nm>
+- [The Owner–Renter Income Gap in Duncan, OK: 2.04 times](owner-renter-income-gap-duncan-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/duncan-ok>
+- [The Owner–Renter Income Gap in Dundalk, MD: 1.71 times](owner-renter-income-gap-dundalk-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dundalk-md>
+- [The Owner–Renter Income Gap in Dunn County, ND: 1.05 times](owner-renter-income-gap-dunn-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dunn-county-nd>
+- [The Owner–Renter Income Gap in Dunwoody, GA: 2.63 times](owner-renter-income-gap-dunwoody-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dunwoody-ga>
+- [The Owner–Renter Income Gap in DuPage County, IL: 1.85 times](owner-renter-income-gap-dupage-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dupage-county-il>
+- [The Owner–Renter Income Gap in Durham, CT: 3.01 times](owner-renter-income-gap-durham-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/durham-ct>
+- [The Owner–Renter Income Gap in Duval County, TX: 1.50 times](owner-renter-income-gap-duval-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/duval-county-tx>
+- [The Owner–Renter Income Gap in Dyersville, IA: 1.50 times](owner-renter-income-gap-dyersville-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dyersville-ia>
+- [The Owner–Renter Income Gap in Eagan, MN: 1.81 times](owner-renter-income-gap-eagan-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eagan-mn>
+- [The Owner–Renter Income Gap in Eagle County, CO: 2.02 times](owner-renter-income-gap-eagle-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eagle-county-co>
+- [The Owner–Renter Income Gap in Eagle Grove, IA: 1.31 times](owner-renter-income-gap-eagle-grove-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eagle-grove-ia>
+- [The Owner–Renter Income Gap in Easley, SC: 2.78 times](owner-renter-income-gap-easley-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/easley-sc>
+- [The Owner–Renter Income Gap in East Basin, UT: 1.38 times](owner-renter-income-gap-east-basin-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-basin-ut>
+- [The Owner–Renter Income Gap in East Baton Rouge Parish, LA: 2.37 times](owner-renter-income-gap-east-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-baton-rouge-parish-la>
+- [The Owner–Renter Income Gap in East Hartford, CT: 2.20 times](owner-renter-income-gap-east-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-hartford-ct>
+- [The Owner–Renter Income Gap in East Haven, CT: 2.18 times](owner-renter-income-gap-east-haven-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-haven-ct>
+- [The Owner–Renter Income Gap in East Lansdowne, PA: 4.94 times](owner-renter-income-gap-east-lansdowne-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-lansdowne-pa>
+- [The Owner–Renter Income Gap in East Lansing, MI: 4.56 times](owner-renter-income-gap-east-lansing-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-lansing-mi>
+- [The Owner–Renter Income Gap in East Meadow, NY: 2.12 times](owner-renter-income-gap-east-meadow-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-meadow-ny>
+- [The Owner–Renter Income Gap in East Peoria, IL: 3.59 times](owner-renter-income-gap-east-peoria-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-peoria-il>
+- [The Owner–Renter Income Gap in East Ridge, TN: 1.36 times](owner-renter-income-gap-east-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-ridge-tn>
+- [The Owner–Renter Income Gap in Eastmont, WA: 1.95 times](owner-renter-income-gap-eastmont-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eastmont-wa>
+- [The Owner–Renter Income Gap in Easton, PA: 1.82 times](owner-renter-income-gap-easton-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/easton-pa>
+- [The Owner–Renter Income Gap in Eastpointe, MI: 1.64 times](owner-renter-income-gap-eastpointe-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eastpointe-mi>
+- [The Owner–Renter Income Gap in Ector County, TX: 1.63 times](owner-renter-income-gap-ector-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ector-county-tx>
+- [The Owner–Renter Income Gap in Eddy County, ND: 1.66 times](owner-renter-income-gap-eddy-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eddy-county-nd>
+- [The Owner–Renter Income Gap in Eddy County, NM: 1.61 times](owner-renter-income-gap-eddy-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eddy-county-nm>
+- [The Owner–Renter Income Gap in Eddystone, PA: 0.82 times](owner-renter-income-gap-eddystone-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eddystone-pa>
+- [The Owner–Renter Income Gap in Eden Prairie, MN: 1.78 times](owner-renter-income-gap-eden-prairie-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eden-prairie-mn>
+- [The Owner–Renter Income Gap in Edgecliff Village, TX: 0.80 times](owner-renter-income-gap-edgecliff-village-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edgecliff-village-tx>
+- [The Owner–Renter Income Gap in Edgewood, KY: 1.57 times](owner-renter-income-gap-edgewood-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edgewood-ky>
+- [The Owner–Renter Income Gap in Edgewood, MD: 1.90 times](owner-renter-income-gap-edgewood-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edgewood-md>
+- [The Owner–Renter Income Gap in Edgewood, NM: 1.57 times](owner-renter-income-gap-edgewood-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edgewood-nm>
+- [The Owner–Renter Income Gap in Edinburg, TX: 1.93 times](owner-renter-income-gap-edinburg-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edinburg-tx>
+- [The Owner–Renter Income Gap in Edmonds, WA: 1.93 times](owner-renter-income-gap-edmonds-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edmonds-wa>
+- [The Owner–Renter Income Gap in Edmunds County, SD: 1.02 times](owner-renter-income-gap-edmunds-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edmunds-county-sd>
+- [The Owner–Renter Income Gap in Edwards County, IL: 2.70 times](owner-renter-income-gap-edwards-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edwards-county-il>
+- [The Owner–Renter Income Gap in Effingham County, GA: 1.73 times](owner-renter-income-gap-effingham-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/effingham-county-ga>
+- [The Owner–Renter Income Gap in El Dorado, AR: 1.93 times](owner-renter-income-gap-el-dorado-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/el-dorado-ar>
+- [The Owner–Renter Income Gap in El Paso County, TX: 1.87 times](owner-renter-income-gap-el-paso-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/el-paso-county-tx>
+- [The Owner–Renter Income Gap in Eldersburg, MD: 1.92 times](owner-renter-income-gap-eldersburg-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eldersburg-md>
+- [The Owner–Renter Income Gap in Elizabethton, TN: 1.88 times](owner-renter-income-gap-elizabethton-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elizabethton-tn>
+- [The Owner–Renter Income Gap in Elk County, KS: 1.66 times](owner-renter-income-gap-elk-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elk-county-ks>
+- [The Owner–Renter Income Gap in Elk Grove Village, IL: 1.83 times](owner-renter-income-gap-elk-grove-village-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elk-grove-village-il>
+- [The Owner–Renter Income Gap in Elkins, AR: 1.01 times](owner-renter-income-gap-elkins-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elkins-ar>
+- [The Owner–Renter Income Gap in Elkins, WV: 2.13 times](owner-renter-income-gap-elkins-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elkins-wv>
+- [The Owner–Renter Income Gap in Elko County, NV: 1.70 times](owner-renter-income-gap-elko-county-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elko-county-nv>
+- [The Owner–Renter Income Gap in Elko New Market, MN: 1.38 times](owner-renter-income-gap-elko-new-market-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elko-new-market-mn>
+- [The Owner–Renter Income Gap in Ellicott City, MD: 2.38 times](owner-renter-income-gap-ellicott-city-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ellicott-city-md>
+- [The Owner–Renter Income Gap in Elliott County, KY: 2.67 times](owner-renter-income-gap-elliott-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elliott-county-ky>
+- [The Owner–Renter Income Gap in Ellsworth, KS: 3.43 times](owner-renter-income-gap-ellsworth-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ellsworth-ks>
+- [The Owner–Renter Income Gap in Ellsworth, ME: 2.36 times](owner-renter-income-gap-ellsworth-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ellsworth-me>
+- [The Owner–Renter Income Gap in Ellsworth, WI: 3.35 times](owner-renter-income-gap-ellsworth-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ellsworth-wi>
+- [The Owner–Renter Income Gap in Elm Creek, TX: 3.71 times](owner-renter-income-gap-elm-creek-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elm-creek-tx>
+- [The Owner–Renter Income Gap in Elmira, NY: 2.41 times](owner-renter-income-gap-elmira-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elmira-ny>
+- [The Owner–Renter Income Gap in Elmwood, LA: 0.84 times](owner-renter-income-gap-elmwood-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elmwood-la>
+- [The Owner–Renter Income Gap in Elsmere, DE: 2.39 times](owner-renter-income-gap-elsmere-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elsmere-de>
+- [The Owner–Renter Income Gap in Emmett, ID: 1.43 times](owner-renter-income-gap-emmett-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/emmett-id>
+- [The Owner–Renter Income Gap in Enfield, NH: 0.84 times](owner-renter-income-gap-enfield-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/enfield-nh>
+- [The Owner–Renter Income Gap in Enid, OK: 1.91 times](owner-renter-income-gap-enid-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/enid-ok>
+- [The Owner–Renter Income Gap in Enoch, UT: 2.53 times](owner-renter-income-gap-enoch-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/enoch-ut>
+- [The Owner–Renter Income Gap in Enterprise, AL: 1.97 times](owner-renter-income-gap-enterprise-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/enterprise-al>
+- [The Owner–Renter Income Gap in Enterprise, NV: 1.57 times](owner-renter-income-gap-enterprise-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/enterprise-nv>
+- [The Owner–Renter Income Gap in Erath County, TX: 2.18 times](owner-renter-income-gap-erath-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/erath-county-tx>
+- [The Owner–Renter Income Gap in Erie, CO: 1.51 times](owner-renter-income-gap-erie-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/erie-co>
+- [The Owner–Renter Income Gap in Erie County, NY: 2.24 times](owner-renter-income-gap-erie-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/erie-county-ny>
+- [The Owner–Renter Income Gap in Escondido, CA: 1.90 times](owner-renter-income-gap-escondido-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/escondido-ca>
+- [The Owner–Renter Income Gap in Essex County, VA: 1.41 times](owner-renter-income-gap-essex-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/essex-county-va>
+- [The Owner–Renter Income Gap in Essex Junction, VT: 2.25 times](owner-renter-income-gap-essex-junction-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/essex-junction-vt>
+- [The Owner–Renter Income Gap in Essex Village, CT: 0.86 times](owner-renter-income-gap-essex-village-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/essex-village-ct>
+- [The Owner–Renter Income Gap in Estelle, LA: 2.70 times](owner-renter-income-gap-estelle-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/estelle-la>
+- [The Owner–Renter Income Gap in Eunice, NM: 1.79 times](owner-renter-income-gap-eunice-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eunice-nm>
+- [The Owner–Renter Income Gap in Eureka County, NV: 1.08 times](owner-renter-income-gap-eureka-county-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/eureka-county-nv>
+- [The Owner–Renter Income Gap in Evans, CO: 1.33 times](owner-renter-income-gap-evans-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/evans-co>
+- [The Owner–Renter Income Gap in Evans County, GA: 1.59 times](owner-renter-income-gap-evans-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/evans-county-ga>
+- [The Owner–Renter Income Gap in Evans, GA: 2.01 times](owner-renter-income-gap-evans-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/evans-ga>
+- [The Owner–Renter Income Gap in Evanston, IL: 2.39 times](owner-renter-income-gap-evanston-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/evanston-il>
+- [The Owner–Renter Income Gap in Evansville, IN: 1.72 times](owner-renter-income-gap-evansville-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/evansville-in>
+- [The Owner–Renter Income Gap in Everett, MA: 1.67 times](owner-renter-income-gap-everett-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/everett-ma>
+- [The Owner–Renter Income Gap in Evergreen, MT: 1.52 times](owner-renter-income-gap-evergreen-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/evergreen-mt>
+- [The Owner–Renter Income Gap in Ewa Beach, HI: 1.41 times](owner-renter-income-gap-ewa-beach-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ewa-beach-hi>
+- [The Owner–Renter Income Gap in Exeter, NH: 1.67 times](owner-renter-income-gap-exeter-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/exeter-nh>
+- [The Owner–Renter Income Gap in Fair Lawn, NJ: 2.80 times](owner-renter-income-gap-fair-lawn-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fair-lawn-nj>
+- [The Owner–Renter Income Gap in Fairborn, OH: 1.87 times](owner-renter-income-gap-fairborn-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairborn-oh>
+- [The Owner–Renter Income Gap in Fairbury, NE: 1.61 times](owner-renter-income-gap-fairbury-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairbury-ne>
+- [The Owner–Renter Income Gap in Fairfax city, VA: 2.64 times](owner-renter-income-gap-fairfax-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairfax-city-va>
+- [The Owner–Renter Income Gap in Fairfax, VA: 2.64 times](owner-renter-income-gap-fairfax-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairfax-va>
+- [The Owner–Renter Income Gap in Fairfield County, SC: 1.92 times](owner-renter-income-gap-fairfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairfield-county-sc>
+- [The Owner–Renter Income Gap in Fairfield, IA: 3.05 times](owner-renter-income-gap-fairfield-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairfield-ia>
+- [The Owner–Renter Income Gap in Fairfield, OH: 1.99 times](owner-renter-income-gap-fairfield-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairfield-oh>
+- [The Owner–Renter Income Gap in Fairhope, AL: 1.81 times](owner-renter-income-gap-fairhope-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairhope-al>
+- [The Owner–Renter Income Gap in Fairview, PA: 0.89 times](owner-renter-income-gap-fairview-pa-4224856.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fairview-pa-4224856>
+- [The Owner–Renter Income Gap in Fall River County, SD: 2.18 times](owner-renter-income-gap-fall-river-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fall-river-county-sd>
+- [The Owner–Renter Income Gap in Fallon, NV: 1.02 times](owner-renter-income-gap-fallon-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fallon-nv>
+- [The Owner–Renter Income Gap in Fannin County, TX: 1.74 times](owner-renter-income-gap-fannin-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fannin-county-tx>
+- [The Owner–Renter Income Gap in Fargo, ND: 2.40 times](owner-renter-income-gap-fargo-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fargo-nd>
+- [The Owner–Renter Income Gap in Faribault County, MN: 1.81 times](owner-renter-income-gap-faribault-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/faribault-county-mn>
+- [The Owner–Renter Income Gap in Farmington, AR: 1.67 times](owner-renter-income-gap-farmington-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/farmington-ar>
+- [The Owner–Renter Income Gap in Farmington Hills, MI: 1.98 times](owner-renter-income-gap-farmington-hills-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/farmington-hills-mi>
+- [The Owner–Renter Income Gap in Farmington, NM: 1.86 times](owner-renter-income-gap-farmington-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/farmington-nm>
+- [The Owner–Renter Income Gap in Farmington, UT: 1.40 times](owner-renter-income-gap-farmington-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/farmington-ut>
+- [The Owner–Renter Income Gap in Farmville, NC: 3.77 times](owner-renter-income-gap-farmville-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/farmville-nc>
+- [The Owner–Renter Income Gap in Farragut, TN: 1.81 times](owner-renter-income-gap-farragut-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/farragut-tn>
+- [The Owner–Renter Income Gap in Faulkner County, AR: 2.04 times](owner-renter-income-gap-faulkner-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/faulkner-county-ar>
+- [The Owner–Renter Income Gap in Fauquier County, VA: 2.12 times](owner-renter-income-gap-fauquier-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fauquier-county-va>
+- [The Owner–Renter Income Gap in Fayette County, GA: 1.84 times](owner-renter-income-gap-fayette-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fayette-county-ga>
+- [The Owner–Renter Income Gap in Fayette County, TX: 1.84 times](owner-renter-income-gap-fayette-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fayette-county-tx>
+- [The Owner–Renter Income Gap in Fayetteville, NC: 1.66 times](owner-renter-income-gap-fayetteville-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fayetteville-nc>
+- [The Owner–Renter Income Gap in Fearrington Village, NC: 0.96 times](owner-renter-income-gap-fearrington-village-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fearrington-village-nc>
+- [The Owner–Renter Income Gap in Ferndale, MD: 0.95 times](owner-renter-income-gap-ferndale-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ferndale-md>
+- [The Owner–Renter Income Gap in Fernley, NV: 1.62 times](owner-renter-income-gap-fernley-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fernley-nv>
+- [The Owner–Renter Income Gap in Findlay, OH: 1.87 times](owner-renter-income-gap-findlay-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/findlay-oh>
+- [The Owner–Renter Income Gap in Finney County, KS: 1.33 times](owner-renter-income-gap-finney-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/finney-county-ks>
+- [The Owner–Renter Income Gap in Firestone, CO: 1.42 times](owner-renter-income-gap-firestone-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/firestone-co>
+- [The Owner–Renter Income Gap in Fishersville, VA: 2.72 times](owner-renter-income-gap-fishersville-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fishersville-va>
+- [The Owner–Renter Income Gap in Fitchburg, MA: 2.33 times](owner-renter-income-gap-fitchburg-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fitchburg-ma>
+- [The Owner–Renter Income Gap in Flagstaff, AZ: 2.02 times](owner-renter-income-gap-flagstaff-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/flagstaff-az>
+- [The Owner–Renter Income Gap in Fleming County, KY: 2.02 times](owner-renter-income-gap-fleming-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fleming-county-ky>
+- [The Owner–Renter Income Gap in Florence, AL: 2.26 times](owner-renter-income-gap-florence-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/florence-al>
+- [The Owner–Renter Income Gap in Florence County, WI: 2.36 times](owner-renter-income-gap-florence-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/florence-county-wi>
+- [The Owner–Renter Income Gap in Florissant, MO: 1.38 times](owner-renter-income-gap-florissant-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/florissant-mo>
+- [The Owner–Renter Income Gap in Floyd County, KY: 2.13 times](owner-renter-income-gap-floyd-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/floyd-county-ky>
+- [The Owner–Renter Income Gap in Floyd County, VA: 1.65 times](owner-renter-income-gap-floyd-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/floyd-county-va>
+- [The Owner–Renter Income Gap in Fluvanna County, VA: 1.86 times](owner-renter-income-gap-fluvanna-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fluvanna-county-va>
+- [The Owner–Renter Income Gap in Foley, AL: 1.55 times](owner-renter-income-gap-foley-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/foley-al>
+- [The Owner–Renter Income Gap in Folkston, GA: 4.43 times](owner-renter-income-gap-folkston-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/folkston-ga>
+- [The Owner–Renter Income Gap in Follansbee, WV: 1.69 times](owner-renter-income-gap-follansbee-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/follansbee-wv>
+- [The Owner–Renter Income Gap in Forest County, PA: 1.40 times](owner-renter-income-gap-forest-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/forest-county-pa>
+- [The Owner–Renter Income Gap in Forest Lake, MN: 1.80 times](owner-renter-income-gap-forest-lake-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/forest-lake-mn>
+- [The Owner–Renter Income Gap in Forrest City, AR: 3.68 times](owner-renter-income-gap-forrest-city-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/forrest-city-ar>
+- [The Owner–Renter Income Gap in Forrest County, MS: 2.36 times](owner-renter-income-gap-forrest-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/forrest-county-ms>
+- [The Owner–Renter Income Gap in Forsyth County, GA: 1.87 times](owner-renter-income-gap-forsyth-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/forsyth-county-ga>
+- [The Owner–Renter Income Gap in Fort Defiance, AZ: 0.79 times](owner-renter-income-gap-fort-defiance-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fort-defiance-az>
+- [The Owner–Renter Income Gap in Fort Dodge, IA: 2.19 times](owner-renter-income-gap-fort-dodge-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fort-dodge-ia>
+- [The Owner–Renter Income Gap in Fort Lee, NJ: 1.41 times](owner-renter-income-gap-fort-lee-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fort-lee-nj>
+- [The Owner–Renter Income Gap in Fort McKinley, OH: 1.01 times](owner-renter-income-gap-fort-mckinley-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fort-mckinley-oh>
+- [The Owner–Renter Income Gap in Fountain County, IN: 1.47 times](owner-renter-income-gap-fountain-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fountain-county-in>
+- [The Owner–Renter Income Gap in Fountain Hill, PA: 4.20 times](owner-renter-income-gap-fountain-hill-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fountain-hill-pa>
+- [The Owner–Renter Income Gap in Four Corners, OR: 1.45 times](owner-renter-income-gap-four-corners-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/four-corners-or>
+- [The Owner–Renter Income Gap in Frankfort, IL: 0.99 times](owner-renter-income-gap-frankfort-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/frankfort-il>
+- [The Owner–Renter Income Gap in Franklin County, IN: 1.86 times](owner-renter-income-gap-franklin-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/franklin-county-in>
+- [The Owner–Renter Income Gap in Franklin County, ME: 2.14 times](owner-renter-income-gap-franklin-county-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/franklin-county-me>
+- [The Owner–Renter Income Gap in Franklin County, NC: 2.29 times](owner-renter-income-gap-franklin-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/franklin-county-nc>
+- [The Owner–Renter Income Gap in Franklin County, VA: 1.46 times](owner-renter-income-gap-franklin-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/franklin-county-va>
+- [The Owner–Renter Income Gap in Franklin County, VT: 2.09 times](owner-renter-income-gap-franklin-county-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/franklin-county-vt>
+- [The Owner–Renter Income Gap in Frederick County, VA: 1.76 times](owner-renter-income-gap-frederick-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/frederick-county-va>
+- [The Owner–Renter Income Gap in Frederick, MD: 1.88 times](owner-renter-income-gap-frederick-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/frederick-md>
+- [The Owner–Renter Income Gap in Fredericksburg city, VA: 2.31 times](owner-renter-income-gap-fredericksburg-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fredericksburg-city-va>
+- [The Owner–Renter Income Gap in Freeborn County, MN: 2.30 times](owner-renter-income-gap-freeborn-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/freeborn-county-mn>
+- [The Owner–Renter Income Gap in Freemansburg, PA: 0.32 times](owner-renter-income-gap-freemansburg-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/freemansburg-pa>
+- [The Owner–Renter Income Gap in Freeport, NY: 1.62 times](owner-renter-income-gap-freeport-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/freeport-ny>
+- [The Owner–Renter Income Gap in Fremont, CA: 1.74 times](owner-renter-income-gap-fremont-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fremont-ca>
+- [The Owner–Renter Income Gap in Fremont County, CO: 1.91 times](owner-renter-income-gap-fremont-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fremont-county-co>
+- [The Owner–Renter Income Gap in Friendship Heights Village, MD: 1.00 times](owner-renter-income-gap-friendship-heights-village-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/friendship-heights-village-md>
+- [The Owner–Renter Income Gap in Frisco, CO: 0.79 times](owner-renter-income-gap-frisco-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/frisco-co>
+- [The Owner–Renter Income Gap in Fritz Creek, AK: 2.19 times](owner-renter-income-gap-fritz-creek-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fritz-creek-ak>
+- [The Owner–Renter Income Gap in Frontenac, KS: 1.59 times](owner-renter-income-gap-frontenac-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/frontenac-ks>
+- [The Owner–Renter Income Gap in Fruitland, ID: 1.75 times](owner-renter-income-gap-fruitland-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fruitland-id>
+- [The Owner–Renter Income Gap in Fulton County, IN: 1.79 times](owner-renter-income-gap-fulton-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/fulton-county-in>
+- [The Owner–Renter Income Gap in Gahanna, OH: 2.10 times](owner-renter-income-gap-gahanna-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gahanna-oh>
+- [The Owner–Renter Income Gap in Gainesville, FL: 2.47 times](owner-renter-income-gap-gainesville-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gainesville-fl>
+- [The Owner–Renter Income Gap in Galax city, VA: 2.55 times](owner-renter-income-gap-galax-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/galax-city-va>
+- [The Owner–Renter Income Gap in Gallatin, TN: 1.97 times](owner-renter-income-gap-gallatin-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gallatin-tn>
+- [The Owner–Renter Income Gap in Galveston County, TX: 2.19 times](owner-renter-income-gap-galveston-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/galveston-county-tx>
+- [The Owner–Renter Income Gap in Gananda, NY: 6.25 times](owner-renter-income-gap-gananda-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gananda-ny>
+- [The Owner–Renter Income Gap in Garden City, MI: 1.44 times](owner-renter-income-gap-garden-city-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/garden-city-mi>
+- [The Owner–Renter Income Gap in Garden Grove, CA: 1.77 times](owner-renter-income-gap-garden-grove-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/garden-grove-ca>
+- [The Owner–Renter Income Gap in Garfield County, OK: 1.92 times](owner-renter-income-gap-garfield-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/garfield-county-ok>
+- [The Owner–Renter Income Gap in Garfield Heights, OH: 2.07 times](owner-renter-income-gap-garfield-heights-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/garfield-heights-oh>
+- [The Owner–Renter Income Gap in Garrett County, MD: 2.33 times](owner-renter-income-gap-garrett-county-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/garrett-county-md>
+- [The Owner–Renter Income Gap in Gaston County, NC: 1.75 times](owner-renter-income-gap-gaston-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gaston-county-nc>
+- [The Owner–Renter Income Gap in Gastonia, NC: 1.98 times](owner-renter-income-gap-gastonia-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gastonia-nc>
+- [The Owner–Renter Income Gap in Geauga County, OH: 2.08 times](owner-renter-income-gap-geauga-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/geauga-county-oh>
+- [The Owner–Renter Income Gap in Geneseo, NY: 4.80 times](owner-renter-income-gap-geneseo-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/geneseo-ny>
+- [The Owner–Renter Income Gap in Geneva County, AL: 2.33 times](owner-renter-income-gap-geneva-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/geneva-county-al>
+- [The Owner–Renter Income Gap in George County, MS: 1.64 times](owner-renter-income-gap-george-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/george-county-ms>
+- [The Owner–Renter Income Gap in Georgetown, TX: 1.81 times](owner-renter-income-gap-georgetown-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/georgetown-tx>
+- [The Owner–Renter Income Gap in Gibson City, IL: 4.12 times](owner-renter-income-gap-gibson-city-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gibson-city-il>
+- [The Owner–Renter Income Gap in Gibson County, TN: 1.78 times](owner-renter-income-gap-gibson-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gibson-county-tn>
+- [The Owner–Renter Income Gap in Gilchrist County, FL: 1.76 times](owner-renter-income-gap-gilchrist-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gilchrist-county-fl>
+- [The Owner–Renter Income Gap in Giles County, TN: 1.89 times](owner-renter-income-gap-giles-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/giles-county-tn>
+- [The Owner–Renter Income Gap in Giles County, VA: 1.64 times](owner-renter-income-gap-giles-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/giles-county-va>
+- [The Owner–Renter Income Gap in Gilmer County, WV: 1.20 times](owner-renter-income-gap-gilmer-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gilmer-county-wv>
+- [The Owner–Renter Income Gap in Glades County, FL: 1.33 times](owner-renter-income-gap-glades-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/glades-county-fl>
+- [The Owner–Renter Income Gap in Glasgow, KY: 2.32 times](owner-renter-income-gap-glasgow-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/glasgow-ky>
+- [The Owner–Renter Income Gap in Glen Burnie, MD: 1.70 times](owner-renter-income-gap-glen-burnie-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/glen-burnie-md>
+- [The Owner–Renter Income Gap in Glendale, CA: 2.25 times](owner-renter-income-gap-glendale-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/glendale-ca>
+- [The Owner–Renter Income Gap in Glenwood, MN: 3.43 times](owner-renter-income-gap-glenwood-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/glenwood-mn>
+- [The Owner–Renter Income Gap in Gloucester County, VA: 1.83 times](owner-renter-income-gap-gloucester-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gloucester-county-va>
+- [The Owner–Renter Income Gap in Goldsboro, NC: 1.90 times](owner-renter-income-gap-goldsboro-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/goldsboro-nc>
+- [The Owner–Renter Income Gap in Goliad County, TX: 2.47 times](owner-renter-income-gap-goliad-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/goliad-county-tx>
+- [The Owner–Renter Income Gap in Goodhue County, MN: 2.78 times](owner-renter-income-gap-goodhue-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/goodhue-county-mn>
+- [The Owner–Renter Income Gap in Goose Creek, SC: 1.28 times](owner-renter-income-gap-goose-creek-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/goose-creek-sc>
+- [The Owner–Renter Income Gap in Gordon Heights, NY: 4.41 times](owner-renter-income-gap-gordon-heights-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gordon-heights-ny>
+- [The Owner–Renter Income Gap in Graham County, AZ: 1.27 times](owner-renter-income-gap-graham-county-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/graham-county-az>
+- [The Owner–Renter Income Gap in Graham County, KS: 2.55 times](owner-renter-income-gap-graham-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/graham-county-ks>
+- [The Owner–Renter Income Gap in Graham, WA: 1.40 times](owner-renter-income-gap-graham-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/graham-wa>
+- [The Owner–Renter Income Gap in Grand County, UT: 1.57 times](owner-renter-income-gap-grand-county-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grand-county-ut>
+- [The Owner–Renter Income Gap in Grand Rapids, MI: 1.88 times](owner-renter-income-gap-grand-rapids-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grand-rapids-mi>
+- [The Owner–Renter Income Gap in Grandview, MO: 2.36 times](owner-renter-income-gap-grandview-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grandview-mo>
+- [The Owner–Renter Income Gap in Grant County, AR: 2.90 times](owner-renter-income-gap-grant-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grant-county-ar>
+- [The Owner–Renter Income Gap in Grant County, KS: 1.62 times](owner-renter-income-gap-grant-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grant-county-ks>
+- [The Owner–Renter Income Gap in Grant County, MN: 2.53 times](owner-renter-income-gap-grant-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grant-county-mn>
+- [The Owner–Renter Income Gap in Grant County, OK: 1.32 times](owner-renter-income-gap-grant-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grant-county-ok>
+- [The Owner–Renter Income Gap in Grant County, WA: 1.64 times](owner-renter-income-gap-grant-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grant-county-wa>
+- [The Owner–Renter Income Gap in Grant Parish, LA: 1.93 times](owner-renter-income-gap-grant-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grant-parish-la>
+- [The Owner–Renter Income Gap in Grants, NM: 2.05 times](owner-renter-income-gap-grants-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grants-nm>
+- [The Owner–Renter Income Gap in Grants Pass, OR: 1.78 times](owner-renter-income-gap-grants-pass-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grants-pass-or>
+- [The Owner–Renter Income Gap in Gray County, KS: 1.82 times](owner-renter-income-gap-gray-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gray-county-ks>
+- [The Owner–Renter Income Gap in Gray County, TX: 1.85 times](owner-renter-income-gap-gray-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gray-county-tx>
+- [The Owner–Renter Income Gap in Gray, GA: 3.10 times](owner-renter-income-gap-gray-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gray-ga>
+- [The Owner–Renter Income Gap in Gray, LA: 0.85 times](owner-renter-income-gap-gray-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gray-la>
+- [The Owner–Renter Income Gap in Grayson County, KY: 1.82 times](owner-renter-income-gap-grayson-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grayson-county-ky>
+- [The Owner–Renter Income Gap in Grayson County, VA: 1.83 times](owner-renter-income-gap-grayson-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grayson-county-va>
+- [The Owner–Renter Income Gap in Grayson Valley, AL: 1.02 times](owner-renter-income-gap-grayson-valley-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grayson-valley-al>
+- [The Owner–Renter Income Gap in Great Falls, MT: 1.97 times](owner-renter-income-gap-great-falls-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/great-falls-mt>
+- [The Owner–Renter Income Gap in Greeley County, NE: 2.27 times](owner-renter-income-gap-greeley-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greeley-county-ne>
+- [The Owner–Renter Income Gap in Green, OR: 1.25 times](owner-renter-income-gap-green-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/green-or>
+- [The Owner–Renter Income Gap in Greenbelt, MD: 1.53 times](owner-renter-income-gap-greenbelt-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenbelt-md>
+- [The Owner–Renter Income Gap in Greene County, IL: 2.21 times](owner-renter-income-gap-greene-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greene-county-il>
+- [The Owner–Renter Income Gap in Greene County, VA: 1.34 times](owner-renter-income-gap-greene-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greene-county-va>
+- [The Owner–Renter Income Gap in Greenlawn, NY: 8.91 times](owner-renter-income-gap-greenlawn-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenlawn-ny>
+- [The Owner–Renter Income Gap in Greenlee County, AZ: 0.85 times](owner-renter-income-gap-greenlee-county-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenlee-county-az>
+- [The Owner–Renter Income Gap in Greensboro, NC: 1.92 times](owner-renter-income-gap-greensboro-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greensboro-nc>
+- [The Owner–Renter Income Gap in Greenville County, SC: 1.92 times](owner-renter-income-gap-greenville-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenville-county-sc>
+- [The Owner–Renter Income Gap in Greenville, MS: 1.67 times](owner-renter-income-gap-greenville-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenville-ms>
+- [The Owner–Renter Income Gap in Greenwood, AR: 2.25 times](owner-renter-income-gap-greenwood-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenwood-ar>
+- [The Owner–Renter Income Gap in Greenwood, IN: 1.63 times](owner-renter-income-gap-greenwood-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenwood-in>
+- [The Owner–Renter Income Gap in Greenwood, MO: 0.82 times](owner-renter-income-gap-greenwood-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenwood-mo>
+- [The Owner–Renter Income Gap in Greenwood, SC: 1.40 times](owner-renter-income-gap-greenwood-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/greenwood-sc>
+- [The Owner–Renter Income Gap in Gregory County, SD: 2.06 times](owner-renter-income-gap-gregory-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gregory-county-sd>
+- [The Owner–Renter Income Gap in Grenada County, MS: 1.61 times](owner-renter-income-gap-grenada-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grenada-county-ms>
+- [The Owner–Renter Income Gap in Gretna, LA: 2.92 times](owner-renter-income-gap-gretna-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gretna-la>
+- [The Owner–Renter Income Gap in Grimes, IA: 1.60 times](owner-renter-income-gap-grimes-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grimes-ia>
+- [The Owner–Renter Income Gap in Grosse Pointe, MI: 1.00 times](owner-renter-income-gap-grosse-pointe-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grosse-pointe-mi>
+- [The Owner–Renter Income Gap in Grove, OK: 2.04 times](owner-renter-income-gap-grove-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grove-ok>
+- [The Owner–Renter Income Gap in Grundy County, IA: 2.49 times](owner-renter-income-gap-grundy-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grundy-county-ia>
+- [The Owner–Renter Income Gap in Grundy County, IL: 1.76 times](owner-renter-income-gap-grundy-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/grundy-county-il>
+- [The Owner–Renter Income Gap in Guadalupe, AZ: 2.74 times](owner-renter-income-gap-guadalupe-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/guadalupe-az>
+- [The Owner–Renter Income Gap in Gulf County, FL: 1.82 times](owner-renter-income-gap-gulf-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gulf-county-fl>
+- [The Owner–Renter Income Gap in Gulf Shores, AL: 1.72 times](owner-renter-income-gap-gulf-shores-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/gulf-shores-al>
+- [The Owner–Renter Income Gap in Guthrie County, IA: 2.21 times](owner-renter-income-gap-guthrie-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/guthrie-county-ia>
+- [The Owner–Renter Income Gap in Halifax County, NC: 2.27 times](owner-renter-income-gap-halifax-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/halifax-county-nc>
+- [The Owner–Renter Income Gap in Hamilton, AL: 3.11 times](owner-renter-income-gap-hamilton-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hamilton-al>
+- [The Owner–Renter Income Gap in Hamilton, MT: 1.63 times](owner-renter-income-gap-hamilton-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hamilton-mt>
+- [The Owner–Renter Income Gap in Hamlin County, SD: 1.67 times](owner-renter-income-gap-hamlin-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hamlin-county-sd>
+- [The Owner–Renter Income Gap in Hampden County, MA: 2.70 times](owner-renter-income-gap-hampden-county-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hampden-county-ma>
+- [The Owner–Renter Income Gap in Hampton city, VA: 1.77 times](owner-renter-income-gap-hampton-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hampton-city-va>
+- [The Owner–Renter Income Gap in Hanahan, SC: 1.93 times](owner-renter-income-gap-hanahan-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hanahan-sc>
+- [The Owner–Renter Income Gap in Hancock County, KY: 1.91 times](owner-renter-income-gap-hancock-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hancock-county-ky>
+- [The Owner–Renter Income Gap in Hannibal, MO: 1.98 times](owner-renter-income-gap-hannibal-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hannibal-mo>
+- [The Owner–Renter Income Gap in Hardeeville, SC: 1.80 times](owner-renter-income-gap-hardeeville-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hardeeville-sc>
+- [The Owner–Renter Income Gap in Hardin, MT: 1.07 times](owner-renter-income-gap-hardin-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hardin-mt>
+- [The Owner–Renter Income Gap in Harmon County, OK: 1.41 times](owner-renter-income-gap-harmon-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harmon-county-ok>
+- [The Owner–Renter Income Gap in Harnett County, NC: 1.74 times](owner-renter-income-gap-harnett-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harnett-county-nc>
+- [The Owner–Renter Income Gap in Harper County, KS: 1.63 times](owner-renter-income-gap-harper-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harper-county-ks>
+- [The Owner–Renter Income Gap in Harrah, OK: 2.45 times](owner-renter-income-gap-harrah-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harrah-ok>
+- [The Owner–Renter Income Gap in Harrisburg, NC: 1.45 times](owner-renter-income-gap-harrisburg-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harrisburg-nc>
+- [The Owner–Renter Income Gap in Harrison, AR: 1.92 times](owner-renter-income-gap-harrison-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harrison-ar>
+- [The Owner–Renter Income Gap in Harrison County, IA: 2.05 times](owner-renter-income-gap-harrison-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harrison-county-ia>
+- [The Owner–Renter Income Gap in Harrison County, MS: 1.79 times](owner-renter-income-gap-harrison-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harrison-county-ms>
+- [The Owner–Renter Income Gap in Harrison County, TX: 2.03 times](owner-renter-income-gap-harrison-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harrison-county-tx>
+- [The Owner–Renter Income Gap in Harrison County, WV: 2.17 times](owner-renter-income-gap-harrison-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harrison-county-wv>
+- [The Owner–Renter Income Gap in Harrisonburg city, VA: 2.07 times](owner-renter-income-gap-harrisonburg-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/harrisonburg-city-va>
+- [The Owner–Renter Income Gap in Hart County, GA: 1.64 times](owner-renter-income-gap-hart-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hart-county-ga>
+- [The Owner–Renter Income Gap in Hartford, WI: 1.87 times](owner-renter-income-gap-hartford-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hartford-wi>
+- [The Owner–Renter Income Gap in Hartley County, TX: 1.77 times](owner-renter-income-gap-hartley-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hartley-county-tx>
+- [The Owner–Renter Income Gap in Haskell, AR: 0.74 times](owner-renter-income-gap-haskell-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/haskell-ar>
+- [The Owner–Renter Income Gap in Haskell County, TX: 1.32 times](owner-renter-income-gap-haskell-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/haskell-county-tx>
+- [The Owner–Renter Income Gap in Hastings, NE: 3.16 times](owner-renter-income-gap-hastings-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hastings-ne>
+- [The Owner–Renter Income Gap in Hattiesburg, MS: 2.00 times](owner-renter-income-gap-hattiesburg-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hattiesburg-ms>
+- [The Owner–Renter Income Gap in Havana, IL: 4.34 times](owner-renter-income-gap-havana-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/havana-il>
+- [The Owner–Renter Income Gap in Havre, MT: 2.01 times](owner-renter-income-gap-havre-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/havre-mt>
+- [The Owner–Renter Income Gap in Hayesville, OR: 1.45 times](owner-renter-income-gap-hayesville-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hayesville-or>
+- [The Owner–Renter Income Gap in Hazel Dell, WA: 1.71 times](owner-renter-income-gap-hazel-dell-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hazel-dell-wa>
+- [The Owner–Renter Income Gap in Hazelwood, MO: 1.86 times](owner-renter-income-gap-hazelwood-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hazelwood-mo>
+- [The Owner–Renter Income Gap in Heard County, GA: 2.36 times](owner-renter-income-gap-heard-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/heard-county-ga>
+- [The Owner–Renter Income Gap in Helena Valley Northwest, MT: 0.90 times](owner-renter-income-gap-helena-valley-northwest-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/helena-valley-northwest-mt>
+- [The Owner–Renter Income Gap in Helena Valley Southeast, MT: 1.54 times](owner-renter-income-gap-helena-valley-southeast-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/helena-valley-southeast-mt>
+- [The Owner–Renter Income Gap in Henderson County, NC: 1.72 times](owner-renter-income-gap-henderson-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/henderson-county-nc>
+- [The Owner–Renter Income Gap in Henderson County, TX: 1.80 times](owner-renter-income-gap-henderson-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/henderson-county-tx>
+- [The Owner–Renter Income Gap in Henderson, TN: 2.91 times](owner-renter-income-gap-henderson-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/henderson-tn>
+- [The Owner–Renter Income Gap in Henry County, GA: 1.55 times](owner-renter-income-gap-henry-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/henry-county-ga>
+- [The Owner–Renter Income Gap in Henry County, IA: 2.18 times](owner-renter-income-gap-henry-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/henry-county-ia>
+- [The Owner–Renter Income Gap in Henry County, IL: 1.91 times](owner-renter-income-gap-henry-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/henry-county-il>
+- [The Owner–Renter Income Gap in Hernando County, FL: 1.46 times](owner-renter-income-gap-hernando-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hernando-county-fl>
+- [The Owner–Renter Income Gap in Herndon, VA: 1.55 times](owner-renter-income-gap-herndon-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/herndon-va>
+- [The Owner–Renter Income Gap in Hertford County, NC: 2.35 times](owner-renter-income-gap-hertford-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hertford-county-nc>
+- [The Owner–Renter Income Gap in Hiawatha, IA: 2.23 times](owner-renter-income-gap-hiawatha-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hiawatha-ia>
+- [The Owner–Renter Income Gap in Hickory, NC: 1.98 times](owner-renter-income-gap-hickory-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hickory-nc>
+- [The Owner–Renter Income Gap in Hicksville, NY: 1.25 times](owner-renter-income-gap-hicksville-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hicksville-ny>
+- [The Owner–Renter Income Gap in Hidalgo County, TX: 1.80 times](owner-renter-income-gap-hidalgo-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hidalgo-county-tx>
+- [The Owner–Renter Income Gap in High Point, NC: 1.96 times](owner-renter-income-gap-high-point-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/high-point-nc>
+- [The Owner–Renter Income Gap in Hill County, TX: 1.78 times](owner-renter-income-gap-hill-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hill-county-tx>
+- [The Owner–Renter Income Gap in Hinds County, MS: 2.08 times](owner-renter-income-gap-hinds-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hinds-county-ms>
+- [The Owner–Renter Income Gap in Hobart, OK: 2.55 times](owner-renter-income-gap-hobart-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hobart-ok>
+- [The Owner–Renter Income Gap in Hockessin, DE: 1.23 times](owner-renter-income-gap-hockessin-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hockessin-de>
+- [The Owner–Renter Income Gap in Hockley County, TX: 1.76 times](owner-renter-income-gap-hockley-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hockley-county-tx>
+- [The Owner–Renter Income Gap in Hohenwald, TN: 1.00 times](owner-renter-income-gap-hohenwald-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hohenwald-tn>
+- [The Owner–Renter Income Gap in Hoke County, NC: 1.97 times](owner-renter-income-gap-hoke-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hoke-county-nc>
+- [The Owner–Renter Income Gap in Holly, MI: 1.17 times](owner-renter-income-gap-holly-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/holly-mi>
+- [The Owner–Renter Income Gap in Holly Springs, NC: 1.93 times](owner-renter-income-gap-holly-springs-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/holly-springs-nc>
+- [The Owner–Renter Income Gap in Holyoke, MA: 2.94 times](owner-renter-income-gap-holyoke-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/holyoke-ma>
+- [The Owner–Renter Income Gap in Homedale, ID: 2.05 times](owner-renter-income-gap-homedale-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/homedale-id>
+- [The Owner–Renter Income Gap in Homestead, FL: 1.78 times](owner-renter-income-gap-homestead-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/homestead-fl>
+- [The Owner–Renter Income Gap in Hood County, TX: 1.67 times](owner-renter-income-gap-hood-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hood-county-tx>
+- [The Owner–Renter Income Gap in Hope Mills, NC: 1.81 times](owner-renter-income-gap-hope-mills-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hope-mills-nc>
+- [The Owner–Renter Income Gap in Hopkins County, KY: 1.99 times](owner-renter-income-gap-hopkins-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hopkins-county-ky>
+- [The Owner–Renter Income Gap in Hopkins County, TX: 1.57 times](owner-renter-income-gap-hopkins-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hopkins-county-tx>
+- [The Owner–Renter Income Gap in Hopkinsville, KY: 1.67 times](owner-renter-income-gap-hopkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hopkinsville-ky>
+- [The Owner–Renter Income Gap in Hot Springs County, WY: 2.85 times](owner-renter-income-gap-hot-springs-county-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hot-springs-county-wy>
+- [The Owner–Renter Income Gap in Hot Springs, SD: 2.57 times](owner-renter-income-gap-hot-springs-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hot-springs-sd>
+- [The Owner–Renter Income Gap in Houghton County, MI: 2.42 times](owner-renter-income-gap-houghton-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/houghton-county-mi>
+- [The Owner–Renter Income Gap in Houston County, MN: 2.37 times](owner-renter-income-gap-houston-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/houston-county-mn>
+- [The Owner–Renter Income Gap in Howard County, AR: 2.15 times](owner-renter-income-gap-howard-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/howard-county-ar>
+- [The Owner–Renter Income Gap in Howard County, IA: 1.56 times](owner-renter-income-gap-howard-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/howard-county-ia>
+- [The Owner–Renter Income Gap in Howard County, MO: 1.81 times](owner-renter-income-gap-howard-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/howard-county-mo>
+- [The Owner–Renter Income Gap in Howard, WI: 2.23 times](owner-renter-income-gap-howard-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/howard-wi>
+- [The Owner–Renter Income Gap in Hudson, NC: 4.25 times](owner-renter-income-gap-hudson-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hudson-nc>
+- [The Owner–Renter Income Gap in Hueytown, AL: 1.09 times](owner-renter-income-gap-hueytown-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hueytown-al>
+- [The Owner–Renter Income Gap in Humboldt County, CA: 2.00 times](owner-renter-income-gap-humboldt-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/humboldt-county-ca>
+- [The Owner–Renter Income Gap in Hunt County, TX: 1.72 times](owner-renter-income-gap-hunt-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hunt-county-tx>
+- [The Owner–Renter Income Gap in Huntingdon County, PA: 2.08 times](owner-renter-income-gap-huntingdon-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/huntingdon-county-pa>
+- [The Owner–Renter Income Gap in Huntington Beach, CA: 1.50 times](owner-renter-income-gap-huntington-beach-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/huntington-beach-ca>
+- [The Owner–Renter Income Gap in Huntington County, IN: 1.74 times](owner-renter-income-gap-huntington-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/huntington-county-in>
+- [The Owner–Renter Income Gap in Huntsville, AL: 2.00 times](owner-renter-income-gap-huntsville-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/huntsville-al>
+- [The Owner–Renter Income Gap in Huron County, OH: 1.97 times](owner-renter-income-gap-huron-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/huron-county-oh>
+- [The Owner–Renter Income Gap in Huron, SD: 1.51 times](owner-renter-income-gap-huron-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/huron-sd>
+- [The Owner–Renter Income Gap in Hurstbourne, KY: 1.41 times](owner-renter-income-gap-hurstbourne-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hurstbourne-ky>
+- [The Owner–Renter Income Gap in Hyde County, NC: 1.91 times](owner-renter-income-gap-hyde-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hyde-county-nc>
+- [The Owner–Renter Income Gap in Hyde County, SD: 1.72 times](owner-renter-income-gap-hyde-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/hyde-county-sd>
+- [The Owner–Renter Income Gap in Idaho County, ID: 1.53 times](owner-renter-income-gap-idaho-county-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/idaho-county-id>
+- [The Owner–Renter Income Gap in Ilchester, MD: 2.16 times](owner-renter-income-gap-ilchester-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ilchester-md>
+- [The Owner–Renter Income Gap in Incline Village, NV: 1.94 times](owner-renter-income-gap-incline-village-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/incline-village-nv>
+- [The Owner–Renter Income Gap in Independence County, AR: 1.91 times](owner-renter-income-gap-independence-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/independence-county-ar>
+- [The Owner–Renter Income Gap in Independence, OR: 1.33 times](owner-renter-income-gap-independence-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/independence-or>
+- [The Owner–Renter Income Gap in Indialantic, FL: 4.37 times](owner-renter-income-gap-indialantic-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/indialantic-fl>
+- [The Owner–Renter Income Gap in Indian Hills, NV: 1.58 times](owner-renter-income-gap-indian-hills-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/indian-hills-nv>
+- [The Owner–Renter Income Gap in Indiana, PA: 3.84 times](owner-renter-income-gap-indiana-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/indiana-pa>
+- [The Owner–Renter Income Gap in Indianola, IA: 2.57 times](owner-renter-income-gap-indianola-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/indianola-ia>
+- [The Owner–Renter Income Gap in Indianola, MS: 2.18 times](owner-renter-income-gap-indianola-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/indianola-ms>
+- [The Owner–Renter Income Gap in Inyo County, CA: 1.19 times](owner-renter-income-gap-inyo-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/inyo-county-ca>
+- [The Owner–Renter Income Gap in Iosco County, MI: 1.73 times](owner-renter-income-gap-iosco-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/iosco-county-mi>
+- [The Owner–Renter Income Gap in Iowa City, IA: 3.08 times](owner-renter-income-gap-iowa-city-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/iowa-city-ia>
+- [The Owner–Renter Income Gap in Iowa County, IA: 2.22 times](owner-renter-income-gap-iowa-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/iowa-county-ia>
+- [The Owner–Renter Income Gap in Iowa County, WI: 1.98 times](owner-renter-income-gap-iowa-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/iowa-county-wi>
+- [The Owner–Renter Income Gap in Iron County, MI: 1.95 times](owner-renter-income-gap-iron-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/iron-county-mi>
+- [The Owner–Renter Income Gap in Iron County, WI: 2.49 times](owner-renter-income-gap-iron-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/iron-county-wi>
+- [The Owner–Renter Income Gap in Irwin County, GA: 1.23 times](owner-renter-income-gap-irwin-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/irwin-county-ga>
+- [The Owner–Renter Income Gap in Isla Vista, CA: 4.77 times](owner-renter-income-gap-isla-vista-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/isla-vista-ca>
+- [The Owner–Renter Income Gap in Isle of Wight County, VA: 2.06 times](owner-renter-income-gap-isle-of-wight-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/isle-of-wight-county-va>
+- [The Owner–Renter Income Gap in Issaquah, WA: 1.56 times](owner-renter-income-gap-issaquah-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/issaquah-wa>
+- [The Owner–Renter Income Gap in Jackson County, IL: 2.55 times](owner-renter-income-gap-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jackson-county-il>
+- [The Owner–Renter Income Gap in Jackson County, KS: 1.95 times](owner-renter-income-gap-jackson-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jackson-county-ks>
+- [The Owner–Renter Income Gap in Jackson County, MO: 1.99 times](owner-renter-income-gap-jackson-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jackson-county-mo>
+- [The Owner–Renter Income Gap in Jackson County, TN: 1.75 times](owner-renter-income-gap-jackson-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jackson-county-tn>
+- [The Owner–Renter Income Gap in Jackson County, WV: 2.38 times](owner-renter-income-gap-jackson-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jackson-county-wv>
+- [The Owner–Renter Income Gap in Jackson, MI: 2.10 times](owner-renter-income-gap-jackson-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jackson-mi>
+- [The Owner–Renter Income Gap in Jackson, WI: 1.21 times](owner-renter-income-gap-jackson-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jackson-wi>
+- [The Owner–Renter Income Gap in Jackson, WY: 1.13 times](owner-renter-income-gap-jackson-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jackson-wy>
+- [The Owner–Renter Income Gap in Jacksonville, AL: 2.43 times](owner-renter-income-gap-jacksonville-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jacksonville-al>
+- [The Owner–Renter Income Gap in Jasper County, IA: 2.05 times](owner-renter-income-gap-jasper-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jasper-county-ia>
+- [The Owner–Renter Income Gap in Jasper County, TX: 2.51 times](owner-renter-income-gap-jasper-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jasper-county-tx>
+- [The Owner–Renter Income Gap in Jefferson County, AR: 1.70 times](owner-renter-income-gap-jefferson-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-county-ar>
+- [The Owner–Renter Income Gap in Jefferson County, GA: 1.73 times](owner-renter-income-gap-jefferson-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-county-ga>
+- [The Owner–Renter Income Gap in Jefferson County, IA: 2.40 times](owner-renter-income-gap-jefferson-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-county-ia>
+- [The Owner–Renter Income Gap in Jefferson County, OH: 2.17 times](owner-renter-income-gap-jefferson-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-county-oh>
+- [The Owner–Renter Income Gap in Jefferson County, OK: 2.00 times](owner-renter-income-gap-jefferson-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-county-ok>
+- [The Owner–Renter Income Gap in Jefferson County, OR: 1.67 times](owner-renter-income-gap-jefferson-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-county-or>
+- [The Owner–Renter Income Gap in Jefferson County, WA: 1.56 times](owner-renter-income-gap-jefferson-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-county-wa>
+- [The Owner–Renter Income Gap in Jefferson Davis Parish, LA: 1.75 times](owner-renter-income-gap-jefferson-davis-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-davis-parish-la>
+- [The Owner–Renter Income Gap in Jefferson, LA: 1.79 times](owner-renter-income-gap-jefferson-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jefferson-la>
+- [The Owner–Renter Income Gap in Jennings, LA: 2.03 times](owner-renter-income-gap-jennings-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jennings-la>
+- [The Owner–Renter Income Gap in Jersey City, NJ: 1.72 times](owner-renter-income-gap-jersey-city-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jersey-city-nj>
+- [The Owner–Renter Income Gap in Jewell County, KS: 2.27 times](owner-renter-income-gap-jewell-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jewell-county-ks>
+- [The Owner–Renter Income Gap in Jo Daviess County, IL: 2.46 times](owner-renter-income-gap-jo-daviess-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jo-daviess-county-il>
+- [The Owner–Renter Income Gap in Johns Creek, GA: 2.00 times](owner-renter-income-gap-johns-creek-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/johns-creek-ga>
+- [The Owner–Renter Income Gap in Johnson County, AR: 2.12 times](owner-renter-income-gap-johnson-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/johnson-county-ar>
+- [The Owner–Renter Income Gap in Johnson County, KS: 2.06 times](owner-renter-income-gap-johnson-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/johnson-county-ks>
+- [The Owner–Renter Income Gap in Johnson County, KY: 2.10 times](owner-renter-income-gap-johnson-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/johnson-county-ky>
+- [The Owner–Renter Income Gap in Johnson County, NE: 1.94 times](owner-renter-income-gap-johnson-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/johnson-county-ne>
+- [The Owner–Renter Income Gap in Johnston County, NC: 2.01 times](owner-renter-income-gap-johnston-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/johnston-county-nc>
+- [The Owner–Renter Income Gap in Johnston, SC: 4.07 times](owner-renter-income-gap-johnston-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/johnston-sc>
+- [The Owner–Renter Income Gap in Johnstown, CO: 1.90 times](owner-renter-income-gap-johnstown-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/johnstown-co>
+- [The Owner–Renter Income Gap in Joliet, IL: 2.63 times](owner-renter-income-gap-joliet-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/joliet-il>
+- [The Owner–Renter Income Gap in Jonesboro, LA: 3.76 times](owner-renter-income-gap-jonesboro-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/jonesboro-la>
+- [The Owner–Renter Income Gap in Joplin, MO: 1.83 times](owner-renter-income-gap-joplin-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/joplin-mo>
+- [The Owner–Renter Income Gap in Josephine County, OR: 1.63 times](owner-renter-income-gap-josephine-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/josephine-county-or>
+- [The Owner–Renter Income Gap in Junction City, KY: 1.39 times](owner-renter-income-gap-junction-city-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/junction-city-ky>
+- [The Owner–Renter Income Gap in Juneau, AK: 1.76 times](owner-renter-income-gap-juneau-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/juneau-ak>
+- [The Owner–Renter Income Gap in Kahaluu, HI: 1.67 times](owner-renter-income-gap-kahaluu-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kahaluu-hi>
+- [The Owner–Renter Income Gap in Kailua CDP (Hawaii County), HI: 1.25 times](owner-renter-income-gap-kailua-cdp-hawaii-county-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kailua-cdp-hawaii-county-hi>
+- [The Owner–Renter Income Gap in Kailua CDP (Honolulu County), HI: 1.27 times](owner-renter-income-gap-kailua-cdp-honolulu-county-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kailua-cdp-honolulu-county-hi>
+- [The Owner–Renter Income Gap in Kalamazoo, MI: 2.29 times](owner-renter-income-gap-kalamazoo-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kalamazoo-mi>
+- [The Owner–Renter Income Gap in Kanab, UT: 2.42 times](owner-renter-income-gap-kanab-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kanab-ut>
+- [The Owner–Renter Income Gap in Kandiyohi County, MN: 2.19 times](owner-renter-income-gap-kandiyohi-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kandiyohi-county-mn>
+- [The Owner–Renter Income Gap in Kankakee County, IL: 2.04 times](owner-renter-income-gap-kankakee-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kankakee-county-il>
+- [The Owner–Renter Income Gap in Kearns metro township, UT: 1.32 times](owner-renter-income-gap-kearns-metro-township-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kearns-metro-township-ut>
+- [The Owner–Renter Income Gap in Kearny County, KS: 1.41 times](owner-renter-income-gap-kearny-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kearny-county-ks>
+- [The Owner–Renter Income Gap in Keith County, NE: 2.00 times](owner-renter-income-gap-keith-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/keith-county-ne>
+- [The Owner–Renter Income Gap in Kemper County, MS: 1.36 times](owner-renter-income-gap-kemper-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kemper-county-ms>
+- [The Owner–Renter Income Gap in Ken Caryl, CO: 1.27 times](owner-renter-income-gap-ken-caryl-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ken-caryl-co>
+- [The Owner–Renter Income Gap in Kenai, AK: 1.31 times](owner-renter-income-gap-kenai-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kenai-ak>
+- [The Owner–Renter Income Gap in Kendall County, TX: 2.65 times](owner-renter-income-gap-kendall-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kendall-county-tx>
+- [The Owner–Renter Income Gap in Kenhorst, PA: 0.89 times](owner-renter-income-gap-kenhorst-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kenhorst-pa>
+- [The Owner–Renter Income Gap in Kennewick, WA: 2.15 times](owner-renter-income-gap-kennewick-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kennewick-wa>
+- [The Owner–Renter Income Gap in Kenosha County, WI: 1.92 times](owner-renter-income-gap-kenosha-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kenosha-county-wi>
+- [The Owner–Renter Income Gap in Kenova, WV: 0.97 times](owner-renter-income-gap-kenova-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kenova-wv>
+- [The Owner–Renter Income Gap in Kensington, CT: 2.56 times](owner-renter-income-gap-kensington-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kensington-ct>
+- [The Owner–Renter Income Gap in Kent County, MI: 2.02 times](owner-renter-income-gap-kent-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kent-county-mi>
+- [The Owner–Renter Income Gap in Kenton County, KY: 2.08 times](owner-renter-income-gap-kenton-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kenton-county-ky>
+- [The Owner–Renter Income Gap in Kernersville, NC: 1.99 times](owner-renter-income-gap-kernersville-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kernersville-nc>
+- [The Owner–Renter Income Gap in Ketchikan, AK: 2.08 times](owner-renter-income-gap-ketchikan-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ketchikan-ak>
+- [The Owner–Renter Income Gap in Kimball County, NE: 1.61 times](owner-renter-income-gap-kimball-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kimball-county-ne>
+- [The Owner–Renter Income Gap in Kimball, NE: 1.78 times](owner-renter-income-gap-kimball-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kimball-ne>
+- [The Owner–Renter Income Gap in King and Queen County, VA: 1.83 times](owner-renter-income-gap-king-and-queen-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/king-and-queen-county-va>
+- [The Owner–Renter Income Gap in King George County, VA: 2.11 times](owner-renter-income-gap-king-george-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/king-george-county-va>
+- [The Owner–Renter Income Gap in King George, VA: 3.11 times](owner-renter-income-gap-king-george-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/king-george-va>
+- [The Owner–Renter Income Gap in Kings County, CA: 1.74 times](owner-renter-income-gap-kings-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kings-county-ca>
+- [The Owner–Renter Income Gap in Kings County, NY: 1.85 times](owner-renter-income-gap-kings-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kings-county-ny>
+- [The Owner–Renter Income Gap in Kings Point, NY: 0.85 times](owner-renter-income-gap-kings-point-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kings-point-ny>
+- [The Owner–Renter Income Gap in Kiowa County, CO: 1.14 times](owner-renter-income-gap-kiowa-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kiowa-county-co>
+- [The Owner–Renter Income Gap in Kirksville, MO: 2.37 times](owner-renter-income-gap-kirksville-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kirksville-mo>
+- [The Owner–Renter Income Gap in Kissimmee, FL: 1.58 times](owner-renter-income-gap-kissimmee-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kissimmee-fl>
+- [The Owner–Renter Income Gap in Kit Carson County, CO: 1.31 times](owner-renter-income-gap-kit-carson-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kit-carson-county-co>
+- [The Owner–Renter Income Gap in Kittery, ME: 1.34 times](owner-renter-income-gap-kittery-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kittery-me>
+- [The Owner–Renter Income Gap in Kittitas County, WA: 2.46 times](owner-renter-income-gap-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kittitas-county-wa>
+- [The Owner–Renter Income Gap in Klickitat County, WA: 2.08 times](owner-renter-income-gap-klickitat-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/klickitat-county-wa>
+- [The Owner–Renter Income Gap in Knox County, KY: 2.67 times](owner-renter-income-gap-knox-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/knox-county-ky>
+- [The Owner–Renter Income Gap in Knox County, TN: 2.10 times](owner-renter-income-gap-knox-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/knox-county-tn>
+- [The Owner–Renter Income Gap in Knox County, TX: 2.12 times](owner-renter-income-gap-knox-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/knox-county-tx>
+- [The Owner–Renter Income Gap in Kuna, ID: 1.06 times](owner-renter-income-gap-kuna-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/kuna-id>
+- [The Owner–Renter Income Gap in La Crosse, WI: 1.75 times](owner-renter-income-gap-la-crosse-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/la-crosse-wi>
+- [The Owner–Renter Income Gap in La Porte, IN: 1.77 times](owner-renter-income-gap-la-porte-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/la-porte-in>
+- [The Owner–Renter Income Gap in Lac qui Parle County, MN: 2.35 times](owner-renter-income-gap-lac-qui-parle-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lac-qui-parle-county-mn>
+- [The Owner–Renter Income Gap in Lackawanna County, PA: 2.20 times](owner-renter-income-gap-lackawanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lackawanna-county-pa>
+- [The Owner–Renter Income Gap in Ladonia, AL: 0.80 times](owner-renter-income-gap-ladonia-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ladonia-al>
+- [The Owner–Renter Income Gap in Ladson, SC: 1.38 times](owner-renter-income-gap-ladson-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ladson-sc>
+- [The Owner–Renter Income Gap in Lafayette, IN: 1.71 times](owner-renter-income-gap-lafayette-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lafayette-in>
+- [The Owner–Renter Income Gap in Lafayette, OR: 2.57 times](owner-renter-income-gap-lafayette-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lafayette-or>
+- [The Owner–Renter Income Gap in Lafourche Parish, LA: 2.48 times](owner-renter-income-gap-lafourche-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lafourche-parish-la>
+- [The Owner–Renter Income Gap in Lake County, IN: 2.15 times](owner-renter-income-gap-lake-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-county-in>
+- [The Owner–Renter Income Gap in Lake County, MN: 1.58 times](owner-renter-income-gap-lake-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-county-mn>
+- [The Owner–Renter Income Gap in Lake County, OR: 2.10 times](owner-renter-income-gap-lake-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-county-or>
+- [The Owner–Renter Income Gap in Lake County, SD: 2.21 times](owner-renter-income-gap-lake-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-county-sd>
+- [The Owner–Renter Income Gap in Lake Heritage, PA: 0.93 times](owner-renter-income-gap-lake-heritage-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-heritage-pa>
+- [The Owner–Renter Income Gap in Lake Orion, MI: 5.64 times](owner-renter-income-gap-lake-orion-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-orion-mi>
+- [The Owner–Renter Income Gap in Lake Oswego, OR: 1.96 times](owner-renter-income-gap-lake-oswego-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-oswego-or>
+- [The Owner–Renter Income Gap in Lake San Marcos, CA: 0.85 times](owner-renter-income-gap-lake-san-marcos-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-san-marcos-ca>
+- [The Owner–Renter Income Gap in Lake St. Louis, MO: 2.18 times](owner-renter-income-gap-lake-st-louis-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-st-louis-mo>
+- [The Owner–Renter Income Gap in Lake Stevens, WA: 1.88 times](owner-renter-income-gap-lake-stevens-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-stevens-wa>
+- [The Owner–Renter Income Gap in Lake Wylie, SC: 2.40 times](owner-renter-income-gap-lake-wylie-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lake-wylie-sc>
+- [The Owner–Renter Income Gap in Lakeland, TN: 1.84 times](owner-renter-income-gap-lakeland-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lakeland-tn>
+- [The Owner–Renter Income Gap in Lakewood, NJ: 2.73 times](owner-renter-income-gap-lakewood-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lakewood-nj>
+- [The Owner–Renter Income Gap in Lakewood, WA: 1.82 times](owner-renter-income-gap-lakewood-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lakewood-wa>
+- [The Owner–Renter Income Gap in Lancaster County, SC: 2.33 times](owner-renter-income-gap-lancaster-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lancaster-county-sc>
+- [The Owner–Renter Income Gap in Lander, WY: 2.14 times](owner-renter-income-gap-lander-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lander-wy>
+- [The Owner–Renter Income Gap in Lane County, KS: 0.85 times](owner-renter-income-gap-lane-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lane-county-ks>
+- [The Owner–Renter Income Gap in Lane County, OR: 1.95 times](owner-renter-income-gap-lane-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lane-county-or>
+- [The Owner–Renter Income Gap in Lanier County, GA: 2.02 times](owner-renter-income-gap-lanier-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lanier-county-ga>
+- [The Owner–Renter Income Gap in Lapeer County, MI: 2.44 times](owner-renter-income-gap-lapeer-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lapeer-county-mi>
+- [The Owner–Renter Income Gap in Laramie County, WY: 1.88 times](owner-renter-income-gap-laramie-county-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/laramie-county-wy>
+- [The Owner–Renter Income Gap in Laramie, WY: 2.83 times](owner-renter-income-gap-laramie-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/laramie-wy>
+- [The Owner–Renter Income Gap in Laredo, TX: 2.10 times](owner-renter-income-gap-laredo-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/laredo-tx>
+- [The Owner–Renter Income Gap in Larimer County, CO: 1.98 times](owner-renter-income-gap-larimer-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/larimer-county-co>
+- [The Owner–Renter Income Gap in Larue County, KY: 1.71 times](owner-renter-income-gap-larue-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/larue-county-ky>
+- [The Owner–Renter Income Gap in Latimer, MS: 1.28 times](owner-renter-income-gap-latimer-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/latimer-ms>
+- [The Owner–Renter Income Gap in Lauderdale County, MS: 2.36 times](owner-renter-income-gap-lauderdale-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lauderdale-county-ms>
+- [The Owner–Renter Income Gap in Laurens County, SC: 1.70 times](owner-renter-income-gap-laurens-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/laurens-county-sc>
+- [The Owner–Renter Income Gap in Lawrence County, MS: 1.80 times](owner-renter-income-gap-lawrence-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lawrence-county-ms>
+- [The Owner–Renter Income Gap in Lawrence County, TN: 2.14 times](owner-renter-income-gap-lawrence-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lawrence-county-tn>
+- [The Owner–Renter Income Gap in Lawrenceville, GA: 1.68 times](owner-renter-income-gap-lawrenceville-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lawrenceville-ga>
+- [The Owner–Renter Income Gap in Layton, UT: 1.97 times](owner-renter-income-gap-layton-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/layton-ut>
+- [The Owner–Renter Income Gap in League City, TX: 2.10 times](owner-renter-income-gap-league-city-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/league-city-tx>
+- [The Owner–Renter Income Gap in Leander, TX: 1.89 times](owner-renter-income-gap-leander-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/leander-tx>
+- [The Owner–Renter Income Gap in Lebanon County, PA: 1.92 times](owner-renter-income-gap-lebanon-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lebanon-county-pa>
+- [The Owner–Renter Income Gap in Lebanon, PA: 1.63 times](owner-renter-income-gap-lebanon-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lebanon-pa>
+- [The Owner–Renter Income Gap in Lee County, FL: 1.57 times](owner-renter-income-gap-lee-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lee-county-fl>
+- [The Owner–Renter Income Gap in Lee County, GA: 1.42 times](owner-renter-income-gap-lee-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lee-county-ga>
+- [The Owner–Renter Income Gap in Lee County, IA: 2.39 times](owner-renter-income-gap-lee-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lee-county-ia>
+- [The Owner–Renter Income Gap in Lee County, IL: 1.82 times](owner-renter-income-gap-lee-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lee-county-il>
+- [The Owner–Renter Income Gap in Lee County, MS: 2.68 times](owner-renter-income-gap-lee-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lee-county-ms>
+- [The Owner–Renter Income Gap in Lee County, NC: 1.76 times](owner-renter-income-gap-lee-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lee-county-nc>
+- [The Owner–Renter Income Gap in Lee County, TX: 1.93 times](owner-renter-income-gap-lee-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lee-county-tx>
+- [The Owner–Renter Income Gap in Leelanau County, MI: 1.67 times](owner-renter-income-gap-leelanau-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/leelanau-county-mi>
+- [The Owner–Renter Income Gap in Lee's Summit, MO: 2.38 times](owner-renter-income-gap-lees-summit-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lees-summit-mo>
+- [The Owner–Renter Income Gap in Lehigh Acres, FL: 1.48 times](owner-renter-income-gap-lehigh-acres-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lehigh-acres-fl>
+- [The Owner–Renter Income Gap in Lehigh County, PA: 2.17 times](owner-renter-income-gap-lehigh-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lehigh-county-pa>
+- [The Owner–Renter Income Gap in Leland, MS: 3.04 times](owner-renter-income-gap-leland-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/leland-ms>
+- [The Owner–Renter Income Gap in Lemay, MO: 1.67 times](owner-renter-income-gap-lemay-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lemay-mo>
+- [The Owner–Renter Income Gap in Lenoir City, TN: 2.80 times](owner-renter-income-gap-lenoir-city-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lenoir-city-tn>
+- [The Owner–Renter Income Gap in Leslie County, KY: 1.37 times](owner-renter-income-gap-leslie-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/leslie-county-ky>
+- [The Owner–Renter Income Gap in Letcher County, KY: 2.05 times](owner-renter-income-gap-letcher-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/letcher-county-ky>
+- [The Owner–Renter Income Gap in Levittown, PA: 1.88 times](owner-renter-income-gap-levittown-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/levittown-pa>
+- [The Owner–Renter Income Gap in Levy County, FL: 1.99 times](owner-renter-income-gap-levy-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/levy-county-fl>
+- [The Owner–Renter Income Gap in Lewis and Clark County, MT: 1.79 times](owner-renter-income-gap-lewis-and-clark-county-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lewis-and-clark-county-mt>
+- [The Owner–Renter Income Gap in Lewis County, MO: 2.05 times](owner-renter-income-gap-lewis-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lewis-county-mo>
+- [The Owner–Renter Income Gap in Lewis County, NY: 1.83 times](owner-renter-income-gap-lewis-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lewis-county-ny>
+- [The Owner–Renter Income Gap in Lewis County, WV: 2.62 times](owner-renter-income-gap-lewis-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lewis-county-wv>
+- [The Owner–Renter Income Gap in Lewiston, ID: 2.26 times](owner-renter-income-gap-lewiston-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lewiston-id>
+- [The Owner–Renter Income Gap in Lewiston, ME: 2.62 times](owner-renter-income-gap-lewiston-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lewiston-me>
+- [The Owner–Renter Income Gap in Lewisville, TX: 1.96 times](owner-renter-income-gap-lewisville-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lewisville-tx>
+- [The Owner–Renter Income Gap in Lexington, NC: 1.40 times](owner-renter-income-gap-lexington-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lexington-nc>
+- [The Owner–Renter Income Gap in Lexington, SC: 1.85 times](owner-renter-income-gap-lexington-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lexington-sc>
+- [The Owner–Renter Income Gap in Libby, MT: 2.17 times](owner-renter-income-gap-libby-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/libby-mt>
+- [The Owner–Renter Income Gap in Lido Beach, NY: 0.75 times](owner-renter-income-gap-lido-beach-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lido-beach-ny>
+- [The Owner–Renter Income Gap in Limestone County, TX: 1.82 times](owner-renter-income-gap-limestone-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/limestone-county-tx>
+- [The Owner–Renter Income Gap in Lincoln County, KS: 2.26 times](owner-renter-income-gap-lincoln-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lincoln-county-ks>
+- [The Owner–Renter Income Gap in Lincoln County, KY: 2.04 times](owner-renter-income-gap-lincoln-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lincoln-county-ky>
+- [The Owner–Renter Income Gap in Lincoln County, MS: 2.35 times](owner-renter-income-gap-lincoln-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lincoln-county-ms>
+- [The Owner–Renter Income Gap in Lincoln County, NC: 2.12 times](owner-renter-income-gap-lincoln-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lincoln-county-nc>
+- [The Owner–Renter Income Gap in Lincoln County, OR: 1.81 times](owner-renter-income-gap-lincoln-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lincoln-county-or>
+- [The Owner–Renter Income Gap in Lincoln, ME: 2.62 times](owner-renter-income-gap-lincoln-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lincoln-me>
+- [The Owner–Renter Income Gap in Lincoln, NE: 2.18 times](owner-renter-income-gap-lincoln-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lincoln-ne>
+- [The Owner–Renter Income Gap in Lincoln Parish, LA: 3.27 times](owner-renter-income-gap-lincoln-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/lincoln-parish-la>
