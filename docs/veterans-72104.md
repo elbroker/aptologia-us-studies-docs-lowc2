@@ -1,0 +1,78 @@
+---
+title: "Veterans in ZIP Code 72104 (Malvern, AR): 8.4% Are Veterans"
+description: "In ZIP Code 72104 (Malvern, AR), 8.4% of adults are veterans. That is 2.2 percentage points above the U.S. share (6.2%). ZIP 72104 has the 139th highe"
+---
+
+# Veterans in ZIP Code 72104 (Malvern, AR): 8.4% Are Veterans
+
+In ZIP Code 72104 (Malvern, AR), 8.4% of adults are veterans. That is 2.2 percentage points above the U.S. share (6.2%). ZIP 72104 has the 139th highest…
+
+## Veterans in ZIP Code 72104 (Malvern, AR)
+
+In ZIP Code 72104 (Malvern, AR), 8.4% of adults are veterans. That is 2.2 percentage points above the U.S. share (6.2%).
+
+ZIP 72104 has the 139th highest share of 392 Arkansas ZIP codes.
+
+## How it compares
+
+ZIP 72104 8.4% Hot Spring County 8.4% Arkansas 7.4% United States 6.2%
+
+## The full picture in ZIP 72104
+
+The dark line marks the U.S. share.
+
+Not veterans 91.6% Veterans, 18–34 0.2% Veterans, 35–54 2.2% Veterans, 55–64 2.0% Veterans, 65–74 2.2% Veterans, 75 and older 1.8% Group Civilian adults Share Arkansas U.S.
+
+Not veterans 17,376 91.6% 92.6% 93.8%
+
+Veterans, 18–34 39 0.2% 0.5% 0.5%
+
+Veterans, 35–54 422 2.2% 1.8% 1.5%
+
+Veterans, 55–64 370 2.0% 1.5% 1.2%
+
+Veterans, 65–74 411 2.2% 1.8% 1.4%
+
+Veterans, 75 and older 348 1.8% 1.8% 1.6%
+
+## Where ZIP 72104 falls among Arkansas ZIP codes
+
+Each bar counts Arkansas ZIP codes. The purple bar is where ZIP 72104 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 337 Arkansas ZIP codes with 1,000 or more residents, those with a higher share of residents 65 or older tend to have a higher share of adults who are veterans (correlation 0.47). ZIP 72104's share of residents 65 or older is 19.9%. Going by that alone, you would expect its share of adults who are veterans to be about 7.8%. It is 8.4%, close to what you would expect.
+
+↑ Share of adults who are veterans (1.2% to 18.1%) Share of residents 65 or older (6.2% to 43.9%) → Each dot is one of the Arkansas ZIP codes; 169 of 337 are drawn. The purple dot is ZIP 72104. Two things moving together does not mean one causes the other.
+
+## ZIP 72104's statistical twins
+
+We compared ZIP 72104 with 336 other Arkansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 71941.
+
+ZIP code Residents Share of adults who are veterans
+
+ZIP 72104 23,624 8.4%
+
+ZIP 71941 2,203 7.1%
+
+ZIP 72473 1,852 4.8%
+
+ZIP 71701 16,847 8.7%
+
+ZIP 71667 7,059 5.2%
+
+ZIP 72927 7,944 9.7%
+
+## What else is unusual about ZIP 72104
+
+Measure ZIP 72104 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 21.5% lower than about 98%
+
+Share of renters spending 30% or more on rent 33.5% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/veterans/72104](https://www.aptologia.com/us/studies/veterans/72104)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

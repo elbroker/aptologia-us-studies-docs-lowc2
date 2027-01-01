@@ -29001,3 +29001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Veterans in ZIP Code 59833 (Florence, MT): 12.4% Are Veterans](veterans-59833.md) — source: <https://www.aptologia.com/us/studies/veterans/59833>
 - [Veterans in ZIP Code 59847 (Lolo, MT): 13.7% Are Veterans](veterans-59847.md) — source: <https://www.aptologia.com/us/studies/veterans/59847>
 - [Veterans in ZIP Code 59860 (Polson, MT): 11.2% Are Veterans](veterans-59860.md) — source: <https://www.aptologia.com/us/studies/veterans/59860>
+- [Veterans in ZIP Code 59865 (Saint Ignatius, MT): 6.6% Are Veterans](veterans-59865.md) — source: <https://www.aptologia.com/us/studies/veterans/59865>
+- [Veterans in ZIP Code 59870 (Stevensville, MT): 8.9% Are Veterans](veterans-59870.md) — source: <https://www.aptologia.com/us/studies/veterans/59870>
+- [Veterans in ZIP Code 59873 (Thompson Falls, MT): 13.2% Are Veterans](veterans-59873.md) — source: <https://www.aptologia.com/us/studies/veterans/59873>
+- [Veterans in ZIP Code 59901 (Kalispell, MT): 8.7% Are Veterans](veterans-59901.md) — source: <https://www.aptologia.com/us/studies/veterans/59901>
+- [Veterans in ZIP Code 59911 (Bigfork, MT): 10.9% Are Veterans](veterans-59911.md) — source: <https://www.aptologia.com/us/studies/veterans/59911>
+- [Veterans in ZIP Code 59937 (Whitefish, MT): 8.6% Are Veterans](veterans-59937.md) — source: <https://www.aptologia.com/us/studies/veterans/59937>
+- [Veterans in ZIP Code 60004 (Arlington Heights, IL): 4.6% Are Veterans](veterans-60004.md) — source: <https://www.aptologia.com/us/studies/veterans/60004>
+- [Veterans in ZIP Code 60014 (Crystal Lake, IL): 4.1% Are Veterans](veterans-60014.md) — source: <https://www.aptologia.com/us/studies/veterans/60014>
+- [Veterans in ZIP Code 60047 (Lake Zurich, IL): 3.6% Are Veterans](veterans-60047.md) — source: <https://www.aptologia.com/us/studies/veterans/60047>
+- [Veterans in ZIP Code 60062 (Northbrook, IL): 3.7% Are Veterans](veterans-60062.md) — source: <https://www.aptologia.com/us/studies/veterans/60062>
+- [Veterans in ZIP Code 60107 (Streamwood, IL): 3.3% Are Veterans](veterans-60107.md) — source: <https://www.aptologia.com/us/studies/veterans/60107>
+- [Veterans in ZIP Code 60115 (Dekalb, IL): 4.1% Are Veterans](veterans-60115.md) — source: <https://www.aptologia.com/us/studies/veterans/60115>
+- [Veterans in ZIP Code 60126 (Elmhurst, IL): 4.8% Are Veterans](veterans-60126.md) — source: <https://www.aptologia.com/us/studies/veterans/60126>
+- [Veterans in ZIP Code 60402 (Berwyn, IL): 3.2% Are Veterans](veterans-60402.md) — source: <https://www.aptologia.com/us/studies/veterans/60402>
+- [Veterans in ZIP Code 60435 (Joliet, IL): 4.6% Are Veterans](veterans-60435.md) — source: <https://www.aptologia.com/us/studies/veterans/60435>
+- [Veterans in ZIP Code 60440 (Bolingbrook, IL): 4.8% Are Veterans](veterans-60440.md) — source: <https://www.aptologia.com/us/studies/veterans/60440>
+- [Veterans in ZIP Code 60505 (Aurora, IL): 2.7% Are Veterans](veterans-60505.md) — source: <https://www.aptologia.com/us/studies/veterans/60505>
+- [Veterans in ZIP Code 60540 (Naperville, IL): 3.3% Are Veterans](veterans-60540.md) — source: <https://www.aptologia.com/us/studies/veterans/60540>
+- [Veterans in ZIP Code 60563 (Naperville, IL): 2.4% Are Veterans](veterans-60563.md) — source: <https://www.aptologia.com/us/studies/veterans/60563>
+- [Veterans in ZIP Code 60564 (Naperville, IL): 2.7% Are Veterans](veterans-60564.md) — source: <https://www.aptologia.com/us/studies/veterans/60564>
+- [Veterans in ZIP Code 60586 (Plainfield, IL): 4.5% Are Veterans](veterans-60586.md) — source: <https://www.aptologia.com/us/studies/veterans/60586>
+- [Veterans in ZIP Code 60614 (Chicago, IL): 1.8% Are Veterans](veterans-60614.md) — source: <https://www.aptologia.com/us/studies/veterans/60614>
+- [Veterans in ZIP Code 60615 (Chicago, IL): 3.3% Are Veterans](veterans-60615.md) — source: <https://www.aptologia.com/us/studies/veterans/60615>
+- [Veterans in ZIP Code 60617 (Chicago, IL): 5.2% Are Veterans](veterans-60617.md) — source: <https://www.aptologia.com/us/studies/veterans/60617>
+- [Veterans in ZIP Code 60619 (Chicago, IL): 4.8% Are Veterans](veterans-60619.md) — source: <https://www.aptologia.com/us/studies/veterans/60619>
+- [Veterans in ZIP Code 60640 (Chicago, IL): 1.7% Are Veterans](veterans-60640.md) — source: <https://www.aptologia.com/us/studies/veterans/60640>
+- [Veterans in ZIP Code 60641 (Chicago, IL): 2.4% Are Veterans](veterans-60641.md) — source: <https://www.aptologia.com/us/studies/veterans/60641>
+- [Veterans in ZIP Code 60645 (Chicago, IL): 2.0% Are Veterans](veterans-60645.md) — source: <https://www.aptologia.com/us/studies/veterans/60645>
+- [Veterans in ZIP Code 61554 (Pekin, IL): 7.8% Are Veterans](veterans-61554.md) — source: <https://www.aptologia.com/us/studies/veterans/61554>
+- [Veterans in ZIP Code 62040 (Granite City, IL): 9.5% Are Veterans](veterans-62040.md) — source: <https://www.aptologia.com/us/studies/veterans/62040>
+- [Veterans in ZIP Code 63017 (Chesterfield, MO): 6.2% Are Veterans](veterans-63017.md) — source: <https://www.aptologia.com/us/studies/veterans/63017>
+- [Veterans in ZIP Code 63052 (Imperial, MO): 7.1% Are Veterans](veterans-63052.md) — source: <https://www.aptologia.com/us/studies/veterans/63052>
+- [Veterans in ZIP Code 63118 (Saint Louis, MO): 5.3% Are Veterans](veterans-63118.md) — source: <https://www.aptologia.com/us/studies/veterans/63118>
+- [Veterans in ZIP Code 63130 (Saint Louis, MO): 4.5% Are Veterans](veterans-63130.md) — source: <https://www.aptologia.com/us/studies/veterans/63130>
+- [Veterans in ZIP Code 63146 (Saint Louis, MO): 5.2% Are Veterans](veterans-63146.md) — source: <https://www.aptologia.com/us/studies/veterans/63146>
+- [Veterans in ZIP Code 63301 (Saint Charles, MO): 6.8% Are Veterans](veterans-63301.md) — source: <https://www.aptologia.com/us/studies/veterans/63301>
+- [Veterans in ZIP Code 63379 (Troy, MO): 9.2% Are Veterans](veterans-63379.md) — source: <https://www.aptologia.com/us/studies/veterans/63379>
+- [Veterans in ZIP Code 63901 (Poplar Bluff, MO): 10.2% Are Veterans](veterans-63901.md) — source: <https://www.aptologia.com/us/studies/veterans/63901>
+- [Veterans in ZIP Code 64052 (Independence, MO): 6.9% Are Veterans](veterans-64052.md) — source: <https://www.aptologia.com/us/studies/veterans/64052>
+- [Veterans in ZIP Code 64083 (Raymore, MO): 9.5% Are Veterans](veterans-64083.md) — source: <https://www.aptologia.com/us/studies/veterans/64083>
+- [Veterans in ZIP Code 64093 (Warrensburg, MO): 11.3% Are Veterans](veterans-64093.md) — source: <https://www.aptologia.com/us/studies/veterans/64093>
+- [Veterans in ZIP Code 64133 (Kansas City, MO): 7.8% Are Veterans](veterans-64133.md) — source: <https://www.aptologia.com/us/studies/veterans/64133>
+- [Veterans in ZIP Code 64151 (Kansas City, MO): 8.7% Are Veterans](veterans-64151.md) — source: <https://www.aptologia.com/us/studies/veterans/64151>
+- [Veterans in ZIP Code 64155 (Kansas City, MO): 8.0% Are Veterans](veterans-64155.md) — source: <https://www.aptologia.com/us/studies/veterans/64155>
+- [Veterans in ZIP Code 64804 (Joplin, MO): 9.4% Are Veterans](veterans-64804.md) — source: <https://www.aptologia.com/us/studies/veterans/64804>
+- [Veterans in ZIP Code 65202 (Columbia, MO): 7.4% Are Veterans](veterans-65202.md) — source: <https://www.aptologia.com/us/studies/veterans/65202>
+- [Veterans in ZIP Code 65536 (Lebanon, MO): 8.1% Are Veterans](veterans-65536.md) — source: <https://www.aptologia.com/us/studies/veterans/65536>
+- [Veterans in ZIP Code 65616 (Branson, MO): 7.2% Are Veterans](veterans-65616.md) — source: <https://www.aptologia.com/us/studies/veterans/65616>
+- [Veterans in ZIP Code 65714 (Nixa, MO): 8.4% Are Veterans](veterans-65714.md) — source: <https://www.aptologia.com/us/studies/veterans/65714>
+- [Veterans in ZIP Code 65775 (West Plains, MO): 8.7% Are Veterans](veterans-65775.md) — source: <https://www.aptologia.com/us/studies/veterans/65775>
+- [Veterans in ZIP Code 65802 (Springfield, MO): 6.8% Are Veterans](veterans-65802.md) — source: <https://www.aptologia.com/us/studies/veterans/65802>
+- [Veterans in ZIP Code 65803 (Springfield, MO): 8.3% Are Veterans](veterans-65803.md) — source: <https://www.aptologia.com/us/studies/veterans/65803>
+- [Veterans in ZIP Code 65804 (Springfield, MO): 6.1% Are Veterans](veterans-65804.md) — source: <https://www.aptologia.com/us/studies/veterans/65804>
+- [Veterans in ZIP Code 66002 (Atchison, KS): 6.8% Are Veterans](veterans-66002.md) — source: <https://www.aptologia.com/us/studies/veterans/66002>
+- [Veterans in ZIP Code 66030 (Gardner, KS): 6.9% Are Veterans](veterans-66030.md) — source: <https://www.aptologia.com/us/studies/veterans/66030>
+- [Veterans in ZIP Code 66044 (Lawrence, KS): 3.4% Are Veterans](veterans-66044.md) — source: <https://www.aptologia.com/us/studies/veterans/66044>
+- [Veterans in ZIP Code 66048 (Leavenworth, KS): 16.5% Are Veterans](veterans-66048.md) — source: <https://www.aptologia.com/us/studies/veterans/66048>
+- [Veterans in ZIP Code 66104 (Kansas City, KS): 6.6% Are Veterans](veterans-66104.md) — source: <https://www.aptologia.com/us/studies/veterans/66104>
+- [Veterans in ZIP Code 66202 (Mission, KS): 5.6% Are Veterans](veterans-66202.md) — source: <https://www.aptologia.com/us/studies/veterans/66202>
+- [Veterans in ZIP Code 66204 (Overland Park, KS): 5.7% Are Veterans](veterans-66204.md) — source: <https://www.aptologia.com/us/studies/veterans/66204>
+- [Veterans in ZIP Code 66209 (Leawood, KS): 6.6% Are Veterans](veterans-66209.md) — source: <https://www.aptologia.com/us/studies/veterans/66209>
+- [Veterans in ZIP Code 66213 (Overland Park, KS): 4.0% Are Veterans](veterans-66213.md) — source: <https://www.aptologia.com/us/studies/veterans/66213>
+- [Veterans in ZIP Code 66224 (Overland Park, KS): 4.7% Are Veterans](veterans-66224.md) — source: <https://www.aptologia.com/us/studies/veterans/66224>
+- [Veterans in ZIP Code 66226 (Shawnee, KS): 3.6% Are Veterans](veterans-66226.md) — source: <https://www.aptologia.com/us/studies/veterans/66226>
+- [Veterans in ZIP Code 66614 (Topeka, KS): 8.6% Are Veterans](veterans-66614.md) — source: <https://www.aptologia.com/us/studies/veterans/66614>
+- [Veterans in ZIP Code 67005 (Arkansas City, KS): 8.0% Are Veterans](veterans-67005.md) — source: <https://www.aptologia.com/us/studies/veterans/67005>
+- [Veterans in ZIP Code 67060 (Haysville, KS): 8.9% Are Veterans](veterans-67060.md) — source: <https://www.aptologia.com/us/studies/veterans/67060>
+- [Veterans in ZIP Code 67204 (Wichita, KS): 3.7% Are Veterans](veterans-67204.md) — source: <https://www.aptologia.com/us/studies/veterans/67204>
+- [Veterans in ZIP Code 67207 (Wichita, KS): 6.5% Are Veterans](veterans-67207.md) — source: <https://www.aptologia.com/us/studies/veterans/67207>
+- [Veterans in ZIP Code 67208 (Wichita, KS): 5.4% Are Veterans](veterans-67208.md) — source: <https://www.aptologia.com/us/studies/veterans/67208>
+- [Veterans in ZIP Code 67209 (Wichita, KS): 9.1% Are Veterans](veterans-67209.md) — source: <https://www.aptologia.com/us/studies/veterans/67209>
+- [Veterans in ZIP Code 67213 (Wichita, KS): 3.8% Are Veterans](veterans-67213.md) — source: <https://www.aptologia.com/us/studies/veterans/67213>
+- [Veterans in ZIP Code 67214 (Wichita, KS): 4.1% Are Veterans](veterans-67214.md) — source: <https://www.aptologia.com/us/studies/veterans/67214>
+- [Veterans in ZIP Code 67220 (Wichita, KS): 5.7% Are Veterans](veterans-67220.md) — source: <https://www.aptologia.com/us/studies/veterans/67220>
+- [Veterans in ZIP Code 67235 (Wichita, KS): 8.0% Are Veterans](veterans-67235.md) — source: <https://www.aptologia.com/us/studies/veterans/67235>
+- [Veterans in ZIP Code 67460 (Mcpherson, KS): 5.7% Are Veterans](veterans-67460.md) — source: <https://www.aptologia.com/us/studies/veterans/67460>
+- [Veterans in ZIP Code 67502 (Hutchinson, KS): 5.1% Are Veterans](veterans-67502.md) — source: <https://www.aptologia.com/us/studies/veterans/67502>
+- [Veterans in ZIP Code 67801 (Dodge City, KS): 3.1% Are Veterans](veterans-67801.md) — source: <https://www.aptologia.com/us/studies/veterans/67801>
+- [Veterans in ZIP Code 68005 (Bellevue, NE): 13.6% Are Veterans](veterans-68005.md) — source: <https://www.aptologia.com/us/studies/veterans/68005>
+- [Veterans in ZIP Code 68007 (Bennington, NE): 5.4% Are Veterans](veterans-68007.md) — source: <https://www.aptologia.com/us/studies/veterans/68007>
+- [Veterans in ZIP Code 68046 (Papillion, NE): 14.2% Are Veterans](veterans-68046.md) — source: <https://www.aptologia.com/us/studies/veterans/68046>
+- [Veterans in ZIP Code 68102 (Omaha, NE): 5.6% Are Veterans](veterans-68102.md) — source: <https://www.aptologia.com/us/studies/veterans/68102>
+- [Veterans in ZIP Code 68122 (Omaha, NE): 7.6% Are Veterans](veterans-68122.md) — source: <https://www.aptologia.com/us/studies/veterans/68122>
+- [Veterans in ZIP Code 68124 (Omaha, NE): 6.5% Are Veterans](veterans-68124.md) — source: <https://www.aptologia.com/us/studies/veterans/68124>
+- [Veterans in ZIP Code 68127 (Omaha, NE): 5.9% Are Veterans](veterans-68127.md) — source: <https://www.aptologia.com/us/studies/veterans/68127>
+- [Veterans in ZIP Code 68135 (Omaha, NE): 6.7% Are Veterans](veterans-68135.md) — source: <https://www.aptologia.com/us/studies/veterans/68135>
+- [Veterans in ZIP Code 68144 (Omaha, NE): 5.8% Are Veterans](veterans-68144.md) — source: <https://www.aptologia.com/us/studies/veterans/68144>
+- [Veterans in ZIP Code 68147 (Bellevue, NE): 11.0% Are Veterans](veterans-68147.md) — source: <https://www.aptologia.com/us/studies/veterans/68147>
+- [Veterans in ZIP Code 68152 (Omaha, NE): 8.7% Are Veterans](veterans-68152.md) — source: <https://www.aptologia.com/us/studies/veterans/68152>
+- [Veterans in ZIP Code 68310 (Beatrice, NE): 8.1% Are Veterans](veterans-68310.md) — source: <https://www.aptologia.com/us/studies/veterans/68310>
+- [Veterans in ZIP Code 68333 (Crete, NE): 5.0% Are Veterans](veterans-68333.md) — source: <https://www.aptologia.com/us/studies/veterans/68333>
+- [Veterans in ZIP Code 68410 (Nebraska City, NE): 9.4% Are Veterans](veterans-68410.md) — source: <https://www.aptologia.com/us/studies/veterans/68410>
+- [Veterans in ZIP Code 68508 (Lincoln, NE): 2.2% Are Veterans](veterans-68508.md) — source: <https://www.aptologia.com/us/studies/veterans/68508>
+- [Veterans in ZIP Code 68528 (Lincoln, NE): 5.0% Are Veterans](veterans-68528.md) — source: <https://www.aptologia.com/us/studies/veterans/68528>
+- [Veterans in ZIP Code 68803 (Grand Island, NE): 6.3% Are Veterans](veterans-68803.md) — source: <https://www.aptologia.com/us/studies/veterans/68803>
+- [Veterans in ZIP Code 68847 (Kearney, NE): 6.4% Are Veterans](veterans-68847.md) — source: <https://www.aptologia.com/us/studies/veterans/68847>
+- [Veterans in ZIP Code 68901 (Hastings, NE): 6.6% Are Veterans](veterans-68901.md) — source: <https://www.aptologia.com/us/studies/veterans/68901>
+- [Veterans in ZIP Code 69001 (Mc Cook, NE): 6.9% Are Veterans](veterans-69001.md) — source: <https://www.aptologia.com/us/studies/veterans/69001>
+- [Veterans in ZIP Code 69301 (Alliance, NE): 6.5% Are Veterans](veterans-69301.md) — source: <https://www.aptologia.com/us/studies/veterans/69301>
+- [Veterans in ZIP Code 69337 (Chadron, NE): 3.8% Are Veterans](veterans-69337.md) — source: <https://www.aptologia.com/us/studies/veterans/69337>
+- [Veterans in ZIP Code 70001 (Metairie, LA): 6.1% Are Veterans](veterans-70001.md) — source: <https://www.aptologia.com/us/studies/veterans/70001>
+- [Veterans in ZIP Code 70005 (Metairie, LA): 4.0% Are Veterans](veterans-70005.md) — source: <https://www.aptologia.com/us/studies/veterans/70005>
+- [Veterans in ZIP Code 70068 (La Place, LA): 7.2% Are Veterans](veterans-70068.md) — source: <https://www.aptologia.com/us/studies/veterans/70068>
+- [Veterans in ZIP Code 70072 (Marrero, LA): 4.6% Are Veterans](veterans-70072.md) — source: <https://www.aptologia.com/us/studies/veterans/70072>
+- [Veterans in ZIP Code 70094 (Westwego, LA): 6.4% Are Veterans](veterans-70094.md) — source: <https://www.aptologia.com/us/studies/veterans/70094>
+- [Veterans in ZIP Code 70114 (New Orleans, LA): 8.3% Are Veterans](veterans-70114.md) — source: <https://www.aptologia.com/us/studies/veterans/70114>
+- [Veterans in ZIP Code 70115 (New Orleans, LA): 4.7% Are Veterans](veterans-70115.md) — source: <https://www.aptologia.com/us/studies/veterans/70115>
+- [Veterans in ZIP Code 70124 (New Orleans, LA): 3.0% Are Veterans](veterans-70124.md) — source: <https://www.aptologia.com/us/studies/veterans/70124>
+- [Veterans in ZIP Code 70301 (Thibodaux, LA): 4.3% Are Veterans](veterans-70301.md) — source: <https://www.aptologia.com/us/studies/veterans/70301>
+- [Veterans in ZIP Code 70364 (Houma, LA): 6.2% Are Veterans](veterans-70364.md) — source: <https://www.aptologia.com/us/studies/veterans/70364>
+- [Veterans in ZIP Code 70403 (Hammond, LA): 6.5% Are Veterans](veterans-70403.md) — source: <https://www.aptologia.com/us/studies/veterans/70403>
+- [Veterans in ZIP Code 70448 (Mandeville, LA): 7.8% Are Veterans](veterans-70448.md) — source: <https://www.aptologia.com/us/studies/veterans/70448>
+- [Veterans in ZIP Code 70454 (Ponchatoula, LA): 8.1% Are Veterans](veterans-70454.md) — source: <https://www.aptologia.com/us/studies/veterans/70454>
+- [Veterans in ZIP Code 70503 (Lafayette, LA): 4.2% Are Veterans](veterans-70503.md) — source: <https://www.aptologia.com/us/studies/veterans/70503>
+- [Veterans in ZIP Code 70508 (Lafayette, LA): 6.4% Are Veterans](veterans-70508.md) — source: <https://www.aptologia.com/us/studies/veterans/70508>
+- [Veterans in ZIP Code 70517 (Breaux Bridge, LA): 4.7% Are Veterans](veterans-70517.md) — source: <https://www.aptologia.com/us/studies/veterans/70517>
+- [Veterans in ZIP Code 70592 (Youngsville, LA): 5.5% Are Veterans](veterans-70592.md) — source: <https://www.aptologia.com/us/studies/veterans/70592>
+- [Veterans in ZIP Code 70605 (Lake Charles, LA): 7.5% Are Veterans](veterans-70605.md) — source: <https://www.aptologia.com/us/studies/veterans/70605>
+- [Veterans in ZIP Code 70607 (Lake Charles, LA): 5.7% Are Veterans](veterans-70607.md) — source: <https://www.aptologia.com/us/studies/veterans/70607>
+- [Veterans in ZIP Code 70611 (Lake Charles, LA): 7.4% Are Veterans](veterans-70611.md) — source: <https://www.aptologia.com/us/studies/veterans/70611>
+- [Veterans in ZIP Code 70634 (Deridder, LA): 13.7% Are Veterans](veterans-70634.md) — source: <https://www.aptologia.com/us/studies/veterans/70634>
+- [Veterans in ZIP Code 70706 (Denham Springs, LA): 7.3% Are Veterans](veterans-70706.md) — source: <https://www.aptologia.com/us/studies/veterans/70706>
+- [Veterans in ZIP Code 70769 (Prairieville, LA): 7.3% Are Veterans](veterans-70769.md) — source: <https://www.aptologia.com/us/studies/veterans/70769>
+- [Veterans in ZIP Code 70816 (Baton Rouge, LA): 5.4% Are Veterans](veterans-70816.md) — source: <https://www.aptologia.com/us/studies/veterans/70816>
+- [Veterans in ZIP Code 70817 (Baton Rouge, LA): 4.8% Are Veterans](veterans-70817.md) — source: <https://www.aptologia.com/us/studies/veterans/70817>
+- [Veterans in ZIP Code 71111 (Bossier City, LA): 9.1% Are Veterans](veterans-71111.md) — source: <https://www.aptologia.com/us/studies/veterans/71111>
+- [Veterans in ZIP Code 71112 (Bossier City, LA): 15.3% Are Veterans](veterans-71112.md) — source: <https://www.aptologia.com/us/studies/veterans/71112>
+- [Veterans in ZIP Code 71118 (Shreveport, LA): 9.5% Are Veterans](veterans-71118.md) — source: <https://www.aptologia.com/us/studies/veterans/71118>
+- [Veterans in ZIP Code 71201 (Monroe, LA): 5.4% Are Veterans](veterans-71201.md) — source: <https://www.aptologia.com/us/studies/veterans/71201>
+- [Veterans in ZIP Code 71202 (Monroe, LA): 6.2% Are Veterans](veterans-71202.md) — source: <https://www.aptologia.com/us/studies/veterans/71202>
+- [Veterans in ZIP Code 71270 (Ruston, LA): 3.4% Are Veterans](veterans-71270.md) — source: <https://www.aptologia.com/us/studies/veterans/71270>
+- [Veterans in ZIP Code 71457 (Natchitoches, LA): 5.7% Are Veterans](veterans-71457.md) — source: <https://www.aptologia.com/us/studies/veterans/71457>
+- [Veterans in ZIP Code 71603 (Pine Bluff, AR): 7.5% Are Veterans](veterans-71603.md) — source: <https://www.aptologia.com/us/studies/veterans/71603>
+- [Veterans in ZIP Code 71701 (Camden, AR): 8.7% Are Veterans](veterans-71701.md) — source: <https://www.aptologia.com/us/studies/veterans/71701>
+- [Veterans in ZIP Code 71901 (Hot Springs National Park, AR): 7.9% Are Veterans](veterans-71901.md) — source: <https://www.aptologia.com/us/studies/veterans/71901>
+- [Veterans in ZIP Code 71953 (Mena, AR): 9.0% Are Veterans](veterans-71953.md) — source: <https://www.aptologia.com/us/studies/veterans/71953>
+- [Veterans in ZIP Code 72012 (Beebe, AR): 8.4% Are Veterans](veterans-72012.md) — source: <https://www.aptologia.com/us/studies/veterans/72012>
+- [Veterans in ZIP Code 72022 (Bryant, AR): 6.9% Are Veterans](veterans-72022.md) — source: <https://www.aptologia.com/us/studies/veterans/72022>
+- [Veterans in ZIP Code 72023 (Cabot, AR): 14.4% Are Veterans](veterans-72023.md) — source: <https://www.aptologia.com/us/studies/veterans/72023>
+- [Veterans in ZIP Code 72086 (Lonoke, AR): 6.4% Are Veterans](veterans-72086.md) — source: <https://www.aptologia.com/us/studies/veterans/72086>
+- [Veterans in ZIP Code 72104 (Malvern, AR): 8.4% Are Veterans](veterans-72104.md) — source: <https://www.aptologia.com/us/studies/veterans/72104>
+- [Veterans in ZIP Code 72118 (North Little Rock, AR): 6.8% Are Veterans](veterans-72118.md) — source: <https://www.aptologia.com/us/studies/veterans/72118>
+- [Veterans in ZIP Code 72120 (Sherwood, AR): 13.0% Are Veterans](veterans-72120.md) — source: <https://www.aptologia.com/us/studies/veterans/72120>
+- [Veterans in ZIP Code 72143 (Searcy, AR): 6.4% Are Veterans](veterans-72143.md) — source: <https://www.aptologia.com/us/studies/veterans/72143>
+- [Veterans in ZIP Code 72150 (Sheridan, AR): 7.4% Are Veterans](veterans-72150.md) — source: <https://www.aptologia.com/us/studies/veterans/72150>
+- [Veterans in ZIP Code 72205 (Little Rock, AR): 5.0% Are Veterans](veterans-72205.md) — source: <https://www.aptologia.com/us/studies/veterans/72205>
+- [Veterans in ZIP Code 72396 (Wynne, AR): 6.6% Are Veterans](veterans-72396.md) — source: <https://www.aptologia.com/us/studies/veterans/72396>
+- [Veterans in ZIP Code 72455 (Pocahontas, AR): 8.2% Are Veterans](veterans-72455.md) — source: <https://www.aptologia.com/us/studies/veterans/72455>
+- [Veterans in ZIP Code 72601 (Harrison, AR): 7.7% Are Veterans](veterans-72601.md) — source: <https://www.aptologia.com/us/studies/veterans/72601>
+- [Veterans in ZIP Code 72701 (Fayetteville, AR): 4.1% Are Veterans](veterans-72701.md) — source: <https://www.aptologia.com/us/studies/veterans/72701>
+- [Veterans in ZIP Code 72704 (Fayetteville, AR): 6.1% Are Veterans](veterans-72704.md) — source: <https://www.aptologia.com/us/studies/veterans/72704>
+- [Veterans in ZIP Code 72719 (Centerton, AR): 7.7% Are Veterans](veterans-72719.md) — source: <https://www.aptologia.com/us/studies/veterans/72719>
+- [Veterans in ZIP Code 72745 (Lowell, AR): 9.5% Are Veterans](veterans-72745.md) — source: <https://www.aptologia.com/us/studies/veterans/72745>
+- [Veterans in ZIP Code 72758 (Rogers, AR): 4.6% Are Veterans](veterans-72758.md) — source: <https://www.aptologia.com/us/studies/veterans/72758>
+- [Veterans in ZIP Code 72764 (Springdale, AR): 3.9% Are Veterans](veterans-72764.md) — source: <https://www.aptologia.com/us/studies/veterans/72764>
+- [Veterans in ZIP Code 72801 (Russellville, AR): 5.7% Are Veterans](veterans-72801.md) — source: <https://www.aptologia.com/us/studies/veterans/72801>
+- [Veterans in ZIP Code 72903 (Fort Smith, AR): 6.7% Are Veterans](veterans-72903.md) — source: <https://www.aptologia.com/us/studies/veterans/72903>
+- [Veterans in ZIP Code 72936 (Greenwood, AR): 9.0% Are Veterans](veterans-72936.md) — source: <https://www.aptologia.com/us/studies/veterans/72936>
+- [Veterans in ZIP Code 73010 (Blanchard, OK): 10.7% Are Veterans](veterans-73010.md) — source: <https://www.aptologia.com/us/studies/veterans/73010>
+- [Veterans in ZIP Code 73034 (Edmond, OK): 8.2% Are Veterans](veterans-73034.md) — source: <https://www.aptologia.com/us/studies/veterans/73034>
+- [Veterans in ZIP Code 73044 (Guthrie, OK): 9.9% Are Veterans](veterans-73044.md) — source: <https://www.aptologia.com/us/studies/veterans/73044>
+- [Veterans in ZIP Code 73069 (Norman, OK): 5.7% Are Veterans](veterans-73069.md) — source: <https://www.aptologia.com/us/studies/veterans/73069>
+- [Veterans in ZIP Code 73112 (Oklahoma City, OK): 5.9% Are Veterans](veterans-73112.md) — source: <https://www.aptologia.com/us/studies/veterans/73112>
+- [Veterans in ZIP Code 73115 (Oklahoma City, OK): 11.1% Are Veterans](veterans-73115.md) — source: <https://www.aptologia.com/us/studies/veterans/73115>
+- [Veterans in ZIP Code 73119 (Oklahoma City, OK): 2.8% Are Veterans](veterans-73119.md) — source: <https://www.aptologia.com/us/studies/veterans/73119>
+- [Veterans in ZIP Code 73127 (Oklahoma City, OK): 5.4% Are Veterans](veterans-73127.md) — source: <https://www.aptologia.com/us/studies/veterans/73127>
+- [Veterans in ZIP Code 73159 (Oklahoma City, OK): 8.3% Are Veterans](veterans-73159.md) — source: <https://www.aptologia.com/us/studies/veterans/73159>
+- [Veterans in ZIP Code 73170 (Oklahoma City, OK): 9.2% Are Veterans](veterans-73170.md) — source: <https://www.aptologia.com/us/studies/veterans/73170>
+- [Veterans in ZIP Code 73505 (Lawton, OK): 16.2% Are Veterans](veterans-73505.md) — source: <https://www.aptologia.com/us/studies/veterans/73505>
+- [Veterans in ZIP Code 73533 (Duncan, OK): 8.4% Are Veterans](veterans-73533.md) — source: <https://www.aptologia.com/us/studies/veterans/73533>
+- [Veterans in ZIP Code 74006 (Bartlesville, OK): 7.9% Are Veterans](veterans-74006.md) — source: <https://www.aptologia.com/us/studies/veterans/74006>
+- [Veterans in ZIP Code 74012 (Broken Arrow, OK): 7.0% Are Veterans](veterans-74012.md) — source: <https://www.aptologia.com/us/studies/veterans/74012>
+- [Veterans in ZIP Code 74014 (Broken Arrow, OK): 9.0% Are Veterans](veterans-74014.md) — source: <https://www.aptologia.com/us/studies/veterans/74014>
+- [Veterans in ZIP Code 74017 (Claremore, OK): 9.3% Are Veterans](veterans-74017.md) — source: <https://www.aptologia.com/us/studies/veterans/74017>
+- [Veterans in ZIP Code 74019 (Claremore, OK): 10.5% Are Veterans](veterans-74019.md) — source: <https://www.aptologia.com/us/studies/veterans/74019>
+- [Veterans in ZIP Code 74063 (Sand Springs, OK): 10.2% Are Veterans](veterans-74063.md) — source: <https://www.aptologia.com/us/studies/veterans/74063>
+- [Veterans in ZIP Code 74075 (Stillwater, OK): 3.6% Are Veterans](veterans-74075.md) — source: <https://www.aptologia.com/us/studies/veterans/74075>
+- [Veterans in ZIP Code 74107 (Tulsa, OK): 7.4% Are Veterans](veterans-74107.md) — source: <https://www.aptologia.com/us/studies/veterans/74107>
+- [Veterans in ZIP Code 74133 (Tulsa, OK): 7.1% Are Veterans](veterans-74133.md) — source: <https://www.aptologia.com/us/studies/veterans/74133>
+- [Veterans in ZIP Code 74134 (Tulsa, OK): 5.4% Are Veterans](veterans-74134.md) — source: <https://www.aptologia.com/us/studies/veterans/74134>
+- [Veterans in ZIP Code 74135 (Tulsa, OK): 6.0% Are Veterans](veterans-74135.md) — source: <https://www.aptologia.com/us/studies/veterans/74135>
+- [Veterans in ZIP Code 74136 (Tulsa, OK): 5.0% Are Veterans](veterans-74136.md) — source: <https://www.aptologia.com/us/studies/veterans/74136>
+- [Veterans in ZIP Code 74145 (Tulsa, OK): 6.1% Are Veterans](veterans-74145.md) — source: <https://www.aptologia.com/us/studies/veterans/74145>
+- [Veterans in ZIP Code 74146 (Tulsa, OK): 4.1% Are Veterans](veterans-74146.md) — source: <https://www.aptologia.com/us/studies/veterans/74146>
+- [Veterans in ZIP Code 74361 (Pryor, OK): 7.8% Are Veterans](veterans-74361.md) — source: <https://www.aptologia.com/us/studies/veterans/74361>
+- [Veterans in ZIP Code 74429 (Coweta, OK): 8.6% Are Veterans](veterans-74429.md) — source: <https://www.aptologia.com/us/studies/veterans/74429>
+- [Veterans in ZIP Code 75002 (Allen, TX): 4.3% Are Veterans](veterans-75002.md) — source: <https://www.aptologia.com/us/studies/veterans/75002>
+- [Veterans in ZIP Code 75056 (The Colony, TX): 4.7% Are Veterans](veterans-75056.md) — source: <https://www.aptologia.com/us/studies/veterans/75056>
+- [Veterans in ZIP Code 75067 (Lewisville, TX): 5.4% Are Veterans](veterans-75067.md) — source: <https://www.aptologia.com/us/studies/veterans/75067>
+- [Veterans in ZIP Code 75098 (Wylie, TX): 6.9% Are Veterans](veterans-75098.md) — source: <https://www.aptologia.com/us/studies/veterans/75098>
+- [Veterans in ZIP Code 75126 (Forney, TX): 5.8% Are Veterans](veterans-75126.md) — source: <https://www.aptologia.com/us/studies/veterans/75126>
+- [Veterans in ZIP Code 77036 (Houston, TX): 1.3% Are Veterans](veterans-77036.md) — source: <https://www.aptologia.com/us/studies/veterans/77036>
+- [Veterans in ZIP Code 77429 (Cypress, TX): 6.8% Are Veterans](veterans-77429.md) — source: <https://www.aptologia.com/us/studies/veterans/77429>
+- [Veterans in ZIP Code 78046 (Laredo, TX): 1.9% Are Veterans](veterans-78046.md) — source: <https://www.aptologia.com/us/studies/veterans/78046>
+- [Veterans in ZIP Code 78249 (San Antonio, TX): 7.0% Are Veterans](veterans-78249.md) — source: <https://www.aptologia.com/us/studies/veterans/78249>
+- [Veterans in ZIP Code 78251 (San Antonio, TX): 11.2% Are Veterans](veterans-78251.md) — source: <https://www.aptologia.com/us/studies/veterans/78251>
+- [Veterans in ZIP Code 78577 (Pharr, TX): 2.5% Are Veterans](veterans-78577.md) — source: <https://www.aptologia.com/us/studies/veterans/78577>
+- [Veterans in ZIP Code 78640 (Kyle, TX): 7.2% Are Veterans](veterans-78640.md) — source: <https://www.aptologia.com/us/studies/veterans/78640>
+- [Veterans in ZIP Code 78641 (Leander, TX): 7.4% Are Veterans](veterans-78641.md) — source: <https://www.aptologia.com/us/studies/veterans/78641>
+- [Veterans in ZIP Code 78745 (Austin, TX): 4.3% Are Veterans](veterans-78745.md) — source: <https://www.aptologia.com/us/studies/veterans/78745>
+- [Veterans in ZIP Code 79936 (El Paso, TX): 6.3% Are Veterans](veterans-79936.md) — source: <https://www.aptologia.com/us/studies/veterans/79936>
+- [Veterans in ZIP Code 80010 (Aurora, CO): 4.6% Are Veterans](veterans-80010.md) — source: <https://www.aptologia.com/us/studies/veterans/80010>
+- [Veterans in ZIP Code 80011 (Aurora, CO): 6.3% Are Veterans](veterans-80011.md) — source: <https://www.aptologia.com/us/studies/veterans/80011>
+- [Veterans in ZIP Code 80013 (Aurora, CO): 8.1% Are Veterans](veterans-80013.md) — source: <https://www.aptologia.com/us/studies/veterans/80013>
+- [Veterans in ZIP Code 80014 (Aurora, CO): 7.5% Are Veterans](veterans-80014.md) — source: <https://www.aptologia.com/us/studies/veterans/80014>
+- [Veterans in ZIP Code 80022 (Commerce City, CO): 6.4% Are Veterans](veterans-80022.md) — source: <https://www.aptologia.com/us/studies/veterans/80022>
+- [Veterans in ZIP Code 80111 (Englewood, CO): 4.8% Are Veterans](veterans-80111.md) — source: <https://www.aptologia.com/us/studies/veterans/80111>
+- [Veterans in ZIP Code 80112 (Englewood, CO): 5.5% Are Veterans](veterans-80112.md) — source: <https://www.aptologia.com/us/studies/veterans/80112>
+- [Veterans in ZIP Code 80126 (Littleton, CO): 6.4% Are Veterans](veterans-80126.md) — source: <https://www.aptologia.com/us/studies/veterans/80126>
+- [Veterans in ZIP Code 80205 (Denver, CO): 4.3% Are Veterans](veterans-80205.md) — source: <https://www.aptologia.com/us/studies/veterans/80205>
+- [Veterans in ZIP Code 80226 (Denver, CO): 6.2% Are Veterans](veterans-80226.md) — source: <https://www.aptologia.com/us/studies/veterans/80226>
+- [Veterans in ZIP Code 80227 (Denver, CO): 7.3% Are Veterans](veterans-80227.md) — source: <https://www.aptologia.com/us/studies/veterans/80227>
+- [Veterans in ZIP Code 80228 (Denver, CO): 5.2% Are Veterans](veterans-80228.md) — source: <https://www.aptologia.com/us/studies/veterans/80228>
+- [Veterans in ZIP Code 80233 (Denver, CO): 7.7% Are Veterans](veterans-80233.md) — source: <https://www.aptologia.com/us/studies/veterans/80233>
+- [Veterans in ZIP Code 80260 (Denver, CO): 4.9% Are Veterans](veterans-80260.md) — source: <https://www.aptologia.com/us/studies/veterans/80260>
+- [Veterans in ZIP Code 80503 (Longmont, CO): 5.5% Are Veterans](veterans-80503.md) — source: <https://www.aptologia.com/us/studies/veterans/80503>
+- [Veterans in ZIP Code 80504 (Longmont, CO): 7.8% Are Veterans](veterans-80504.md) — source: <https://www.aptologia.com/us/studies/veterans/80504>
+- [Veterans in ZIP Code 80516 (Erie, CO): 6.8% Are Veterans](veterans-80516.md) — source: <https://www.aptologia.com/us/studies/veterans/80516>
+- [Veterans in ZIP Code 80526 (Fort Collins, CO): 5.9% Are Veterans](veterans-80526.md) — source: <https://www.aptologia.com/us/studies/veterans/80526>
+- [Veterans in ZIP Code 80631 (Greeley, CO): 4.1% Are Veterans](veterans-80631.md) — source: <https://www.aptologia.com/us/studies/veterans/80631>
+- [Veterans in ZIP Code 80906 (Colorado Springs, CO): 16.5% Are Veterans](veterans-80906.md) — source: <https://www.aptologia.com/us/studies/veterans/80906>
+- [Veterans in ZIP Code 80909 (Colorado Springs, CO): 11.8% Are Veterans](veterans-80909.md) — source: <https://www.aptologia.com/us/studies/veterans/80909>
+- [Veterans in ZIP Code 80910 (Colorado Springs, CO): 14.1% Are Veterans](veterans-80910.md) — source: <https://www.aptologia.com/us/studies/veterans/80910>
+- [Veterans in ZIP Code 80920 (Colorado Springs, CO): 17.2% Are Veterans](veterans-80920.md) — source: <https://www.aptologia.com/us/studies/veterans/80920>
+- [Veterans in ZIP Code 81005 (Pueblo, CO): 9.2% Are Veterans](veterans-81005.md) — source: <https://www.aptologia.com/us/studies/veterans/81005>
+- [Veterans in ZIP Code 81007 (Pueblo, CO): 11.0% Are Veterans](veterans-81007.md) — source: <https://www.aptologia.com/us/studies/veterans/81007>
+- [Veterans in ZIP Code 82001 (Cheyenne, WY): 13.1% Are Veterans](veterans-82001.md) — source: <https://www.aptologia.com/us/studies/veterans/82001>
+- [Veterans in ZIP Code 82055 (Centennial, WY): 12.3% Are Veterans](veterans-82055.md) — source: <https://www.aptologia.com/us/studies/veterans/82055>
+- [Veterans in ZIP Code 82213 (Glendo, WY): 13.8% Are Veterans](veterans-82213.md) — source: <https://www.aptologia.com/us/studies/veterans/82213>
+- [Veterans in ZIP Code 82214 (Guernsey, WY): 13.0% Are Veterans](veterans-82214.md) — source: <https://www.aptologia.com/us/studies/veterans/82214>
+- [Veterans in ZIP Code 82223 (Lingle, WY): 7.5% Are Veterans](veterans-82223.md) — source: <https://www.aptologia.com/us/studies/veterans/82223>
+- [Veterans in ZIP Code 82331 (Saratoga, WY): 11.5% Are Veterans](veterans-82331.md) — source: <https://www.aptologia.com/us/studies/veterans/82331>
+- [Veterans in ZIP Code 82401 (Worland, WY): 7.8% Are Veterans](veterans-82401.md) — source: <https://www.aptologia.com/us/studies/veterans/82401>
+- [Veterans in ZIP Code 82443 (Thermopolis, WY): 9.1% Are Veterans](veterans-82443.md) — source: <https://www.aptologia.com/us/studies/veterans/82443>
+- [Veterans in ZIP Code 82520 (Lander, WY): 8.3% Are Veterans](veterans-82520.md) — source: <https://www.aptologia.com/us/studies/veterans/82520>
+- [Veterans in ZIP Code 82523 (Pavillion, WY): 5.5% Are Veterans](veterans-82523.md) — source: <https://www.aptologia.com/us/studies/veterans/82523>
+- [Veterans in ZIP Code 82601 (Casper, WY): 9.4% Are Veterans](veterans-82601.md) — source: <https://www.aptologia.com/us/studies/veterans/82601>
+- [Veterans in ZIP Code 82604 (Casper, WY): 8.7% Are Veterans](veterans-82604.md) — source: <https://www.aptologia.com/us/studies/veterans/82604>
+- [Veterans in ZIP Code 82639 (Kaycee, WY): 6.7% Are Veterans](veterans-82639.md) — source: <https://www.aptologia.com/us/studies/veterans/82639>
+- [Veterans in ZIP Code 82701 (Newcastle, WY): 12.7% Are Veterans](veterans-82701.md) — source: <https://www.aptologia.com/us/studies/veterans/82701>
+- [Veterans in ZIP Code 82721 (Moorcroft, WY): 8.0% Are Veterans](veterans-82721.md) — source: <https://www.aptologia.com/us/studies/veterans/82721>
+- [Veterans in ZIP Code 82732 (Wright, WY): 17.4% Are Veterans](veterans-82732.md) — source: <https://www.aptologia.com/us/studies/veterans/82732>
+- [Veterans in ZIP Code 82832 (Banner, WY): 14.6% Are Veterans](veterans-82832.md) — source: <https://www.aptologia.com/us/studies/veterans/82832>
+- [Veterans in ZIP Code 82836 (Dayton, WY): 14.2% Are Veterans](veterans-82836.md) — source: <https://www.aptologia.com/us/studies/veterans/82836>
+- [Veterans in ZIP Code 82901 (Rock Springs, WY): 8.8% Are Veterans](veterans-82901.md) — source: <https://www.aptologia.com/us/studies/veterans/82901>
+- [Veterans in ZIP Code 82932 (Farson, WY): 8.9% Are Veterans](veterans-82932.md) — source: <https://www.aptologia.com/us/studies/veterans/82932>
+- [Veterans in ZIP Code 82935 (Green River, WY): 8.4% Are Veterans](veterans-82935.md) — source: <https://www.aptologia.com/us/studies/veterans/82935>
+- [Veterans in ZIP Code 82939 (Mountain View, WY): 5.6% Are Veterans](veterans-82939.md) — source: <https://www.aptologia.com/us/studies/veterans/82939>
+- [Veterans in ZIP Code 83001 (Jackson, WY): 2.6% Are Veterans](veterans-83001.md) — source: <https://www.aptologia.com/us/studies/veterans/83001>
+- [Veterans in ZIP Code 83101 (Kemmerer, WY): 16.2% Are Veterans](veterans-83101.md) — source: <https://www.aptologia.com/us/studies/veterans/83101>
+- [Veterans in ZIP Code 83113 (Big Piney, WY): 9.4% Are Veterans](veterans-83113.md) — source: <https://www.aptologia.com/us/studies/veterans/83113>
+- [Veterans in ZIP Code 83116 (Diamondville, WY): 6.3% Are Veterans](veterans-83116.md) — source: <https://www.aptologia.com/us/studies/veterans/83116>
+- [Veterans in ZIP Code 83201 (Pocatello, ID): 6.9% Are Veterans](veterans-83201.md) — source: <https://www.aptologia.com/us/studies/veterans/83201>
+- [Veterans in ZIP Code 83333 (Hailey, ID): 6.0% Are Veterans](veterans-83333.md) — source: <https://www.aptologia.com/us/studies/veterans/83333>
+- [Veterans in ZIP Code 83338 (Jerome, ID): 6.2% Are Veterans](veterans-83338.md) — source: <https://www.aptologia.com/us/studies/veterans/83338>
+- [Veterans in ZIP Code 83350 (Rupert, ID): 7.1% Are Veterans](veterans-83350.md) — source: <https://www.aptologia.com/us/studies/veterans/83350>
+- [Veterans in ZIP Code 83422 (Driggs, ID): 5.5% Are Veterans](veterans-83422.md) — source: <https://www.aptologia.com/us/studies/veterans/83422>
+- [Veterans in ZIP Code 83440 (Rexburg, ID): 1.4% Are Veterans](veterans-83440.md) — source: <https://www.aptologia.com/us/studies/veterans/83440>
+- [Veterans in ZIP Code 83445 (Saint Anthony, ID): 8.1% Are Veterans](veterans-83445.md) — source: <https://www.aptologia.com/us/studies/veterans/83445>
+- [Veterans in ZIP Code 83467 (Salmon, ID): 8.8% Are Veterans](veterans-83467.md) — source: <https://www.aptologia.com/us/studies/veterans/83467>
+- [Veterans in ZIP Code 83544 (Orofino, ID): 10.9% Are Veterans](veterans-83544.md) — source: <https://www.aptologia.com/us/studies/veterans/83544>
+- [Veterans in ZIP Code 83619 (Fruitland, ID): 8.5% Are Veterans](veterans-83619.md) — source: <https://www.aptologia.com/us/studies/veterans/83619>
+- [Veterans in ZIP Code 83634 (Kuna, ID): 7.7% Are Veterans](veterans-83634.md) — source: <https://www.aptologia.com/us/studies/veterans/83634>
+- [Veterans in ZIP Code 83644 (Middleton, ID): 10.3% Are Veterans](veterans-83644.md) — source: <https://www.aptologia.com/us/studies/veterans/83644>
+- [Veterans in ZIP Code 83705 (Boise, ID): 7.1% Are Veterans](veterans-83705.md) — source: <https://www.aptologia.com/us/studies/veterans/83705>
+- [Veterans in ZIP Code 83706 (Boise, ID): 5.2% Are Veterans](veterans-83706.md) — source: <https://www.aptologia.com/us/studies/veterans/83706>
+- [Veterans in ZIP Code 83712 (Boise, ID): 7.1% Are Veterans](veterans-83712.md) — source: <https://www.aptologia.com/us/studies/veterans/83712>
+- [Veterans in ZIP Code 83714 (Garden City, ID): 8.0% Are Veterans](veterans-83714.md) — source: <https://www.aptologia.com/us/studies/veterans/83714>
+- [Veterans in ZIP Code 83805 (Bonners Ferry, ID): 9.2% Are Veterans](veterans-83805.md) — source: <https://www.aptologia.com/us/studies/veterans/83805>
+- [Veterans in ZIP Code 83854 (Post Falls, ID): 7.5% Are Veterans](veterans-83854.md) — source: <https://www.aptologia.com/us/studies/veterans/83854>
+- [Veterans in ZIP Code 83861 (Saint Maries, ID): 11.5% Are Veterans](veterans-83861.md) — source: <https://www.aptologia.com/us/studies/veterans/83861>
+- [Veterans in ZIP Code 83869 (Spirit Lake, ID): 15.5% Are Veterans](veterans-83869.md) — source: <https://www.aptologia.com/us/studies/veterans/83869>
+- [Veterans in ZIP Code 84014 (Centerville, UT): 4.3% Are Veterans](veterans-84014.md) — source: <https://www.aptologia.com/us/studies/veterans/84014>
+- [Veterans in ZIP Code 84025 (Farmington, UT): 4.7% Are Veterans](veterans-84025.md) — source: <https://www.aptologia.com/us/studies/veterans/84025>
+- [Veterans in ZIP Code 84032 (Heber City, UT): 3.3% Are Veterans](veterans-84032.md) — source: <https://www.aptologia.com/us/studies/veterans/84032>
+- [Veterans in ZIP Code 84041 (Layton, UT): 6.5% Are Veterans](veterans-84041.md) — source: <https://www.aptologia.com/us/studies/veterans/84041>
+- [Veterans in ZIP Code 84045 (Saratoga Springs, UT): 2.5% Are Veterans](veterans-84045.md) — source: <https://www.aptologia.com/us/studies/veterans/84045>
+- [Veterans in ZIP Code 84047 (Midvale, UT): 3.7% Are Veterans](veterans-84047.md) — source: <https://www.aptologia.com/us/studies/veterans/84047>
+- [Veterans in ZIP Code 84054 (North Salt Lake, UT): 3.2% Are Veterans](veterans-84054.md) — source: <https://www.aptologia.com/us/studies/veterans/84054>
+- [Veterans in ZIP Code 84062 (Pleasant Grove, UT): 3.9% Are Veterans](veterans-84062.md) — source: <https://www.aptologia.com/us/studies/veterans/84062>
+- [Veterans in ZIP Code 84065 (Riverton, UT): 3.4% Are Veterans](veterans-84065.md) — source: <https://www.aptologia.com/us/studies/veterans/84065>
+- [Veterans in ZIP Code 84067 (Roy, UT): 7.4% Are Veterans](veterans-84067.md) — source: <https://www.aptologia.com/us/studies/veterans/84067>
+- [Veterans in ZIP Code 84070 (Sandy, UT): 3.9% Are Veterans](veterans-84070.md) — source: <https://www.aptologia.com/us/studies/veterans/84070>
+- [Veterans in ZIP Code 84078 (Vernal, UT): 4.4% Are Veterans](veterans-84078.md) — source: <https://www.aptologia.com/us/studies/veterans/84078>
+- [Veterans in ZIP Code 84087 (Woods Cross, UT): 6.1% Are Veterans](veterans-84087.md) — source: <https://www.aptologia.com/us/studies/veterans/84087>
+- [Veterans in ZIP Code 84094 (Sandy, UT): 5.0% Are Veterans](veterans-84094.md) — source: <https://www.aptologia.com/us/studies/veterans/84094>
+- [Veterans in ZIP Code 84103 (Salt Lake City, UT): 3.7% Are Veterans](veterans-84103.md) — source: <https://www.aptologia.com/us/studies/veterans/84103>
+- [Veterans in ZIP Code 84104 (Salt Lake City, UT): 4.8% Are Veterans](veterans-84104.md) — source: <https://www.aptologia.com/us/studies/veterans/84104>
+- [Veterans in ZIP Code 84106 (Salt Lake City, UT): 4.4% Are Veterans](veterans-84106.md) — source: <https://www.aptologia.com/us/studies/veterans/84106>
+- [Veterans in ZIP Code 84116 (Salt Lake City, UT): 5.3% Are Veterans](veterans-84116.md) — source: <https://www.aptologia.com/us/studies/veterans/84116>
+- [Veterans in ZIP Code 84119 (West Valley City, UT): 3.0% Are Veterans](veterans-84119.md) — source: <https://www.aptologia.com/us/studies/veterans/84119>
+- [Veterans in ZIP Code 84123 (Salt Lake City, UT): 3.6% Are Veterans](veterans-84123.md) — source: <https://www.aptologia.com/us/studies/veterans/84123>
+- [Veterans in ZIP Code 84321 (Logan, UT): 3.1% Are Veterans](veterans-84321.md) — source: <https://www.aptologia.com/us/studies/veterans/84321>
+- [Veterans in ZIP Code 84337 (Tremonton, UT): 3.7% Are Veterans](veterans-84337.md) — source: <https://www.aptologia.com/us/studies/veterans/84337>
+- [Veterans in ZIP Code 84405 (Ogden, UT): 6.9% Are Veterans](veterans-84405.md) — source: <https://www.aptologia.com/us/studies/veterans/84405>
+- [Veterans in ZIP Code 84604 (Provo, UT): 2.0% Are Veterans](veterans-84604.md) — source: <https://www.aptologia.com/us/studies/veterans/84604>
+- [Veterans in ZIP Code 84606 (Provo, UT): 1.0% Are Veterans](veterans-84606.md) — source: <https://www.aptologia.com/us/studies/veterans/84606>
+- [Veterans in ZIP Code 84720 (Cedar City, UT): 5.9% Are Veterans](veterans-84720.md) — source: <https://www.aptologia.com/us/studies/veterans/84720>
+- [Veterans in ZIP Code 84790 (Saint George, UT): 6.2% Are Veterans](veterans-84790.md) — source: <https://www.aptologia.com/us/studies/veterans/84790>
+- [Veterans in ZIP Code 85008 (Phoenix, AZ): 3.2% Are Veterans](veterans-85008.md) — source: <https://www.aptologia.com/us/studies/veterans/85008>
+- [Veterans in ZIP Code 85022 (Phoenix, AZ): 5.4% Are Veterans](veterans-85022.md) — source: <https://www.aptologia.com/us/studies/veterans/85022>
+- [Veterans in ZIP Code 85042 (Phoenix, AZ): 4.7% Are Veterans](veterans-85042.md) — source: <https://www.aptologia.com/us/studies/veterans/85042>
+- [Veterans in ZIP Code 85043 (Phoenix, AZ): 4.5% Are Veterans](veterans-85043.md) — source: <https://www.aptologia.com/us/studies/veterans/85043>
+- [Veterans in ZIP Code 85051 (Phoenix, AZ): 6.2% Are Veterans](veterans-85051.md) — source: <https://www.aptologia.com/us/studies/veterans/85051>
+- [Veterans in ZIP Code 85086 (Phoenix, AZ): 8.6% Are Veterans](veterans-85086.md) — source: <https://www.aptologia.com/us/studies/veterans/85086>
+- [Veterans in ZIP Code 85132 (Florence, AZ): 8.9% Are Veterans](veterans-85132.md) — source: <https://www.aptologia.com/us/studies/veterans/85132>
+- [Veterans in ZIP Code 85140 (San Tan Valley, AZ): 7.4% Are Veterans](veterans-85140.md) — source: <https://www.aptologia.com/us/studies/veterans/85140>
+- [Veterans in ZIP Code 85201 (Mesa, AZ): 5.0% Are Veterans](veterans-85201.md) — source: <https://www.aptologia.com/us/studies/veterans/85201>
+- [Veterans in ZIP Code 85203 (Mesa, AZ): 4.9% Are Veterans](veterans-85203.md) — source: <https://www.aptologia.com/us/studies/veterans/85203>
+- [Veterans in ZIP Code 85207 (Mesa, AZ): 8.5% Are Veterans](veterans-85207.md) — source: <https://www.aptologia.com/us/studies/veterans/85207>
+- [Veterans in ZIP Code 85209 (Mesa, AZ): 8.8% Are Veterans](veterans-85209.md) — source: <https://www.aptologia.com/us/studies/veterans/85209>
+- [Veterans in ZIP Code 85212 (Mesa, AZ): 7.4% Are Veterans](veterans-85212.md) — source: <https://www.aptologia.com/us/studies/veterans/85212>
+- [Veterans in ZIP Code 85224 (Chandler, AZ): 7.1% Are Veterans](veterans-85224.md) — source: <https://www.aptologia.com/us/studies/veterans/85224>
+- [Veterans in ZIP Code 85251 (Scottsdale, AZ): 4.7% Are Veterans](veterans-85251.md) — source: <https://www.aptologia.com/us/studies/veterans/85251>
+- [Veterans in ZIP Code 85255 (Scottsdale, AZ): 5.5% Are Veterans](veterans-85255.md) — source: <https://www.aptologia.com/us/studies/veterans/85255>
+- [Veterans in ZIP Code 85260 (Scottsdale, AZ): 5.0% Are Veterans](veterans-85260.md) — source: <https://www.aptologia.com/us/studies/veterans/85260>
+- [Veterans in ZIP Code 85282 (Tempe, AZ): 6.5% Are Veterans](veterans-85282.md) — source: <https://www.aptologia.com/us/studies/veterans/85282>
+- [Veterans in ZIP Code 85338 (Goodyear, AZ): 10.2% Are Veterans](veterans-85338.md) — source: <https://www.aptologia.com/us/studies/veterans/85338>
+- [Veterans in ZIP Code 85392 (Avondale, AZ): 7.8% Are Veterans](veterans-85392.md) — source: <https://www.aptologia.com/us/studies/veterans/85392>
+- [Veterans in ZIP Code 85713 (Tucson, AZ): 6.7% Are Veterans](veterans-85713.md) — source: <https://www.aptologia.com/us/studies/veterans/85713>
+- [Veterans in ZIP Code 85746 (Tucson, AZ): 7.7% Are Veterans](veterans-85746.md) — source: <https://www.aptologia.com/us/studies/veterans/85746>
+- [Veterans in ZIP Code 87002 (Belen, NM): 9.2% Are Veterans](veterans-87002.md) — source: <https://www.aptologia.com/us/studies/veterans/87002>
+- [Veterans in ZIP Code 87004 (Bernalillo, NM): 6.0% Are Veterans](veterans-87004.md) — source: <https://www.aptologia.com/us/studies/veterans/87004>
+- [Veterans in ZIP Code 87035 (Moriarty, NM): 8.4% Are Veterans](veterans-87035.md) — source: <https://www.aptologia.com/us/studies/veterans/87035>
+- [Veterans in ZIP Code 87114 (Albuquerque, NM): 8.8% Are Veterans](veterans-87114.md) — source: <https://www.aptologia.com/us/studies/veterans/87114>
+- [Veterans in ZIP Code 87122 (Albuquerque, NM): 9.2% Are Veterans](veterans-87122.md) — source: <https://www.aptologia.com/us/studies/veterans/87122>
+- [Veterans in ZIP Code 87123 (Albuquerque, NM): 9.4% Are Veterans](veterans-87123.md) — source: <https://www.aptologia.com/us/studies/veterans/87123>
+- [Veterans in ZIP Code 87144 (Rio Rancho, NM): 10.3% Are Veterans](veterans-87144.md) — source: <https://www.aptologia.com/us/studies/veterans/87144>
+- [Veterans in ZIP Code 87301 (Gallup, NM): 6.1% Are Veterans](veterans-87301.md) — source: <https://www.aptologia.com/us/studies/veterans/87301>
+- [Veterans in ZIP Code 87401 (Farmington, NM): 6.4% Are Veterans](veterans-87401.md) — source: <https://www.aptologia.com/us/studies/veterans/87401>
+- [Veterans in ZIP Code 87402 (Farmington, NM): 8.5% Are Veterans](veterans-87402.md) — source: <https://www.aptologia.com/us/studies/veterans/87402>
+- [Veterans in ZIP Code 87505 (Santa Fe, NM): 6.9% Are Veterans](veterans-87505.md) — source: <https://www.aptologia.com/us/studies/veterans/87505>
+- [Veterans in ZIP Code 87507 (Santa Fe, NM): 5.4% Are Veterans](veterans-87507.md) — source: <https://www.aptologia.com/us/studies/veterans/87507>
+- [Veterans in ZIP Code 87532 (Espanola, NM): 5.2% Are Veterans](veterans-87532.md) — source: <https://www.aptologia.com/us/studies/veterans/87532>
+- [Veterans in ZIP Code 87801 (Socorro, NM): 8.1% Are Veterans](veterans-87801.md) — source: <https://www.aptologia.com/us/studies/veterans/87801>
+- [Veterans in ZIP Code 88005 (Las Cruces, NM): 7.1% Are Veterans](veterans-88005.md) — source: <https://www.aptologia.com/us/studies/veterans/88005>
+- [Veterans in ZIP Code 88021 (Anthony, NM): 3.2% Are Veterans](veterans-88021.md) — source: <https://www.aptologia.com/us/studies/veterans/88021>
+- [Veterans in ZIP Code 88030 (Deming, NM): 7.1% Are Veterans](veterans-88030.md) — source: <https://www.aptologia.com/us/studies/veterans/88030>
+- [Veterans in ZIP Code 88203 (Roswell, NM): 6.9% Are Veterans](veterans-88203.md) — source: <https://www.aptologia.com/us/studies/veterans/88203>
+- [Veterans in ZIP Code 88310 (Alamogordo, NM): 18.6% Are Veterans](veterans-88310.md) — source: <https://www.aptologia.com/us/studies/veterans/88310>
+- [Veterans in ZIP Code 89005 (Boulder City, NV): 10.9% Are Veterans](veterans-89005.md) — source: <https://www.aptologia.com/us/studies/veterans/89005>
+- [Veterans in ZIP Code 89014 (Henderson, NV): 8.7% Are Veterans](veterans-89014.md) — source: <https://www.aptologia.com/us/studies/veterans/89014>
+- [Veterans in ZIP Code 89015 (Henderson, NV): 11.3% Are Veterans](veterans-89015.md) — source: <https://www.aptologia.com/us/studies/veterans/89015>
+- [Veterans in ZIP Code 89032 (North Las Vegas, NV): 7.1% Are Veterans](veterans-89032.md) — source: <https://www.aptologia.com/us/studies/veterans/89032>
+- [Veterans in ZIP Code 89074 (Henderson, NV): 7.2% Are Veterans](veterans-89074.md) — source: <https://www.aptologia.com/us/studies/veterans/89074>
+- [Veterans in ZIP Code 89103 (Las Vegas, NV): 6.6% Are Veterans](veterans-89103.md) — source: <https://www.aptologia.com/us/studies/veterans/89103>
+- [Veterans in ZIP Code 89104 (Las Vegas, NV): 5.2% Are Veterans](veterans-89104.md) — source: <https://www.aptologia.com/us/studies/veterans/89104>
+- [Veterans in ZIP Code 89118 (Las Vegas, NV): 6.5% Are Veterans](veterans-89118.md) — source: <https://www.aptologia.com/us/studies/veterans/89118>
+- [Veterans in ZIP Code 89123 (Las Vegas, NV): 6.7% Are Veterans](veterans-89123.md) — source: <https://www.aptologia.com/us/studies/veterans/89123>
+- [Veterans in ZIP Code 89134 (Las Vegas, NV): 12.1% Are Veterans](veterans-89134.md) — source: <https://www.aptologia.com/us/studies/veterans/89134>
+- [Veterans in ZIP Code 89138 (Las Vegas, NV): 5.0% Are Veterans](veterans-89138.md) — source: <https://www.aptologia.com/us/studies/veterans/89138>
+- [Veterans in ZIP Code 89146 (Las Vegas, NV): 5.6% Are Veterans](veterans-89146.md) — source: <https://www.aptologia.com/us/studies/veterans/89146>
+- [Veterans in ZIP Code 89149 (Las Vegas, NV): 10.1% Are Veterans](veterans-89149.md) — source: <https://www.aptologia.com/us/studies/veterans/89149>
+- [Veterans in ZIP Code 89166 (Las Vegas, NV): 8.8% Are Veterans](veterans-89166.md) — source: <https://www.aptologia.com/us/studies/veterans/89166>
+- [Veterans in ZIP Code 89169 (Las Vegas, NV): 5.9% Are Veterans](veterans-89169.md) — source: <https://www.aptologia.com/us/studies/veterans/89169>
+- [Veterans in ZIP Code 89183 (Las Vegas, NV): 8.1% Are Veterans](veterans-89183.md) — source: <https://www.aptologia.com/us/studies/veterans/89183>
+- [Veterans in ZIP Code 89434 (Sparks, NV): 8.2% Are Veterans](veterans-89434.md) — source: <https://www.aptologia.com/us/studies/veterans/89434>
+- [Veterans in ZIP Code 89441 (Sparks, NV): 13.0% Are Veterans](veterans-89441.md) — source: <https://www.aptologia.com/us/studies/veterans/89441>
+- [Veterans in ZIP Code 89502 (Reno, NV): 6.2% Are Veterans](veterans-89502.md) — source: <https://www.aptologia.com/us/studies/veterans/89502>
+- [Veterans in ZIP Code 89511 (Reno, NV): 8.0% Are Veterans](veterans-89511.md) — source: <https://www.aptologia.com/us/studies/veterans/89511>
+- [Veterans in ZIP Code 89512 (Reno, NV): 7.3% Are Veterans](veterans-89512.md) — source: <https://www.aptologia.com/us/studies/veterans/89512>
+- [Veterans in ZIP Code 89521 (Reno, NV): 7.7% Are Veterans](veterans-89521.md) — source: <https://www.aptologia.com/us/studies/veterans/89521>
+- [Veterans in ZIP Code 89815 (Spring Creek, NV): 9.0% Are Veterans](veterans-89815.md) — source: <https://www.aptologia.com/us/studies/veterans/89815>
+- [Veterans in ZIP Code 90003 (Los Angeles, CA): 1.2% Are Veterans](veterans-90003.md) — source: <https://www.aptologia.com/us/studies/veterans/90003>
+- [Veterans in ZIP Code 90044 (Los Angeles, CA): 1.8% Are Veterans](veterans-90044.md) — source: <https://www.aptologia.com/us/studies/veterans/90044>
+- [Veterans in ZIP Code 90201 (Bell Gardens, CA): 1.3% Are Veterans](veterans-90201.md) — source: <https://www.aptologia.com/us/studies/veterans/90201>
+- [Veterans in ZIP Code 90255 (Huntington Park, CA): 0.6% Are Veterans](veterans-90255.md) — source: <https://www.aptologia.com/us/studies/veterans/90255>
+- [Veterans in ZIP Code 90631 (La Habra, CA): 3.8% Are Veterans](veterans-90631.md) — source: <https://www.aptologia.com/us/studies/veterans/90631>
+- [Veterans in ZIP Code 90650 (Norwalk, CA): 2.7% Are Veterans](veterans-90650.md) — source: <https://www.aptologia.com/us/studies/veterans/90650>
+- [Veterans in ZIP Code 91335 (Reseda, CA): 2.7% Are Veterans](veterans-91335.md) — source: <https://www.aptologia.com/us/studies/veterans/91335>
+- [Veterans in ZIP Code 91744 (La Puente, CA): 2.2% Are Veterans](veterans-91744.md) — source: <https://www.aptologia.com/us/studies/veterans/91744>
+- [Veterans in ZIP Code 91766 (Pomona, CA): 2.1% Are Veterans](veterans-91766.md) — source: <https://www.aptologia.com/us/studies/veterans/91766>
+- [Veterans in ZIP Code 92021 (El Cajon, CA): 8.2% Are Veterans](veterans-92021.md) — source: <https://www.aptologia.com/us/studies/veterans/92021>
+- [Veterans in ZIP Code 92126 (San Diego, CA): 7.2% Are Veterans](veterans-92126.md) — source: <https://www.aptologia.com/us/studies/veterans/92126>
+- [Veterans in ZIP Code 92201 (Indio, CA): 3.9% Are Veterans](veterans-92201.md) — source: <https://www.aptologia.com/us/studies/veterans/92201>
+- [Veterans in ZIP Code 92336 (Fontana, CA): 3.6% Are Veterans](veterans-92336.md) — source: <https://www.aptologia.com/us/studies/veterans/92336>
+- [Veterans in ZIP Code 93033 (Oxnard, CA): 3.1% Are Veterans](veterans-93033.md) — source: <https://www.aptologia.com/us/studies/veterans/93033>
+- [Veterans in ZIP Code 93065 (Simi Valley, CA): 4.2% Are Veterans](veterans-93065.md) — source: <https://www.aptologia.com/us/studies/veterans/93065>
+- [Veterans in ZIP Code 93230 (Hanford, CA): 8.6% Are Veterans](veterans-93230.md) — source: <https://www.aptologia.com/us/studies/veterans/93230>
+- [Veterans in ZIP Code 93257 (Porterville, CA): 3.4% Are Veterans](veterans-93257.md) — source: <https://www.aptologia.com/us/studies/veterans/93257>
+- [Veterans in ZIP Code 93550 (Palmdale, CA): 3.2% Are Veterans](veterans-93550.md) — source: <https://www.aptologia.com/us/studies/veterans/93550>
+- [Veterans in ZIP Code 93722 (Fresno, CA): 4.0% Are Veterans](veterans-93722.md) — source: <https://www.aptologia.com/us/studies/veterans/93722>
+- [Veterans in ZIP Code 93727 (Fresno, CA): 4.2% Are Veterans](veterans-93727.md) — source: <https://www.aptologia.com/us/studies/veterans/93727>
+- [Veterans in ZIP Code 94112 (San Francisco, CA): 2.2% Are Veterans](veterans-94112.md) — source: <https://www.aptologia.com/us/studies/veterans/94112>
+- [Veterans in ZIP Code 94513 (Brentwood, CA): 5.6% Are Veterans](veterans-94513.md) — source: <https://www.aptologia.com/us/studies/veterans/94513>
+- [Veterans in ZIP Code 94544 (Hayward, CA): 2.5% Are Veterans](veterans-94544.md) — source: <https://www.aptologia.com/us/studies/veterans/94544>
+- [Veterans in ZIP Code 94587 (Union City, CA): 3.4% Are Veterans](veterans-94587.md) — source: <https://www.aptologia.com/us/studies/veterans/94587>
+- [Veterans in ZIP Code 95076 (Watsonville, CA): 2.7% Are Veterans](veterans-95076.md) — source: <https://www.aptologia.com/us/studies/veterans/95076>
+- [Veterans in ZIP Code 95123 (San Jose, CA): 3.3% Are Veterans](veterans-95123.md) — source: <https://www.aptologia.com/us/studies/veterans/95123>
+- [Veterans in ZIP Code 95206 (Stockton, CA): 2.3% Are Veterans](veterans-95206.md) — source: <https://www.aptologia.com/us/studies/veterans/95206>
+- [Veterans in ZIP Code 95687 (Vacaville, CA): 11.6% Are Veterans](veterans-95687.md) — source: <https://www.aptologia.com/us/studies/veterans/95687>
+- [Veterans in ZIP Code 95747 (Roseville, CA): 7.8% Are Veterans](veterans-95747.md) — source: <https://www.aptologia.com/us/studies/veterans/95747>
+- [Veterans in ZIP Code 96701 (Aiea, HI): 11.2% Are Veterans](veterans-96701.md) — source: <https://www.aptologia.com/us/studies/veterans/96701>
+- [Veterans in ZIP Code 96705 (Eleele, HI): 7.4% Are Veterans](veterans-96705.md) — source: <https://www.aptologia.com/us/studies/veterans/96705>
+- [Veterans in ZIP Code 96706 (Ewa Beach, HI): 12.7% Are Veterans](veterans-96706.md) — source: <https://www.aptologia.com/us/studies/veterans/96706>
+- [Veterans in ZIP Code 96708 (Haiku, HI): 6.2% Are Veterans](veterans-96708.md) — source: <https://www.aptologia.com/us/studies/veterans/96708>
+- [Veterans in ZIP Code 96717 (Hauula, HI): 5.2% Are Veterans](veterans-96717.md) — source: <https://www.aptologia.com/us/studies/veterans/96717>
+- [Veterans in ZIP Code 96720 (Hilo, HI): 6.8% Are Veterans](veterans-96720.md) — source: <https://www.aptologia.com/us/studies/veterans/96720>
+- [Veterans in ZIP Code 96730 (Kaaawa, HI): 5.1% Are Veterans](veterans-96730.md) — source: <https://www.aptologia.com/us/studies/veterans/96730>
+- [Veterans in ZIP Code 96732 (Kahului, HI): 4.5% Are Veterans](veterans-96732.md) — source: <https://www.aptologia.com/us/studies/veterans/96732>
+- [Veterans in ZIP Code 96744 (Kaneohe, HI): 9.0% Are Veterans](veterans-96744.md) — source: <https://www.aptologia.com/us/studies/veterans/96744>
+- [Veterans in ZIP Code 96747 (Kaumakani, HI): 3.7% Are Veterans](veterans-96747.md) — source: <https://www.aptologia.com/us/studies/veterans/96747>
+- [Veterans in ZIP Code 96748 (Kaunakakai, HI): 7.2% Are Veterans](veterans-96748.md) — source: <https://www.aptologia.com/us/studies/veterans/96748>
+- [Veterans in ZIP Code 96749 (Keaau, HI): 4.4% Are Veterans](veterans-96749.md) — source: <https://www.aptologia.com/us/studies/veterans/96749>
+- [Veterans in ZIP Code 96753 (Kihei, HI): 6.0% Are Veterans](veterans-96753.md) — source: <https://www.aptologia.com/us/studies/veterans/96753>
+- [Veterans in ZIP Code 96754 (Kilauea, HI): 4.3% Are Veterans](veterans-96754.md) — source: <https://www.aptologia.com/us/studies/veterans/96754>
+- [Veterans in ZIP Code 96757 (Kualapuu, HI): 10.6% Are Veterans](veterans-96757.md) — source: <https://www.aptologia.com/us/studies/veterans/96757>
+- [Veterans in ZIP Code 96760 (Kurtistown, HI): 12.2% Are Veterans](veterans-96760.md) — source: <https://www.aptologia.com/us/studies/veterans/96760>
+- [Veterans in ZIP Code 96763 (Lanai City, HI): 6.9% Are Veterans](veterans-96763.md) — source: <https://www.aptologia.com/us/studies/veterans/96763>
+- [Veterans in ZIP Code 96766 (Lihue, HI): 5.1% Are Veterans](veterans-96766.md) — source: <https://www.aptologia.com/us/studies/veterans/96766>
+- [Veterans in ZIP Code 96772 (Naalehu, HI): 14.9% Are Veterans](veterans-96772.md) — source: <https://www.aptologia.com/us/studies/veterans/96772>
+- [Veterans in ZIP Code 96777 (Pahala, HI): 2.7% Are Veterans](veterans-96777.md) — source: <https://www.aptologia.com/us/studies/veterans/96777>
+- [Veterans in ZIP Code 96781 (Papaikou, HI): 11.1% Are Veterans](veterans-96781.md) — source: <https://www.aptologia.com/us/studies/veterans/96781>
+- [Veterans in ZIP Code 96782 (Pearl City, HI): 9.5% Are Veterans](veterans-96782.md) — source: <https://www.aptologia.com/us/studies/veterans/96782>
+- [Veterans in ZIP Code 96786 (Wahiawa, HI): 11.9% Are Veterans](veterans-96786.md) — source: <https://www.aptologia.com/us/studies/veterans/96786>
+- [Veterans in ZIP Code 96791 (Waialua, HI): 5.6% Are Veterans](veterans-96791.md) — source: <https://www.aptologia.com/us/studies/veterans/96791>
+- [Veterans in ZIP Code 96816 (Honolulu, HI): 5.4% Are Veterans](veterans-96816.md) — source: <https://www.aptologia.com/us/studies/veterans/96816>
+- [Veterans in ZIP Code 96822 (Honolulu, HI): 6.2% Are Veterans](veterans-96822.md) — source: <https://www.aptologia.com/us/studies/veterans/96822>
+- [Veterans in ZIP Code 96848 (Honolulu, HI): 5.4% Are Veterans](veterans-96848.md) — source: <https://www.aptologia.com/us/studies/veterans/96848>
+- [Veterans in ZIP Code 97005 (Beaverton, OR): 5.5% Are Veterans](veterans-97005.md) — source: <https://www.aptologia.com/us/studies/veterans/97005>
+- [Veterans in ZIP Code 97013 (Canby, OR): 6.9% Are Veterans](veterans-97013.md) — source: <https://www.aptologia.com/us/studies/veterans/97013>
+- [Veterans in ZIP Code 97015 (Clackamas, OR): 6.7% Are Veterans](veterans-97015.md) — source: <https://www.aptologia.com/us/studies/veterans/97015>
+- [Veterans in ZIP Code 97035 (Lake Oswego, OR): 5.4% Are Veterans](veterans-97035.md) — source: <https://www.aptologia.com/us/studies/veterans/97035>
+- [Veterans in ZIP Code 97062 (Tualatin, OR): 6.0% Are Veterans](veterans-97062.md) — source: <https://www.aptologia.com/us/studies/veterans/97062>
+- [Veterans in ZIP Code 97071 (Woodburn, OR): 7.0% Are Veterans](veterans-97071.md) — source: <https://www.aptologia.com/us/studies/veterans/97071>
+- [Veterans in ZIP Code 97123 (Hillsboro, OR): 6.6% Are Veterans](veterans-97123.md) — source: <https://www.aptologia.com/us/studies/veterans/97123>
+- [Veterans in ZIP Code 97128 (Mcminnville, OR): 8.0% Are Veterans](veterans-97128.md) — source: <https://www.aptologia.com/us/studies/veterans/97128>
+- [Veterans in ZIP Code 97202 (Portland, OR): 3.2% Are Veterans](veterans-97202.md) — source: <https://www.aptologia.com/us/studies/veterans/97202>
+- [Veterans in ZIP Code 97212 (Portland, OR): 3.3% Are Veterans](veterans-97212.md) — source: <https://www.aptologia.com/us/studies/veterans/97212>
+- [Veterans in ZIP Code 97217 (Portland, OR): 4.2% Are Veterans](veterans-97217.md) — source: <https://www.aptologia.com/us/studies/veterans/97217>
+- [Veterans in ZIP Code 97219 (Portland, OR): 3.9% Are Veterans](veterans-97219.md) — source: <https://www.aptologia.com/us/studies/veterans/97219>
+- [Veterans in ZIP Code 97266 (Portland, OR): 5.6% Are Veterans](veterans-97266.md) — source: <https://www.aptologia.com/us/studies/veterans/97266>
+- [Veterans in ZIP Code 97304 (Salem, OR): 8.7% Are Veterans](veterans-97304.md) — source: <https://www.aptologia.com/us/studies/veterans/97304>
+- [Veterans in ZIP Code 97306 (Salem, OR): 8.2% Are Veterans](veterans-97306.md) — source: <https://www.aptologia.com/us/studies/veterans/97306>
+- [Veterans in ZIP Code 97321 (Albany, OR): 8.1% Are Veterans](veterans-97321.md) — source: <https://www.aptologia.com/us/studies/veterans/97321>
+- [Veterans in ZIP Code 97333 (Corvallis, OR): 5.0% Are Veterans](veterans-97333.md) — source: <https://www.aptologia.com/us/studies/veterans/97333>
+- [Veterans in ZIP Code 97355 (Lebanon, OR): 9.6% Are Veterans](veterans-97355.md) — source: <https://www.aptologia.com/us/studies/veterans/97355>
+- [Veterans in ZIP Code 97402 (Eugene, OR): 6.9% Are Veterans](veterans-97402.md) — source: <https://www.aptologia.com/us/studies/veterans/97402>
+- [Veterans in ZIP Code 97405 (Eugene, OR): 5.9% Are Veterans](veterans-97405.md) — source: <https://www.aptologia.com/us/studies/veterans/97405>
+- [Veterans in ZIP Code 97420 (Coos Bay, OR): 11.3% Are Veterans](veterans-97420.md) — source: <https://www.aptologia.com/us/studies/veterans/97420>
+- [Veterans in ZIP Code 97501 (Medford, OR): 8.0% Are Veterans](veterans-97501.md) — source: <https://www.aptologia.com/us/studies/veterans/97501>
+- [Veterans in ZIP Code 97502 (Central Point, OR): 11.1% Are Veterans](veterans-97502.md) — source: <https://www.aptologia.com/us/studies/veterans/97502>
+- [Veterans in ZIP Code 97504 (Medford, OR): 9.3% Are Veterans](veterans-97504.md) — source: <https://www.aptologia.com/us/studies/veterans/97504>
+- [Veterans in ZIP Code 97526 (Grants Pass, OR): 11.6% Are Veterans](veterans-97526.md) — source: <https://www.aptologia.com/us/studies/veterans/97526>
+- [Veterans in ZIP Code 97601 (Klamath Falls, OR): 10.3% Are Veterans](veterans-97601.md) — source: <https://www.aptologia.com/us/studies/veterans/97601>
+- [Veterans in ZIP Code 97603 (Klamath Falls, OR): 10.0% Are Veterans](veterans-97603.md) — source: <https://www.aptologia.com/us/studies/veterans/97603>
+- [Veterans in ZIP Code 97756 (Redmond, OR): 8.1% Are Veterans](veterans-97756.md) — source: <https://www.aptologia.com/us/studies/veterans/97756>
+- [Veterans in ZIP Code 98001 (Auburn, WA): 6.6% Are Veterans](veterans-98001.md) — source: <https://www.aptologia.com/us/studies/veterans/98001>
+- [Veterans in ZIP Code 98002 (Auburn, WA): 8.3% Are Veterans](veterans-98002.md) — source: <https://www.aptologia.com/us/studies/veterans/98002>
+- [Veterans in ZIP Code 98006 (Bellevue, WA): 2.5% Are Veterans](veterans-98006.md) — source: <https://www.aptologia.com/us/studies/veterans/98006>
+- [Veterans in ZIP Code 98023 (Federal Way, WA): 8.0% Are Veterans](veterans-98023.md) — source: <https://www.aptologia.com/us/studies/veterans/98023>
+- [Veterans in ZIP Code 98032 (Kent, WA): 4.5% Are Veterans](veterans-98032.md) — source: <https://www.aptologia.com/us/studies/veterans/98032>
+- [Veterans in ZIP Code 98034 (Kirkland, WA): 4.7% Are Veterans](veterans-98034.md) — source: <https://www.aptologia.com/us/studies/veterans/98034>
+- [Veterans in ZIP Code 98042 (Kent, WA): 7.6% Are Veterans](veterans-98042.md) — source: <https://www.aptologia.com/us/studies/veterans/98042>
+- [Veterans in ZIP Code 98056 (Renton, WA): 3.8% Are Veterans](veterans-98056.md) — source: <https://www.aptologia.com/us/studies/veterans/98056>
+- [Veterans in ZIP Code 98087 (Lynnwood, WA): 4.8% Are Veterans](veterans-98087.md) — source: <https://www.aptologia.com/us/studies/veterans/98087>
+- [Veterans in ZIP Code 98092 (Auburn, WA): 7.3% Are Veterans](veterans-98092.md) — source: <https://www.aptologia.com/us/studies/veterans/98092>
+- [Veterans in ZIP Code 98118 (Seattle, WA): 3.6% Are Veterans](veterans-98118.md) — source: <https://www.aptologia.com/us/studies/veterans/98118>
+- [Veterans in ZIP Code 98155 (Seattle, WA): 4.1% Are Veterans](veterans-98155.md) — source: <https://www.aptologia.com/us/studies/veterans/98155>
+- [Veterans in ZIP Code 98198 (Seattle, WA): 6.1% Are Veterans](veterans-98198.md) — source: <https://www.aptologia.com/us/studies/veterans/98198>
+- [Veterans in ZIP Code 98208 (Everett, WA): 6.4% Are Veterans](veterans-98208.md) — source: <https://www.aptologia.com/us/studies/veterans/98208>
+- [Veterans in ZIP Code 98225 (Bellingham, WA): 4.7% Are Veterans](veterans-98225.md) — source: <https://www.aptologia.com/us/studies/veterans/98225>
+- [Veterans in ZIP Code 98270 (Marysville, WA): 7.8% Are Veterans](veterans-98270.md) — source: <https://www.aptologia.com/us/studies/veterans/98270>
+- [Veterans in ZIP Code 98277 (Oak Harbor, WA): 21.1% Are Veterans](veterans-98277.md) — source: <https://www.aptologia.com/us/studies/veterans/98277>
+- [Veterans in ZIP Code 98312 (Bremerton, WA): 16.9% Are Veterans](veterans-98312.md) — source: <https://www.aptologia.com/us/studies/veterans/98312>
+- [Veterans in ZIP Code 98366 (Port Orchard, WA): 14.2% Are Veterans](veterans-98366.md) — source: <https://www.aptologia.com/us/studies/veterans/98366>
+- [Veterans in ZIP Code 98404 (Tacoma, WA): 8.0% Are Veterans](veterans-98404.md) — source: <https://www.aptologia.com/us/studies/veterans/98404>
+- [Veterans in ZIP Code 98444 (Tacoma, WA): 9.6% Are Veterans](veterans-98444.md) — source: <https://www.aptologia.com/us/studies/veterans/98444>
+- [Veterans in ZIP Code 98513 (Olympia, WA): 16.4% Are Veterans](veterans-98513.md) — source: <https://www.aptologia.com/us/studies/veterans/98513>
+- [Veterans in ZIP Code 98584 (Shelton, WA): 10.3% Are Veterans](veterans-98584.md) — source: <https://www.aptologia.com/us/studies/veterans/98584>
+- [Veterans in ZIP Code 98604 (Battle Ground, WA): 8.3% Are Veterans](veterans-98604.md) — source: <https://www.aptologia.com/us/studies/veterans/98604>
+- [Veterans in ZIP Code 98682 (Vancouver, WA): 8.1% Are Veterans](veterans-98682.md) — source: <https://www.aptologia.com/us/studies/veterans/98682>
+- [Veterans in ZIP Code 98837 (Moses Lake, WA): 8.1% Are Veterans](veterans-98837.md) — source: <https://www.aptologia.com/us/studies/veterans/98837>
+- [Veterans in ZIP Code 99223 (Spokane, WA): 8.5% Are Veterans](veterans-99223.md) — source: <https://www.aptologia.com/us/studies/veterans/99223>
+- [Veterans in ZIP Code 99301 (Pasco, WA): 5.9% Are Veterans](veterans-99301.md) — source: <https://www.aptologia.com/us/studies/veterans/99301>
+- [Veterans in ZIP Code 99362 (Walla Walla, WA): 7.7% Are Veterans](veterans-99362.md) — source: <https://www.aptologia.com/us/studies/veterans/99362>
+- [Veterans in ZIP Code 99503 (Anchorage, AK): 10.6% Are Veterans](veterans-99503.md) — source: <https://www.aptologia.com/us/studies/veterans/99503>
+- [Veterans in ZIP Code 99504 (Anchorage, AK): 14.9% Are Veterans](veterans-99504.md) — source: <https://www.aptologia.com/us/studies/veterans/99504>
+- [Veterans in ZIP Code 99505 (Jber, AK): 15.5% Are Veterans](veterans-99505.md) — source: <https://www.aptologia.com/us/studies/veterans/99505>
+- [Veterans in ZIP Code 99515 (Anchorage, AK): 9.0% Are Veterans](veterans-99515.md) — source: <https://www.aptologia.com/us/studies/veterans/99515>
+- [Veterans in ZIP Code 99516 (Anchorage, AK): 9.8% Are Veterans](veterans-99516.md) — source: <https://www.aptologia.com/us/studies/veterans/99516>
+- [Veterans in ZIP Code 99517 (Anchorage, AK): 10.9% Are Veterans](veterans-99517.md) — source: <https://www.aptologia.com/us/studies/veterans/99517>
+- [Veterans in ZIP Code 99576 (Dillingham, AK): 4.0% Are Veterans](veterans-99576.md) — source: <https://www.aptologia.com/us/studies/veterans/99576>
+- [Veterans in ZIP Code 99588 (Glennallen, AK): 14.2% Are Veterans](veterans-99588.md) — source: <https://www.aptologia.com/us/studies/veterans/99588>
+- [Veterans in ZIP Code 99612 (King Cove, AK): 5.7% Are Veterans](veterans-99612.md) — source: <https://www.aptologia.com/us/studies/veterans/99612>
+- [Veterans in ZIP Code 99621 (Kwethluk, AK): 4.8% Are Veterans](veterans-99621.md) — source: <https://www.aptologia.com/us/studies/veterans/99621>
+- [Veterans in ZIP Code 99623 (Wasilla, AK): 14.2% Are Veterans](veterans-99623.md) — source: <https://www.aptologia.com/us/studies/veterans/99623>
+- [Veterans in ZIP Code 99655 (Quinhagak, AK): 5.8% Are Veterans](veterans-99655.md) — source: <https://www.aptologia.com/us/studies/veterans/99655>
+- [Veterans in ZIP Code 99664 (Seward, AK): 6.2% Are Veterans](veterans-99664.md) — source: <https://www.aptologia.com/us/studies/veterans/99664>
+- [Veterans in ZIP Code 99676 (Talkeetna, AK): 17.7% Are Veterans](veterans-99676.md) — source: <https://www.aptologia.com/us/studies/veterans/99676>
+- [Veterans in ZIP Code 99686 (Valdez, AK): 7.9% Are Veterans](veterans-99686.md) — source: <https://www.aptologia.com/us/studies/veterans/99686>
+- [Veterans in ZIP Code 99705 (North Pole, AK): 22.8% Are Veterans](veterans-99705.md) — source: <https://www.aptologia.com/us/studies/veterans/99705>
+- [Veterans in ZIP Code 99712 (Fairbanks, AK): 10.7% Are Veterans](veterans-99712.md) — source: <https://www.aptologia.com/us/studies/veterans/99712>
+- [Veterans in ZIP Code 99752 (Kotzebue, AK): 6.7% Are Veterans](veterans-99752.md) — source: <https://www.aptologia.com/us/studies/veterans/99752>
+- [Veterans in ZIP Code 99755 (Denali National Park, AK): 2.8% Are Veterans](veterans-99755.md) — source: <https://www.aptologia.com/us/studies/veterans/99755>
+- [Veterans in ZIP Code 99760 (Nenana, AK): 14.5% Are Veterans](veterans-99760.md) — source: <https://www.aptologia.com/us/studies/veterans/99760>
+- [Veterans in ZIP Code 99775 (Fairbanks, AK): 0.8% Are Veterans](veterans-99775.md) — source: <https://www.aptologia.com/us/studies/veterans/99775>
+- [Veterans in ZIP Code 99824 (Douglas, AK): 7.5% Are Veterans](veterans-99824.md) — source: <https://www.aptologia.com/us/studies/veterans/99824>
+- [Veterans in ZIP Code 99827 (Haines, AK): 10.8% Are Veterans](veterans-99827.md) — source: <https://www.aptologia.com/us/studies/veterans/99827>
+- [Veterans in ZIP Code 99835 (Sitka, AK): 8.3% Are Veterans](veterans-99835.md) — source: <https://www.aptologia.com/us/studies/veterans/99835>
+- [Veterans in ZIP Code 99901 (Ketchikan, AK): 8.6% Are Veterans](veterans-99901.md) — source: <https://www.aptologia.com/us/studies/veterans/99901>
+- [Veterans in ZIP Code 99921 (Craig, AK): 8.3% Are Veterans](veterans-99921.md) — source: <https://www.aptologia.com/us/studies/veterans/99921>
+- [Veterans in ZIP Code 99925 (Klawock, AK): 9.1% Are Veterans](veterans-99925.md) — source: <https://www.aptologia.com/us/studies/veterans/99925>
+- [Veterans in Aberdeen, ID: 1.1% Are Veterans](veterans-aberdeen-id.md) — source: <https://www.aptologia.com/us/studies/veterans/aberdeen-id>
+- [Veterans in Abilene, KS: 10.9% Are Veterans](veterans-abilene-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/abilene-ks>
+- [Veterans in Abram, TX: 0.0% Are Veterans](veterans-abram-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/abram-tx>
+- [Veterans in Acadia Parish, LA: 3.8% Are Veterans](veterans-acadia-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/acadia-parish-la>
+- [Veterans in Accomack County, VA: 8.8% Are Veterans](veterans-accomack-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/accomack-county-va>
+- [Veterans in Ada County, ID: 7.8% Are Veterans](veterans-ada-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/ada-county-id>
+- [Veterans in Ada, OK: 5.8% Are Veterans](veterans-ada-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/ada-ok>
+- [Veterans in Adair County, MO: 4.6% Are Veterans](veterans-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/adair-county-mo>
+- [Veterans in Adams County, MS: 5.5% Are Veterans](veterans-adams-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/adams-county-ms>
+- [Veterans in Adams County, ND: 6.9% Are Veterans](veterans-adams-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/adams-county-nd>
+- [Veterans in Adams County, OH: 7.5% Are Veterans](veterans-adams-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/adams-county-oh>
+- [Veterans in Adams County, PA: 7.9% Are Veterans](veterans-adams-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/adams-county-pa>
+- [Veterans in Afton, WY: 8.3% Are Veterans](veterans-afton-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/afton-wy>
+- [Veterans in Aiea, HI: 8.6% Are Veterans](veterans-aiea-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/aiea-hi>
+- [Veterans in Alachua County, FL: 6.1% Are Veterans](veterans-alachua-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/alachua-county-fl>
+- [Veterans in Alamance County, NC: 6.9% Are Veterans](veterans-alamance-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/alamance-county-nc>
+- [Veterans in Alamogordo, NM: 19.0% Are Veterans](veterans-alamogordo-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/alamogordo-nm>
+- [Veterans in Aleutians East Borough, AK: 4.8% Are Veterans](veterans-aleutians-east-borough-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/aleutians-east-borough-ak>
+- [Veterans in Alexander City, AL: 8.1% Are Veterans](veterans-alexander-city-al.md) — source: <https://www.aptologia.com/us/studies/veterans/alexander-city-al>
+- [Veterans in Alexander County, IL: 9.2% Are Veterans](veterans-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/alexander-county-il>
+- [Veterans in Alger County, MI: 8.4% Are Veterans](veterans-alger-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/alger-county-mi>
+- [Veterans in Alleghany County, VA: 8.3% Are Veterans](veterans-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/alleghany-county-va>
+- [Veterans in Allen County, KS: 8.0% Are Veterans](veterans-allen-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/allen-county-ks>
+- [Veterans in Allen County, OH: 7.2% Are Veterans](veterans-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/allen-county-oh>
+- [Veterans in Allen Park, MI: 5.8% Are Veterans](veterans-allen-park-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/allen-park-mi>
+- [Veterans in Allentown, PA: 3.8% Are Veterans](veterans-allentown-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/allentown-pa>
+- [Veterans in Allison Park, PA: 4.1% Are Veterans](veterans-allison-park-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/allison-park-pa>
+- [Veterans in Alpena County, MI: 9.8% Are Veterans](veterans-alpena-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/alpena-county-mi>
+- [Veterans in Alpine County, CA: 3.1% Are Veterans](veterans-alpine-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/alpine-county-ca>
+- [Veterans in Alturas, CA: 15.8% Are Veterans](veterans-alturas-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/alturas-ca>
+- [Veterans in Altus, OK: 14.7% Are Veterans](veterans-altus-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/altus-ok>
+- [Veterans in Amador County, CA: 9.9% Are Veterans](veterans-amador-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/amador-county-ca>
+- [Veterans in Amargosa Valley, NV: 18.5% Are Veterans](veterans-amargosa-valley-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/amargosa-valley-nv>
+- [Veterans in Anaheim, CA: 3.0% Are Veterans](veterans-anaheim-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/anaheim-ca>
+- [Veterans in Anchorage, AK: 11.0% Are Veterans](veterans-anchorage-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/anchorage-ak>
+- [Veterans in Anderson County, TX: 7.2% Are Veterans](veterans-anderson-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/anderson-county-tx>
+- [Veterans in Anderson Creek, NC: 21.0% Are Veterans](veterans-anderson-creek-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/anderson-creek-nc>
+- [Veterans in Anderson, IN: 8.6% Are Veterans](veterans-anderson-in.md) — source: <https://www.aptologia.com/us/studies/veterans/anderson-in>
+- [Veterans in Andover, KS: 8.9% Are Veterans](veterans-andover-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/andover-ks>
+- [Veterans in Andrews County, TX: 3.4% Are Veterans](veterans-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/andrews-county-tx>
+- [Veterans in Androscoggin County, ME: 8.3% Are Veterans](veterans-androscoggin-county-me.md) — source: <https://www.aptologia.com/us/studies/veterans/androscoggin-county-me>
+- [Veterans in Anoka County, MN: 6.2% Are Veterans](veterans-anoka-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/anoka-county-mn>
+- [Veterans in Anson County, NC: 6.6% Are Veterans](veterans-anson-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/anson-county-nc>
+- [Veterans in Ansonia, CT: 4.8% Are Veterans](veterans-ansonia-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/ansonia-ct>
+- [Veterans in Antrim, NH: 9.7% Are Veterans](veterans-antrim-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/antrim-nh>
+- [Veterans in Aransas County, TX: 8.7% Are Veterans](veterans-aransas-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/aransas-county-tx>
+- [Veterans in Arapahoe County, CO: 6.7% Are Veterans](veterans-arapahoe-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/arapahoe-county-co>
+- [Veterans in Ardmore, PA: 3.3% Are Veterans](veterans-ardmore-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/ardmore-pa>
+- [Veterans in Arenas Valley, NM: 19.4% Are Veterans](veterans-arenas-valley-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/arenas-valley-nm>
+- [Veterans in Arlington County, VA: 6.3% Are Veterans](veterans-arlington-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/arlington-county-va>
+- [Veterans in Arlington Heights, IL: 4.1% Are Veterans](veterans-arlington-heights-il.md) — source: <https://www.aptologia.com/us/studies/veterans/arlington-heights-il>
+- [Veterans in Arlington, MA: 2.8% Are Veterans](veterans-arlington-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/arlington-ma>
+- [Veterans in Artesia, NM: 5.9% Are Veterans](veterans-artesia-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/artesia-nm>
+- [Veterans in Ashaway, RI: 5.1% Are Veterans](veterans-ashaway-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/ashaway-ri>
+- [Veterans in Ashburn, VA: 5.8% Are Veterans](veterans-ashburn-va.md) — source: <https://www.aptologia.com/us/studies/veterans/ashburn-va>
+- [Veterans in Ashland, AL: 2.0% Are Veterans](veterans-ashland-al.md) — source: <https://www.aptologia.com/us/studies/veterans/ashland-al>
+- [Veterans in Ashland County, OH: 6.7% Are Veterans](veterans-ashland-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/ashland-county-oh>
+- [Veterans in Ashland County, WI: 8.0% Are Veterans](veterans-ashland-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/ashland-county-wi>
+- [Veterans in Ashland, NE: 8.0% Are Veterans](veterans-ashland-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/ashland-ne>
+- [Veterans in Ashland, OR: 6.6% Are Veterans](veterans-ashland-or.md) — source: <https://www.aptologia.com/us/studies/veterans/ashland-or>
+- [Veterans in Ashley County, AR: 4.8% Are Veterans](veterans-ashley-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/ashley-county-ar>
+- [Veterans in Asotin County, WA: 10.5% Are Veterans](veterans-asotin-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/asotin-county-wa>
+- [Veterans in Assumption Parish, LA: 4.9% Are Veterans](veterans-assumption-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/assumption-parish-la>
+- [Veterans in Atascocita, TX: 8.7% Are Veterans](veterans-atascocita-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/atascocita-tx>
+- [Veterans in Athens, AL: 7.3% Are Veterans](veterans-athens-al.md) — source: <https://www.aptologia.com/us/studies/veterans/athens-al>
+- [Veterans in Athens, WV: 1.9% Are Veterans](veterans-athens-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/athens-wv>
+- [Veterans in Atoka, TN: 15.7% Are Veterans](veterans-atoka-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/atoka-tn>
+- [Veterans in Auburn, ME: 7.7% Are Veterans](veterans-auburn-me.md) — source: <https://www.aptologia.com/us/studies/veterans/auburn-me>
+- [Veterans in Auburn, WA: 7.7% Are Veterans](veterans-auburn-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/auburn-wa>
+- [Veterans in Auglaize County, OH: 6.8% Are Veterans](veterans-auglaize-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/auglaize-county-oh>
+- [Veterans in Augusta-Richmond County, GA: 11.1% Are Veterans](veterans-augusta-richmond-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/augusta-richmond-county-ga>
+- [Veterans in Aumsville, OR: 3.1% Are Veterans](veterans-aumsville-or.md) — source: <https://www.aptologia.com/us/studies/veterans/aumsville-or>
+- [Veterans in Aurora, CO: 7.1% Are Veterans](veterans-aurora-co.md) — source: <https://www.aptologia.com/us/studies/veterans/aurora-co>
+- [Veterans in Aurora County, SD: 5.3% Are Veterans](veterans-aurora-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/aurora-county-sd>
+- [Veterans in Aurora, IL: 3.4% Are Veterans](veterans-aurora-il.md) — source: <https://www.aptologia.com/us/studies/veterans/aurora-il>
+- [Veterans in Aurora, SD: 7.6% Are Veterans](veterans-aurora-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/aurora-sd>
+- [Veterans in Autauga County, AL: 10.8% Are Veterans](veterans-autauga-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/autauga-county-al>
+- [Veterans in Avoca, IA: 10.7% Are Veterans](veterans-avoca-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/avoca-ia>
+- [Veterans in Avon, IN: 3.8% Are Veterans](veterans-avon-in.md) — source: <https://www.aptologia.com/us/studies/veterans/avon-in>
+- [Veterans in Avon Lake, OH: 6.2% Are Veterans](veterans-avon-lake-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/avon-lake-oh>
+- [Veterans in Avondale, AZ: 6.2% Are Veterans](veterans-avondale-az.md) — source: <https://www.aptologia.com/us/studies/veterans/avondale-az>
+- [Veterans in Bailey's Crossroads, VA: 4.4% Are Veterans](veterans-baileys-crossroads-va.md) — source: <https://www.aptologia.com/us/studies/veterans/baileys-crossroads-va>
+- [Veterans in Baker, LA: 3.0% Are Veterans](veterans-baker-la.md) — source: <https://www.aptologia.com/us/studies/veterans/baker-la>
+- [Veterans in Baker, MT: 3.4% Are Veterans](veterans-baker-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/baker-mt>
+- [Veterans in Baldwin County, AL: 10.1% Are Veterans](veterans-baldwin-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/baldwin-county-al>
+- [Veterans in Baldwin, PA: 5.1% Are Veterans](veterans-baldwin-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/baldwin-pa>
+- [Veterans in Baltimore, MD: 4.7% Are Veterans](veterans-baltimore-md.md) — source: <https://www.aptologia.com/us/studies/veterans/baltimore-md>
+- [Veterans in Bandera County, TX: 13.2% Are Veterans](veterans-bandera-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/bandera-county-tx>
+- [Veterans in Bannock County, ID: 6.9% Are Veterans](veterans-bannock-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/bannock-county-id>
+- [Veterans in Bar Harbor, ME: 3.9% Are Veterans](veterans-bar-harbor-me.md) — source: <https://www.aptologia.com/us/studies/veterans/bar-harbor-me>
+- [Veterans in Barbourville, KY: 3.0% Are Veterans](veterans-barbourville-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/barbourville-ky>
+- [Veterans in Barron County, WI: 7.2% Are Veterans](veterans-barron-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/barron-county-wi>
+- [Veterans in Barrow County, GA: 5.8% Are Veterans](veterans-barrow-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/barrow-county-ga>
+- [Veterans in Barry County, MI: 6.6% Are Veterans](veterans-barry-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/barry-county-mi>
+- [Veterans in Bartlesville, OK: 7.4% Are Veterans](veterans-bartlesville-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/bartlesville-ok>
+- [Veterans in Bartlett, TN: 8.7% Are Veterans](veterans-bartlett-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/bartlett-tn>
+- [Veterans in Barton County, MO: 6.0% Are Veterans](veterans-barton-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/barton-county-mo>
+- [Veterans in Barton, NM: 23.6% Are Veterans](veterans-barton-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/barton-nm>
+- [Veterans in Basin, WY: 15.8% Are Veterans](veterans-basin-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/basin-wy>
+- [Veterans in Batesville, MS: 2.2% Are Veterans](veterans-batesville-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/batesville-ms>
+- [Veterans in Bath, ME: 9.7% Are Veterans](veterans-bath-me.md) — source: <https://www.aptologia.com/us/studies/veterans/bath-me>
+- [Veterans in Battle Creek, MI: 6.8% Are Veterans](veterans-battle-creek-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/battle-creek-mi>
+- [Veterans in Battle Mountain, NV: 7.6% Are Veterans](veterans-battle-mountain-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/battle-mountain-nv>
+- [Veterans in Baxter County, AR: 11.8% Are Veterans](veterans-baxter-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/baxter-county-ar>
+- [Veterans in Bay City, MI: 6.7% Are Veterans](veterans-bay-city-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/bay-city-mi>
+- [Veterans in Bay County, FL: 13.6% Are Veterans](veterans-bay-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/bay-county-fl>
+- [Veterans in Bayfield County, WI: 10.7% Are Veterans](veterans-bayfield-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/bayfield-county-wi>
+- [Veterans in Bayou Cane, LA: 6.7% Are Veterans](veterans-bayou-cane-la.md) — source: <https://www.aptologia.com/us/studies/veterans/bayou-cane-la>
+- [Veterans in Beaufort County, NC: 9.3% Are Veterans](veterans-beaufort-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/beaufort-county-nc>
+- [Veterans in Beaumont, TX: 7.7% Are Veterans](veterans-beaumont-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/beaumont-tx>
+- [Veterans in Beaverhead County, MT: 8.1% Are Veterans](veterans-beaverhead-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/beaverhead-county-mt>
+- [Veterans in Becker County, MN: 8.7% Are Veterans](veterans-becker-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/becker-county-mn>
+- [Veterans in Beckham County, OK: 5.3% Are Veterans](veterans-beckham-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/beckham-county-ok>
+- [Veterans in Beckley, WV: 7.0% Are Veterans](veterans-beckley-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/beckley-wv>
+- [Veterans in Bedford County, VA: 8.3% Are Veterans](veterans-bedford-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/bedford-county-va>
+- [Veterans in Bel Aire, KS: 6.7% Are Veterans](veterans-bel-aire-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/bel-aire-ks>
+- [Veterans in Bell County, KY: 3.9% Are Veterans](veterans-bell-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/bell-county-ky>
+- [Veterans in Bell County, TX: 18.5% Are Veterans](veterans-bell-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/bell-county-tx>
+- [Veterans in Bella Vista, AR: 11.3% Are Veterans](veterans-bella-vista-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/bella-vista-ar>
+- [Veterans in Belle Chasse, LA: 9.3% Are Veterans](veterans-belle-chasse-la.md) — source: <https://www.aptologia.com/us/studies/veterans/belle-chasse-la>
+- [Veterans in Bellevue, ID: 3.5% Are Veterans](veterans-bellevue-id.md) — source: <https://www.aptologia.com/us/studies/veterans/bellevue-id>
+- [Veterans in Bellevue, NE: 15.5% Are Veterans](veterans-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/bellevue-ne>
+- [Veterans in Bellows Falls, VT: 6.6% Are Veterans](veterans-bellows-falls-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/bellows-falls-vt>
+- [Veterans in Bells, TN: 2.4% Are Veterans](veterans-bells-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/bells-tn>
+- [Veterans in Bennington, VT: 9.4% Are Veterans](veterans-bennington-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/bennington-vt>
+- [Veterans in Benson County, ND: 6.6% Are Veterans](veterans-benson-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/benson-county-nd>
+- [Veterans in Bent County, CO: 7.0% Are Veterans](veterans-bent-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/bent-county-co>
+- [Veterans in Bent Creek, NC: 2.6% Are Veterans](veterans-bent-creek-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/bent-creek-nc>
+- [Veterans in Benton County, IA: 8.7% Are Veterans](veterans-benton-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/benton-county-ia>
+- [Veterans in Benton County, MN: 6.0% Are Veterans](veterans-benton-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/benton-county-mn>
+- [Veterans in Benton County, MO: 12.0% Are Veterans](veterans-benton-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/benton-county-mo>
+- [Veterans in Benton County, OR: 5.3% Are Veterans](veterans-benton-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/benton-county-or>
+- [Veterans in Bentonville, AR: 4.2% Are Veterans](veterans-bentonville-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/bentonville-ar>
+- [Veterans in Berea, KY: 5.0% Are Veterans](veterans-berea-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/berea-ky>
+- [Veterans in Berino, NM: 0.0% Are Veterans](veterans-berino-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/berino-nm>
+- [Veterans in Berry College, GA: 0.0% Are Veterans](veterans-berry-college-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/berry-college-ga>
+- [Veterans in Berthoud, CO: 5.3% Are Veterans](veterans-berthoud-co.md) — source: <https://www.aptologia.com/us/studies/veterans/berthoud-co>
+- [Veterans in Berwyn Heights, MD: 2.6% Are Veterans](veterans-berwyn-heights-md.md) — source: <https://www.aptologia.com/us/studies/veterans/berwyn-heights-md>
+- [Veterans in Bethel Manor, VA: 19.1% Are Veterans](veterans-bethel-manor-va.md) — source: <https://www.aptologia.com/us/studies/veterans/bethel-manor-va>
+- [Veterans in Bexar County, TX: 9.6% Are Veterans](veterans-bexar-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/bexar-county-tx>
+- [Veterans in Bexley, OH: 1.7% Are Veterans](veterans-bexley-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/bexley-oh>
+- [Veterans in Bibb County, AL: 6.6% Are Veterans](veterans-bibb-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/bibb-county-al>
+- [Veterans in Big Lake, AK: 12.9% Are Veterans](veterans-big-lake-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/big-lake-ak>
+- [Veterans in Bigfork, MT: 10.0% Are Veterans](veterans-bigfork-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/bigfork-mt>
+- [Veterans in Billings, MT: 9.2% Are Veterans](veterans-billings-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/billings-mt>
+- [Veterans in Birmingham, MI: 2.4% Are Veterans](veterans-birmingham-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/birmingham-mi>
+- [Veterans in Bismarck, ND: 7.1% Are Veterans](veterans-bismarck-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/bismarck-nd>
+- [Veterans in Bixby, OK: 5.8% Are Veterans](veterans-bixby-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/bixby-ok>
+- [Veterans in Black Hawk County, IA: 5.7% Are Veterans](veterans-black-hawk-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/black-hawk-county-ia>
+- [Veterans in Blaine County, MT: 6.2% Are Veterans](veterans-blaine-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/blaine-county-mt>
+- [Veterans in Blaine County, OK: 6.8% Are Veterans](veterans-blaine-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/blaine-county-ok>
+- [Veterans in Blair, NE: 8.4% Are Veterans](veterans-blair-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/blair-ne>
+- [Veterans in Bloomfield, NM: 7.3% Are Veterans](veterans-bloomfield-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/bloomfield-nm>
+- [Veterans in Bloomington, IL: 5.9% Are Veterans](veterans-bloomington-il.md) — source: <https://www.aptologia.com/us/studies/veterans/bloomington-il>
+- [Veterans in Blue Jay, OH: 2.2% Are Veterans](veterans-blue-jay-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/blue-jay-oh>
+- [Veterans in Bluffton, SC: 11.8% Are Veterans](veterans-bluffton-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/bluffton-sc>
+- [Veterans in Bogalusa, LA: 7.6% Are Veterans](veterans-bogalusa-la.md) — source: <https://www.aptologia.com/us/studies/veterans/bogalusa-la>
+- [Veterans in Boles Acres, NM: 20.3% Are Veterans](veterans-boles-acres-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/boles-acres-nm>
+- [Veterans in Bon Aqua Junction, TN: 3.5% Are Veterans](veterans-bon-aqua-junction-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/bon-aqua-junction-tn>
+- [Veterans in Bonners Ferry, ID: 8.1% Are Veterans](veterans-bonners-ferry-id.md) — source: <https://www.aptologia.com/us/studies/veterans/bonners-ferry-id>
+- [Veterans in Boone County, IL: 5.7% Are Veterans](veterans-boone-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/boone-county-il>
+- [Veterans in Boone, IA: 5.3% Are Veterans](veterans-boone-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/boone-ia>
+- [Veterans in Boone, NC: 1.2% Are Veterans](veterans-boone-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/boone-nc>
+- [Veterans in Booneville, MS: 5.2% Are Veterans](veterans-booneville-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/booneville-ms>
+- [Veterans in Bossier City, LA: 12.6% Are Veterans](veterans-bossier-city-la.md) — source: <https://www.aptologia.com/us/studies/veterans/bossier-city-la>
+- [Veterans in Bossier Parish, LA: 11.0% Are Veterans](veterans-bossier-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/bossier-parish-la>
+- [Veterans in Bothell, WA: 4.3% Are Veterans](veterans-bothell-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/bothell-wa>
+- [Veterans in Boulder City, NV: 10.9% Are Veterans](veterans-boulder-city-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/boulder-city-nv>
+- [Veterans in Bouse, AZ: 27.0% Are Veterans](veterans-bouse-az.md) — source: <https://www.aptologia.com/us/studies/veterans/bouse-az>
+- [Veterans in Box Butte County, NE: 7.0% Are Veterans](veterans-box-butte-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/box-butte-county-ne>
+- [Veterans in Boxford, MA: 1.2% Are Veterans](veterans-boxford-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/boxford-ma>
+- [Veterans in Boyd County, KY: 8.6% Are Veterans](veterans-boyd-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/boyd-county-ky>
+- [Veterans in Boynton Beach, FL: 4.9% Are Veterans](veterans-boynton-beach-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/boynton-beach-fl>
+- [Veterans in Bradford County, FL: 8.3% Are Veterans](veterans-bradford-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/bradford-county-fl>
+- [Veterans in Bradford, RI: 8.5% Are Veterans](veterans-bradford-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/bradford-ri>
+- [Veterans in Bradley County, AR: 5.5% Are Veterans](veterans-bradley-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/bradley-county-ar>
+- [Veterans in Brambleton, VA: 6.1% Are Veterans](veterans-brambleton-va.md) — source: <https://www.aptologia.com/us/studies/veterans/brambleton-va>
+- [Veterans in Brandon, FL: 8.2% Are Veterans](veterans-brandon-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/brandon-fl>
+- [Veterans in Brazoria County, TX: 6.3% Are Veterans](veterans-brazoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/brazoria-county-tx>
+- [Veterans in Breathitt County, KY: 3.9% Are Veterans](veterans-breathitt-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/breathitt-county-ky>
+- [Veterans in Bremerton, WA: 13.6% Are Veterans](veterans-bremerton-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/bremerton-wa>
+- [Veterans in Brevard County, FL: 12.6% Are Veterans](veterans-brevard-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/brevard-county-fl>
+- [Veterans in Bridgeville, DE: 9.9% Are Veterans](veterans-bridgeville-de.md) — source: <https://www.aptologia.com/us/studies/veterans/bridgeville-de>
+- [Veterans in Bridgewater Town, MA: 6.3% Are Veterans](veterans-bridgewater-town-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/bridgewater-town-ma>
+- [Veterans in Bridgton, ME: 12.5% Are Veterans](veterans-bridgton-me.md) — source: <https://www.aptologia.com/us/studies/veterans/bridgton-me>
+- [Veterans in Bristol, TN: 7.0% Are Veterans](veterans-bristol-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/bristol-tn>
+- [Veterans in Broad Brook, CT: 11.0% Are Veterans](veterans-broad-brook-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/broad-brook-ct>
+- [Veterans in Brockton, MA: 3.9% Are Veterans](veterans-brockton-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/brockton-ma>
+- [Veterans in Broken Arrow, OK: 7.5% Are Veterans](veterans-broken-arrow-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/broken-arrow-ok>
+- [Veterans in Brookings County, SD: 4.8% Are Veterans](veterans-brookings-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/brookings-county-sd>
+- [Veterans in Brookline, MA: 2.0% Are Veterans](veterans-brookline-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/brookline-ma>
+- [Veterans in Brooks County, GA: 7.7% Are Veterans](veterans-brooks-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/brooks-county-ga>
+- [Veterans in Broome County, NY: 6.0% Are Veterans](veterans-broome-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/broome-county-ny>
+- [Veterans in Broomfield County, CO: 6.2% Are Veterans](veterans-broomfield-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/broomfield-county-co>
+- [Veterans in Broward County, FL: 3.9% Are Veterans](veterans-broward-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/broward-county-fl>
+- [Veterans in Brown County, IL: 4.0% Are Veterans](veterans-brown-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/brown-county-il>
+- [Veterans in Brown County, MN: 5.6% Are Veterans](veterans-brown-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/brown-county-mn>
+- [Veterans in Brown County, OH: 7.3% Are Veterans](veterans-brown-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/brown-county-oh>
+- [Veterans in Brownsburg, IN: 5.4% Are Veterans](veterans-brownsburg-in.md) — source: <https://www.aptologia.com/us/studies/veterans/brownsburg-in>
+- [Veterans in Brownstown, IN: 12.3% Are Veterans](veterans-brownstown-in.md) — source: <https://www.aptologia.com/us/studies/veterans/brownstown-in>
+- [Veterans in Brownsville, TX: 2.8% Are Veterans](veterans-brownsville-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/brownsville-tx>
+- [Veterans in Brunswick, ME: 6.7% Are Veterans](veterans-brunswick-me.md) — source: <https://www.aptologia.com/us/studies/veterans/brunswick-me>
+- [Veterans in Bryan County, GA: 13.3% Are Veterans](veterans-bryan-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/bryan-county-ga>
+- [Veterans in Bryan, TX: 4.8% Are Veterans](veterans-bryan-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/bryan-tx>
+- [Veterans in Buckingham County, VA: 8.2% Are Veterans](veterans-buckingham-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/buckingham-county-va>
+- [Veterans in Buena Vista, CO: 1.1% Are Veterans](veterans-buena-vista-co.md) — source: <https://www.aptologia.com/us/studies/veterans/buena-vista-co>
+- [Veterans in Buffalo Grove, IL: 2.5% Are Veterans](veterans-buffalo-grove-il.md) — source: <https://www.aptologia.com/us/studies/veterans/buffalo-grove-il>
+- [Veterans in Buffalo, WY: 11.2% Are Veterans](veterans-buffalo-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/buffalo-wy>
+- [Veterans in Bullitt County, KY: 7.4% Are Veterans](veterans-bullitt-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/bullitt-county-ky>
+- [Veterans in Bulloch County, GA: 5.6% Are Veterans](veterans-bulloch-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/bulloch-county-ga>
+- [Veterans in Burien, WA: 5.1% Are Veterans](veterans-burien-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/burien-wa>
+- [Veterans in Burke County, ND: 4.7% Are Veterans](veterans-burke-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/burke-county-nd>
+- [Veterans in Burley, WA: 20.1% Are Veterans](veterans-burley-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/burley-wa>
+- [Veterans in Burlington County, NJ: 6.5% Are Veterans](veterans-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/burlington-county-nj>
+- [Veterans in Burlington, IA: 8.4% Are Veterans](veterans-burlington-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/burlington-ia>
+- [Veterans in Burlington, VT: 2.1% Are Veterans](veterans-burlington-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/burlington-vt>
+- [Veterans in Burnsville, MN: 6.3% Are Veterans](veterans-burnsville-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/burnsville-mn>
+- [Veterans in Burt County, NE: 7.4% Are Veterans](veterans-burt-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/burt-county-ne>
+- [Veterans in Butler County, OH: 5.9% Are Veterans](veterans-butler-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/butler-county-oh>
+- [Veterans in Butte County, ID: 10.7% Are Veterans](veterans-butte-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/butte-county-id>
+- [Veterans in Cabell County, WV: 6.2% Are Veterans](veterans-cabell-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/cabell-county-wv>
+- [Veterans in Cache County, UT: 3.7% Are Veterans](veterans-cache-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/cache-county-ut>
+- [Veterans in Caddo Parish, LA: 7.9% Are Veterans](veterans-caddo-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/caddo-parish-la>
+- [Veterans in Caldwell County, NC: 6.8% Are Veterans](veterans-caldwell-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/caldwell-county-nc>
+- [Veterans in Caldwell Parish, LA: 7.6% Are Veterans](veterans-caldwell-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/caldwell-parish-la>
+- [Veterans in Calera, AL: 6.3% Are Veterans](veterans-calera-al.md) — source: <https://www.aptologia.com/us/studies/veterans/calera-al>
+- [Veterans in Calhoun County, IA: 6.3% Are Veterans](veterans-calhoun-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/calhoun-county-ia>
+- [Veterans in Calumet County, WI: 5.6% Are Veterans](veterans-calumet-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/calumet-county-wi>
+- [Veterans in Cambridge City, IN: 12.6% Are Veterans](veterans-cambridge-city-in.md) — source: <https://www.aptologia.com/us/studies/veterans/cambridge-city-in>
+- [Veterans in Camden, AR: 9.1% Are Veterans](veterans-camden-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/camden-ar>
+- [Veterans in Camden County, GA: 16.7% Are Veterans](veterans-camden-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/camden-county-ga>
+- [Veterans in Camden County, NC: 14.9% Are Veterans](veterans-camden-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/camden-county-nc>
+- [Veterans in Camden, DE: 21.2% Are Veterans](veterans-camden-de.md) — source: <https://www.aptologia.com/us/studies/veterans/camden-de>
+- [Veterans in Camden, ME: 6.4% Are Veterans](veterans-camden-me.md) — source: <https://www.aptologia.com/us/studies/veterans/camden-me>
+- [Veterans in Camden, NJ: 2.6% Are Veterans](veterans-camden-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/camden-nj>
+- [Veterans in Cameron County, TX: 4.1% Are Veterans](veterans-cameron-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/cameron-county-tx>
+- [Veterans in Camp County, TX: 9.8% Are Veterans](veterans-camp-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/camp-county-tx>
+- [Veterans in Camp Pendleton South, CA: 20.6% Are Veterans](veterans-camp-pendleton-south-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/camp-pendleton-south-ca>
+- [Veterans in Campbell County, VA: 8.3% Are Veterans](veterans-campbell-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/campbell-county-va>
+- [Veterans in Campbell, FL: 27.2% Are Veterans](veterans-campbell-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/campbell-fl>
+- [Veterans in Canby, OR: 6.8% Are Veterans](veterans-canby-or.md) — source: <https://www.aptologia.com/us/studies/veterans/canby-or>
+- [Veterans in Cannon County, TN: 6.3% Are Veterans](veterans-cannon-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/cannon-county-tn>
+- [Veterans in Canton, GA: 8.1% Are Veterans](veterans-canton-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/canton-ga>
+- [Veterans in Canton, MS: 2.3% Are Veterans](veterans-canton-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/canton-ms>
+- [Veterans in Canton, SD: 4.3% Are Veterans](veterans-canton-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/canton-sd>
+- [Veterans in Cape Girardeau County, MO: 6.5% Are Veterans](veterans-cape-girardeau-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/cape-girardeau-county-mo>
+- [Veterans in Cape Neddick, ME: 11.8% Are Veterans](veterans-cape-neddick-me.md) — source: <https://www.aptologia.com/us/studies/veterans/cape-neddick-me>
+- [Veterans in Capitol View, SC: 15.0% Are Veterans](veterans-capitol-view-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/capitol-view-sc>
+- [Veterans in Carbon County, MT: 8.5% Are Veterans](veterans-carbon-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/carbon-county-mt>
+- [Veterans in Caribou County, ID: 6.1% Are Veterans](veterans-caribou-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/caribou-county-id>
+- [Veterans in Carlin, NV: 12.9% Are Veterans](veterans-carlin-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/carlin-nv>
+- [Veterans in Carlisle, PA: 7.6% Are Veterans](veterans-carlisle-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/carlisle-pa>
+- [Veterans in Carlsbad, CA: 7.0% Are Veterans](veterans-carlsbad-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/carlsbad-ca>
+- [Veterans in Carlsbad, NM: 6.6% Are Veterans](veterans-carlsbad-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/carlsbad-nm>
+- [Veterans in Carney, MD: 6.5% Are Veterans](veterans-carney-md.md) — source: <https://www.aptologia.com/us/studies/veterans/carney-md>
+- [Veterans in Carnot-Moon, PA: 4.9% Are Veterans](veterans-carnot-moon-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/carnot-moon-pa>
+- [Veterans in Carol Stream, IL: 3.2% Are Veterans](veterans-carol-stream-il.md) — source: <https://www.aptologia.com/us/studies/veterans/carol-stream-il>
+- [Veterans in Caroline County, VA: 12.7% Are Veterans](veterans-caroline-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/caroline-county-va>
+- [Veterans in Carpentersville, IL: 4.0% Are Veterans](veterans-carpentersville-il.md) — source: <https://www.aptologia.com/us/studies/veterans/carpentersville-il>
+- [Veterans in Carrboro, NC: 4.7% Are Veterans](veterans-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/carrboro-nc>
+- [Veterans in Carroll County, IN: 7.8% Are Veterans](veterans-carroll-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-in>
+- [Veterans in Carroll County, KY: 5.2% Are Veterans](veterans-carroll-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-ky>
+- [Veterans in Carroll County, MS: 5.4% Are Veterans](veterans-carroll-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-ms>
+- [Veterans in Carroll County, VA: 7.1% Are Veterans](veterans-carroll-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-va>
+- [Veterans in Carson City, MI: 16.5% Are Veterans](veterans-carson-city-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/carson-city-mi>
+- [Veterans in Carter County, MO: 13.1% Are Veterans](veterans-carter-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/carter-county-mo>
+- [Veterans in Cartersville, GA: 7.6% Are Veterans](veterans-cartersville-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/cartersville-ga>
+- [Veterans in Carthage, NY: 16.3% Are Veterans](veterans-carthage-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/carthage-ny>
+- [Veterans in Carver, MN: 1.8% Are Veterans](veterans-carver-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/carver-mn>
+- [Veterans in Cass County, IA: 6.4% Are Veterans](veterans-cass-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/cass-county-ia>
+- [Veterans in Cass County, IL: 5.8% Are Veterans](veterans-cass-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/cass-county-il>
+- [Veterans in Cass County, MI: 7.9% Are Veterans](veterans-cass-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/cass-county-mi>
+- [Veterans in Cass County, NE: 10.7% Are Veterans](veterans-cass-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/cass-county-ne>
+- [Veterans in Cass County, TX: 9.3% Are Veterans](veterans-cass-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/cass-county-tx>
+- [Veterans in Castro County, TX: 7.2% Are Veterans](veterans-castro-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/castro-county-tx>
+- [Veterans in Caswell County, NC: 6.3% Are Veterans](veterans-caswell-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/caswell-county-nc>
+- [Veterans in Catawba County, NC: 6.3% Are Veterans](veterans-catawba-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/catawba-county-nc>
+- [Veterans in Catonsville, MD: 6.1% Are Veterans](veterans-catonsville-md.md) — source: <https://www.aptologia.com/us/studies/veterans/catonsville-md>
+- [Veterans in Catoosa, OK: 10.9% Are Veterans](veterans-catoosa-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/catoosa-ok>
+- [Veterans in Catron County, NM: 17.9% Are Veterans](veterans-catron-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/catron-county-nm>
+- [Veterans in Cattaraugus County, NY: 7.9% Are Veterans](veterans-cattaraugus-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/cattaraugus-county-ny>
+- [Veterans in Cave Junction, OR: 16.9% Are Veterans](veterans-cave-junction-or.md) — source: <https://www.aptologia.com/us/studies/veterans/cave-junction-or>
+- [Veterans in Cedar County, NE: 7.6% Are Veterans](veterans-cedar-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/cedar-county-ne>
+- [Veterans in Cedar Hills, UT: 2.1% Are Veterans](veterans-cedar-hills-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/cedar-hills-ut>
+- [Veterans in Cedar Mill, OR: 5.3% Are Veterans](veterans-cedar-mill-or.md) — source: <https://www.aptologia.com/us/studies/veterans/cedar-mill-or>
+- [Veterans in Cedarville, AR: 11.9% Are Veterans](veterans-cedarville-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/cedarville-ar>
+- [Veterans in Centerville, IA: 12.5% Are Veterans](veterans-centerville-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/centerville-ia>
+- [Veterans in Centerville, UT: 4.3% Are Veterans](veterans-centerville-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/centerville-ut>
+- [Veterans in Central City, NE: 7.4% Are Veterans](veterans-central-city-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/central-city-ne>
+- [Veterans in Central Falls, RI: 2.0% Are Veterans](veterans-central-falls-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/central-falls-ri>
+- [Veterans in Central, LA: 6.8% Are Veterans](veterans-central-la.md) — source: <https://www.aptologia.com/us/studies/veterans/central-la>
+- [Veterans in Centreville, VA: 5.5% Are Veterans](veterans-centreville-va.md) — source: <https://www.aptologia.com/us/studies/veterans/centreville-va>
+- [Veterans in Chalco, NE: 8.1% Are Veterans](veterans-chalco-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/chalco-ne>
+- [Veterans in Champaign County, IL: 4.3% Are Veterans](veterans-champaign-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/champaign-county-il>
+- [Veterans in Champaign County, OH: 8.3% Are Veterans](veterans-champaign-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/champaign-county-oh>
+- [Veterans in Champaign, IL: 2.8% Are Veterans](veterans-champaign-il.md) — source: <https://www.aptologia.com/us/studies/veterans/champaign-il>
+- [Veterans in Charles Mix County, SD: 8.1% Are Veterans](veterans-charles-mix-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/charles-mix-county-sd>
+- [Veterans in Charlotte County, FL: 10.9% Are Veterans](veterans-charlotte-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/charlotte-county-fl>
+- [Veterans in Charlotte County, VA: 7.4% Are Veterans](veterans-charlotte-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/charlotte-county-va>
+- [Veterans in Charlotte, NC: 4.7% Are Veterans](veterans-charlotte-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/charlotte-nc>
+- [Veterans in Charlottesville city, VA: 3.5% Are Veterans](veterans-charlottesville-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/charlottesville-city-va>
+- [Veterans in Chase County, KS: 5.5% Are Veterans](veterans-chase-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/chase-county-ks>
+- [Veterans in Chase County, NE: 6.1% Are Veterans](veterans-chase-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/chase-county-ne>
+- [Veterans in Chatham County, GA: 8.9% Are Veterans](veterans-chatham-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/chatham-county-ga>
+- [Veterans in Chattanooga, TN: 5.9% Are Veterans](veterans-chattanooga-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/chattanooga-tn>
+- [Veterans in Chattooga County, GA: 8.3% Are Veterans](veterans-chattooga-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/chattooga-county-ga>
+- [Veterans in Cheatham County, TN: 8.6% Are Veterans](veterans-cheatham-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/cheatham-county-tn>
+- [Veterans in Cheektowaga, NY: 6.0% Are Veterans](veterans-cheektowaga-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/cheektowaga-ny>
+- [Veterans in Cherokee County, IA: 8.1% Are Veterans](veterans-cherokee-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/cherokee-county-ia>
+- [Veterans in Cherry Hills Village, CO: 3.1% Are Veterans](veterans-cherry-hills-village-co.md) — source: <https://www.aptologia.com/us/studies/veterans/cherry-hills-village-co>
+- [Veterans in Cherryvale, KS: 2.4% Are Veterans](veterans-cherryvale-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/cherryvale-ks>
+- [Veterans in Chester County, PA: 4.8% Are Veterans](veterans-chester-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/chester-county-pa>
+- [Veterans in Chester County, TN: 6.3% Are Veterans](veterans-chester-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/chester-county-tn>
+- [Veterans in Chester, VT: 9.4% Are Veterans](veterans-chester-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/chester-vt>
+- [Veterans in Chesterfield County, SC: 7.0% Are Veterans](veterans-chesterfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/chesterfield-county-sc>
+- [Veterans in Cheyenne, WY: 13.4% Are Veterans](veterans-cheyenne-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/cheyenne-wy>
+- [Veterans in Chicago, IL: 2.8% Are Veterans](veterans-chicago-il.md) — source: <https://www.aptologia.com/us/studies/veterans/chicago-il>
+- [Veterans in Chicot County, AR: 4.3% Are Veterans](veterans-chicot-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/chicot-county-ar>
+- [Veterans in Chillum, MD: 2.3% Are Veterans](veterans-chillum-md.md) — source: <https://www.aptologia.com/us/studies/veterans/chillum-md>
+- [Veterans in Chippewa County, MI: 8.3% Are Veterans](veterans-chippewa-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/chippewa-county-mi>
+- [Veterans in Choctaw County, AL: 5.4% Are Veterans](veterans-choctaw-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/choctaw-county-al>
+- [Veterans in Christian County, IL: 8.2% Are Veterans](veterans-christian-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/christian-county-il>
+- [Veterans in Christian County, MO: 7.5% Are Veterans](veterans-christian-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/christian-county-mo>
+- [Veterans in Chubbuck, ID: 7.4% Are Veterans](veterans-chubbuck-id.md) — source: <https://www.aptologia.com/us/studies/veterans/chubbuck-id>
+- [Veterans in Churchill County, NV: 15.1% Are Veterans](veterans-churchill-county-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/churchill-county-nv>
+- [Veterans in Cibola County, NM: 7.6% Are Veterans](veterans-cibola-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/cibola-county-nm>
+- [Veterans in Cicero, IN: 11.9% Are Veterans](veterans-cicero-in.md) — source: <https://www.aptologia.com/us/studies/veterans/cicero-in>
+- [Veterans in Cincinnati, OH: 4.7% Are Veterans](veterans-cincinnati-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/cincinnati-oh>
+- [Veterans in Claiborne Parish, LA: 5.4% Are Veterans](veterans-claiborne-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/claiborne-parish-la>
+- [Veterans in Clancy, MT: 6.6% Are Veterans](veterans-clancy-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/clancy-mt>
+- [Veterans in Clark County, ID: 1.3% Are Veterans](veterans-clark-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-county-id>
+- [Veterans in Clark County, IN: 7.6% Are Veterans](veterans-clark-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-county-in>
+- [Veterans in Clark County, NV: 7.5% Are Veterans](veterans-clark-county-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-county-nv>
+- [Veterans in Clark County, OH: 8.8% Are Veterans](veterans-clark-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-county-oh>
+- [Veterans in Clarke County, AL: 7.0% Are Veterans](veterans-clarke-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/clarke-county-al>
+- [Veterans in Clarke County, VA: 8.2% Are Veterans](veterans-clarke-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/clarke-county-va>
+- [Veterans in Clarksville, AR: 6.3% Are Veterans](veterans-clarksville-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/clarksville-ar>
+- [Veterans in Clarksville, IN: 6.7% Are Veterans](veterans-clarksville-in.md) — source: <https://www.aptologia.com/us/studies/veterans/clarksville-in>
+- [Veterans in Clarksville, TN: 19.3% Are Veterans](veterans-clarksville-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/clarksville-tn>
+- [Veterans in Clatsop County, OR: 11.0% Are Veterans](veterans-clatsop-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/clatsop-county-or>
+- [Veterans in Clay County, AL: 6.8% Are Veterans](veterans-clay-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-al>
+- [Veterans in Clay County, FL: 15.9% Are Veterans](veterans-clay-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-fl>
+- [Veterans in Clay County, IA: 7.5% Are Veterans](veterans-clay-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-ia>
+- [Veterans in Clay County, IN: 6.9% Are Veterans](veterans-clay-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-in>
+- [Veterans in Clay County, KY: 3.9% Are Veterans](veterans-clay-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-ky>
+- [Veterans in Clay County, NC: 6.6% Are Veterans](veterans-clay-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-nc>
+- [Veterans in Clay County, NE: 6.0% Are Veterans](veterans-clay-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-ne>
+- [Veterans in Clemson University, SC: 0.3% Are Veterans](veterans-clemson-university-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/clemson-university-sc>
+- [Veterans in Cleveland County, AR: 5.9% Are Veterans](veterans-cleveland-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/cleveland-county-ar>
+- [Veterans in Clinton County, IN: 5.6% Are Veterans](veterans-clinton-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-county-in>
+- [Veterans in Clinton, OK: 3.7% Are Veterans](veterans-clinton-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-ok>
+- [Veterans in Clinton, UT: 8.6% Are Veterans](veterans-clinton-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-ut>
+- [Veterans in Coahoma County, MS: 5.4% Are Veterans](veterans-coahoma-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/coahoma-county-ms>
+- [Veterans in Coatesville, PA: 5.6% Are Veterans](veterans-coatesville-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/coatesville-pa>
+- [Veterans in Cochituate, MA: 1.8% Are Veterans](veterans-cochituate-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/cochituate-ma>
+- [Veterans in Codington County, SD: 7.1% Are Veterans](veterans-codington-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/codington-county-sd>
+- [Veterans in Coffey County, KS: 8.3% Are Veterans](veterans-coffey-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/coffey-county-ks>
+- [Veterans in Coffeyville, KS: 6.7% Are Veterans](veterans-coffeyville-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/coffeyville-ks>
+- [Veterans in Cold Springs, NV: 13.5% Are Veterans](veterans-cold-springs-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/cold-springs-nv>
+- [Veterans in Colebrook, NH: 9.7% Are Veterans](veterans-colebrook-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/colebrook-nh>
+- [Veterans in Coleraine, MN: 11.7% Are Veterans](veterans-coleraine-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/coleraine-mn>
+- [Veterans in Colleton County, SC: 9.0% Are Veterans](veterans-colleton-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/colleton-county-sc>
+- [Veterans in Collingsworth County, TX: 7.8% Are Veterans](veterans-collingsworth-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/collingsworth-county-tx>
+- [Veterans in Collinsville, OK: 8.7% Are Veterans](veterans-collinsville-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/collinsville-ok>
+- [Veterans in Colonial Pine Hills, SD: 19.9% Are Veterans](veterans-colonial-pine-hills-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/colonial-pine-hills-sd>
+- [Veterans in Colorado City, CO: 0.5% Are Veterans](veterans-colorado-city-co.md) — source: <https://www.aptologia.com/us/studies/veterans/colorado-city-co>
+- [Veterans in Colquitt County, GA: 6.3% Are Veterans](veterans-colquitt-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/colquitt-county-ga>
+- [Veterans in Columbia County, FL: 11.1% Are Veterans](veterans-columbia-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/columbia-county-fl>
+- [Veterans in Columbia County, PA: 6.2% Are Veterans](veterans-columbia-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/columbia-county-pa>
+- [Veterans in Columbia, MD: 7.1% Are Veterans](veterans-columbia-md.md) — source: <https://www.aptologia.com/us/studies/veterans/columbia-md>
+- [Veterans in Columbia, MO: 4.6% Are Veterans](veterans-columbia-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/columbia-mo>
+- [Veterans in Columbine, CO: 8.2% Are Veterans](veterans-columbine-co.md) — source: <https://www.aptologia.com/us/studies/veterans/columbine-co>
+- [Veterans in Columbus, MS: 8.2% Are Veterans](veterans-columbus-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/columbus-ms>
+- [Veterans in Columbus, NE: 5.6% Are Veterans](veterans-columbus-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/columbus-ne>
+- [Veterans in Columbus, OH: 4.8% Are Veterans](veterans-columbus-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/columbus-oh>
+- [Veterans in Colwyn, PA: 0.6% Are Veterans](veterans-colwyn-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/colwyn-pa>
+- [Veterans in Comanche County, OK: 16.5% Are Veterans](veterans-comanche-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/comanche-county-ok>
+- [Veterans in Comanche County, TX: 8.9% Are Veterans](veterans-comanche-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/comanche-county-tx>
+- [Veterans in Concord, MO: 7.7% Are Veterans](veterans-concord-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/concord-mo>
+- [Veterans in Concord, NH: 7.7% Are Veterans](veterans-concord-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/concord-nh>
+- [Veterans in Concordia, NJ: 16.4% Are Veterans](veterans-concordia-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/concordia-nj>
+- [Veterans in Concordia Parish, LA: 4.7% Are Veterans](veterans-concordia-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/concordia-parish-la>
+- [Veterans in Conecuh County, AL: 7.1% Are Veterans](veterans-conecuh-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/conecuh-county-al>
+- [Veterans in Conejos County, CO: 6.2% Are Veterans](veterans-conejos-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/conejos-county-co>
+- [Veterans in Conley, GA: 1.7% Are Veterans](veterans-conley-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/conley-ga>
+- [Veterans in Contoocook, NH: 17.1% Are Veterans](veterans-contoocook-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/contoocook-nh>
+- [Veterans in Converse County, WY: 9.0% Are Veterans](veterans-converse-county-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/converse-county-wy>
+- [Veterans in Cook County, GA: 6.9% Are Veterans](veterans-cook-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/cook-county-ga>
+- [Veterans in Cookeville, TN: 5.0% Are Veterans](veterans-cookeville-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/cookeville-tn>
+- [Veterans in Coolidge, AZ: 8.7% Are Veterans](veterans-coolidge-az.md) — source: <https://www.aptologia.com/us/studies/veterans/coolidge-az>
+- [Veterans in Cooper County, MO: 6.9% Are Veterans](veterans-cooper-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/cooper-county-mo>
+- [Veterans in Coos County, OR: 11.2% Are Veterans](veterans-coos-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/coos-county-or>
+- [Veterans in Copiah County, MS: 4.8% Are Veterans](veterans-copiah-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/copiah-county-ms>
+- [Veterans in Copper River Census Area, AK: 15.0% Are Veterans](veterans-copper-river-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/copper-river-census-area-ak>
+- [Veterans in Coral Springs, FL: 3.8% Are Veterans](veterans-coral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/coral-springs-fl>
+- [Veterans in Coram, NY: 4.9% Are Veterans](veterans-coram-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/coram-ny>
+- [Veterans in Corinth, MS: 6.4% Are Veterans](veterans-corinth-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/corinth-ms>
+- [Veterans in Cornelius, NC: 6.1% Are Veterans](veterans-cornelius-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/cornelius-nc>
+- [Veterans in Cornelius, OR: 6.8% Are Veterans](veterans-cornelius-or.md) — source: <https://www.aptologia.com/us/studies/veterans/cornelius-or>
+- [Veterans in Corpus Christi, TX: 8.8% Are Veterans](veterans-corpus-christi-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/corpus-christi-tx>
+- [Veterans in Corrales, NM: 11.4% Are Veterans](veterans-corrales-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/corrales-nm>
+- [Veterans in Corvallis, MT: 32.6% Are Veterans](veterans-corvallis-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/corvallis-mt>
+- [Veterans in Cos Cob, CT: 3.1% Are Veterans](veterans-cos-cob-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/cos-cob-ct>
+- [Veterans in Cottage Grove, MN: 5.2% Are Veterans](veterans-cottage-grove-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/cottage-grove-mn>
+- [Veterans in Cottonwood Heights, UT: 4.1% Are Veterans](veterans-cottonwood-heights-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/cottonwood-heights-ut>
+- [Veterans in Cowlitz County, WA: 10.3% Are Veterans](veterans-cowlitz-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/cowlitz-county-wa>
+- [Veterans in Crab Orchard, WV: 3.9% Are Veterans](veterans-crab-orchard-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/crab-orchard-wv>
+- [Veterans in Craighead County, AR: 6.3% Are Veterans](veterans-craighead-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/craighead-county-ar>
+- [Veterans in Crawford County, OH: 7.3% Are Veterans](veterans-crawford-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/crawford-county-oh>
+- [Veterans in Crawford County, WI: 8.1% Are Veterans](veterans-crawford-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/crawford-county-wi>
+- [Veterans in Creek County, OK: 7.6% Are Veterans](veterans-creek-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/creek-county-ok>
+- [Veterans in Crenshaw County, AL: 4.3% Are Veterans](veterans-crenshaw-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/crenshaw-county-al>
+- [Veterans in Crewe, VA: 2.7% Are Veterans](veterans-crewe-va.md) — source: <https://www.aptologia.com/us/studies/veterans/crewe-va>
+- [Veterans in Crofton, MD: 9.6% Are Veterans](veterans-crofton-md.md) — source: <https://www.aptologia.com/us/studies/veterans/crofton-md>
+- [Veterans in Crook County, OR: 10.1% Are Veterans](veterans-crook-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/crook-county-or>
+- [Veterans in Cross Plains, WI: 2.1% Are Veterans](veterans-cross-plains-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/cross-plains-wi>
+- [Veterans in Crosspointe, VA: 20.5% Are Veterans](veterans-crosspointe-va.md) — source: <https://www.aptologia.com/us/studies/veterans/crosspointe-va>
+- [Veterans in Crossville, TN: 6.7% Are Veterans](veterans-crossville-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/crossville-tn>
+- [Veterans in Crouch Mesa, NM: 4.9% Are Veterans](veterans-crouch-mesa-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/crouch-mesa-nm>
+- [Veterans in Crow Agency, MT: 2.7% Are Veterans](veterans-crow-agency-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/crow-agency-mt>
+- [Veterans in Crown Point, IN: 6.6% Are Veterans](veterans-crown-point-in.md) — source: <https://www.aptologia.com/us/studies/veterans/crown-point-in>
+- [Veterans in Crystal Lake, IL: 3.6% Are Veterans](veterans-crystal-lake-il.md) — source: <https://www.aptologia.com/us/studies/veterans/crystal-lake-il>
+- [Veterans in Crystal, MN: 4.5% Are Veterans](veterans-crystal-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/crystal-mn>
+- [Veterans in Culpeper County, VA: 9.1% Are Veterans](veterans-culpeper-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/culpeper-county-va>
+- [Veterans in Cumberland Center, ME: 1.6% Are Veterans](veterans-cumberland-center-me.md) — source: <https://www.aptologia.com/us/studies/veterans/cumberland-center-me>
+- [Veterans in Cumberland County, NC: 18.3% Are Veterans](veterans-cumberland-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/cumberland-county-nc>
+- [Veterans in Cumberland County, NJ: 5.0% Are Veterans](veterans-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/cumberland-county-nj>
+- [Veterans in Cumberland County, TN: 11.8% Are Veterans](veterans-cumberland-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/cumberland-county-tn>
+- [Veterans in Cumberland County, VA: 9.4% Are Veterans](veterans-cumberland-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/cumberland-county-va>
+- [Veterans in Curry County, NM: 12.3% Are Veterans](veterans-curry-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/curry-county-nm>
+- [Veterans in Cusseta-Chattahoochee County, GA: 18.9% Are Veterans](veterans-cusseta-chattahoochee-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/cusseta-chattahoochee-county-ga>
+- [Veterans in Custer County, SD: 13.0% Are Veterans](veterans-custer-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/custer-county-sd>
+- [Veterans in Cuyahoga County, OH: 5.5% Are Veterans](veterans-cuyahoga-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/cuyahoga-county-oh>
+- [Veterans in Cuyahoga Falls, OH: 6.1% Are Veterans](veterans-cuyahoga-falls-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/cuyahoga-falls-oh>
+- [Veterans in Dade County, GA: 7.7% Are Veterans](veterans-dade-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/dade-county-ga>
+- [Veterans in Dakota City, NE: 6.3% Are Veterans](veterans-dakota-city-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/dakota-city-ne>
+- [Veterans in Dallas County, AR: 7.3% Are Veterans](veterans-dallas-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/dallas-county-ar>
+- [Veterans in Dallas County, MO: 10.4% Are Veterans](veterans-dallas-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/dallas-county-mo>
+- [Veterans in Dallas County, TX: 4.2% Are Veterans](veterans-dallas-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/dallas-county-tx>
+- [Veterans in Dallas, TX: 3.7% Are Veterans](veterans-dallas-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/dallas-tx>
+- [Veterans in Dane County, WI: 4.3% Are Veterans](veterans-dane-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/dane-county-wi>
+- [Veterans in Daniels Farm, CT: 4.1% Are Veterans](veterans-daniels-farm-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/daniels-farm-ct>
+- [Veterans in Danville, KY: 7.0% Are Veterans](veterans-danville-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/danville-ky>
+- [Veterans in Danville, VA: 8.9% Are Veterans](veterans-danville-va.md) — source: <https://www.aptologia.com/us/studies/veterans/danville-va>
+- [Veterans in Dauphin County, PA: 6.6% Are Veterans](veterans-dauphin-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/dauphin-county-pa>
+- [Veterans in Davenport, IA: 7.2% Are Veterans](veterans-davenport-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/davenport-ia>
+- [Veterans in Davie County, NC: 8.0% Are Veterans](veterans-davie-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/davie-county-nc>
+- [Veterans in Dawson County, TX: 3.8% Are Veterans](veterans-dawson-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/dawson-county-tx>
+- [Veterans in De Baca County, NM: 5.3% Are Veterans](veterans-de-baca-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/de-baca-county-nm>
+- [Veterans in De Soto, KS: 7.4% Are Veterans](veterans-de-soto-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/de-soto-ks>
+- [Veterans in Deadwood, SD: 16.2% Are Veterans](veterans-deadwood-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/deadwood-sd>
+- [Veterans in Dearborn Heights, MI: 4.3% Are Veterans](veterans-dearborn-heights-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/dearborn-heights-mi>
+- [Veterans in Decatur, AL: 7.2% Are Veterans](veterans-decatur-al.md) — source: <https://www.aptologia.com/us/studies/veterans/decatur-al>
+- [Veterans in Decatur County, KS: 5.0% Are Veterans](veterans-decatur-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/decatur-county-ks>
+- [Veterans in Deer Lodge County, MT: 11.9% Are Veterans](veterans-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/deer-lodge-county-mt>
+- [Veterans in Deer Lodge, MT: 15.1% Are Veterans](veterans-deer-lodge-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/deer-lodge-mt>
+- [Veterans in Deerfield Beach, FL: 4.4% Are Veterans](veterans-deerfield-beach-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/deerfield-beach-fl>
+- [Veterans in DeKalb County, GA: 5.4% Are Veterans](veterans-dekalb-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/dekalb-county-ga>
+- [Veterans in DeKalb, IL: 4.2% Are Veterans](veterans-dekalb-il.md) — source: <https://www.aptologia.com/us/studies/veterans/dekalb-il>
+- [Veterans in Delaware County, OH: 5.9% Are Veterans](veterans-delaware-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/delaware-county-oh>
+- [Veterans in Dell Rapids, SD: 11.3% Are Veterans](veterans-dell-rapids-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/dell-rapids-sd>
+- [Veterans in Deltana, AK: 14.7% Are Veterans](veterans-deltana-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/deltana-ak>
+- [Veterans in Denmark, SC: 2.6% Are Veterans](veterans-denmark-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/denmark-sc>
+- [Veterans in Denmark, WI: 11.0% Are Veterans](veterans-denmark-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/denmark-wi>
+- [Veterans in Denton County, TX: 5.9% Are Veterans](veterans-denton-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/denton-county-tx>
+- [Veterans in Derby, KS: 11.2% Are Veterans](veterans-derby-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/derby-ks>
+- [Veterans in Des Allemands, LA: 1.1% Are Veterans](veterans-des-allemands-la.md) — source: <https://www.aptologia.com/us/studies/veterans/des-allemands-la>
+- [Veterans in Des Moines, IA: 5.0% Are Veterans](veterans-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/des-moines-ia>
+- [Veterans in Des Peres, MO: 2.9% Are Veterans](veterans-des-peres-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/des-peres-mo>
+- [Veterans in DeSoto County, MS: 7.3% Are Veterans](veterans-desoto-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/desoto-county-ms>
+- [Veterans in Destrehan, LA: 6.0% Are Veterans](veterans-destrehan-la.md) — source: <https://www.aptologia.com/us/studies/veterans/destrehan-la>
+- [Veterans in Detroit, MI: 4.1% Are Veterans](veterans-detroit-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/detroit-mi>
+- [Veterans in Dewey County, OK: 5.5% Are Veterans](veterans-dewey-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/dewey-county-ok>
+- [Veterans in Dewey County, SD: 4.3% Are Veterans](veterans-dewey-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/dewey-county-sd>
+- [Veterans in Diamond Ridge, AK: 6.3% Are Veterans](veterans-diamond-ridge-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/diamond-ridge-ak>
+- [Veterans in Dickinson County, MI: 10.0% Are Veterans](veterans-dickinson-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/dickinson-county-mi>
+- [Veterans in Dickson County, TN: 8.9% Are Veterans](veterans-dickson-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/dickson-county-tn>
+- [Veterans in Dillingham, AK: 4.3% Are Veterans](veterans-dillingham-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/dillingham-ak>
+- [Veterans in Dillingham Census Area, AK: 3.8% Are Veterans](veterans-dillingham-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/dillingham-census-area-ak>
+- [Veterans in Dillon County, SC: 4.8% Are Veterans](veterans-dillon-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/dillon-county-sc>
+- [Veterans in Dillon, MT: 7.1% Are Veterans](veterans-dillon-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/dillon-mt>
+- [Veterans in District of Columbia, DC: 3.5% Are Veterans](veterans-district-of-columbia-dc.md) — source: <https://www.aptologia.com/us/studies/veterans/district-of-columbia-dc>
+- [Veterans in Dodge County, MN: 6.2% Are Veterans](veterans-dodge-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/dodge-county-mn>
+- [Veterans in Doe Valley, KY: 23.8% Are Veterans](veterans-doe-valley-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/doe-valley-ky>
+- [Veterans in Donley County, TX: 6.0% Are Veterans](veterans-donley-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/donley-county-tx>
+- [Veterans in Dougherty County, GA: 9.3% Are Veterans](veterans-dougherty-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/dougherty-county-ga>
+- [Veterans in Douglas County, CO: 7.2% Are Veterans](veterans-douglas-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-co>
+- [Veterans in Douglas County, KS: 5.2% Are Veterans](veterans-douglas-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-ks>
+- [Veterans in Douglas County, NV: 11.2% Are Veterans](veterans-douglas-county-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-nv>
+- [Veterans in Douglas County, WI: 7.9% Are Veterans](veterans-douglas-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-wi>
+- [Veterans in Douglasville, GA: 8.8% Are Veterans](veterans-douglasville-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/douglasville-ga>
+- [Veterans in Drexel Heights, AZ: 9.0% Are Veterans](veterans-drexel-heights-az.md) — source: <https://www.aptologia.com/us/studies/veterans/drexel-heights-az>
+- [Veterans in Drexel Hill, PA: 3.7% Are Veterans](veterans-drexel-hill-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/drexel-hill-pa>
+- [Veterans in Driggs, ID: 3.8% Are Veterans](veterans-driggs-id.md) — source: <https://www.aptologia.com/us/studies/veterans/driggs-id>
+- [Veterans in Dublin, OH: 4.2% Are Veterans](veterans-dublin-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/dublin-oh>
+- [Veterans in Dukes County, MA: 6.2% Are Veterans](veterans-dukes-county-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/dukes-county-ma>
+- [Veterans in Dulce, NM: 2.6% Are Veterans](veterans-dulce-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/dulce-nm>
