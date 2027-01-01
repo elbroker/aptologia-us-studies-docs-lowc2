@@ -1,0 +1,98 @@
+---
+title: "When Residents Moved In in Martin County, IN: 18.7% Moved In Since 2020"
+description: "In Martin County, IN, 18.7% of households moved in since 2020. That is 6.1 percentage points below the U.S. share (24.8%). It also stands out on “2000"
+---
+
+# When Residents Moved In in Martin County, IN: 18.7% Moved In Since 2020
+
+In Martin County, IN, 18.7% of households moved in since 2020. That is 6.1 percentage points below the U.S. share (24.8%). It also stands out on “2000–2009
+
+In Martin County, IN, 18.7% of households moved in since 2020. That is 6.1 percentage points below the U.S. share (24.8%). It also stands out on “2000–2009”…
+
+## When Residents Moved In in Martin County, IN
+
+In Martin County, IN, 18.7% of households moved in since 2020. That is 6.1 percentage points below the U.S. share (24.8%).
+
+It also stands out on “2000–2009”: 22.9%, against 16.4% nationwide.
+
+Martin County has the 37th lowest share of 92 Indiana counties.
+
+## How it compares
+
+Martin County 18.7% Indiana 23.9% United States 24.8%
+
+## The full picture in Martin County
+
+The dark line marks the U.S. share.
+
+2023 or later 3.6% 2020–2022 15.1% 2010–2019 33.7% 2000–2009 22.9% 1990–1999 14.5% 1989 or earlier 10.2% Group Occupied homes Share Indiana U.S.
+
+2023 or later 141 3.6% 4.3% 4.6%
+
+2020–2022 590 15.1% 19.6% 20.2%
+
+2010–2019 1,316 33.7% 39.6% 39.6%
+
+2000–2009 894 22.9% 16.3% 16.4%
+
+1990–1999 566 14.5% 9.9% 9.6%
+
+1989 or earlier 397 10.2% 10.3% 9.5%
+
+## Where Martin County falls among Indiana counties
+
+Each bar counts Indiana counties. The purple bar is where Martin County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 92 Indiana counties with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of households that moved in since 2020 (correlation 0.83). Martin County's share of homes in buildings with 10 or more units is 1.6%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 17.4%. It is 18.7%.
+
+↑ Share of households that moved in since 2020 (13.3% to 36.7%) Share of homes in buildings with 10 or more units (0.4% to 19.4%) → Each dot is one of the Indiana counties. The purple dot is Martin County. Two things moving together does not mean one causes the other.
+
+## Martin County's statistical twins
+
+We compared Martin County with 91 other Indiana counties across up to 35 measures of housing, income, work and daily life. The closest match is Lawrence County.
+
+County Residents Share of households that moved in since 2020
+
+Martin County 9,830 18.7%
+
+Lawrence County 45,102 17.3%
+
+Greene County 31,021 21.1%
+
+Vermillion County 15,421 15.9%
+
+Pike County 12,154 18.5%
+
+Owen County 21,604 16.6%
+
+## What else is unusual about Martin County
+
+Measure Martin County Against U.S. counties
+
+Share of commuters who leave before 6 a.m. 30.0% higher than about 98%
+
+Share of remote workers aged 25 to 44 24.3% lower than about 98%
+
+Share of homeowners spending 30% or more on housing 12.3% lower than about 96%
+
+Share of adults with a bachelor's degree 13.3% lower than about 94%
+
+Share of workers in education and health care 17.3% lower than about 94%
+
+## Cities and towns in Martin County
+
+City or town Residents Share of households that moved in since 2020
+
+Loogootee 2,853 29.5%
+
+Shoals 679 18.9%
+
+Crane 260 42.3%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/martin-county-in](https://www.aptologia.com/us/studies/when-residents-moved-in/martin-county-in)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

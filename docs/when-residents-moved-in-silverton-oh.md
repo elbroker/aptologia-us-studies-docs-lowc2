@@ -1,0 +1,112 @@
+---
+title: "When Residents Moved In in Silverton, OH: 36.4% Moved In Since 2020"
+description: "In Silverton, OH, 36.4% of households moved in since 2020. That is 11.6 percentage points above the U.S. share (24.8%). It also stands out on “2023 or"
+---
+
+# When Residents Moved In in Silverton, OH: 36.4% Moved In Since 2020
+
+In Silverton, OH, 36.4% of households moved in since 2020. That is 11.6 percentage points above the U.S. share (24.8%). It also stands out on “2023 or…
+
+## When Residents Moved In in Silverton, OH
+
+In Silverton, OH, 36.4% of households moved in since 2020. That is 11.6 percentage points above the U.S. share (24.8%).
+
+It also stands out on “2023 or later”: 14.4%, against 4.6% nationwide.
+
+Silverton has the 16th highest share of 618 Ohio cities and towns.
+
+It is higher than in about 95% of U.S. cities and towns.
+
+## How it compares
+
+Silverton 36.4% Hamilton County 26.4% Ohio 22.8% United States 24.8%
+
+## The full picture in Silverton
+
+The dark line marks the U.S. share.
+
+2023 or later 14.4% 2020–2022 22.1% 2010–2019 38.5% 2000–2009 11.8% 1990–1999 4.3% 1989 or earlier 9.0% Group Occupied homes Share Ohio U.S.
+
+2023 or later 391 14.4% 4.1% 4.6%
+
+2020–2022 600 22.1% 18.7% 20.2%
+
+2010–2019 1,046 38.5% 38.6% 39.6%
+
+2000–2009 320 11.8% 16.5% 16.4%
+
+1990–1999 118 4.3% 10.4% 9.6%
+
+1989 or earlier 245 9.0% 11.7% 9.5%
+
+## Where Silverton falls among Ohio cities and towns
+
+Each bar counts Ohio cities and towns. The purple bar is where Silverton falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 684 Ohio cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.52). Silverton's share of households that rent is 58.6%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 28.4%. It is 36.4%.
+
+↑ Share of households that moved in since 2020 (6.2% to 48.1%) Share of households that rent (1.2% to 69.4%) → Each dot is one of the Ohio cities and towns; 228 of 684 are drawn. The purple dot is Silverton. Two things moving together does not mean one causes the other.
+
+## Silverton's statistical twins
+
+We compared Silverton with 683 other Ohio cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Findlay.
+
+City or town Residents Share of households that moved in since 2020
+
+Silverton 4,860 36.4%
+
+Findlay 40,287 30.2%
+
+West Carrollton 12,976 25.5%
+
+Columbus 914,802 35.4%
+
+Sharonville 14,030 29.7%
+
+Mount Carmel 4,890 17.5%
+
+## What else is unusual about Silverton
+
+Measure Silverton Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 24.3% lower than about 99%
+
+Share of one-person households 50.0% higher than about 98%
+
+Share of commuters traveling an hour or more 0.7% lower than about 97%
+
+Share of households that rent 58.6% higher than about 96%
+
+## Highest and lowest in Hamilton County
+
+City or town Share of households that moved in since 2020
+
+Woodlawn 48.1%
+
+New Burlington 47.4%
+
+Miamitown 40.2%
+
+Silverton 36.4%
+
+Elmwood Place 35.6%
+
+Mack 9.2%
+
+Amberley 8.2%
+
+Delhi Hills 8.0%
+
+Evendale 7.9%
+
+Blue Jay 3.8%
+
+65 cities and towns in Hamilton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/silverton-oh](https://www.aptologia.com/us/studies/when-residents-moved-in/silverton-oh)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
