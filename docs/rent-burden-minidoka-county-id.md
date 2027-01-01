@@ -1,0 +1,86 @@
+---
+title: "Rent Burden in Minidoka County, ID: 36.1% Spend 30% or More"
+description: "In Minidoka County, ID, 36.1% of renters spend 30% or more of income on rent. That is 15.0 percentage points below the U.S. share (51.1%). Minidoka Co"
+---
+
+# Rent Burden in Minidoka County, ID: 36.1% Spend 30% or More
+
+In Minidoka County, ID, 36.1% of renters spend 30% or more of income on rent. That is 15.0 percentage points below the U.S. share (51.1%). Minidoka County…
+
+## Rent Burden in Minidoka County, ID
+
+In Minidoka County, ID, 36.1% of renters spend 30% or more of income on rent. That is 15.0 percentage points below the U.S. share (51.1%).
+
+Minidoka County has the 9th lowest share of 33 Idaho counties.
+
+It also stands out on “Under 20% of income”: 47.7%, against 24.8% nationwide.
+
+## How it compares
+
+Minidoka County 36.1% Idaho 46.9% United States 51.1%
+
+## The full picture in Minidoka County
+
+The dark line marks the U.S. share.
+
+Under 20% of income 47.7% 20–29.9% 16.2% 30–34.9% 7.3% 35–49.9% 10.9% 50% or more 17.9% Group Renter households Share Idaho U.S.
+
+Under 20% of income 983 47.7% 26.8% 24.8%
+
+20–29.9% 334 16.2% 26.3% 24.1%
+
+30–34.9% 151 7.3% 10.0% 9.2%
+
+35–49.9% 224 10.9% 16.4% 16.0%
+
+50% or more 368 17.9% 20.5% 25.9%
+
+## The pattern behind it
+
+Across 42 Idaho counties with 1,000 or more residents, those with a higher income gap between owners and renters tend to have a higher share of renters spending 30% or more on rent (correlation 0.57). Minidoka County's income gap between owners and renters is 1.55 times. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 39.7%. It is 36.1%.
+
+↑ Share of renters spending 30% or more on rent (22.3% to 56.8%) Income gap between owners and renters (1.22 times to 2.97 times) → Each dot is one of the Idaho counties. The purple dot is Minidoka County. Two things moving together does not mean one causes the other.
+
+## Minidoka County's statistical twins
+
+We compared Minidoka County with 42 other Idaho counties across up to 35 measures of housing, income, work and daily life. The closest match is Cassia County.
+
+County Residents Share of renters spending 30% or more on rent
+
+Minidoka County 22,208 36.1%
+
+Cassia County 25,483 43.3%
+
+Gooding County 15,931 43.6%
+
+Jerome County 25,173 34.8%
+
+Owyhee County 12,503 36.8%
+
+Payette County 26,771 35.2%
+
+## What else is unusual about Minidoka County
+
+Measure Minidoka County Against U.S. counties
+
+Share of workers in education and health care 15.7% lower than about 97%
+
+Share of remote workers aged 25 to 44 25.1% lower than about 97%
+
+Share of commuters traveling an hour or more 2.9% lower than about 95%
+
+## Cities and towns in Minidoka County
+
+City or town Residents Share of renters spending 30% or more on rent
+
+Rupert 6,190 49.8%
+
+Heyburn 3,693 42.7%
+
+Paul 1,586 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/minidoka-county-id](https://www.aptologia.com/us/studies/rent-burden/minidoka-county-id)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
