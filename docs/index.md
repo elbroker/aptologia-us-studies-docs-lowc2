@@ -13001,3 +13001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [People Without Health Insurance in ZIP Code 01841 (Lawrence, MA)](people-without-health-insurance-01841.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01841>
 - [People Without Health Insurance in ZIP Code 01845 (North Andover, MA)](people-without-health-insurance-01845.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01845>
 - [People Without Health Insurance in ZIP Code 01876 (Tewksbury, MA)](people-without-health-insurance-01876.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01876>
+- [People Without Health Insurance in ZIP Code 01880 (Wakefield, MA)](people-without-health-insurance-01880.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01880>
+- [People Without Health Insurance in ZIP Code 01905 (Lynn, MA)](people-without-health-insurance-01905.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01905>
+- [People Without Health Insurance in ZIP Code 01906 (Saugus, MA)](people-without-health-insurance-01906.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01906>
+- [People Without Health Insurance in ZIP Code 02038 (Franklin, MA)](people-without-health-insurance-02038.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02038>
+- [People Without Health Insurance in ZIP Code 02062 (Norwood, MA)](people-without-health-insurance-02062.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02062>
+- [People Without Health Insurance in ZIP Code 02115 (Boston, MA)](people-without-health-insurance-02115.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02115>
+- [People Without Health Insurance in ZIP Code 02121 (Dorchester, MA)](people-without-health-insurance-02121.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02121>
+- [People Without Health Insurance in ZIP Code 02125 (Dorchester, MA)](people-without-health-insurance-02125.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02125>
+- [People Without Health Insurance in ZIP Code 02127 (Boston, MA)](people-without-health-insurance-02127.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02127>
+- [People Without Health Insurance in ZIP Code 02130 (Jamaica Plain, MA)](people-without-health-insurance-02130.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02130>
+- [People Without Health Insurance in ZIP Code 02135 (Brighton, MA)](people-without-health-insurance-02135.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02135>
+- [People Without Health Insurance in ZIP Code 02145 (Somerville, MA)](people-without-health-insurance-02145.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02145>
+- [People Without Health Insurance in ZIP Code 02155 (Medford, MA)](people-without-health-insurance-02155.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02155>
+- [People Without Health Insurance in ZIP Code 02176 (Melrose, MA)](people-without-health-insurance-02176.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02176>
+- [People Without Health Insurance in ZIP Code 02186 (Milton, MA)](people-without-health-insurance-02186.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02186>
+- [People Without Health Insurance in ZIP Code 02302 (Brockton, MA)](people-without-health-insurance-02302.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02302>
+- [People Without Health Insurance in ZIP Code 02368 (Randolph, MA)](people-without-health-insurance-02368.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02368>
+- [People Without Health Insurance in ZIP Code 02474 (Arlington, MA)](people-without-health-insurance-02474.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02474>
+- [People Without Health Insurance in ZIP Code 02720 (Fall River, MA)](people-without-health-insurance-02720.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02720>
+- [People Without Health Insurance in ZIP Code 02780 (Taunton, MA)](people-without-health-insurance-02780.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02780>
+- [People Without Health Insurance in ZIP Code 02802 (Albion, RI)](people-without-health-insurance-02802.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02802>
+- [People Without Health Insurance in ZIP Code 02804 (Ashaway, RI)](people-without-health-insurance-02804.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02804>
+- [People Without Health Insurance in ZIP Code 02808 (Bradford, RI)](people-without-health-insurance-02808.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02808>
+- [People Without Health Insurance in ZIP Code 02822 (Exeter, RI)](people-without-health-insurance-02822.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02822>
+- [People Without Health Insurance in ZIP Code 02828 (Greenville, RI)](people-without-health-insurance-02828.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02828>
+- [People Without Health Insurance in ZIP Code 02837 (Little Compton, RI)](people-without-health-insurance-02837.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02837>
+- [People Without Health Insurance in ZIP Code 02839 (Mapleville, RI)](people-without-health-insurance-02839.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02839>
+- [People Without Health Insurance in ZIP Code 02842 (Middletown, RI)](people-without-health-insurance-02842.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02842>
+- [People Without Health Insurance in ZIP Code 02858 (Oakland, RI)](people-without-health-insurance-02858.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02858>
+- [People Without Health Insurance in ZIP Code 02860 (Pawtucket, RI)](people-without-health-insurance-02860.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02860>
+- [People Without Health Insurance in ZIP Code 02865 (Lincoln, RI)](people-without-health-insurance-02865.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02865>
+- [People Without Health Insurance in ZIP Code 02871 (Portsmouth, RI)](people-without-health-insurance-02871.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02871>
+- [People Without Health Insurance in ZIP Code 02874 (Saunderstown, RI)](people-without-health-insurance-02874.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02874>
+- [People Without Health Insurance in ZIP Code 02881 (Kingston, RI)](people-without-health-insurance-02881.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02881>
+- [People Without Health Insurance in ZIP Code 02885 (Warren, RI)](people-without-health-insurance-02885.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02885>
+- [People Without Health Insurance in ZIP Code 02888 (Warwick, RI)](people-without-health-insurance-02888.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02888>
+- [People Without Health Insurance in ZIP Code 02893 (West Warwick, RI)](people-without-health-insurance-02893.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02893>
+- [People Without Health Insurance in ZIP Code 02895 (Woonsocket, RI)](people-without-health-insurance-02895.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02895>
+- [People Without Health Insurance in ZIP Code 02904 (Providence, RI)](people-without-health-insurance-02904.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02904>
+- [People Without Health Insurance in ZIP Code 02907 (Providence, RI)](people-without-health-insurance-02907.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02907>
+- [People Without Health Insurance in ZIP Code 02912 (Providence, RI)](people-without-health-insurance-02912.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02912>
+- [People Without Health Insurance in ZIP Code 02914 (East Providence, RI)](people-without-health-insurance-02914.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02914>
+- [People Without Health Insurance in ZIP Code 02917 (Smithfield, RI)](people-without-health-insurance-02917.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02917>
+- [People Without Health Insurance in ZIP Code 03032 (Auburn, NH)](people-without-health-insurance-03032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03032>
+- [People Without Health Insurance in ZIP Code 03033 (Brookline, NH)](people-without-health-insurance-03033.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03033>
+- [People Without Health Insurance in ZIP Code 03045 (Goffstown, NH)](people-without-health-insurance-03045.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03045>
+- [People Without Health Insurance in ZIP Code 03071 (New Ipswich, NH)](people-without-health-insurance-03071.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03071>
+- [People Without Health Insurance in ZIP Code 03077 (Raymond, NH)](people-without-health-insurance-03077.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03077>
+- [People Without Health Insurance in ZIP Code 03102 (Manchester, NH)](people-without-health-insurance-03102.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03102>
+- [People Without Health Insurance in ZIP Code 03104 (Manchester, NH)](people-without-health-insurance-03104.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03104>
+- [People Without Health Insurance in ZIP Code 03106 (Hooksett, NH)](people-without-health-insurance-03106.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03106>
+- [People Without Health Insurance in ZIP Code 03109 (Manchester, NH)](people-without-health-insurance-03109.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03109>
+- [People Without Health Insurance in ZIP Code 03222 (Bristol, NH)](people-without-health-insurance-03222.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03222>
+- [People Without Health Insurance in ZIP Code 03229 (Contoocook, NH)](people-without-health-insurance-03229.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03229>
+- [People Without Health Insurance in ZIP Code 03253 (Meredith, NH)](people-without-health-insurance-03253.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03253>
+- [People Without Health Insurance in ZIP Code 03276 (Tilton, NH)](people-without-health-insurance-03276.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03276>
+- [People Without Health Insurance in ZIP Code 03303 (Concord, NH)](people-without-health-insurance-03303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03303>
+- [People Without Health Insurance in ZIP Code 03446 (Swanzey, NH)](people-without-health-insurance-03446.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03446>
+- [People Without Health Insurance in ZIP Code 03773 (Newport, NH)](people-without-health-insurance-03773.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03773>
+- [People Without Health Insurance in ZIP Code 03824 (Durham, NH)](people-without-health-insurance-03824.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03824>
+- [People Without Health Insurance in ZIP Code 03842 (Hampton, NH)](people-without-health-insurance-03842.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03842>
+- [People Without Health Insurance in ZIP Code 03867 (Rochester, NH)](people-without-health-insurance-03867.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03867>
+- [People Without Health Insurance in ZIP Code 03901 (Berwick, ME)](people-without-health-insurance-03901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03901>
+- [People Without Health Insurance in ZIP Code 03903 (Eliot, ME)](people-without-health-insurance-03903.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03903>
+- [People Without Health Insurance in ZIP Code 03908 (South Berwick, ME)](people-without-health-insurance-03908.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03908>
+- [People Without Health Insurance in ZIP Code 03909 (York, ME)](people-without-health-insurance-03909.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03909>
+- [People Without Health Insurance in ZIP Code 04032 (Freeport, ME)](people-without-health-insurance-04032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04032>
+- [People Without Health Insurance in ZIP Code 04043 (Kennebunk, ME)](people-without-health-insurance-04043.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04043>
+- [People Without Health Insurance in ZIP Code 04062 (Windham, ME)](people-without-health-insurance-04062.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04062>
+- [People Without Health Insurance in ZIP Code 04071 (Raymond, ME)](people-without-health-insurance-04071.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04071>
+- [People Without Health Insurance in ZIP Code 04074 (Scarborough, ME)](people-without-health-insurance-04074.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04074>
+- [People Without Health Insurance in ZIP Code 04092 (Westbrook, ME)](people-without-health-insurance-04092.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04092>
+- [People Without Health Insurance in ZIP Code 04096 (Yarmouth, ME)](people-without-health-insurance-04096.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04096>
+- [People Without Health Insurance in ZIP Code 04102 (Portland, ME)](people-without-health-insurance-04102.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04102>
+- [People Without Health Insurance in ZIP Code 04103 (Portland, ME)](people-without-health-insurance-04103.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04103>
+- [People Without Health Insurance in ZIP Code 04210 (Auburn, ME)](people-without-health-insurance-04210.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04210>
+- [People Without Health Insurance in ZIP Code 04252 (Lisbon Falls, ME)](people-without-health-insurance-04252.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04252>
+- [People Without Health Insurance in ZIP Code 04268 (Norway, ME)](people-without-health-insurance-04268.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04268>
+- [People Without Health Insurance in ZIP Code 04270 (Oxford, ME)](people-without-health-insurance-04270.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04270>
+- [People Without Health Insurance in ZIP Code 04364 (Winthrop, ME)](people-without-health-insurance-04364.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04364>
+- [People Without Health Insurance in ZIP Code 04401 (Bangor, ME)](people-without-health-insurance-04401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04401>
+- [People Without Health Insurance in ZIP Code 04412 (Brewer, ME)](people-without-health-insurance-04412.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04412>
+- [People Without Health Insurance in ZIP Code 04468 (Old Town, ME)](people-without-health-insurance-04468.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04468>
+- [People Without Health Insurance in ZIP Code 04473 (Orono, ME)](people-without-health-insurance-04473.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04473>
+- [People Without Health Insurance in ZIP Code 04572 (Waldoboro, ME)](people-without-health-insurance-04572.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04572>
+- [People Without Health Insurance in ZIP Code 04730 (Houlton, ME)](people-without-health-insurance-04730.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04730>
+- [People Without Health Insurance in ZIP Code 04841 (Rockland, ME)](people-without-health-insurance-04841.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04841>
+- [People Without Health Insurance in ZIP Code 04915 (Belfast, ME)](people-without-health-insurance-04915.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04915>
+- [People Without Health Insurance in ZIP Code 05032 (Bethel, VT)](people-without-health-insurance-05032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05032>
+- [People Without Health Insurance in ZIP Code 05156 (Springfield, VT)](people-without-health-insurance-05156.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05156>
+- [People Without Health Insurance in ZIP Code 05250 (Arlington, VT)](people-without-health-insurance-05250.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05250>
+- [People Without Health Insurance in ZIP Code 05255 (Manchester Center, VT)](people-without-health-insurance-05255.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05255>
+- [People Without Health Insurance in ZIP Code 05354 (Vernon, VT)](people-without-health-insurance-05354.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05354>
+- [People Without Health Insurance in ZIP Code 05363 (Wilmington, VT)](people-without-health-insurance-05363.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05363>
+- [People Without Health Insurance in ZIP Code 05403 (South Burlington, VT)](people-without-health-insurance-05403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05403>
+- [People Without Health Insurance in ZIP Code 05404 (Winooski, VT)](people-without-health-insurance-05404.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05404>
+- [People Without Health Insurance in ZIP Code 05445 (Charlotte, VT)](people-without-health-insurance-05445.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05445>
+- [People Without Health Insurance in ZIP Code 05454 (Fairfax, VT)](people-without-health-insurance-05454.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05454>
+- [People Without Health Insurance in ZIP Code 05459 (Highgate Center, VT)](people-without-health-insurance-05459.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05459>
+- [People Without Health Insurance in ZIP Code 05464 (Jeffersonville, VT)](people-without-health-insurance-05464.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05464>
+- [People Without Health Insurance in ZIP Code 05465 (Jericho, VT)](people-without-health-insurance-05465.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05465>
+- [People Without Health Insurance in ZIP Code 05468 (Milton, VT)](people-without-health-insurance-05468.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05468>
+- [People Without Health Insurance in ZIP Code 05476 (Richford, VT)](people-without-health-insurance-05476.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05476>
+- [People Without Health Insurance in ZIP Code 05477 (Richmond, VT)](people-without-health-insurance-05477.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05477>
+- [People Without Health Insurance in ZIP Code 05478 (Saint Albans, VT)](people-without-health-insurance-05478.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05478>
+- [People Without Health Insurance in ZIP Code 05488 (Swanton, VT)](people-without-health-insurance-05488.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05488>
+- [People Without Health Insurance in ZIP Code 05663 (Northfield, VT)](people-without-health-insurance-05663.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05663>
+- [People Without Health Insurance in ZIP Code 05680 (Wolcott, VT)](people-without-health-insurance-05680.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05680>
+- [People Without Health Insurance in ZIP Code 05733 (Brandon, VT)](people-without-health-insurance-05733.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05733>
+- [People Without Health Insurance in ZIP Code 05735 (Castleton, VT)](people-without-health-insurance-05735.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05735>
+- [People Without Health Insurance in ZIP Code 05753 (Middlebury, VT)](people-without-health-insurance-05753.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05753>
+- [People Without Health Insurance in ZIP Code 05764 (Poultney, VT)](people-without-health-insurance-05764.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05764>
+- [People Without Health Insurance in ZIP Code 05822 (Barton, VT)](people-without-health-insurance-05822.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05822>
+- [People Without Health Insurance in ZIP Code 05851 (Lyndonville, VT)](people-without-health-insurance-05851.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05851>
+- [People Without Health Insurance in ZIP Code 05855 (Newport, VT)](people-without-health-insurance-05855.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05855>
+- [People Without Health Insurance in ZIP Code 06033 (Glastonbury, CT)](people-without-health-insurance-06033.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06033>
+- [People Without Health Insurance in ZIP Code 06042 (Manchester, CT)](people-without-health-insurance-06042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06042>
+- [People Without Health Insurance in ZIP Code 06107 (West Hartford, CT)](people-without-health-insurance-06107.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06107>
+- [People Without Health Insurance in ZIP Code 06111 (Newington, CT)](people-without-health-insurance-06111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06111>
+- [People Without Health Insurance in ZIP Code 06118 (East Hartford, CT)](people-without-health-insurance-06118.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06118>
+- [People Without Health Insurance in ZIP Code 06320 (New London, CT)](people-without-health-insurance-06320.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06320>
+- [People Without Health Insurance in ZIP Code 06401 (Ansonia, CT)](people-without-health-insurance-06401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06401>
+- [People Without Health Insurance in ZIP Code 06405 (Branford, CT)](people-without-health-insurance-06405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06405>
+- [People Without Health Insurance in ZIP Code 06410 (Cheshire, CT)](people-without-health-insurance-06410.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06410>
+- [People Without Health Insurance in ZIP Code 06450 (Meriden, CT)](people-without-health-insurance-06450.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06450>
+- [People Without Health Insurance in ZIP Code 06451 (Meriden, CT)](people-without-health-insurance-06451.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06451>
+- [People Without Health Insurance in ZIP Code 06489 (Southington, CT)](people-without-health-insurance-06489.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06489>
+- [People Without Health Insurance in ZIP Code 06492 (Wallingford, CT)](people-without-health-insurance-06492.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06492>
+- [People Without Health Insurance in ZIP Code 06512 (New Haven, CT)](people-without-health-insurance-06512.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06512>
+- [People Without Health Insurance in ZIP Code 06518 (Hamden, CT)](people-without-health-insurance-06518.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06518>
+- [People Without Health Insurance in ZIP Code 06611 (Trumbull, CT)](people-without-health-insurance-06611.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06611>
+- [People Without Health Insurance in ZIP Code 06704 (Waterbury, CT)](people-without-health-insurance-06704.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06704>
+- [People Without Health Insurance in ZIP Code 06810 (Danbury, CT)](people-without-health-insurance-06810.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06810>
+- [People Without Health Insurance in ZIP Code 06820 (Darien, CT)](people-without-health-insurance-06820.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06820>
+- [People Without Health Insurance in ZIP Code 06840 (New Canaan, CT)](people-without-health-insurance-06840.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06840>
+- [People Without Health Insurance in ZIP Code 06854 (Norwalk, CT)](people-without-health-insurance-06854.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06854>
+- [People Without Health Insurance in ZIP Code 06877 (Ridgefield, CT)](people-without-health-insurance-06877.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06877>
+- [People Without Health Insurance in ZIP Code 07011 (Clifton, NJ)](people-without-health-insurance-07011.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07011>
+- [People Without Health Insurance in ZIP Code 07024 (Fort Lee, NJ)](people-without-health-insurance-07024.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07024>
+- [People Without Health Insurance in ZIP Code 07030 (Hoboken, NJ)](people-without-health-insurance-07030.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07030>
+- [People Without Health Insurance in ZIP Code 07032 (Kearny, NJ)](people-without-health-insurance-07032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07032>
+- [People Without Health Insurance in ZIP Code 07047 (North Bergen, NJ)](people-without-health-insurance-07047.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07047>
+- [People Without Health Insurance in ZIP Code 07106 (Newark, NJ)](people-without-health-insurance-07106.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07106>
+- [People Without Health Insurance in ZIP Code 07107 (Newark, NJ)](people-without-health-insurance-07107.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07107>
+- [People Without Health Insurance in ZIP Code 07109 (Belleville, NJ)](people-without-health-insurance-07109.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07109>
+- [People Without Health Insurance in ZIP Code 07111 (Irvington, NJ)](people-without-health-insurance-07111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07111>
+- [People Without Health Insurance in ZIP Code 07302 (Jersey City, NJ)](people-without-health-insurance-07302.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07302>
+- [People Without Health Insurance in ZIP Code 07304 (Jersey City, NJ)](people-without-health-insurance-07304.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07304>
+- [People Without Health Insurance in ZIP Code 07305 (Jersey City, NJ)](people-without-health-insurance-07305.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07305>
+- [People Without Health Insurance in ZIP Code 07307 (Jersey City, NJ)](people-without-health-insurance-07307.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07307>
+- [People Without Health Insurance in ZIP Code 07410 (Fair Lawn, NJ)](people-without-health-insurance-07410.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07410>
+- [People Without Health Insurance in ZIP Code 07753 (Neptune, NJ)](people-without-health-insurance-07753.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07753>
+- [People Without Health Insurance in ZIP Code 07960 (Morristown, NJ)](people-without-health-insurance-07960.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07960>
+- [People Without Health Insurance in ZIP Code 08012 (Blackwood, NJ)](people-without-health-insurance-08012.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08012>
+- [People Without Health Insurance in ZIP Code 08016 (Burlington, NJ)](people-without-health-insurance-08016.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08016>
+- [People Without Health Insurance in ZIP Code 08080 (Sewell, NJ)](people-without-health-insurance-08080.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08080>
+- [People Without Health Insurance in ZIP Code 08302 (Bridgeton, NJ)](people-without-health-insurance-08302.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08302>
+- [People Without Health Insurance in ZIP Code 08401 (Atlantic City, NJ)](people-without-health-insurance-08401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08401>
+- [People Without Health Insurance in ZIP Code 08540 (Princeton, NJ)](people-without-health-insurance-08540.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08540>
+- [People Without Health Insurance in ZIP Code 08753 (Toms River, NJ)](people-without-health-insurance-08753.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08753>
+- [People Without Health Insurance in ZIP Code 08807 (Bridgewater, NJ)](people-without-health-insurance-08807.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08807>
+- [People Without Health Insurance in ZIP Code 08831 (Monroe Township, NJ)](people-without-health-insurance-08831.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08831>
+- [People Without Health Insurance in ZIP Code 08873 (Somerset, NJ)](people-without-health-insurance-08873.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08873>
+- [People Without Health Insurance in ZIP Code 08901 (New Brunswick, NJ)](people-without-health-insurance-08901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08901>
+- [People Without Health Insurance in ZIP Code 10003 (New York, NY)](people-without-health-insurance-10003.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10003>
+- [People Without Health Insurance in ZIP Code 10009 (New York, NY)](people-without-health-insurance-10009.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10009>
+- [People Without Health Insurance in ZIP Code 10024 (New York, NY)](people-without-health-insurance-10024.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10024>
+- [People Without Health Insurance in ZIP Code 10031 (New York, NY)](people-without-health-insurance-10031.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10031>
+- [People Without Health Insurance in ZIP Code 10312 (Staten Island, NY)](people-without-health-insurance-10312.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10312>
+- [People Without Health Insurance in ZIP Code 10314 (Staten Island, NY)](people-without-health-insurance-10314.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10314>
+- [People Without Health Insurance in ZIP Code 10453 (Bronx, NY)](people-without-health-insurance-10453.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10453>
+- [People Without Health Insurance in ZIP Code 10460 (Bronx, NY)](people-without-health-insurance-10460.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10460>
+- [People Without Health Insurance in ZIP Code 10473 (Bronx, NY)](people-without-health-insurance-10473.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10473>
+- [People Without Health Insurance in ZIP Code 10977 (Spring Valley, NY)](people-without-health-insurance-10977.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10977>
+- [People Without Health Insurance in ZIP Code 11215 (Brooklyn, NY)](people-without-health-insurance-11215.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11215>
+- [People Without Health Insurance in ZIP Code 11219 (Brooklyn, NY)](people-without-health-insurance-11219.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11219>
+- [People Without Health Insurance in ZIP Code 11223 (Brooklyn, NY)](people-without-health-insurance-11223.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11223>
+- [People Without Health Insurance in ZIP Code 11226 (Brooklyn, NY)](people-without-health-insurance-11226.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11226>
+- [People Without Health Insurance in ZIP Code 11229 (Brooklyn, NY)](people-without-health-insurance-11229.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11229>
+- [People Without Health Insurance in ZIP Code 11230 (Brooklyn, NY)](people-without-health-insurance-11230.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11230>
+- [People Without Health Insurance in ZIP Code 11234 (Brooklyn, NY)](people-without-health-insurance-11234.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11234>
+- [People Without Health Insurance in ZIP Code 11368 (Corona, NY)](people-without-health-insurance-11368.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11368>
+- [People Without Health Insurance in ZIP Code 11373 (Elmhurst, NY)](people-without-health-insurance-11373.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11373>
+- [People Without Health Insurance in ZIP Code 11435 (Jamaica, NY)](people-without-health-insurance-11435.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11435>
+- [People Without Health Insurance in ZIP Code 12550 (Newburgh, NY)](people-without-health-insurance-12550.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/12550>
+- [People Without Health Insurance in ZIP Code 15237 (Pittsburgh, PA)](people-without-health-insurance-15237.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/15237>
+- [People Without Health Insurance in ZIP Code 15301 (Washington, PA)](people-without-health-insurance-15301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/15301>
+- [People Without Health Insurance in ZIP Code 15317 (Canonsburg, PA)](people-without-health-insurance-15317.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/15317>
+- [People Without Health Insurance in ZIP Code 16001 (Butler, PA)](people-without-health-insurance-16001.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/16001>
+- [People Without Health Insurance in ZIP Code 16801 (State College, PA)](people-without-health-insurance-16801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/16801>
+- [People Without Health Insurance in ZIP Code 17011 (Camp Hill, PA)](people-without-health-insurance-17011.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17011>
+- [People Without Health Insurance in ZIP Code 17013 (Carlisle, PA)](people-without-health-insurance-17013.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17013>
+- [People Without Health Insurance in ZIP Code 17042 (Lebanon, PA)](people-without-health-insurance-17042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17042>
+- [People Without Health Insurance in ZIP Code 17050 (Mechanicsburg, PA)](people-without-health-insurance-17050.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17050>
+- [People Without Health Insurance in ZIP Code 17111 (Harrisburg, PA)](people-without-health-insurance-17111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17111>
+- [People Without Health Insurance in ZIP Code 17331 (Hanover, PA)](people-without-health-insurance-17331.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17331>
+- [People Without Health Insurance in ZIP Code 17402 (York, PA)](people-without-health-insurance-17402.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17402>
+- [People Without Health Insurance in ZIP Code 18015 (Bethlehem, PA)](people-without-health-insurance-18015.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/18015>
+- [People Without Health Insurance in ZIP Code 18017 (Bethlehem, PA)](people-without-health-insurance-18017.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/18017>
+- [People Without Health Insurance in ZIP Code 18103 (Allentown, PA)](people-without-health-insurance-18103.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/18103>
+- [People Without Health Insurance in ZIP Code 18974 (Warminster, PA)](people-without-health-insurance-18974.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/18974>
+- [People Without Health Insurance in ZIP Code 19047 (Langhorne, PA)](people-without-health-insurance-19047.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19047>
+- [People Without Health Insurance in ZIP Code 19067 (Morrisville, PA)](people-without-health-insurance-19067.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19067>
+- [People Without Health Insurance in ZIP Code 19083 (Havertown, PA)](people-without-health-insurance-19083.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19083>
+- [People Without Health Insurance in ZIP Code 19104 (Philadelphia, PA)](people-without-health-insurance-19104.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19104>
+- [People Without Health Insurance in ZIP Code 19124 (Philadelphia, PA)](people-without-health-insurance-19124.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19124>
+- [People Without Health Insurance in ZIP Code 19128 (Philadelphia, PA)](people-without-health-insurance-19128.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19128>
+- [People Without Health Insurance in ZIP Code 19135 (Philadelphia, PA)](people-without-health-insurance-19135.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19135>
+- [People Without Health Insurance in ZIP Code 19136 (Philadelphia, PA)](people-without-health-insurance-19136.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19136>
+- [People Without Health Insurance in ZIP Code 19140 (Philadelphia, PA)](people-without-health-insurance-19140.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19140>
+- [People Without Health Insurance in ZIP Code 19144 (Philadelphia, PA)](people-without-health-insurance-19144.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19144>
+- [People Without Health Insurance in ZIP Code 19145 (Philadelphia, PA)](people-without-health-insurance-19145.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19145>
+- [People Without Health Insurance in ZIP Code 19320 (Coatesville, PA)](people-without-health-insurance-19320.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19320>
+- [People Without Health Insurance in ZIP Code 19401 (Norristown, PA)](people-without-health-insurance-19401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19401>
+- [People Without Health Insurance in ZIP Code 19403 (Norristown, PA)](people-without-health-insurance-19403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19403>
+- [People Without Health Insurance in ZIP Code 19464 (Pottstown, PA)](people-without-health-insurance-19464.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19464>
+- [People Without Health Insurance in ZIP Code 19606 (Reading, PA)](people-without-health-insurance-19606.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19606>
+- [People Without Health Insurance in ZIP Code 19701 (Bear, DE)](people-without-health-insurance-19701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19701>
+- [People Without Health Insurance in ZIP Code 19703 (Claymont, DE)](people-without-health-insurance-19703.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19703>
+- [People Without Health Insurance in ZIP Code 19706 (Delaware City, DE)](people-without-health-insurance-19706.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19706>
+- [People Without Health Insurance in ZIP Code 19717 (Newark, DE)](people-without-health-insurance-19717.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19717>
+- [People Without Health Insurance in ZIP Code 19734 (Townsend, DE)](people-without-health-insurance-19734.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19734>
+- [People Without Health Insurance in ZIP Code 19803 (Wilmington, DE)](people-without-health-insurance-19803.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19803>
+- [People Without Health Insurance in ZIP Code 19805 (Wilmington, DE)](people-without-health-insurance-19805.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19805>
+- [People Without Health Insurance in ZIP Code 19806 (Wilmington, DE)](people-without-health-insurance-19806.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19806>
+- [People Without Health Insurance in ZIP Code 19809 (Wilmington, DE)](people-without-health-insurance-19809.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19809>
+- [People Without Health Insurance in ZIP Code 19930 (Bethany Beach, DE)](people-without-health-insurance-19930.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19930>
+- [People Without Health Insurance in ZIP Code 19934 (Camden Wyoming, DE)](people-without-health-insurance-19934.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19934>
+- [People Without Health Insurance in ZIP Code 19940 (Delmar, DE)](people-without-health-insurance-19940.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19940>
+- [People Without Health Insurance in ZIP Code 19947 (Georgetown, DE)](people-without-health-insurance-19947.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19947>
+- [People Without Health Insurance in ZIP Code 19950 (Greenwood, DE)](people-without-health-insurance-19950.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19950>
+- [People Without Health Insurance in ZIP Code 19951 (Harbeson, DE)](people-without-health-insurance-19951.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19951>
+- [People Without Health Insurance in ZIP Code 19953 (Hartly, DE)](people-without-health-insurance-19953.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19953>
+- [People Without Health Insurance in ZIP Code 19962 (Magnolia, DE)](people-without-health-insurance-19962.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19962>
+- [People Without Health Insurance in ZIP Code 19966 (Millsboro, DE)](people-without-health-insurance-19966.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19966>
+- [People Without Health Insurance in ZIP Code 19968 (Milton, DE)](people-without-health-insurance-19968.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19968>
+- [People Without Health Insurance in ZIP Code 19975 (Selbyville, DE)](people-without-health-insurance-19975.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19975>
+- [People Without Health Insurance in ZIP Code 19977 (Smyrna, DE)](people-without-health-insurance-19977.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19977>
+- [People Without Health Insurance in ZIP Code 20002 (Washington, DC)](people-without-health-insurance-20002.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20002>
+- [People Without Health Insurance in ZIP Code 20003 (Washington, DC)](people-without-health-insurance-20003.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20003>
+- [People Without Health Insurance in ZIP Code 20005 (Washington, DC)](people-without-health-insurance-20005.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20005>
+- [People Without Health Insurance in ZIP Code 20006 (Washington, DC)](people-without-health-insurance-20006.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20006>
+- [People Without Health Insurance in ZIP Code 20009 (Washington, DC)](people-without-health-insurance-20009.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20009>
+- [People Without Health Insurance in ZIP Code 20011 (Washington, DC)](people-without-health-insurance-20011.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20011>
+- [People Without Health Insurance in ZIP Code 20012 (Washington, DC)](people-without-health-insurance-20012.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20012>
+- [People Without Health Insurance in ZIP Code 20019 (Washington, DC)](people-without-health-insurance-20019.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20019>
+- [People Without Health Insurance in ZIP Code 20020 (Washington, DC)](people-without-health-insurance-20020.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20020>
+- [People Without Health Insurance in ZIP Code 20024 (Washington, DC)](people-without-health-insurance-20024.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20024>
+- [People Without Health Insurance in ZIP Code 20032 (Washington, DC)](people-without-health-insurance-20032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20032>
+- [People Without Health Insurance in ZIP Code 20036 (Washington, DC)](people-without-health-insurance-20036.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20036>
+- [People Without Health Insurance in ZIP Code 20037 (Washington, DC)](people-without-health-insurance-20037.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20037>
+- [People Without Health Insurance in ZIP Code 20109 (Manassas, VA)](people-without-health-insurance-20109.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20109>
+- [People Without Health Insurance in ZIP Code 20110 (Manassas, VA)](people-without-health-insurance-20110.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20110>
+- [People Without Health Insurance in ZIP Code 20111 (Manassas, VA)](people-without-health-insurance-20111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20111>
+- [People Without Health Insurance in ZIP Code 20155 (Gainesville, VA)](people-without-health-insurance-20155.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20155>
+- [People Without Health Insurance in ZIP Code 20164 (Sterling, VA)](people-without-health-insurance-20164.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20164>
+- [People Without Health Insurance in ZIP Code 20175 (Leesburg, VA)](people-without-health-insurance-20175.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20175>
+- [People Without Health Insurance in ZIP Code 20735 (Clinton, MD)](people-without-health-insurance-20735.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20735>
+- [People Without Health Insurance in ZIP Code 20747 (District Heights, MD)](people-without-health-insurance-20747.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20747>
+- [People Without Health Insurance in ZIP Code 20748 (Temple Hills, MD)](people-without-health-insurance-20748.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20748>
+- [People Without Health Insurance in ZIP Code 20772 (Upper Marlboro, MD)](people-without-health-insurance-20772.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20772>
+- [People Without Health Insurance in ZIP Code 20782 (Hyattsville, MD)](people-without-health-insurance-20782.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20782>
+- [People Without Health Insurance in ZIP Code 20783 (Hyattsville, MD)](people-without-health-insurance-20783.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20783>
+- [People Without Health Insurance in ZIP Code 20817 (Bethesda, MD)](people-without-health-insurance-20817.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20817>
+- [People Without Health Insurance in ZIP Code 20850 (Rockville, MD)](people-without-health-insurance-20850.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20850>
+- [People Without Health Insurance in ZIP Code 20853 (Rockville, MD)](people-without-health-insurance-20853.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20853>
+- [People Without Health Insurance in ZIP Code 20854 (Potomac, MD)](people-without-health-insurance-20854.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20854>
+- [People Without Health Insurance in ZIP Code 20902 (Silver Spring, MD)](people-without-health-insurance-20902.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20902>
+- [People Without Health Insurance in ZIP Code 21014 (Bel Air, MD)](people-without-health-insurance-21014.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21014>
+- [People Without Health Insurance in ZIP Code 21043 (Ellicott City, MD)](people-without-health-insurance-21043.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21043>
+- [People Without Health Insurance in ZIP Code 21075 (Elkridge, MD)](people-without-health-insurance-21075.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21075>
+- [People Without Health Insurance in ZIP Code 21136 (Reisterstown, MD)](people-without-health-insurance-21136.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21136>
+- [People Without Health Insurance in ZIP Code 21157 (Westminster, MD)](people-without-health-insurance-21157.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21157>
+- [People Without Health Insurance in ZIP Code 21206 (Baltimore, MD)](people-without-health-insurance-21206.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21206>
+- [People Without Health Insurance in ZIP Code 21207 (Gwynn Oak, MD)](people-without-health-insurance-21207.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21207>
+- [People Without Health Insurance in ZIP Code 21222 (Dundalk, MD)](people-without-health-insurance-21222.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21222>
+- [People Without Health Insurance in ZIP Code 21224 (Baltimore, MD)](people-without-health-insurance-21224.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21224>
+- [People Without Health Insurance in ZIP Code 21225 (Brooklyn, MD)](people-without-health-insurance-21225.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21225>
+- [People Without Health Insurance in ZIP Code 21227 (Halethorpe, MD)](people-without-health-insurance-21227.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21227>
+- [People Without Health Insurance in ZIP Code 21234 (Parkville, MD)](people-without-health-insurance-21234.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21234>
+- [People Without Health Insurance in ZIP Code 21237 (Rosedale, MD)](people-without-health-insurance-21237.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21237>
+- [People Without Health Insurance in ZIP Code 21401 (Annapolis, MD)](people-without-health-insurance-21401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21401>
+- [People Without Health Insurance in ZIP Code 21403 (Annapolis, MD)](people-without-health-insurance-21403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21403>
+- [People Without Health Insurance in ZIP Code 21702 (Frederick, MD)](people-without-health-insurance-21702.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21702>
+- [People Without Health Insurance in ZIP Code 21784 (Sykesville, MD)](people-without-health-insurance-21784.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21784>
+- [People Without Health Insurance in ZIP Code 22015 (Burke, VA)](people-without-health-insurance-22015.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22015>
+- [People Without Health Insurance in ZIP Code 22030 (Fairfax, VA)](people-without-health-insurance-22030.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22030>
+- [People Without Health Insurance in ZIP Code 22031 (Fairfax, VA)](people-without-health-insurance-22031.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22031>
+- [People Without Health Insurance in ZIP Code 22033 (Fairfax, VA)](people-without-health-insurance-22033.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22033>
+- [People Without Health Insurance in ZIP Code 22042 (Falls Church, VA)](people-without-health-insurance-22042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22042>
+- [People Without Health Insurance in ZIP Code 22079 (Lorton, VA)](people-without-health-insurance-22079.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22079>
+- [People Without Health Insurance in ZIP Code 22309 (Alexandria, VA)](people-without-health-insurance-22309.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22309>
+- [People Without Health Insurance in ZIP Code 22314 (Alexandria, VA)](people-without-health-insurance-22314.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22314>
+- [People Without Health Insurance in ZIP Code 22405 (Fredericksburg, VA)](people-without-health-insurance-22405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22405>
+- [People Without Health Insurance in ZIP Code 22630 (Front Royal, VA)](people-without-health-insurance-22630.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22630>
+- [People Without Health Insurance in ZIP Code 23060 (Glen Allen, VA)](people-without-health-insurance-23060.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23060>
+- [People Without Health Insurance in ZIP Code 23112 (Midlothian, VA)](people-without-health-insurance-23112.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23112>
+- [People Without Health Insurance in ZIP Code 23116 (Mechanicsville, VA)](people-without-health-insurance-23116.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23116>
+- [People Without Health Insurance in ZIP Code 23185 (Williamsburg, VA)](people-without-health-insurance-23185.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23185>
+- [People Without Health Insurance in ZIP Code 23225 (Richmond, VA)](people-without-health-insurance-23225.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23225>
+- [People Without Health Insurance in ZIP Code 23228 (Henrico, VA)](people-without-health-insurance-23228.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23228>
+- [People Without Health Insurance in ZIP Code 23229 (Henrico, VA)](people-without-health-insurance-23229.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23229>
+- [People Without Health Insurance in ZIP Code 23322 (Chesapeake, VA)](people-without-health-insurance-23322.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23322>
+- [People Without Health Insurance in ZIP Code 23434 (Suffolk, VA)](people-without-health-insurance-23434.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23434>
+- [People Without Health Insurance in ZIP Code 23453 (Virginia Beach, VA)](people-without-health-insurance-23453.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23453>
+- [People Without Health Insurance in ZIP Code 23455 (Virginia Beach, VA)](people-without-health-insurance-23455.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23455>
+- [People Without Health Insurance in ZIP Code 23462 (Virginia Beach, VA)](people-without-health-insurance-23462.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23462>
+- [People Without Health Insurance in ZIP Code 23602 (Newport News, VA)](people-without-health-insurance-23602.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23602>
+- [People Without Health Insurance in ZIP Code 24018 (Roanoke, VA)](people-without-health-insurance-24018.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/24018>
+- [People Without Health Insurance in ZIP Code 24701 (Bluefield, WV)](people-without-health-insurance-24701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/24701>
+- [People Without Health Insurance in ZIP Code 24901 (Lewisburg, WV)](people-without-health-insurance-24901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/24901>
+- [People Without Health Insurance in ZIP Code 25064 (Dunbar, WV)](people-without-health-insurance-25064.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25064>
+- [People Without Health Insurance in ZIP Code 25143 (Nitro, WV)](people-without-health-insurance-25143.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25143>
+- [People Without Health Insurance in ZIP Code 25276 (Spencer, WV)](people-without-health-insurance-25276.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25276>
+- [People Without Health Insurance in ZIP Code 25302 (Charleston, WV)](people-without-health-insurance-25302.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25302>
+- [People Without Health Insurance in ZIP Code 25303 (South Charleston, WV)](people-without-health-insurance-25303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25303>
+- [People Without Health Insurance in ZIP Code 25306 (Charleston, WV)](people-without-health-insurance-25306.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25306>
+- [People Without Health Insurance in ZIP Code 25401 (Martinsburg, WV)](people-without-health-insurance-25401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25401>
+- [People Without Health Insurance in ZIP Code 25419 (Falling Waters, WV)](people-without-health-insurance-25419.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25419>
+- [People Without Health Insurance in ZIP Code 25425 (Harpers Ferry, WV)](people-without-health-insurance-25425.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25425>
+- [People Without Health Insurance in ZIP Code 25504 (Barboursville, WV)](people-without-health-insurance-25504.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25504>
+- [People Without Health Insurance in ZIP Code 25541 (Milton, WV)](people-without-health-insurance-25541.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25541>
+- [People Without Health Insurance in ZIP Code 25550 (Point Pleasant, WV)](people-without-health-insurance-25550.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25550>
+- [People Without Health Insurance in ZIP Code 25813 (Beaver, WV)](people-without-health-insurance-25813.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25813>
+- [People Without Health Insurance in ZIP Code 25840 (Fayetteville, WV)](people-without-health-insurance-25840.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25840>
+- [People Without Health Insurance in ZIP Code 26003 (Wheeling, WV)](people-without-health-insurance-26003.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26003>
+- [People Without Health Insurance in ZIP Code 26070 (Wellsburg, WV)](people-without-health-insurance-26070.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26070>
+- [People Without Health Insurance in ZIP Code 26104 (Parkersburg, WV)](people-without-health-insurance-26104.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26104>
+- [People Without Health Insurance in ZIP Code 26155 (New Martinsville, WV)](people-without-health-insurance-26155.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26155>
+- [People Without Health Insurance in ZIP Code 26301 (Clarksburg, WV)](people-without-health-insurance-26301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26301>
+- [People Without Health Insurance in ZIP Code 26525 (Bruceton Mills, WV)](people-without-health-insurance-26525.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26525>
+- [People Without Health Insurance in ZIP Code 26651 (Summersville, WV)](people-without-health-insurance-26651.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26651>
+- [People Without Health Insurance in ZIP Code 27106 (Winston-Salem, NC)](people-without-health-insurance-27106.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27106>
+- [People Without Health Insurance in ZIP Code 27215 (Burlington, NC)](people-without-health-insurance-27215.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27215>
+- [People Without Health Insurance in ZIP Code 27284 (Kernersville, NC)](people-without-health-insurance-27284.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27284>
+- [People Without Health Insurance in ZIP Code 27330 (Sanford, NC)](people-without-health-insurance-27330.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27330>
+- [People Without Health Insurance in ZIP Code 27406 (Greensboro, NC)](people-without-health-insurance-27406.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27406>
+- [People Without Health Insurance in ZIP Code 27502 (Apex, NC)](people-without-health-insurance-27502.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27502>
+- [People Without Health Insurance in ZIP Code 27516 (Chapel Hill, NC)](people-without-health-insurance-27516.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27516>
+- [People Without Health Insurance in ZIP Code 27520 (Clayton, NC)](people-without-health-insurance-27520.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27520>
+- [People Without Health Insurance in ZIP Code 27560 (Morrisville, NC)](people-without-health-insurance-27560.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27560>
+- [People Without Health Insurance in ZIP Code 27606 (Raleigh, NC)](people-without-health-insurance-27606.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27606>
+- [People Without Health Insurance in ZIP Code 27613 (Raleigh, NC)](people-without-health-insurance-27613.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27613>
+- [People Without Health Insurance in ZIP Code 27616 (Raleigh, NC)](people-without-health-insurance-27616.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27616>
+- [People Without Health Insurance in ZIP Code 27707 (Durham, NC)](people-without-health-insurance-27707.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27707>
+- [People Without Health Insurance in ZIP Code 27909 (Elizabeth City, NC)](people-without-health-insurance-27909.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27909>
+- [People Without Health Insurance in ZIP Code 28173 (Waxhaw, NC)](people-without-health-insurance-28173.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28173>
+- [People Without Health Insurance in ZIP Code 28208 (Charlotte, NC)](people-without-health-insurance-28208.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28208>
+- [People Without Health Insurance in ZIP Code 28213 (Charlotte, NC)](people-without-health-insurance-28213.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28213>
+- [People Without Health Insurance in ZIP Code 28226 (Charlotte, NC)](people-without-health-insurance-28226.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28226>
+- [People Without Health Insurance in ZIP Code 28262 (Charlotte, NC)](people-without-health-insurance-28262.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28262>
+- [People Without Health Insurance in ZIP Code 28277 (Charlotte, NC)](people-without-health-insurance-28277.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28277>
+- [People Without Health Insurance in ZIP Code 28306 (Fayetteville, NC)](people-without-health-insurance-28306.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28306>
+- [People Without Health Insurance in ZIP Code 28412 (Wilmington, NC)](people-without-health-insurance-28412.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28412>
+- [People Without Health Insurance in ZIP Code 28451 (Leland, NC)](people-without-health-insurance-28451.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28451>
+- [People Without Health Insurance in ZIP Code 28546 (Jacksonville, NC)](people-without-health-insurance-28546.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28546>
+- [People Without Health Insurance in ZIP Code 28655 (Morganton, NC)](people-without-health-insurance-28655.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28655>
+- [People Without Health Insurance in ZIP Code 28806 (Asheville, NC)](people-without-health-insurance-28806.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28806>
+- [People Without Health Insurance in ZIP Code 29016 (Blythewood, SC)](people-without-health-insurance-29016.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29016>
+- [People Without Health Insurance in ZIP Code 29045 (Elgin, SC)](people-without-health-insurance-29045.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29045>
+- [People Without Health Insurance in ZIP Code 29072 (Lexington, SC)](people-without-health-insurance-29072.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29072>
+- [People Without Health Insurance in ZIP Code 29073 (Lexington, SC)](people-without-health-insurance-29073.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29073>
+- [People Without Health Insurance in ZIP Code 29316 (Boiling Springs, SC)](people-without-health-insurance-29316.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29316>
+- [People Without Health Insurance in ZIP Code 29405 (North Charleston, SC)](people-without-health-insurance-29405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29405>
+- [People Without Health Insurance in ZIP Code 29455 (Johns Island, SC)](people-without-health-insurance-29455.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29455>
+- [People Without Health Insurance in ZIP Code 29456 (Ladson, SC)](people-without-health-insurance-29456.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29456>
+- [People Without Health Insurance in ZIP Code 29464 (Mount Pleasant, SC)](people-without-health-insurance-29464.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29464>
+- [People Without Health Insurance in ZIP Code 29505 (Florence, SC)](people-without-health-insurance-29505.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29505>
+- [People Without Health Insurance in ZIP Code 29527 (Conway, SC)](people-without-health-insurance-29527.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29527>
+- [People Without Health Insurance in ZIP Code 29550 (Hartsville, SC)](people-without-health-insurance-29550.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29550>
+- [People Without Health Insurance in ZIP Code 29607 (Greenville, SC)](people-without-health-insurance-29607.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29607>
+- [People Without Health Insurance in ZIP Code 29651 (Greer, SC)](people-without-health-insurance-29651.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29651>
+- [People Without Health Insurance in ZIP Code 29681 (Simpsonville, SC)](people-without-health-insurance-29681.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29681>
+- [People Without Health Insurance in ZIP Code 29687 (Taylors, SC)](people-without-health-insurance-29687.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29687>
+- [People Without Health Insurance in ZIP Code 29708 (Fort Mill, SC)](people-without-health-insurance-29708.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29708>
+- [People Without Health Insurance in ZIP Code 29803 (Aiken, SC)](people-without-health-insurance-29803.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29803>
+- [People Without Health Insurance in ZIP Code 29910 (Bluffton, SC)](people-without-health-insurance-29910.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29910>
+- [People Without Health Insurance in ZIP Code 30022 (Alpharetta, GA)](people-without-health-insurance-30022.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30022>
+- [People Without Health Insurance in ZIP Code 30034 (Decatur, GA)](people-without-health-insurance-30034.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30034>
+- [People Without Health Insurance in ZIP Code 30040 (Cumming, GA)](people-without-health-insurance-30040.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30040>
+- [People Without Health Insurance in ZIP Code 30043 (Lawrenceville, GA)](people-without-health-insurance-30043.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30043>
+- [People Without Health Insurance in ZIP Code 30058 (Lithonia, GA)](people-without-health-insurance-30058.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30058>
+- [People Without Health Insurance in ZIP Code 30064 (Marietta, GA)](people-without-health-insurance-30064.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30064>
+- [People Without Health Insurance in ZIP Code 30075 (Roswell, GA)](people-without-health-insurance-30075.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30075>
+- [People Without Health Insurance in ZIP Code 30076 (Roswell, GA)](people-without-health-insurance-30076.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30076>
+- [People Without Health Insurance in ZIP Code 30083 (Stone Mountain, GA)](people-without-health-insurance-30083.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30083>
+- [People Without Health Insurance in ZIP Code 30097 (Duluth, GA)](people-without-health-insurance-30097.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30097>
+- [People Without Health Insurance in ZIP Code 30102 (Acworth, GA)](people-without-health-insurance-30102.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30102>
+- [People Without Health Insurance in ZIP Code 30114 (Canton, GA)](people-without-health-insurance-30114.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30114>
+- [People Without Health Insurance in ZIP Code 30115 (Canton, GA)](people-without-health-insurance-30115.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30115>
+- [People Without Health Insurance in ZIP Code 30126 (Mableton, GA)](people-without-health-insurance-30126.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30126>
+- [People Without Health Insurance in ZIP Code 30157 (Dallas, GA)](people-without-health-insurance-30157.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30157>
+- [People Without Health Insurance in ZIP Code 30188 (Woodstock, GA)](people-without-health-insurance-30188.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30188>
+- [People Without Health Insurance in ZIP Code 30213 (Fairburn, GA)](people-without-health-insurance-30213.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30213>
+- [People Without Health Insurance in ZIP Code 30253 (Mcdonough, GA)](people-without-health-insurance-30253.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30253>
+- [People Without Health Insurance in ZIP Code 30318 (Atlanta, GA)](people-without-health-insurance-30318.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30318>
+- [People Without Health Insurance in ZIP Code 30319 (Atlanta, GA)](people-without-health-insurance-30319.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30319>
+- [People Without Health Insurance in ZIP Code 30458 (Statesboro, GA)](people-without-health-insurance-30458.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30458>
+- [People Without Health Insurance in ZIP Code 30701 (Calhoun, GA)](people-without-health-insurance-30701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30701>
+- [People Without Health Insurance in ZIP Code 30809 (Evans, GA)](people-without-health-insurance-30809.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30809>
+- [People Without Health Insurance in ZIP Code 30815 (Hephzibah, GA)](people-without-health-insurance-30815.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30815>
+- [People Without Health Insurance in ZIP Code 30909 (Augusta, GA)](people-without-health-insurance-30909.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30909>
+- [People Without Health Insurance in ZIP Code 31061 (Milledgeville, GA)](people-without-health-insurance-31061.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/31061>
+- [People Without Health Insurance in ZIP Code 31313 (Hinesville, GA)](people-without-health-insurance-31313.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/31313>
+- [People Without Health Insurance in ZIP Code 32068 (Middleburg, FL)](people-without-health-insurance-32068.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32068>
+- [People Without Health Insurance in ZIP Code 32092 (Saint Augustine, FL)](people-without-health-insurance-32092.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32092>
+- [People Without Health Insurance in ZIP Code 32246 (Jacksonville, FL)](people-without-health-insurance-32246.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32246>
+- [People Without Health Insurance in ZIP Code 32259 (Saint Johns, FL)](people-without-health-insurance-32259.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32259>
+- [People Without Health Insurance in ZIP Code 32808 (Orlando, FL)](people-without-health-insurance-32808.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32808>
+- [People Without Health Insurance in ZIP Code 32837 (Orlando, FL)](people-without-health-insurance-32837.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32837>
+- [People Without Health Insurance in ZIP Code 33015 (Hialeah, FL)](people-without-health-insurance-33015.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33015>
+- [People Without Health Insurance in ZIP Code 33023 (Hollywood, FL)](people-without-health-insurance-33023.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33023>
+- [People Without Health Insurance in ZIP Code 33024 (Hollywood, FL)](people-without-health-insurance-33024.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33024>
+- [People Without Health Insurance in ZIP Code 33064 (Pompano Beach, FL)](people-without-health-insurance-33064.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33064>
+- [People Without Health Insurance in ZIP Code 33068 (Pompano Beach, FL)](people-without-health-insurance-33068.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33068>
+- [People Without Health Insurance in ZIP Code 33125 (Miami, FL)](people-without-health-insurance-33125.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33125>
+- [People Without Health Insurance in ZIP Code 33142 (Miami, FL)](people-without-health-insurance-33142.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33142>
+- [People Without Health Insurance in ZIP Code 33161 (Miami, FL)](people-without-health-insurance-33161.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33161>
+- [People Without Health Insurance in ZIP Code 33178 (Miami, FL)](people-without-health-insurance-33178.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33178>
+- [People Without Health Insurance in ZIP Code 33196 (Miami, FL)](people-without-health-insurance-33196.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33196>
+- [People Without Health Insurance in ZIP Code 33311 (Fort Lauderdale, FL)](people-without-health-insurance-33311.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33311>
+- [People Without Health Insurance in ZIP Code 33511 (Brandon, FL)](people-without-health-insurance-33511.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33511>
+- [People Without Health Insurance in ZIP Code 33647 (Tampa, FL)](people-without-health-insurance-33647.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33647>
+- [People Without Health Insurance in ZIP Code 33844 (Haines City, FL)](people-without-health-insurance-33844.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33844>
+- [People Without Health Insurance in ZIP Code 34744 (Kissimmee, FL)](people-without-health-insurance-34744.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/34744>
+- [People Without Health Insurance in ZIP Code 34787 (Winter Garden, FL)](people-without-health-insurance-34787.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/34787>
+- [People Without Health Insurance in ZIP Code 35007 (Alabaster, AL)](people-without-health-insurance-35007.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35007>
+- [People Without Health Insurance in ZIP Code 35022 (Bessemer, AL)](people-without-health-insurance-35022.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35022>
+- [People Without Health Insurance in ZIP Code 35040 (Calera, AL)](people-without-health-insurance-35040.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35040>
+- [People Without Health Insurance in ZIP Code 35080 (Helena, AL)](people-without-health-insurance-35080.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35080>
+- [People Without Health Insurance in ZIP Code 35111 (Mc Calla, AL)](people-without-health-insurance-35111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35111>
+- [People Without Health Insurance in ZIP Code 35160 (Talladega, AL)](people-without-health-insurance-35160.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35160>
+- [People Without Health Insurance in ZIP Code 35216 (Birmingham, AL)](people-without-health-insurance-35216.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35216>
+- [People Without Health Insurance in ZIP Code 35401 (Tuscaloosa, AL)](people-without-health-insurance-35401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35401>
+- [People Without Health Insurance in ZIP Code 35603 (Decatur, AL)](people-without-health-insurance-35603.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35603>
+- [People Without Health Insurance in ZIP Code 35749 (Harvest, AL)](people-without-health-insurance-35749.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35749>
+- [People Without Health Insurance in ZIP Code 35758 (Madison, AL)](people-without-health-insurance-35758.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35758>
+- [People Without Health Insurance in ZIP Code 35801 (Huntsville, AL)](people-without-health-insurance-35801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35801>
+- [People Without Health Insurance in ZIP Code 35803 (Huntsville, AL)](people-without-health-insurance-35803.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35803>
+- [People Without Health Insurance in ZIP Code 36066 (Prattville, AL)](people-without-health-insurance-36066.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36066>
+- [People Without Health Insurance in ZIP Code 36303 (Dothan, AL)](people-without-health-insurance-36303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36303>
+- [People Without Health Insurance in ZIP Code 36360 (Ozark, AL)](people-without-health-insurance-36360.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36360>
+- [People Without Health Insurance in ZIP Code 36527 (Spanish Fort, AL)](people-without-health-insurance-36527.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36527>
+- [People Without Health Insurance in ZIP Code 36608 (Mobile, AL)](people-without-health-insurance-36608.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36608>
+- [People Without Health Insurance in ZIP Code 36867 (Phenix City, AL)](people-without-health-insurance-36867.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36867>
+- [People Without Health Insurance in ZIP Code 37013 (Antioch, TN)](people-without-health-insurance-37013.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37013>
+- [People Without Health Insurance in ZIP Code 37027 (Brentwood, TN)](people-without-health-insurance-37027.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37027>
+- [People Without Health Insurance in ZIP Code 37040 (Clarksville, TN)](people-without-health-insurance-37040.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37040>
+- [People Without Health Insurance in ZIP Code 37055 (Dickson, TN)](people-without-health-insurance-37055.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37055>
+- [People Without Health Insurance in ZIP Code 37122 (Mount Juliet, TN)](people-without-health-insurance-37122.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37122>
+- [People Without Health Insurance in ZIP Code 37128 (Murfreesboro, TN)](people-without-health-insurance-37128.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37128>
+- [People Without Health Insurance in ZIP Code 37129 (Murfreesboro, TN)](people-without-health-insurance-37129.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37129>
+- [People Without Health Insurance in ZIP Code 37130 (Murfreesboro, TN)](people-without-health-insurance-37130.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37130>
+- [People Without Health Insurance in ZIP Code 37174 (Spring Hill, TN)](people-without-health-insurance-37174.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37174>
+- [People Without Health Insurance in ZIP Code 37214 (Nashville, TN)](people-without-health-insurance-37214.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37214>
+- [People Without Health Insurance in ZIP Code 37312 (Cleveland, TN)](people-without-health-insurance-37312.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37312>
+- [People Without Health Insurance in ZIP Code 37323 (Cleveland, TN)](people-without-health-insurance-37323.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37323>
+- [People Without Health Insurance in ZIP Code 37343 (Hixson, TN)](people-without-health-insurance-37343.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37343>
+- [People Without Health Insurance in ZIP Code 37388 (Tullahoma, TN)](people-without-health-insurance-37388.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37388>
+- [People Without Health Insurance in ZIP Code 37601 (Johnson City, TN)](people-without-health-insurance-37601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37601>
+- [People Without Health Insurance in ZIP Code 37660 (Kingsport, TN)](people-without-health-insurance-37660.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37660>
+- [People Without Health Insurance in ZIP Code 37803 (Maryville, TN)](people-without-health-insurance-37803.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37803>
+- [People Without Health Insurance in ZIP Code 37921 (Knoxville, TN)](people-without-health-insurance-37921.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37921>
+- [People Without Health Insurance in ZIP Code 37922 (Knoxville, TN)](people-without-health-insurance-37922.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37922>
+- [People Without Health Insurance in ZIP Code 37923 (Knoxville, TN)](people-without-health-insurance-37923.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37923>
+- [People Without Health Insurance in ZIP Code 38017 (Collierville, TN)](people-without-health-insurance-38017.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38017>
+- [People Without Health Insurance in ZIP Code 38018 (Cordova, TN)](people-without-health-insurance-38018.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38018>
+- [People Without Health Insurance in ZIP Code 38111 (Memphis, TN)](people-without-health-insurance-38111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38111>
+- [People Without Health Insurance in ZIP Code 38118 (Memphis, TN)](people-without-health-insurance-38118.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38118>
+- [People Without Health Insurance in ZIP Code 38671 (Southaven, MS)](people-without-health-insurance-38671.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38671>
+- [People Without Health Insurance in ZIP Code 38732 (Cleveland, MS)](people-without-health-insurance-38732.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38732>
+- [People Without Health Insurance in ZIP Code 38901 (Grenada, MS)](people-without-health-insurance-38901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38901>
+- [People Without Health Insurance in ZIP Code 38930 (Greenwood, MS)](people-without-health-insurance-38930.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38930>
+- [People Without Health Insurance in ZIP Code 39047 (Brandon, MS)](people-without-health-insurance-39047.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39047>
+- [People Without Health Insurance in ZIP Code 39212 (Jackson, MS)](people-without-health-insurance-39212.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39212>
+- [People Without Health Insurance in ZIP Code 39307 (Meridian, MS)](people-without-health-insurance-39307.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39307>
+- [People Without Health Insurance in ZIP Code 39501 (Gulfport, MS)](people-without-health-insurance-39501.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39501>
+- [People Without Health Insurance in ZIP Code 39503 (Gulfport, MS)](people-without-health-insurance-39503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39503>
+- [People Without Health Insurance in ZIP Code 39520 (Bay Saint Louis, MS)](people-without-health-insurance-39520.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39520>
+- [People Without Health Insurance in ZIP Code 39553 (Gautier, MS)](people-without-health-insurance-39553.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39553>
+- [People Without Health Insurance in ZIP Code 39564 (Ocean Springs, MS)](people-without-health-insurance-39564.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39564>
+- [People Without Health Insurance in ZIP Code 39571 (Pass Christian, MS)](people-without-health-insurance-39571.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39571>
+- [People Without Health Insurance in ZIP Code 39574 (Saucier, MS)](people-without-health-insurance-39574.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39574>
+- [People Without Health Insurance in ZIP Code 40014 (Crestwood, KY)](people-without-health-insurance-40014.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40014>
+- [People Without Health Insurance in ZIP Code 40216 (Louisville, KY)](people-without-health-insurance-40216.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40216>
+- [People Without Health Insurance in ZIP Code 40219 (Louisville, KY)](people-without-health-insurance-40219.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40219>
+- [People Without Health Insurance in ZIP Code 40291 (Louisville, KY)](people-without-health-insurance-40291.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40291>
+- [People Without Health Insurance in ZIP Code 40330 (Harrodsburg, KY)](people-without-health-insurance-40330.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40330>
+- [People Without Health Insurance in ZIP Code 40422 (Danville, KY)](people-without-health-insurance-40422.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40422>
+- [People Without Health Insurance in ZIP Code 40475 (Richmond, KY)](people-without-health-insurance-40475.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40475>
+- [People Without Health Insurance in ZIP Code 40502 (Lexington, KY)](people-without-health-insurance-40502.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40502>
+- [People Without Health Insurance in ZIP Code 40503 (Lexington, KY)](people-without-health-insurance-40503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40503>
+- [People Without Health Insurance in ZIP Code 40504 (Lexington, KY)](people-without-health-insurance-40504.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40504>
+- [People Without Health Insurance in ZIP Code 41018 (Erlanger, KY)](people-without-health-insurance-41018.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/41018>
+- [People Without Health Insurance in ZIP Code 41042 (Florence, KY)](people-without-health-insurance-41042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/41042>
+- [People Without Health Insurance in ZIP Code 41051 (Independence, KY)](people-without-health-insurance-41051.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/41051>
+- [People Without Health Insurance in ZIP Code 41102 (Ashland, KY)](people-without-health-insurance-41102.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/41102>
+- [People Without Health Insurance in ZIP Code 42066 (Mayfield, KY)](people-without-health-insurance-42066.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42066>
+- [People Without Health Insurance in ZIP Code 42071 (Murray, KY)](people-without-health-insurance-42071.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42071>
+- [People Without Health Insurance in ZIP Code 42103 (Bowling Green, KY)](people-without-health-insurance-42103.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42103>
+- [People Without Health Insurance in ZIP Code 42420 (Henderson, KY)](people-without-health-insurance-42420.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42420>
+- [People Without Health Insurance in ZIP Code 42718 (Campbellsville, KY)](people-without-health-insurance-42718.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42718>
+- [People Without Health Insurance in ZIP Code 43015 (Delaware, OH)](people-without-health-insurance-43015.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43015>
+- [People Without Health Insurance in ZIP Code 43017 (Dublin, OH)](people-without-health-insurance-43017.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43017>
+- [People Without Health Insurance in ZIP Code 43123 (Grove City, OH)](people-without-health-insurance-43123.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43123>
+- [People Without Health Insurance in ZIP Code 43130 (Lancaster, OH)](people-without-health-insurance-43130.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43130>
+- [People Without Health Insurance in ZIP Code 43147 (Pickerington, OH)](people-without-health-insurance-43147.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43147>
+- [People Without Health Insurance in ZIP Code 43201 (Columbus, OH)](people-without-health-insurance-43201.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43201>
+- [People Without Health Insurance in ZIP Code 43204 (Columbus, OH)](people-without-health-insurance-43204.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43204>
+- [People Without Health Insurance in ZIP Code 43229 (Columbus, OH)](people-without-health-insurance-43229.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43229>
+- [People Without Health Insurance in ZIP Code 44122 (Beachwood, OH)](people-without-health-insurance-44122.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44122>
+- [People Without Health Insurance in ZIP Code 44130 (Cleveland, OH)](people-without-health-insurance-44130.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44130>
+- [People Without Health Insurance in ZIP Code 44281 (Wadsworth, OH)](people-without-health-insurance-44281.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44281>
+- [People Without Health Insurance in ZIP Code 45013 (Hamilton, OH)](people-without-health-insurance-45013.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45013>
+- [People Without Health Insurance in ZIP Code 45014 (Fairfield, OH)](people-without-health-insurance-45014.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45014>
+- [People Without Health Insurance in ZIP Code 45040 (Mason, OH)](people-without-health-insurance-45040.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45040>
+- [People Without Health Insurance in ZIP Code 45140 (Loveland, OH)](people-without-health-insurance-45140.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45140>
+- [People Without Health Insurance in ZIP Code 45601 (Chillicothe, OH)](people-without-health-insurance-45601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45601>
+- [People Without Health Insurance in ZIP Code 46032 (Carmel, IN)](people-without-health-insurance-46032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46032>
+- [People Without Health Insurance in ZIP Code 46062 (Noblesville, IN)](people-without-health-insurance-46062.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46062>
+- [People Without Health Insurance in ZIP Code 46077 (Zionsville, IN)](people-without-health-insurance-46077.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46077>
+- [People Without Health Insurance in ZIP Code 46131 (Franklin, IN)](people-without-health-insurance-46131.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46131>
+- [People Without Health Insurance in ZIP Code 46142 (Greenwood, IN)](people-without-health-insurance-46142.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46142>
+- [People Without Health Insurance in ZIP Code 46176 (Shelbyville, IN)](people-without-health-insurance-46176.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46176>
+- [People Without Health Insurance in ZIP Code 46218 (Indianapolis, IN)](people-without-health-insurance-46218.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46218>
+- [People Without Health Insurance in ZIP Code 46224 (Indianapolis, IN)](people-without-health-insurance-46224.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46224>
+- [People Without Health Insurance in ZIP Code 46226 (Indianapolis, IN)](people-without-health-insurance-46226.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46226>
+- [People Without Health Insurance in ZIP Code 46229 (Indianapolis, IN)](people-without-health-insurance-46229.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46229>
+- [People Without Health Insurance in ZIP Code 46235 (Indianapolis, IN)](people-without-health-insurance-46235.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46235>
+- [People Without Health Insurance in ZIP Code 46237 (Indianapolis, IN)](people-without-health-insurance-46237.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46237>
+- [People Without Health Insurance in ZIP Code 46254 (Indianapolis, IN)](people-without-health-insurance-46254.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46254>
+- [People Without Health Insurance in ZIP Code 46342 (Hobart, IN)](people-without-health-insurance-46342.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46342>
+- [People Without Health Insurance in ZIP Code 46368 (Portage, IN)](people-without-health-insurance-46368.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46368>
+- [People Without Health Insurance in ZIP Code 46383 (Valparaiso, IN)](people-without-health-insurance-46383.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46383>
+- [People Without Health Insurance in ZIP Code 46385 (Valparaiso, IN)](people-without-health-insurance-46385.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46385>
+- [People Without Health Insurance in ZIP Code 46514 (Elkhart, IN)](people-without-health-insurance-46514.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46514>
+- [People Without Health Insurance in ZIP Code 46750 (Huntington, IN)](people-without-health-insurance-46750.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46750>
+- [People Without Health Insurance in ZIP Code 46815 (Fort Wayne, IN)](people-without-health-insurance-46815.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46815>
+- [People Without Health Insurance in ZIP Code 46901 (Kokomo, IN)](people-without-health-insurance-46901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46901>
+- [People Without Health Insurance in ZIP Code 47403 (Bloomington, IN)](people-without-health-insurance-47403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/47403>
+- [People Without Health Insurance in ZIP Code 47714 (Evansville, IN)](people-without-health-insurance-47714.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/47714>
+- [People Without Health Insurance in ZIP Code 47802 (Terre Haute, IN)](people-without-health-insurance-47802.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/47802>
+- [People Without Health Insurance in ZIP Code 47906 (West Lafayette, IN)](people-without-health-insurance-47906.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/47906>
+- [People Without Health Insurance in ZIP Code 48104 (Ann Arbor, MI)](people-without-health-insurance-48104.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48104>
+- [People Without Health Insurance in ZIP Code 48111 (Belleville, MI)](people-without-health-insurance-48111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48111>
+- [People Without Health Insurance in ZIP Code 48124 (Dearborn, MI)](people-without-health-insurance-48124.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48124>
+- [People Without Health Insurance in ZIP Code 48170 (Plymouth, MI)](people-without-health-insurance-48170.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48170>
+- [People Without Health Insurance in ZIP Code 48174 (Romulus, MI)](people-without-health-insurance-48174.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48174>
+- [People Without Health Insurance in ZIP Code 48185 (Westland, MI)](people-without-health-insurance-48185.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48185>
+- [People Without Health Insurance in ZIP Code 48198 (Ypsilanti, MI)](people-without-health-insurance-48198.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48198>
+- [People Without Health Insurance in ZIP Code 48221 (Detroit, MI)](people-without-health-insurance-48221.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48221>
+- [People Without Health Insurance in ZIP Code 48234 (Detroit, MI)](people-without-health-insurance-48234.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48234>
+- [People Without Health Insurance in ZIP Code 48235 (Detroit, MI)](people-without-health-insurance-48235.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48235>
+- [People Without Health Insurance in ZIP Code 48307 (Rochester, MI)](people-without-health-insurance-48307.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48307>
+- [People Without Health Insurance in ZIP Code 48313 (Sterling Heights, MI)](people-without-health-insurance-48313.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48313>
+- [People Without Health Insurance in ZIP Code 48430 (Fenton, MI)](people-without-health-insurance-48430.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48430>
+- [People Without Health Insurance in ZIP Code 48601 (Saginaw, MI)](people-without-health-insurance-48601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48601>
+- [People Without Health Insurance in ZIP Code 48706 (Bay City, MI)](people-without-health-insurance-48706.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48706>
+- [People Without Health Insurance in ZIP Code 48910 (Lansing, MI)](people-without-health-insurance-48910.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/48910>
+- [People Without Health Insurance in ZIP Code 49417 (Grand Haven, MI)](people-without-health-insurance-49417.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/49417>
+- [People Without Health Insurance in ZIP Code 49503 (Grand Rapids, MI)](people-without-health-insurance-49503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/49503>
+- [People Without Health Insurance in ZIP Code 49546 (Grand Rapids, MI)](people-without-health-insurance-49546.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/49546>
+- [People Without Health Insurance in ZIP Code 49548 (Grand Rapids, MI)](people-without-health-insurance-49548.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/49548>
+- [People Without Health Insurance in ZIP Code 50014 (Ames, IA)](people-without-health-insurance-50014.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50014>
+- [People Without Health Insurance in ZIP Code 50023 (Ankeny, IA)](people-without-health-insurance-50023.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50023>
+- [People Without Health Insurance in ZIP Code 50111 (Grimes, IA)](people-without-health-insurance-50111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50111>
+- [People Without Health Insurance in ZIP Code 50266 (West Des Moines, IA)](people-without-health-insurance-50266.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50266>
+- [People Without Health Insurance in ZIP Code 50309 (Des Moines, IA)](people-without-health-insurance-50309.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50309>
+- [People Without Health Insurance in ZIP Code 50314 (Des Moines, IA)](people-without-health-insurance-50314.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50314>
+- [People Without Health Insurance in ZIP Code 50317 (Des Moines, IA)](people-without-health-insurance-50317.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50317>
+- [People Without Health Insurance in ZIP Code 50325 (Clive, IA)](people-without-health-insurance-50325.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50325>
+- [People Without Health Insurance in ZIP Code 50677 (Waverly, IA)](people-without-health-insurance-50677.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/50677>
+- [People Without Health Insurance in ZIP Code 51106 (Sioux City, IA)](people-without-health-insurance-51106.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/51106>
+- [People Without Health Insurance in ZIP Code 51301 (Spencer, IA)](people-without-health-insurance-51301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/51301>
+- [People Without Health Insurance in ZIP Code 51503 (Council Bluffs, IA)](people-without-health-insurance-51503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/51503>
+- [People Without Health Insurance in ZIP Code 52101 (Decorah, IA)](people-without-health-insurance-52101.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52101>
+- [People Without Health Insurance in ZIP Code 52240 (Iowa City, IA)](people-without-health-insurance-52240.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52240>
+- [People Without Health Insurance in ZIP Code 52241 (Coralville, IA)](people-without-health-insurance-52241.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52241>
+- [People Without Health Insurance in ZIP Code 52402 (Cedar Rapids, IA)](people-without-health-insurance-52402.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52402>
+- [People Without Health Insurance in ZIP Code 52403 (Cedar Rapids, IA)](people-without-health-insurance-52403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52403>
+- [People Without Health Insurance in ZIP Code 52404 (Cedar Rapids, IA)](people-without-health-insurance-52404.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52404>
+- [People Without Health Insurance in ZIP Code 52405 (Cedar Rapids, IA)](people-without-health-insurance-52405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52405>
+- [People Without Health Insurance in ZIP Code 52627 (Fort Madison, IA)](people-without-health-insurance-52627.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52627>
+- [People Without Health Insurance in ZIP Code 52803 (Davenport, IA)](people-without-health-insurance-52803.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52803>
+- [People Without Health Insurance in ZIP Code 52806 (Davenport, IA)](people-without-health-insurance-52806.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/52806>
+- [People Without Health Insurance in ZIP Code 53051 (Menomonee Falls, WI)](people-without-health-insurance-53051.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53051>
+- [People Without Health Insurance in ZIP Code 53081 (Sheboygan, WI)](people-without-health-insurance-53081.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53081>
+- [People Without Health Insurance in ZIP Code 53132 (Franklin, WI)](people-without-health-insurance-53132.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53132>
+- [People Without Health Insurance in ZIP Code 53144 (Kenosha, WI)](people-without-health-insurance-53144.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53144>
+- [People Without Health Insurance in ZIP Code 53151 (New Berlin, WI)](people-without-health-insurance-53151.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53151>
+- [People Without Health Insurance in ZIP Code 53188 (Waukesha, WI)](people-without-health-insurance-53188.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53188>
+- [People Without Health Insurance in ZIP Code 53189 (Waukesha, WI)](people-without-health-insurance-53189.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53189>
+- [People Without Health Insurance in ZIP Code 53204 (Milwaukee, WI)](people-without-health-insurance-53204.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53204>
+- [People Without Health Insurance in ZIP Code 53207 (Milwaukee, WI)](people-without-health-insurance-53207.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53207>
+- [People Without Health Insurance in ZIP Code 53214 (Milwaukee, WI)](people-without-health-insurance-53214.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53214>
+- [People Without Health Insurance in ZIP Code 53215 (Milwaukee, WI)](people-without-health-insurance-53215.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53215>
+- [People Without Health Insurance in ZIP Code 53216 (Milwaukee, WI)](people-without-health-insurance-53216.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53216>
+- [People Without Health Insurance in ZIP Code 53218 (Milwaukee, WI)](people-without-health-insurance-53218.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53218>
+- [People Without Health Insurance in ZIP Code 53221 (Milwaukee, WI)](people-without-health-insurance-53221.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53221>
+- [People Without Health Insurance in ZIP Code 53403 (Racine, WI)](people-without-health-insurance-53403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53403>
+- [People Without Health Insurance in ZIP Code 53705 (Madison, WI)](people-without-health-insurance-53705.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/53705>
+- [People Without Health Insurance in ZIP Code 54115 (De Pere, WI)](people-without-health-insurance-54115.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54115>
+- [People Without Health Insurance in ZIP Code 54303 (Green Bay, WI)](people-without-health-insurance-54303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54303>
+- [People Without Health Insurance in ZIP Code 54481 (Stevens Point, WI)](people-without-health-insurance-54481.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54481>
+- [People Without Health Insurance in ZIP Code 54650 (Onalaska, WI)](people-without-health-insurance-54650.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54650>
+- [People Without Health Insurance in ZIP Code 54729 (Chippewa Falls, WI)](people-without-health-insurance-54729.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54729>
+- [People Without Health Insurance in ZIP Code 54751 (Menomonie, WI)](people-without-health-insurance-54751.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54751>
+- [People Without Health Insurance in ZIP Code 54901 (Oshkosh, WI)](people-without-health-insurance-54901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54901>
+- [People Without Health Insurance in ZIP Code 54911 (Appleton, WI)](people-without-health-insurance-54911.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54911>
+- [People Without Health Insurance in ZIP Code 54913 (Appleton, WI)](people-without-health-insurance-54913.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54913>
+- [People Without Health Insurance in ZIP Code 54956 (Neenah, WI)](people-without-health-insurance-54956.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/54956>
+- [People Without Health Insurance in ZIP Code 55025 (Forest Lake, MN)](people-without-health-insurance-55025.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55025>
+- [People Without Health Insurance in ZIP Code 55038 (Hugo, MN)](people-without-health-insurance-55038.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55038>
+- [People Without Health Insurance in ZIP Code 55057 (Northfield, MN)](people-without-health-insurance-55057.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55057>
+- [People Without Health Insurance in ZIP Code 55060 (Owatonna, MN)](people-without-health-insurance-55060.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55060>
+- [People Without Health Insurance in ZIP Code 55068 (Rosemount, MN)](people-without-health-insurance-55068.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55068>
+- [People Without Health Insurance in ZIP Code 55106 (Saint Paul, MN)](people-without-health-insurance-55106.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55106>
+- [People Without Health Insurance in ZIP Code 55113 (Saint Paul, MN)](people-without-health-insurance-55113.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55113>
+- [People Without Health Insurance in ZIP Code 55126 (Saint Paul, MN)](people-without-health-insurance-55126.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55126>
+- [People Without Health Insurance in ZIP Code 55128 (Saint Paul, MN)](people-without-health-insurance-55128.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55128>
+- [People Without Health Insurance in ZIP Code 55303 (Anoka, MN)](people-without-health-insurance-55303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55303>
+- [People Without Health Insurance in ZIP Code 55304 (Andover, MN)](people-without-health-insurance-55304.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55304>
+- [People Without Health Insurance in ZIP Code 55337 (Burnsville, MN)](people-without-health-insurance-55337.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55337>
+- [People Without Health Insurance in ZIP Code 55378 (Savage, MN)](people-without-health-insurance-55378.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55378>
+- [People Without Health Insurance in ZIP Code 55416 (Minneapolis, MN)](people-without-health-insurance-55416.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55416>
+- [People Without Health Insurance in ZIP Code 55433 (Minneapolis, MN)](people-without-health-insurance-55433.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55433>
+- [People Without Health Insurance in ZIP Code 55811 (Duluth, MN)](people-without-health-insurance-55811.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55811>
+- [People Without Health Insurance in ZIP Code 55901 (Rochester, MN)](people-without-health-insurance-55901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55901>
+- [People Without Health Insurance in ZIP Code 55912 (Austin, MN)](people-without-health-insurance-55912.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/55912>
+- [People Without Health Insurance in ZIP Code 56201 (Willmar, MN)](people-without-health-insurance-56201.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/56201>
+- [People Without Health Insurance in ZIP Code 56301 (Saint Cloud, MN)](people-without-health-insurance-56301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/56301>
+- [People Without Health Insurance in ZIP Code 56303 (Saint Cloud, MN)](people-without-health-insurance-56303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/56303>
+- [People Without Health Insurance in ZIP Code 56401 (Brainerd, MN)](people-without-health-insurance-56401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/56401>
+- [People Without Health Insurance in ZIP Code 56601 (Bemidji, MN)](people-without-health-insurance-56601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/56601>
+- [People Without Health Insurance in ZIP Code 57005 (Brandon, SD)](people-without-health-insurance-57005.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57005>
+- [People Without Health Insurance in ZIP Code 57013 (Canton, SD)](people-without-health-insurance-57013.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57013>
+- [People Without Health Insurance in ZIP Code 57030 (Garretson, SD)](people-without-health-insurance-57030.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57030>
+- [People Without Health Insurance in ZIP Code 57033 (Hartford, SD)](people-without-health-insurance-57033.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57033>
+- [People Without Health Insurance in ZIP Code 57042 (Madison, SD)](people-without-health-insurance-57042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57042>
+- [People Without Health Insurance in ZIP Code 57049 (North Sioux City, SD)](people-without-health-insurance-57049.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57049>
+- [People Without Health Insurance in ZIP Code 57053 (Parker, SD)](people-without-health-insurance-57053.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57053>
+- [People Without Health Insurance in ZIP Code 57062 (Springfield, SD)](people-without-health-insurance-57062.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57062>
+- [People Without Health Insurance in ZIP Code 57078 (Yankton, SD)](people-without-health-insurance-57078.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57078>
+- [People Without Health Insurance in ZIP Code 57107 (Sioux Falls, SD)](people-without-health-insurance-57107.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57107>
+- [People Without Health Insurance in ZIP Code 57110 (Sioux Falls, SD)](people-without-health-insurance-57110.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57110>
+- [People Without Health Insurance in ZIP Code 57252 (Milbank, SD)](people-without-health-insurance-57252.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57252>
+- [People Without Health Insurance in ZIP Code 57262 (Sisseton, SD)](people-without-health-insurance-57262.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57262>
+- [People Without Health Insurance in ZIP Code 57274 (Webster, SD)](people-without-health-insurance-57274.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57274>
+- [People Without Health Insurance in ZIP Code 57401 (Aberdeen, SD)](people-without-health-insurance-57401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57401>
+- [People Without Health Insurance in ZIP Code 57469 (Redfield, SD)](people-without-health-insurance-57469.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57469>
+- [People Without Health Insurance in ZIP Code 57501 (Pierre, SD)](people-without-health-insurance-57501.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57501>
+- [People Without Health Insurance in ZIP Code 57555 (Mission, SD)](people-without-health-insurance-57555.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57555>
+- [People Without Health Insurance in ZIP Code 57580 (Winner, SD)](people-without-health-insurance-57580.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57580>
+- [People Without Health Insurance in ZIP Code 57601 (Mobridge, SD)](people-without-health-insurance-57601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57601>
+- [People Without Health Insurance in ZIP Code 57701 (Rapid City, SD)](people-without-health-insurance-57701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57701>
+- [People Without Health Insurance in ZIP Code 57703 (Rapid City, SD)](people-without-health-insurance-57703.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57703>
+- [People Without Health Insurance in ZIP Code 57718 (Black Hawk, SD)](people-without-health-insurance-57718.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57718>
+- [People Without Health Insurance in ZIP Code 57719 (Box Elder, SD)](people-without-health-insurance-57719.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57719>
+- [People Without Health Insurance in ZIP Code 57730 (Custer, SD)](people-without-health-insurance-57730.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57730>
+- [People Without Health Insurance in ZIP Code 57745 (Hill City, SD)](people-without-health-insurance-57745.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57745>
+- [People Without Health Insurance in ZIP Code 57747 (Hot Springs, SD)](people-without-health-insurance-57747.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/57747>
+- [People Without Health Insurance in ZIP Code 58012 (Casselton, ND)](people-without-health-insurance-58012.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58012>
+- [People Without Health Insurance in ZIP Code 58041 (Hankinson, ND)](people-without-health-insurance-58041.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58041>
+- [People Without Health Insurance in ZIP Code 58078 (West Fargo, ND)](people-without-health-insurance-58078.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58078>
+- [People Without Health Insurance in ZIP Code 58257 (Mayville, ND)](people-without-health-insurance-58257.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58257>
+- [People Without Health Insurance in ZIP Code 58261 (Minto, ND)](people-without-health-insurance-58261.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58261>
+- [People Without Health Insurance in ZIP Code 58282 (Walhalla, ND)](people-without-health-insurance-58282.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58282>
+- [People Without Health Insurance in ZIP Code 58301 (Devils Lake, ND)](people-without-health-insurance-58301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58301>
+- [People Without Health Insurance in ZIP Code 58368 (Rugby, ND)](people-without-health-insurance-58368.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58368>
+- [People Without Health Insurance in ZIP Code 58421 (Carrington, ND)](people-without-health-insurance-58421.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58421>
+- [People Without Health Insurance in ZIP Code 58425 (Cooperstown, ND)](people-without-health-insurance-58425.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58425>
+- [People Without Health Insurance in ZIP Code 58433 (Edgeley, ND)](people-without-health-insurance-58433.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58433>
+- [People Without Health Insurance in ZIP Code 58474 (Oakes, ND)](people-without-health-insurance-58474.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58474>
+- [People Without Health Insurance in ZIP Code 58501 (Bismarck, ND)](people-without-health-insurance-58501.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58501>
+- [People Without Health Insurance in ZIP Code 58503 (Bismarck, ND)](people-without-health-insurance-58503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58503>
+- [People Without Health Insurance in ZIP Code 58523 (Beulah, ND)](people-without-health-insurance-58523.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58523>
+- [People Without Health Insurance in ZIP Code 58554 (Mandan, ND)](people-without-health-insurance-58554.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58554>
+- [People Without Health Insurance in ZIP Code 58640 (Killdeer, ND)](people-without-health-insurance-58640.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58640>
+- [People Without Health Insurance in ZIP Code 58646 (Mott, ND)](people-without-health-insurance-58646.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58646>
+- [People Without Health Insurance in ZIP Code 58652 (Richardton, ND)](people-without-health-insurance-58652.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58652>
+- [People Without Health Insurance in ZIP Code 58722 (Burlington, ND)](people-without-health-insurance-58722.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58722>
+- [People Without Health Insurance in ZIP Code 58784 (Stanley, ND)](people-without-health-insurance-58784.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/58784>
+- [People Without Health Insurance in ZIP Code 59019 (Columbus, MT)](people-without-health-insurance-59019.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59019>
+- [People Without Health Insurance in ZIP Code 59034 (Hardin, MT)](people-without-health-insurance-59034.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59034>
+- [People Without Health Insurance in ZIP Code 59044 (Laurel, MT)](people-without-health-insurance-59044.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59044>
+- [People Without Health Insurance in ZIP Code 59101 (Billings, MT)](people-without-health-insurance-59101.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59101>
+- [People Without Health Insurance in ZIP Code 59102 (Billings, MT)](people-without-health-insurance-59102.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59102>
+- [People Without Health Insurance in ZIP Code 59105 (Billings, MT)](people-without-health-insurance-59105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59105>
+- [People Without Health Insurance in ZIP Code 59106 (Billings, MT)](people-without-health-insurance-59106.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59106>
+- [People Without Health Insurance in ZIP Code 59201 (Wolf Point, MT)](people-without-health-insurance-59201.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59201>
+- [People Without Health Insurance in ZIP Code 59270 (Sidney, MT)](people-without-health-insurance-59270.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59270>
+- [People Without Health Insurance in ZIP Code 59301 (Miles City, MT)](people-without-health-insurance-59301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59301>
+- [People Without Health Insurance in ZIP Code 59330 (Glendive, MT)](people-without-health-insurance-59330.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59330>
+- [People Without Health Insurance in ZIP Code 59404 (Great Falls, MT)](people-without-health-insurance-59404.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59404>
+- [People Without Health Insurance in ZIP Code 59422 (Choteau, MT)](people-without-health-insurance-59422.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59422>
+- [People Without Health Insurance in ZIP Code 59425 (Conrad, MT)](people-without-health-insurance-59425.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59425>
+- [People Without Health Insurance in ZIP Code 59601 (Helena, MT)](people-without-health-insurance-59601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59601>
+- [People Without Health Insurance in ZIP Code 59602 (Helena, MT)](people-without-health-insurance-59602.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59602>
+- [People Without Health Insurance in ZIP Code 59632 (Boulder, MT)](people-without-health-insurance-59632.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59632>
+- [People Without Health Insurance in ZIP Code 59635 (East Helena, MT)](people-without-health-insurance-59635.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59635>
+- [People Without Health Insurance in ZIP Code 59711 (Anaconda, MT)](people-without-health-insurance-59711.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59711>
+- [People Without Health Insurance in ZIP Code 59752 (Three Forks, MT)](people-without-health-insurance-59752.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59752>
+- [People Without Health Insurance in ZIP Code 59833 (Florence, MT)](people-without-health-insurance-59833.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59833>
+- [People Without Health Insurance in ZIP Code 59859 (Plains, MT)](people-without-health-insurance-59859.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59859>
+- [People Without Health Insurance in ZIP Code 59901 (Kalispell, MT)](people-without-health-insurance-59901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59901>
+- [People Without Health Insurance in ZIP Code 59922 (Lakeside, MT)](people-without-health-insurance-59922.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59922>
+- [People Without Health Insurance in ZIP Code 59923 (Libby, MT)](people-without-health-insurance-59923.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/59923>
+- [People Without Health Insurance in ZIP Code 60025 (Glenview, IL)](people-without-health-insurance-60025.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60025>
+- [People Without Health Insurance in ZIP Code 60056 (Mount Prospect, IL)](people-without-health-insurance-60056.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60056>
+- [People Without Health Insurance in ZIP Code 60115 (Dekalb, IL)](people-without-health-insurance-60115.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60115>
+- [People Without Health Insurance in ZIP Code 60123 (Elgin, IL)](people-without-health-insurance-60123.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60123>
+- [People Without Health Insurance in ZIP Code 60188 (Carol Stream, IL)](people-without-health-insurance-60188.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60188>
+- [People Without Health Insurance in ZIP Code 60462 (Orland Park, IL)](people-without-health-insurance-60462.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60462>
+- [People Without Health Insurance in ZIP Code 60504 (Aurora, IL)](people-without-health-insurance-60504.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60504>
+- [People Without Health Insurance in ZIP Code 60506 (Aurora, IL)](people-without-health-insurance-60506.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60506>
+- [People Without Health Insurance in ZIP Code 60540 (Naperville, IL)](people-without-health-insurance-60540.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60540>
+- [People Without Health Insurance in ZIP Code 60543 (Oswego, IL)](people-without-health-insurance-60543.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60543>
+- [People Without Health Insurance in ZIP Code 60563 (Naperville, IL)](people-without-health-insurance-60563.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60563>
+- [People Without Health Insurance in ZIP Code 60565 (Naperville, IL)](people-without-health-insurance-60565.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60565>
+- [People Without Health Insurance in ZIP Code 60586 (Plainfield, IL)](people-without-health-insurance-60586.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60586>
+- [People Without Health Insurance in ZIP Code 60613 (Chicago, IL)](people-without-health-insurance-60613.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60613>
+- [People Without Health Insurance in ZIP Code 60614 (Chicago, IL)](people-without-health-insurance-60614.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60614>
+- [People Without Health Insurance in ZIP Code 60618 (Chicago, IL)](people-without-health-insurance-60618.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60618>
+- [People Without Health Insurance in ZIP Code 60625 (Chicago, IL)](people-without-health-insurance-60625.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60625>
+- [People Without Health Insurance in ZIP Code 60628 (Chicago, IL)](people-without-health-insurance-60628.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60628>
+- [People Without Health Insurance in ZIP Code 60639 (Chicago, IL)](people-without-health-insurance-60639.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60639>
+- [People Without Health Insurance in ZIP Code 60643 (Chicago, IL)](people-without-health-insurance-60643.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60643>
+- [People Without Health Insurance in ZIP Code 60644 (Chicago, IL)](people-without-health-insurance-60644.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60644>
+- [People Without Health Insurance in ZIP Code 60649 (Chicago, IL)](people-without-health-insurance-60649.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60649>
+- [People Without Health Insurance in ZIP Code 60652 (Chicago, IL)](people-without-health-insurance-60652.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60652>
+- [People Without Health Insurance in ZIP Code 60659 (Chicago, IL)](people-without-health-insurance-60659.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60659>
+- [People Without Health Insurance in ZIP Code 60660 (Chicago, IL)](people-without-health-insurance-60660.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/60660>
+- [People Without Health Insurance in ZIP Code 61265 (Moline, IL)](people-without-health-insurance-61265.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/61265>
+- [People Without Health Insurance in ZIP Code 61761 (Normal, IL)](people-without-health-insurance-61761.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/61761>
+- [People Without Health Insurance in ZIP Code 62040 (Granite City, IL)](people-without-health-insurance-62040.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/62040>
+- [People Without Health Insurance in ZIP Code 63010 (Arnold, MO)](people-without-health-insurance-63010.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63010>
+- [People Without Health Insurance in ZIP Code 63017 (Chesterfield, MO)](people-without-health-insurance-63017.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63017>
+- [People Without Health Insurance in ZIP Code 63052 (Imperial, MO)](people-without-health-insurance-63052.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63052>
+- [People Without Health Insurance in ZIP Code 63118 (Saint Louis, MO)](people-without-health-insurance-63118.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63118>
+- [People Without Health Insurance in ZIP Code 63121 (Saint Louis, MO)](people-without-health-insurance-63121.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63121>
+- [People Without Health Insurance in ZIP Code 63122 (Saint Louis, MO)](people-without-health-insurance-63122.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63122>
+- [People Without Health Insurance in ZIP Code 63128 (Saint Louis, MO)](people-without-health-insurance-63128.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63128>
+- [People Without Health Insurance in ZIP Code 63136 (Saint Louis, MO)](people-without-health-insurance-63136.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63136>
+- [People Without Health Insurance in ZIP Code 63146 (Saint Louis, MO)](people-without-health-insurance-63146.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63146>
+- [People Without Health Insurance in ZIP Code 63303 (Saint Charles, MO)](people-without-health-insurance-63303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63303>
+- [People Without Health Insurance in ZIP Code 63366 (O Fallon, MO)](people-without-health-insurance-63366.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63366>
+- [People Without Health Insurance in ZIP Code 63367 (Lake Saint Louis, MO)](people-without-health-insurance-63367.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63367>
+- [People Without Health Insurance in ZIP Code 63640 (Farmington, MO)](people-without-health-insurance-63640.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63640>
+- [People Without Health Insurance in ZIP Code 63755 (Jackson, MO)](people-without-health-insurance-63755.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/63755>
+- [People Without Health Insurance in ZIP Code 64081 (Lees Summit, MO)](people-without-health-insurance-64081.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/64081>
+- [People Without Health Insurance in ZIP Code 64086 (Lees Summit, MO)](people-without-health-insurance-64086.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/64086>
+- [People Without Health Insurance in ZIP Code 64134 (Kansas City, MO)](people-without-health-insurance-64134.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/64134>
+- [People Without Health Insurance in ZIP Code 64151 (Kansas City, MO)](people-without-health-insurance-64151.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/64151>
+- [People Without Health Insurance in ZIP Code 64155 (Kansas City, MO)](people-without-health-insurance-64155.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/64155>
+- [People Without Health Insurance in ZIP Code 65101 (Jefferson City, MO)](people-without-health-insurance-65101.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/65101>
+- [People Without Health Insurance in ZIP Code 65251 (Fulton, MO)](people-without-health-insurance-65251.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/65251>
+- [People Without Health Insurance in ZIP Code 65714 (Nixa, MO)](people-without-health-insurance-65714.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/65714>
+- [People Without Health Insurance in ZIP Code 65802 (Springfield, MO)](people-without-health-insurance-65802.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/65802>
+- [People Without Health Insurance in ZIP Code 65804 (Springfield, MO)](people-without-health-insurance-65804.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/65804>
+- [People Without Health Insurance in ZIP Code 65810 (Springfield, MO)](people-without-health-insurance-65810.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/65810>
+- [People Without Health Insurance in ZIP Code 66030 (Gardner, KS)](people-without-health-insurance-66030.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/66030>
+- [People Without Health Insurance in ZIP Code 66061 (Olathe, KS)](people-without-health-insurance-66061.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/66061>
+- [People Without Health Insurance in ZIP Code 66106 (Kansas City, KS)](people-without-health-insurance-66106.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/66106>
+- [People Without Health Insurance in ZIP Code 66112 (Kansas City, KS)](people-without-health-insurance-66112.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/66112>
+- [People Without Health Insurance in ZIP Code 66213 (Overland Park, KS)](people-without-health-insurance-66213.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/66213>
+- [People Without Health Insurance in ZIP Code 66216 (Shawnee, KS)](people-without-health-insurance-66216.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/66216>
+- [People Without Health Insurance in ZIP Code 66224 (Overland Park, KS)](people-without-health-insurance-66224.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/66224>
+- [People Without Health Insurance in ZIP Code 66503 (Manhattan, KS)](people-without-health-insurance-66503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/66503>
+- [People Without Health Insurance in ZIP Code 67156 (Winfield, KS)](people-without-health-insurance-67156.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67156>
+- [People Without Health Insurance in ZIP Code 67205 (Wichita, KS)](people-without-health-insurance-67205.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67205>
+- [People Without Health Insurance in ZIP Code 67209 (Wichita, KS)](people-without-health-insurance-67209.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67209>
+- [People Without Health Insurance in ZIP Code 67213 (Wichita, KS)](people-without-health-insurance-67213.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67213>
+- [People Without Health Insurance in ZIP Code 67217 (Wichita, KS)](people-without-health-insurance-67217.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67217>
+- [People Without Health Insurance in ZIP Code 67218 (Wichita, KS)](people-without-health-insurance-67218.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67218>
+- [People Without Health Insurance in ZIP Code 67301 (Independence, KS)](people-without-health-insurance-67301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67301>
+- [People Without Health Insurance in ZIP Code 67801 (Dodge City, KS)](people-without-health-insurance-67801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67801>
+- [People Without Health Insurance in ZIP Code 67901 (Liberal, KS)](people-without-health-insurance-67901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/67901>
+- [People Without Health Insurance in ZIP Code 68005 (Bellevue, NE)](people-without-health-insurance-68005.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68005>
+- [People Without Health Insurance in ZIP Code 68025 (Fremont, NE)](people-without-health-insurance-68025.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68025>
+- [People Without Health Insurance in ZIP Code 68048 (Plattsmouth, NE)](people-without-health-insurance-68048.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68048>
+- [People Without Health Insurance in ZIP Code 68105 (Omaha, NE)](people-without-health-insurance-68105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68105>
+- [People Without Health Insurance in ZIP Code 68106 (Omaha, NE)](people-without-health-insurance-68106.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68106>
+- [People Without Health Insurance in ZIP Code 68112 (Omaha, NE)](people-without-health-insurance-68112.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68112>
+- [People Without Health Insurance in ZIP Code 68117 (Omaha, NE)](people-without-health-insurance-68117.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68117>
+- [People Without Health Insurance in ZIP Code 68122 (Omaha, NE)](people-without-health-insurance-68122.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68122>
+- [People Without Health Insurance in ZIP Code 68123 (Bellevue, NE)](people-without-health-insurance-68123.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68123>
+- [People Without Health Insurance in ZIP Code 68131 (Omaha, NE)](people-without-health-insurance-68131.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68131>
+- [People Without Health Insurance in ZIP Code 68144 (Omaha, NE)](people-without-health-insurance-68144.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68144>
+- [People Without Health Insurance in ZIP Code 68164 (Omaha, NE)](people-without-health-insurance-68164.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68164>
+- [People Without Health Insurance in ZIP Code 68310 (Beatrice, NE)](people-without-health-insurance-68310.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68310>
+- [People Without Health Insurance in ZIP Code 68410 (Nebraska City, NE)](people-without-health-insurance-68410.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68410>
+- [People Without Health Insurance in ZIP Code 68502 (Lincoln, NE)](people-without-health-insurance-68502.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68502>
+- [People Without Health Insurance in ZIP Code 68512 (Lincoln, NE)](people-without-health-insurance-68512.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68512>
+- [People Without Health Insurance in ZIP Code 68526 (Lincoln, NE)](people-without-health-insurance-68526.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68526>
+- [People Without Health Insurance in ZIP Code 68601 (Columbus, NE)](people-without-health-insurance-68601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68601>
+- [People Without Health Insurance in ZIP Code 68776 (South Sioux City, NE)](people-without-health-insurance-68776.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68776>
+- [People Without Health Insurance in ZIP Code 68787 (Wayne, NE)](people-without-health-insurance-68787.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68787>
+- [People Without Health Insurance in ZIP Code 68845 (Kearney, NE)](people-without-health-insurance-68845.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68845>
+- [People Without Health Insurance in ZIP Code 68901 (Hastings, NE)](people-without-health-insurance-68901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/68901>
+- [People Without Health Insurance in ZIP Code 70001 (Metairie, LA)](people-without-health-insurance-70001.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70001>
+- [People Without Health Insurance in ZIP Code 70005 (Metairie, LA)](people-without-health-insurance-70005.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70005>
+- [People Without Health Insurance in ZIP Code 70043 (Chalmette, LA)](people-without-health-insurance-70043.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70043>
+- [People Without Health Insurance in ZIP Code 70056 (Gretna, LA)](people-without-health-insurance-70056.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70056>
+- [People Without Health Insurance in ZIP Code 70065 (Kenner, LA)](people-without-health-insurance-70065.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70065>
+- [People Without Health Insurance in ZIP Code 70094 (Westwego, LA)](people-without-health-insurance-70094.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70094>
+- [People Without Health Insurance in ZIP Code 70114 (New Orleans, LA)](people-without-health-insurance-70114.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70114>
+- [People Without Health Insurance in ZIP Code 70115 (New Orleans, LA)](people-without-health-insurance-70115.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70115>
+- [People Without Health Insurance in ZIP Code 70122 (New Orleans, LA)](people-without-health-insurance-70122.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70122>
+- [People Without Health Insurance in ZIP Code 70301 (Thibodaux, LA)](people-without-health-insurance-70301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70301>
+- [People Without Health Insurance in ZIP Code 70403 (Hammond, LA)](people-without-health-insurance-70403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70403>
+- [People Without Health Insurance in ZIP Code 70461 (Slidell, LA)](people-without-health-insurance-70461.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70461>
+- [People Without Health Insurance in ZIP Code 70501 (Lafayette, LA)](people-without-health-insurance-70501.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70501>
+- [People Without Health Insurance in ZIP Code 70503 (Lafayette, LA)](people-without-health-insurance-70503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70503>
+- [People Without Health Insurance in ZIP Code 70508 (Lafayette, LA)](people-without-health-insurance-70508.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70508>
+- [People Without Health Insurance in ZIP Code 70791 (Zachary, LA)](people-without-health-insurance-70791.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70791>
+- [People Without Health Insurance in ZIP Code 70806 (Baton Rouge, LA)](people-without-health-insurance-70806.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70806>
+- [People Without Health Insurance in ZIP Code 70809 (Baton Rouge, LA)](people-without-health-insurance-70809.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70809>
+- [People Without Health Insurance in ZIP Code 70810 (Baton Rouge, LA)](people-without-health-insurance-70810.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70810>
+- [People Without Health Insurance in ZIP Code 70815 (Baton Rouge, LA)](people-without-health-insurance-70815.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70815>
+- [People Without Health Insurance in ZIP Code 70817 (Baton Rouge, LA)](people-without-health-insurance-70817.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/70817>
+- [People Without Health Insurance in ZIP Code 71107 (Shreveport, LA)](people-without-health-insurance-71107.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71107>
+- [People Without Health Insurance in ZIP Code 71111 (Bossier City, LA)](people-without-health-insurance-71111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71111>
+- [People Without Health Insurance in ZIP Code 71112 (Bossier City, LA)](people-without-health-insurance-71112.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71112>
+- [People Without Health Insurance in ZIP Code 71202 (Monroe, LA)](people-without-health-insurance-71202.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71202>
+- [People Without Health Insurance in ZIP Code 71601 (Pine Bluff, AR)](people-without-health-insurance-71601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71601>
+- [People Without Health Insurance in ZIP Code 71603 (Pine Bluff, AR)](people-without-health-insurance-71603.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71603>
+- [People Without Health Insurance in ZIP Code 71730 (El Dorado, AR)](people-without-health-insurance-71730.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71730>
+- [People Without Health Insurance in ZIP Code 71923 (Arkadelphia, AR)](people-without-health-insurance-71923.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71923>
+- [People Without Health Insurance in ZIP Code 71953 (Mena, AR)](people-without-health-insurance-71953.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/71953>
+- [People Without Health Insurance in ZIP Code 72019 (Benton, AR)](people-without-health-insurance-72019.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72019>
+- [People Without Health Insurance in ZIP Code 72032 (Conway, AR)](people-without-health-insurance-72032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72032>
+- [People Without Health Insurance in ZIP Code 72086 (Lonoke, AR)](people-without-health-insurance-72086.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72086>
+- [People Without Health Insurance in ZIP Code 72103 (Mabelvale, AR)](people-without-health-insurance-72103.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72103>
+- [People Without Health Insurance in ZIP Code 72104 (Malvern, AR)](people-without-health-insurance-72104.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72104>
+- [People Without Health Insurance in ZIP Code 72120 (Sherwood, AR)](people-without-health-insurance-72120.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72120>
+- [People Without Health Insurance in ZIP Code 72143 (Searcy, AR)](people-without-health-insurance-72143.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72143>
+- [People Without Health Insurance in ZIP Code 72204 (Little Rock, AR)](people-without-health-insurance-72204.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72204>
+- [People Without Health Insurance in ZIP Code 72205 (Little Rock, AR)](people-without-health-insurance-72205.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72205>
+- [People Without Health Insurance in ZIP Code 72315 (Blytheville, AR)](people-without-health-insurance-72315.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72315>
+- [People Without Health Insurance in ZIP Code 72653 (Mountain Home, AR)](people-without-health-insurance-72653.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72653>
+- [People Without Health Insurance in ZIP Code 72713 (Bentonville, AR)](people-without-health-insurance-72713.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72713>
+- [People Without Health Insurance in ZIP Code 72715 (Bella Vista, AR)](people-without-health-insurance-72715.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72715>
+- [People Without Health Insurance in ZIP Code 72758 (Rogers, AR)](people-without-health-insurance-72758.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72758>
+- [People Without Health Insurance in ZIP Code 72830 (Clarksville, AR)](people-without-health-insurance-72830.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72830>
+- [People Without Health Insurance in ZIP Code 72901 (Fort Smith, AR)](people-without-health-insurance-72901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72901>
+- [People Without Health Insurance in ZIP Code 72936 (Greenwood, AR)](people-without-health-insurance-72936.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72936>
+- [People Without Health Insurance in ZIP Code 72956 (Van Buren, AR)](people-without-health-insurance-72956.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/72956>
+- [People Without Health Insurance in ZIP Code 73012 (Edmond, OK)](people-without-health-insurance-73012.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73012>
+- [People Without Health Insurance in ZIP Code 73034 (Edmond, OK)](people-without-health-insurance-73034.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73034>
+- [People Without Health Insurance in ZIP Code 73109 (Oklahoma City, OK)](people-without-health-insurance-73109.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73109>
+- [People Without Health Insurance in ZIP Code 73110 (Oklahoma City, OK)](people-without-health-insurance-73110.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73110>
+- [People Without Health Insurance in ZIP Code 73127 (Oklahoma City, OK)](people-without-health-insurance-73127.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73127>
+- [People Without Health Insurance in ZIP Code 73142 (Oklahoma City, OK)](people-without-health-insurance-73142.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73142>
+- [People Without Health Insurance in ZIP Code 73160 (Oklahoma City, OK)](people-without-health-insurance-73160.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73160>
+- [People Without Health Insurance in ZIP Code 73505 (Lawton, OK)](people-without-health-insurance-73505.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73505>
+- [People Without Health Insurance in ZIP Code 73507 (Lawton, OK)](people-without-health-insurance-73507.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/73507>
+- [People Without Health Insurance in ZIP Code 74014 (Broken Arrow, OK)](people-without-health-insurance-74014.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74014>
+- [People Without Health Insurance in ZIP Code 74037 (Jenks, OK)](people-without-health-insurance-74037.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74037>
+- [People Without Health Insurance in ZIP Code 74063 (Sand Springs, OK)](people-without-health-insurance-74063.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74063>
+- [People Without Health Insurance in ZIP Code 74066 (Sapulpa, OK)](people-without-health-insurance-74066.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74066>
+- [People Without Health Insurance in ZIP Code 74133 (Tulsa, OK)](people-without-health-insurance-74133.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74133>
+- [People Without Health Insurance in ZIP Code 74361 (Pryor, OK)](people-without-health-insurance-74361.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74361>
+- [People Without Health Insurance in ZIP Code 74403 (Muskogee, OK)](people-without-health-insurance-74403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74403>
+- [People Without Health Insurance in ZIP Code 74501 (Mcalester, OK)](people-without-health-insurance-74501.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74501>
+- [People Without Health Insurance in ZIP Code 74601 (Ponca City, OK)](people-without-health-insurance-74601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/74601>
+- [People Without Health Insurance in ZIP Code 75035 (Frisco, TX)](people-without-health-insurance-75035.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/75035>
+- [People Without Health Insurance in ZIP Code 75067 (Lewisville, TX)](people-without-health-insurance-75067.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/75067>
+- [People Without Health Insurance in ZIP Code 75098 (Wylie, TX)](people-without-health-insurance-75098.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/75098>
+- [People Without Health Insurance in ZIP Code 75211 (Dallas, TX)](people-without-health-insurance-75211.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/75211>
+- [People Without Health Insurance in ZIP Code 77429 (Cypress, TX)](people-without-health-insurance-77429.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/77429>
+- [People Without Health Insurance in ZIP Code 77433 (Cypress, TX)](people-without-health-insurance-77433.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/77433>
+- [People Without Health Insurance in ZIP Code 77449 (Katy, TX)](people-without-health-insurance-77449.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/77449>
+- [People Without Health Insurance in ZIP Code 77469 (Richmond, TX)](people-without-health-insurance-77469.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/77469>
+- [People Without Health Insurance in ZIP Code 77845 (College Station, TX)](people-without-health-insurance-77845.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/77845>
+- [People Without Health Insurance in ZIP Code 78249 (San Antonio, TX)](people-without-health-insurance-78249.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/78249>
+- [People Without Health Insurance in ZIP Code 78253 (San Antonio, TX)](people-without-health-insurance-78253.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/78253>
+- [People Without Health Insurance in ZIP Code 78521 (Brownsville, TX)](people-without-health-insurance-78521.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/78521>
+- [People Without Health Insurance in ZIP Code 78572 (Mission, TX)](people-without-health-insurance-78572.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/78572>
+- [People Without Health Insurance in ZIP Code 78640 (Kyle, TX)](people-without-health-insurance-78640.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/78640>
+- [People Without Health Insurance in ZIP Code 78641 (Leander, TX)](people-without-health-insurance-78641.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/78641>
+- [People Without Health Insurance in ZIP Code 78666 (San Marcos, TX)](people-without-health-insurance-78666.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/78666>
+- [People Without Health Insurance in ZIP Code 80010 (Aurora, CO)](people-without-health-insurance-80010.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80010>
+- [People Without Health Insurance in ZIP Code 80011 (Aurora, CO)](people-without-health-insurance-80011.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80011>
+- [People Without Health Insurance in ZIP Code 80012 (Aurora, CO)](people-without-health-insurance-80012.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80012>
+- [People Without Health Insurance in ZIP Code 80015 (Aurora, CO)](people-without-health-insurance-80015.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80015>
+- [People Without Health Insurance in ZIP Code 80016 (Aurora, CO)](people-without-health-insurance-80016.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80016>
+- [People Without Health Insurance in ZIP Code 80020 (Broomfield, CO)](people-without-health-insurance-80020.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80020>
+- [People Without Health Insurance in ZIP Code 80021 (Broomfield, CO)](people-without-health-insurance-80021.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80021>
+- [People Without Health Insurance in ZIP Code 80111 (Englewood, CO)](people-without-health-insurance-80111.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80111>
+- [People Without Health Insurance in ZIP Code 80129 (Littleton, CO)](people-without-health-insurance-80129.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80129>
+- [People Without Health Insurance in ZIP Code 80210 (Denver, CO)](people-without-health-insurance-80210.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80210>
+- [People Without Health Insurance in ZIP Code 80220 (Denver, CO)](people-without-health-insurance-80220.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80220>
+- [People Without Health Insurance in ZIP Code 80221 (Denver, CO)](people-without-health-insurance-80221.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80221>
+- [People Without Health Insurance in ZIP Code 80226 (Denver, CO)](people-without-health-insurance-80226.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80226>
+- [People Without Health Insurance in ZIP Code 80227 (Denver, CO)](people-without-health-insurance-80227.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80227>
+- [People Without Health Insurance in ZIP Code 80228 (Denver, CO)](people-without-health-insurance-80228.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80228>
+- [People Without Health Insurance in ZIP Code 80241 (Thornton, CO)](people-without-health-insurance-80241.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80241>
+- [People Without Health Insurance in ZIP Code 80501 (Longmont, CO)](people-without-health-insurance-80501.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80501>
+- [People Without Health Insurance in ZIP Code 80503 (Longmont, CO)](people-without-health-insurance-80503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80503>
+- [People Without Health Insurance in ZIP Code 80516 (Erie, CO)](people-without-health-insurance-80516.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80516>
+- [People Without Health Insurance in ZIP Code 80602 (Brighton, CO)](people-without-health-insurance-80602.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80602>
+- [People Without Health Insurance in ZIP Code 80831 (Peyton, CO)](people-without-health-insurance-80831.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80831>
+- [People Without Health Insurance in ZIP Code 80918 (Colorado Springs, CO)](people-without-health-insurance-80918.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/80918>
+- [People Without Health Insurance in ZIP Code 81001 (Pueblo, CO)](people-without-health-insurance-81001.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/81001>
+- [People Without Health Insurance in ZIP Code 81005 (Pueblo, CO)](people-without-health-insurance-81005.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/81005>
+- [People Without Health Insurance in ZIP Code 81504 (Grand Junction, CO)](people-without-health-insurance-81504.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/81504>
+- [People Without Health Insurance in ZIP Code 82053 (Burns, WY)](people-without-health-insurance-82053.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82053>
+- [People Without Health Insurance in ZIP Code 82054 (Carpenter, WY)](people-without-health-insurance-82054.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82054>
+- [People Without Health Insurance in ZIP Code 82201 (Wheatland, WY)](people-without-health-insurance-82201.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82201>
+- [People Without Health Insurance in ZIP Code 82213 (Glendo, WY)](people-without-health-insurance-82213.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82213>
+- [People Without Health Insurance in ZIP Code 82223 (Lingle, WY)](people-without-health-insurance-82223.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82223>
+- [People Without Health Insurance in ZIP Code 82240 (Torrington, WY)](people-without-health-insurance-82240.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82240>
+- [People Without Health Insurance in ZIP Code 82301 (Rawlins, WY)](people-without-health-insurance-82301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82301>
+- [People Without Health Insurance in ZIP Code 82401 (Worland, WY)](people-without-health-insurance-82401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82401>
+- [People Without Health Insurance in ZIP Code 82410 (Basin, WY)](people-without-health-insurance-82410.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82410>
+- [People Without Health Insurance in ZIP Code 82431 (Lovell, WY)](people-without-health-insurance-82431.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82431>
+- [People Without Health Insurance in ZIP Code 82433 (Meeteetse, WY)](people-without-health-insurance-82433.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82433>
+- [People Without Health Insurance in ZIP Code 82442 (Ten Sleep, WY)](people-without-health-insurance-82442.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82442>
+- [People Without Health Insurance in ZIP Code 82609 (Casper, WY)](people-without-health-insurance-82609.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82609>
+- [People Without Health Insurance in ZIP Code 82633 (Douglas, WY)](people-without-health-insurance-82633.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82633>
+- [People Without Health Insurance in ZIP Code 82637 (Glenrock, WY)](people-without-health-insurance-82637.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82637>
+- [People Without Health Insurance in ZIP Code 82644 (Mills, WY)](people-without-health-insurance-82644.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82644>
+- [People Without Health Insurance in ZIP Code 82701 (Newcastle, WY)](people-without-health-insurance-82701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82701>
+- [People Without Health Insurance in ZIP Code 82721 (Moorcroft, WY)](people-without-health-insurance-82721.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82721>
+- [People Without Health Insurance in ZIP Code 82730 (Upton, WY)](people-without-health-insurance-82730.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82730>
+- [People Without Health Insurance in ZIP Code 82933 (Fort Bridger, WY)](people-without-health-insurance-82933.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82933>
+- [People Without Health Insurance in ZIP Code 82937 (Lyman, WY)](people-without-health-insurance-82937.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82937>
+- [People Without Health Insurance in ZIP Code 82939 (Mountain View, WY)](people-without-health-insurance-82939.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/82939>
+- [People Without Health Insurance in ZIP Code 83014 (Wilson, WY)](people-without-health-insurance-83014.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83014>
+- [People Without Health Insurance in ZIP Code 83110 (Afton, WY)](people-without-health-insurance-83110.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83110>
+- [People Without Health Insurance in ZIP Code 83123 (La Barge, WY)](people-without-health-insurance-83123.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83123>
+- [People Without Health Insurance in ZIP Code 83201 (Pocatello, ID)](people-without-health-insurance-83201.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83201>
+- [People Without Health Insurance in ZIP Code 83221 (Blackfoot, ID)](people-without-health-insurance-83221.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83221>
+- [People Without Health Insurance in ZIP Code 83252 (Malad City, ID)](people-without-health-insurance-83252.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83252>
+- [People Without Health Insurance in ZIP Code 83276 (Soda Springs, ID)](people-without-health-insurance-83276.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83276>
+- [People Without Health Insurance in ZIP Code 83328 (Filer, ID)](people-without-health-insurance-83328.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83328>
+- [People Without Health Insurance in ZIP Code 83330 (Gooding, ID)](people-without-health-insurance-83330.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83330>
+- [People Without Health Insurance in ZIP Code 83355 (Wendell, ID)](people-without-health-insurance-83355.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83355>
+- [People Without Health Insurance in ZIP Code 83401 (Idaho Falls, ID)](people-without-health-insurance-83401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83401>
+- [People Without Health Insurance in ZIP Code 83445 (Saint Anthony, ID)](people-without-health-insurance-83445.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83445>
+- [People Without Health Insurance in ZIP Code 83530 (Grangeville, ID)](people-without-health-insurance-83530.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83530>
+- [People Without Health Insurance in ZIP Code 83619 (Fruitland, ID)](people-without-health-insurance-83619.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83619>
+- [People Without Health Insurance in ZIP Code 83628 (Homedale, ID)](people-without-health-insurance-83628.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83628>
+- [People Without Health Insurance in ZIP Code 83641 (Melba, ID)](people-without-health-insurance-83641.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83641>
+- [People Without Health Insurance in ZIP Code 83646 (Meridian, ID)](people-without-health-insurance-83646.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83646>
+- [People Without Health Insurance in ZIP Code 83651 (Nampa, ID)](people-without-health-insurance-83651.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83651>
+- [People Without Health Insurance in ZIP Code 83660 (Parma, ID)](people-without-health-insurance-83660.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83660>
+- [People Without Health Insurance in ZIP Code 83687 (Nampa, ID)](people-without-health-insurance-83687.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83687>
+- [People Without Health Insurance in ZIP Code 83704 (Boise, ID)](people-without-health-insurance-83704.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83704>
+- [People Without Health Insurance in ZIP Code 83716 (Boise, ID)](people-without-health-insurance-83716.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83716>
+- [People Without Health Insurance in ZIP Code 83801 (Athol, ID)](people-without-health-insurance-83801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83801>
+- [People Without Health Insurance in ZIP Code 83814 (Coeur d'Alene, ID)](people-without-health-insurance-83814.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83814>
+- [People Without Health Insurance in ZIP Code 83843 (Moscow, ID)](people-without-health-insurance-83843.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83843>
+- [People Without Health Insurance in ZIP Code 83869 (Spirit Lake, ID)](people-without-health-insurance-83869.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/83869>
+- [People Without Health Insurance in ZIP Code 84005 (Eagle Mountain, UT)](people-without-health-insurance-84005.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84005>
+- [People Without Health Insurance in ZIP Code 84081 (West Jordan, UT)](people-without-health-insurance-84081.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84081>
+- [People Without Health Insurance in ZIP Code 84084 (West Jordan, UT)](people-without-health-insurance-84084.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84084>
+- [People Without Health Insurance in ZIP Code 84087 (Woods Cross, UT)](people-without-health-insurance-84087.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84087>
+- [People Without Health Insurance in ZIP Code 84096 (Herriman, UT)](people-without-health-insurance-84096.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84096>
+- [People Without Health Insurance in ZIP Code 84098 (Park City, UT)](people-without-health-insurance-84098.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84098>
+- [People Without Health Insurance in ZIP Code 84102 (Salt Lake City, UT)](people-without-health-insurance-84102.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84102>
+- [People Without Health Insurance in ZIP Code 84104 (Salt Lake City, UT)](people-without-health-insurance-84104.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84104>
+- [People Without Health Insurance in ZIP Code 84108 (Salt Lake City, UT)](people-without-health-insurance-84108.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84108>
+- [People Without Health Insurance in ZIP Code 84115 (Salt Lake City, UT)](people-without-health-insurance-84115.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84115>
+- [People Without Health Insurance in ZIP Code 84116 (Salt Lake City, UT)](people-without-health-insurance-84116.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84116>
+- [People Without Health Insurance in ZIP Code 84117 (Salt Lake City, UT)](people-without-health-insurance-84117.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84117>
+- [People Without Health Insurance in ZIP Code 84119 (West Valley City, UT)](people-without-health-insurance-84119.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84119>
+- [People Without Health Insurance in ZIP Code 84321 (Logan, UT)](people-without-health-insurance-84321.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84321>
+- [People Without Health Insurance in ZIP Code 84335 (Smithfield, UT)](people-without-health-insurance-84335.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84335>
+- [People Without Health Insurance in ZIP Code 84341 (Logan, UT)](people-without-health-insurance-84341.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84341>
+- [People Without Health Insurance in ZIP Code 84401 (Ogden, UT)](people-without-health-insurance-84401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84401>
+- [People Without Health Insurance in ZIP Code 84405 (Ogden, UT)](people-without-health-insurance-84405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84405>
+- [People Without Health Insurance in ZIP Code 84604 (Provo, UT)](people-without-health-insurance-84604.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84604>
+- [People Without Health Insurance in ZIP Code 84651 (Payson, UT)](people-without-health-insurance-84651.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84651>
+- [People Without Health Insurance in ZIP Code 84655 (Santaquin, UT)](people-without-health-insurance-84655.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84655>
+- [People Without Health Insurance in ZIP Code 84660 (Spanish Fork, UT)](people-without-health-insurance-84660.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84660>
+- [People Without Health Insurance in ZIP Code 84720 (Cedar City, UT)](people-without-health-insurance-84720.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84720>
+- [People Without Health Insurance in ZIP Code 84737 (Hurricane, UT)](people-without-health-insurance-84737.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/84737>
+- [People Without Health Insurance in ZIP Code 85029 (Phoenix, AZ)](people-without-health-insurance-85029.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85029>
+- [People Without Health Insurance in ZIP Code 85032 (Phoenix, AZ)](people-without-health-insurance-85032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85032>
+- [People Without Health Insurance in ZIP Code 85037 (Phoenix, AZ)](people-without-health-insurance-85037.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85037>
+- [People Without Health Insurance in ZIP Code 85041 (Phoenix, AZ)](people-without-health-insurance-85041.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85041>
+- [People Without Health Insurance in ZIP Code 85132 (Florence, AZ)](people-without-health-insurance-85132.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85132>
+- [People Without Health Insurance in ZIP Code 85140 (San Tan Valley, AZ)](people-without-health-insurance-85140.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85140>
+- [People Without Health Insurance in ZIP Code 85142 (Queen Creek, AZ)](people-without-health-insurance-85142.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85142>
+- [People Without Health Insurance in ZIP Code 85143 (San Tan Valley, AZ)](people-without-health-insurance-85143.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85143>
+- [People Without Health Insurance in ZIP Code 85202 (Mesa, AZ)](people-without-health-insurance-85202.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85202>
+- [People Without Health Insurance in ZIP Code 85203 (Mesa, AZ)](people-without-health-insurance-85203.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85203>
+- [People Without Health Insurance in ZIP Code 85205 (Mesa, AZ)](people-without-health-insurance-85205.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85205>
+- [People Without Health Insurance in ZIP Code 85233 (Gilbert, AZ)](people-without-health-insurance-85233.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85233>
+- [People Without Health Insurance in ZIP Code 85249 (Chandler, AZ)](people-without-health-insurance-85249.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85249>
+- [People Without Health Insurance in ZIP Code 85255 (Scottsdale, AZ)](people-without-health-insurance-85255.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85255>
+- [People Without Health Insurance in ZIP Code 85283 (Tempe, AZ)](people-without-health-insurance-85283.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85283>
+- [People Without Health Insurance in ZIP Code 85295 (Gilbert, AZ)](people-without-health-insurance-85295.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85295>
+- [People Without Health Insurance in ZIP Code 85296 (Gilbert, AZ)](people-without-health-insurance-85296.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85296>
+- [People Without Health Insurance in ZIP Code 85298 (Gilbert, AZ)](people-without-health-insurance-85298.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85298>
+- [People Without Health Insurance in ZIP Code 85323 (Avondale, AZ)](people-without-health-insurance-85323.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85323>
+- [People Without Health Insurance in ZIP Code 85345 (Peoria, AZ)](people-without-health-insurance-85345.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85345>
+- [People Without Health Insurance in ZIP Code 85374 (Surprise, AZ)](people-without-health-insurance-85374.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85374>
+- [People Without Health Insurance in ZIP Code 85379 (Surprise, AZ)](people-without-health-insurance-85379.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/85379>

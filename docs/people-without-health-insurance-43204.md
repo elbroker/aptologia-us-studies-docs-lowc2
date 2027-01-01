@@ -1,0 +1,104 @@
+---
+title: "People Without Health Insurance in ZIP Code 43204 (Columbus, OH)"
+description: "In ZIP Code 43204 (Columbus, OH), 17.6% of residents have no health insurance. That is 2.1 times the U.S. share (8.4%). ZIP 43204 has the 44th highest"
+---
+
+# People Without Health Insurance in ZIP Code 43204 (Columbus, OH)
+
+In ZIP Code 43204 (Columbus, OH), 17.6% of residents have no health insurance. That is 2.1 times the U.S. share (8.4%). ZIP 43204 has the 44th highest shar
+
+In ZIP Code 43204 (Columbus, OH), 17.6% of residents have no health insurance. That is 2.1 times the U.S. share (8.4%). ZIP 43204 has the 44th highest share…
+
+In ZIP Code 43204 (Columbus, OH), 17.6% of residents have no health insurance. That is 2.1 times the U.S. share (8.4%).
+
+ZIP 43204 has the 44th highest share of 1,012 Ohio ZIP codes.
+
+It is higher than in about 93% of U.S. ZIP codes.
+
+It also stands out on “Insured”: 82.4%, against 91.6% nationwide.
+
+## How it compares
+
+ZIP 43204 17.6% Franklin County 8.8% Ohio 6.4% United States 8.4%
+
+## The full picture in ZIP 43204
+
+The dark line marks the U.S. share.
+
+Insured 82.4% Uninsured, under 19 3.3% Uninsured, 19–25 2.4% Uninsured, 26–34 4.7% Uninsured, 35–44 3.0% Uninsured, 45–54 2.4% Uninsured, 55–64 1.6% Uninsured, 65 and older 0.2% Group Civilian residents Share Ohio U.S.
+
+Insured 35,290 82.4% 93.6% 91.6%
+
+Uninsured, under 19 1,421 3.3% 1.2% 1.3%
+
+Uninsured, 19–25 1,035 2.4% 0.9% 1.2%
+
+Uninsured, 26–34 2,013 4.7% 1.4% 1.8%
+
+Uninsured, 35–44 1,296 3.0% 1.1% 1.6%
+
+Uninsured, 45–54 1,035 2.4% 0.9% 1.3%
+
+Uninsured, 55–64 667 1.6% 0.8% 1.0%
+
+Uninsured, 65 and older 90 0.2% 0.1% 0.1%
+
+## Where ZIP 43204 falls among Ohio ZIP codes
+
+Each bar counts Ohio ZIP codes. The purple bar is where ZIP 43204 falls. The ends group the lowest and highest 1%.
+
+## ZIP 43204 breaks a Ohio pattern
+
+Across 924 Ohio ZIP codes with 1,000 or more residents, those with a higher share of households without internet tend to have a higher share of residents without health insurance (correlation 0.58). ZIP 43204's share of households without internet is 5.0%. Going by that alone, you would expect its share of residents without health insurance to be about 4.4%. It is 17.6%, much higher than expected.
+
+↑ Share of residents without health insurance (0.8% to 38.2%) Share of households without internet (0.7% to 32.3%) → Each dot is one of the Ohio ZIP codes; 231 of 924 are drawn. The purple dot is ZIP 43204. Two things moving together does not mean one causes the other.
+
+## ZIP 43204's statistical twins
+
+We compared ZIP 43204 with 927 other Ohio ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 43207.
+
+ZIP code Residents Share of residents without health insurance
+
+ZIP 43204 42,962 17.6%
+
+ZIP 43207 47,272 11.1%
+
+ZIP 43224 44,319 14.4%
+
+ZIP 43232 47,364 11.4%
+
+ZIP 43213 36,273 12.8%
+
+ZIP 43228 59,077 15.6%
+
+## Highest and lowest in Franklin County
+
+ZIP code Share of residents without health insurance
+
+ZIP 43217 19.2%
+
+ZIP 43204 17.6%
+
+ZIP 43229 16.2%
+
+ZIP 43231 16.0%
+
+ZIP 43211 15.6%
+
+ZIP 43054 3.6%
+
+ZIP 43221 3.4%
+
+ZIP 43016 2.8%
+
+ZIP 43210 0.8%
+
+ZIP 43002 0.0%
+
+40 ZIP codes in Franklin County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/43204](https://www.aptologia.com/us/studies/people-without-health-insurance/43204)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
