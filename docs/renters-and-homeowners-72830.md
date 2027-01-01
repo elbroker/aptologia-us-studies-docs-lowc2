@@ -1,0 +1,72 @@
+---
+title: "Renters and Homeowners in ZIP Code 72830 (Clarksville, AR): 34.2% Rent"
+description: "In ZIP Code 72830 (Clarksville, AR), 34.2% of households rent their home. That is about the same as the U.S. share (34.8%). ZIP 72830 has the 84th hig"
+---
+
+# Renters and Homeowners in ZIP Code 72830 (Clarksville, AR): 34.2% Rent
+
+In ZIP Code 72830 (Clarksville, AR), 34.2% of households rent their home. That is about the same as the U.S. share (34.8%). ZIP 72830 has the 84th highest…
+
+## Renters and Homeowners in ZIP Code 72830 (Clarksville, AR)
+
+In ZIP Code 72830 (Clarksville, AR), 34.2% of households rent their home. That is about the same as the U.S. share (34.8%).
+
+ZIP 72830 has the 84th highest share of 307 Arkansas ZIP codes.
+
+## How it compares
+
+ZIP 72830 34.2% Johnson County 25.9% Arkansas 33.6% United States 34.8%
+
+## The full picture in ZIP 72830
+
+The dark line marks the U.S. share.
+
+Own 65.8% Rent 34.2% Group Occupied homes Share Arkansas U.S.
+
+Own 4,142 65.8% 66.4% 65.2%
+
+Rent 2,155 34.2% 33.6% 34.8%
+
+## Where ZIP 72830 falls among Arkansas ZIP codes
+
+Each bar counts Arkansas ZIP codes. The purple bar is where ZIP 72830 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 335 Arkansas ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of households that rent (correlation 0.54). ZIP 72830's share of households that moved in since 2020 is 28.4%. Going by that alone, you would expect its share of households that rent to be about 31.8%. It is 34.2%, close to what you would expect.
+
+↑ Share of households that rent (3.8% to 62.0%) Share of households that moved in since 2020 (5.3% to 44.0%) → Each dot is one of the Arkansas ZIP codes; 168 of 335 are drawn. The purple dot is ZIP 72830. Two things moving together does not mean one causes the other.
+
+## ZIP 72830's statistical twins
+
+We compared ZIP 72830 with 336 other Arkansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 72501.
+
+ZIP code Residents Share of households that rent
+
+ZIP 72830 15,757 34.2%
+
+ZIP 72501 26,218 34.9%
+
+ZIP 71854 35,720 38.6%
+
+ZIP 72110 11,293 34.4%
+
+ZIP 72206 22,667 29.3%
+
+ZIP 71901 28,937 37.1%
+
+## What else is unusual about ZIP 72830
+
+Measure ZIP 72830 Against U.S. ZIP codes
+
+Median household income $42,416 lower than about 95%
+
+Share of households without internet 20.7% higher than about 95%
+
+Median rent $736 lower than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/72830](https://www.aptologia.com/us/studies/renters-and-homeowners/72830)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

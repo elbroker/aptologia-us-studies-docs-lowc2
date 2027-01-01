@@ -1,0 +1,96 @@
+---
+title: "Renters and Homeowners in ZIP Code 64114 (Kansas City, MO): 32.4% Rent"
+description: "In ZIP Code 64114 (Kansas City, MO), 32.4% of households rent their home. That is 2.5 percentage points below the U.S. share (34.8%). ZIP 64114 has th"
+---
+
+# Renters and Homeowners in ZIP Code 64114 (Kansas City, MO): 32.4% Rent
+
+In ZIP Code 64114 (Kansas City, MO), 32.4% of households rent their home. That is 2.5 percentage points below the U.S. share (34.8%). ZIP 64114 has the 157
+
+In ZIP Code 64114 (Kansas City, MO), 32.4% of households rent their home. That is 2.5 percentage points below the U.S. share (34.8%). ZIP 64114 has the 157th…
+
+## Renters and Homeowners in ZIP Code 64114 (Kansas City, MO)
+
+In ZIP Code 64114 (Kansas City, MO), 32.4% of households rent their home. That is 2.5 percentage points below the U.S. share (34.8%).
+
+ZIP 64114 has the 157th highest share of 552 Missouri ZIP codes.
+
+## How it compares
+
+ZIP 64114 32.4% Jackson County 40.9% Missouri 31.9% United States 34.8%
+
+## The full picture in ZIP 64114
+
+The dark line marks the U.S. share.
+
+Own 67.6% Rent 32.4% Group Occupied homes Share Missouri U.S.
+
+Own 8,352 67.6% 68.1% 65.2%
+
+Rent 3,998 32.4% 31.9% 34.8%
+
+## Where ZIP 64114 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 64114 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 619 Missouri ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of households that rent (correlation 0.68). ZIP 64114's share of households that moved in since 2020 is 26.1%. Going by that alone, you would expect its share of households that rent to be about 31.9%. It is 32.4%, close to what you would expect.
+
+↑ Share of households that rent (2.6% to 83.0%) Share of households that moved in since 2020 (6.9% to 48.0%) → Each dot is one of the Missouri ZIP codes; 207 of 619 are drawn. The purple dot is ZIP 64114. Two things moving together does not mean one causes the other.
+
+## ZIP 64114's statistical twins
+
+We compared ZIP 64114 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 63146.
+
+ZIP code Residents Share of households that rent
+
+ZIP 64114 24,229 32.4%
+
+ZIP 63146 30,678 42.5%
+
+ZIP 63043 21,924 30.4%
+
+ZIP 63109 25,236 39.1%
+
+ZIP 63139 21,631 37.4%
+
+ZIP 63088 8,226 47.0%
+
+## What else is unusual about ZIP 64114
+
+Measure ZIP 64114 Against U.S. ZIP codes
+
+Share of one-person households 41.6% higher than about 94%
+
+## Highest and lowest in Jackson County
+
+ZIP code Share of households that rent
+
+ZIP 64105 85.9%
+
+ZIP 64106 83.0%
+
+ZIP 64111 68.8%
+
+ZIP 64108 67.7%
+
+ZIP 64109 61.7%
+
+ZIP 64145 13.6%
+
+ZIP 64082 12.8%
+
+ZIP 64070 7.3%
+
+ZIP 64034 6.1%
+
+ZIP 64113 6.0%
+
+48 ZIP codes in Jackson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/64114](https://www.aptologia.com/us/studies/renters-and-homeowners/64114)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
