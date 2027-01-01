@@ -10001,3 +10001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [The Owner–Renter Income Gap in ZIP Code 17603 (Lancaster, PA): 1.91 times](owner-renter-income-gap-17603.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/17603>
 - [The Owner–Renter Income Gap in ZIP Code 17701 (Williamsport, PA): 2.33 times](owner-renter-income-gap-17701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/17701>
 - [The Owner–Renter Income Gap in ZIP Code 18017 (Bethlehem, PA): 1.84 times](owner-renter-income-gap-18017.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/18017>
+- [The Owner–Renter Income Gap in ZIP Code 18103 (Allentown, PA): 1.88 times](owner-renter-income-gap-18103.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/18103>
+- [The Owner–Renter Income Gap in ZIP Code 18104 (Allentown, PA): 1.83 times](owner-renter-income-gap-18104.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/18104>
+- [The Owner–Renter Income Gap in ZIP Code 18702 (Wilkes Barre, PA): 1.96 times](owner-renter-income-gap-18702.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/18702>
+- [The Owner–Renter Income Gap in ZIP Code 18951 (Quakertown, PA): 1.60 times](owner-renter-income-gap-18951.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/18951>
+- [The Owner–Renter Income Gap in ZIP Code 19013 (Chester, PA): 1.86 times](owner-renter-income-gap-19013.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19013>
+- [The Owner–Renter Income Gap in ZIP Code 19111 (Philadelphia, PA): 1.54 times](owner-renter-income-gap-19111.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19111>
+- [The Owner–Renter Income Gap in ZIP Code 19121 (Philadelphia, PA): 2.07 times](owner-renter-income-gap-19121.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19121>
+- [The Owner–Renter Income Gap in ZIP Code 19131 (Philadelphia, PA): 1.38 times](owner-renter-income-gap-19131.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19131>
+- [The Owner–Renter Income Gap in ZIP Code 19136 (Philadelphia, PA): 1.34 times](owner-renter-income-gap-19136.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19136>
+- [The Owner–Renter Income Gap in ZIP Code 19140 (Philadelphia, PA): 1.24 times](owner-renter-income-gap-19140.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19140>
+- [The Owner–Renter Income Gap in ZIP Code 19144 (Philadelphia, PA): 2.03 times](owner-renter-income-gap-19144.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19144>
+- [The Owner–Renter Income Gap in ZIP Code 19145 (Philadelphia, PA): 1.89 times](owner-renter-income-gap-19145.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19145>
+- [The Owner–Renter Income Gap in ZIP Code 19149 (Philadelphia, PA): 1.08 times](owner-renter-income-gap-19149.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19149>
+- [The Owner–Renter Income Gap in ZIP Code 19152 (Philadelphia, PA): 1.63 times](owner-renter-income-gap-19152.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19152>
+- [The Owner–Renter Income Gap in ZIP Code 19320 (Coatesville, PA): 2.23 times](owner-renter-income-gap-19320.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19320>
+- [The Owner–Renter Income Gap in ZIP Code 19335 (Downingtown, PA): 2.33 times](owner-renter-income-gap-19335.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19335>
+- [The Owner–Renter Income Gap in ZIP Code 19382 (West Chester, PA): 2.35 times](owner-renter-income-gap-19382.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19382>
+- [The Owner–Renter Income Gap in ZIP Code 19446 (Lansdale, PA): 1.98 times](owner-renter-income-gap-19446.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19446>
+- [The Owner–Renter Income Gap in ZIP Code 19606 (Reading, PA): 1.85 times](owner-renter-income-gap-19606.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19606>
+- [The Owner–Renter Income Gap in ZIP Code 19711 (Newark, DE): 2.16 times](owner-renter-income-gap-19711.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19711>
+- [The Owner–Renter Income Gap in ZIP Code 19734 (Townsend, DE): 2.04 times](owner-renter-income-gap-19734.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19734>
+- [The Owner–Renter Income Gap in ZIP Code 19805 (Wilmington, DE): 1.88 times](owner-renter-income-gap-19805.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19805>
+- [The Owner–Renter Income Gap in ZIP Code 19806 (Wilmington, DE): 2.09 times](owner-renter-income-gap-19806.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19806>
+- [The Owner–Renter Income Gap in ZIP Code 19807 (Wilmington, DE): 2.41 times](owner-renter-income-gap-19807.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19807>
+- [The Owner–Renter Income Gap in ZIP Code 19901 (Dover, DE): 1.81 times](owner-renter-income-gap-19901.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19901>
+- [The Owner–Renter Income Gap in ZIP Code 19904 (Dover, DE): 1.72 times](owner-renter-income-gap-19904.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19904>
+- [The Owner–Renter Income Gap in ZIP Code 19930 (Bethany Beach, DE): 3.00 times](owner-renter-income-gap-19930.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19930>
+- [The Owner–Renter Income Gap in ZIP Code 19945 (Frankford, DE): 1.19 times](owner-renter-income-gap-19945.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19945>
+- [The Owner–Renter Income Gap in ZIP Code 19947 (Georgetown, DE): 1.70 times](owner-renter-income-gap-19947.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19947>
+- [The Owner–Renter Income Gap in ZIP Code 19952 (Harrington, DE): 1.65 times](owner-renter-income-gap-19952.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19952>
+- [The Owner–Renter Income Gap in ZIP Code 19958 (Lewes, DE): 1.79 times](owner-renter-income-gap-19958.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19958>
+- [The Owner–Renter Income Gap in ZIP Code 19970 (Ocean View, DE): 1.97 times](owner-renter-income-gap-19970.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19970>
+- [The Owner–Renter Income Gap in ZIP Code 19971 (Rehoboth Beach, DE): 2.75 times](owner-renter-income-gap-19971.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19971>
+- [The Owner–Renter Income Gap in ZIP Code 20002 (Washington, DC): 2.00 times](owner-renter-income-gap-20002.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20002>
+- [The Owner–Renter Income Gap in ZIP Code 20004 (Washington, DC): 1.28 times](owner-renter-income-gap-20004.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20004>
+- [The Owner–Renter Income Gap in ZIP Code 20009 (Washington, DC): 1.75 times](owner-renter-income-gap-20009.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20009>
+- [The Owner–Renter Income Gap in ZIP Code 20010 (Washington, DC): 2.58 times](owner-renter-income-gap-20010.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20010>
+- [The Owner–Renter Income Gap in ZIP Code 20016 (Washington, DC): 3.01 times](owner-renter-income-gap-20016.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20016>
+- [The Owner–Renter Income Gap in ZIP Code 20018 (Washington, DC): 3.08 times](owner-renter-income-gap-20018.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20018>
+- [The Owner–Renter Income Gap in ZIP Code 20020 (Washington, DC): 2.44 times](owner-renter-income-gap-20020.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20020>
+- [The Owner–Renter Income Gap in ZIP Code 20036 (Washington, DC): 1.61 times](owner-renter-income-gap-20036.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20036>
+- [The Owner–Renter Income Gap in ZIP Code 20152 (Chantilly, VA): 1.58 times](owner-renter-income-gap-20152.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20152>
+- [The Owner–Renter Income Gap in ZIP Code 20165 (Sterling, VA): 2.16 times](owner-renter-income-gap-20165.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20165>
+- [The Owner–Renter Income Gap in ZIP Code 20171 (Herndon, VA): 2.23 times](owner-renter-income-gap-20171.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20171>
+- [The Owner–Renter Income Gap in ZIP Code 20706 (Lanham, MD): 1.46 times](owner-renter-income-gap-20706.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20706>
+- [The Owner–Renter Income Gap in ZIP Code 20707 (Laurel, MD): 1.59 times](owner-renter-income-gap-20707.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20707>
+- [The Owner–Renter Income Gap in ZIP Code 20740 (College Park, MD): 2.73 times](owner-renter-income-gap-20740.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20740>
+- [The Owner–Renter Income Gap in ZIP Code 20743 (Capitol Heights, MD)](owner-renter-income-gap-20743.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20743>
+- [The Owner–Renter Income Gap in ZIP Code 20744 (Fort Washington, MD)](owner-renter-income-gap-20744.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20744>
+- [The Owner–Renter Income Gap in ZIP Code 20772 (Upper Marlboro, MD): 1.59 times](owner-renter-income-gap-20772.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20772>
+- [The Owner–Renter Income Gap in ZIP Code 20783 (Hyattsville, MD): 1.76 times](owner-renter-income-gap-20783.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20783>
+- [The Owner–Renter Income Gap in ZIP Code 20784 (Hyattsville, MD): 1.50 times](owner-renter-income-gap-20784.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20784>
+- [The Owner–Renter Income Gap in ZIP Code 20785 (Hyattsville, MD): 1.50 times](owner-renter-income-gap-20785.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20785>
+- [The Owner–Renter Income Gap in ZIP Code 20853 (Rockville, MD): 2.12 times](owner-renter-income-gap-20853.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20853>
+- [The Owner–Renter Income Gap in ZIP Code 20902 (Silver Spring, MD): 1.90 times](owner-renter-income-gap-20902.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20902>
+- [The Owner–Renter Income Gap in ZIP Code 20904 (Silver Spring, MD): 2.17 times](owner-renter-income-gap-20904.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20904>
+- [The Owner–Renter Income Gap in ZIP Code 20906 (Silver Spring, MD): 1.83 times](owner-renter-income-gap-20906.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20906>
+- [The Owner–Renter Income Gap in ZIP Code 20910 (Silver Spring, MD): 2.45 times](owner-renter-income-gap-20910.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20910>
+- [The Owner–Renter Income Gap in ZIP Code 21009 (Abingdon, MD): 1.50 times](owner-renter-income-gap-21009.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21009>
+- [The Owner–Renter Income Gap in ZIP Code 21061 (Glen Burnie, MD): 1.39 times](owner-renter-income-gap-21061.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21061>
+- [The Owner–Renter Income Gap in ZIP Code 21122 (Pasadena, MD): 2.07 times](owner-renter-income-gap-21122.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21122>
+- [The Owner–Renter Income Gap in ZIP Code 21133 (Randallstown, MD): 2.46 times](owner-renter-income-gap-21133.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21133>
+- [The Owner–Renter Income Gap in ZIP Code 21144 (Severn, MD): 1.83 times](owner-renter-income-gap-21144.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21144>
+- [The Owner–Renter Income Gap in ZIP Code 21206 (Baltimore, MD): 1.90 times](owner-renter-income-gap-21206.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21206>
+- [The Owner–Renter Income Gap in ZIP Code 21207 (Gwynn Oak, MD): 1.79 times](owner-renter-income-gap-21207.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21207>
+- [The Owner–Renter Income Gap in ZIP Code 21208 (Pikesville, MD): 1.88 times](owner-renter-income-gap-21208.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21208>
+- [The Owner–Renter Income Gap in ZIP Code 21212 (Baltimore, MD): 2.41 times](owner-renter-income-gap-21212.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21212>
+- [The Owner–Renter Income Gap in ZIP Code 21230 (Baltimore, MD): 2.06 times](owner-renter-income-gap-21230.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21230>
+- [The Owner–Renter Income Gap in ZIP Code 21401 (Annapolis, MD): 1.90 times](owner-renter-income-gap-21401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21401>
+- [The Owner–Renter Income Gap in ZIP Code 21502 (Cumberland, MD): 2.43 times](owner-renter-income-gap-21502.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21502>
+- [The Owner–Renter Income Gap in ZIP Code 21702 (Frederick, MD): 2.12 times](owner-renter-income-gap-21702.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21702>
+- [The Owner–Renter Income Gap in ZIP Code 21703 (Frederick, MD): 1.63 times](owner-renter-income-gap-21703.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21703>
+- [The Owner–Renter Income Gap in ZIP Code 21784 (Sykesville, MD): 1.78 times](owner-renter-income-gap-21784.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21784>
+- [The Owner–Renter Income Gap in ZIP Code 21804 (Salisbury, MD): 1.61 times](owner-renter-income-gap-21804.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21804>
+- [The Owner–Renter Income Gap in ZIP Code 21921 (Elkton, MD): 2.19 times](owner-renter-income-gap-21921.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21921>
+- [The Owner–Renter Income Gap in ZIP Code 22042 (Falls Church, VA): 2.11 times](owner-renter-income-gap-22042.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/22042>
+- [The Owner–Renter Income Gap in ZIP Code 22207 (Arlington, VA): 2.35 times](owner-renter-income-gap-22207.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/22207>
+- [The Owner–Renter Income Gap in ZIP Code 22309 (Alexandria, VA): 2.39 times](owner-renter-income-gap-22309.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/22309>
+- [The Owner–Renter Income Gap in ZIP Code 22405 (Fredericksburg, VA): 1.55 times](owner-renter-income-gap-22405.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/22405>
+- [The Owner–Renter Income Gap in ZIP Code 22801 (Harrisonburg, VA): 2.33 times](owner-renter-income-gap-22801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/22801>
+- [The Owner–Renter Income Gap in ZIP Code 22903 (Charlottesville, VA)](owner-renter-income-gap-22903.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/22903>
+- [The Owner–Renter Income Gap in ZIP Code 23059 (Glen Allen, VA): 2.15 times](owner-renter-income-gap-23059.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23059>
+- [The Owner–Renter Income Gap in ZIP Code 23229 (Henrico, VA): 2.22 times](owner-renter-income-gap-23229.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23229>
+- [The Owner–Renter Income Gap in ZIP Code 23231 (Henrico, VA): 2.10 times](owner-renter-income-gap-23231.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23231>
+- [The Owner–Renter Income Gap in ZIP Code 23234 (Richmond, VA): 1.53 times](owner-renter-income-gap-23234.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23234>
+- [The Owner–Renter Income Gap in ZIP Code 23320 (Chesapeake, VA): 1.72 times](owner-renter-income-gap-23320.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23320>
+- [The Owner–Renter Income Gap in ZIP Code 23321 (Chesapeake, VA): 2.15 times](owner-renter-income-gap-23321.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23321>
+- [The Owner–Renter Income Gap in ZIP Code 23452 (Virginia Beach, VA): 1.80 times](owner-renter-income-gap-23452.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23452>
+- [The Owner–Renter Income Gap in ZIP Code 23453 (Virginia Beach, VA): 1.69 times](owner-renter-income-gap-23453.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23453>
+- [The Owner–Renter Income Gap in ZIP Code 23456 (Virginia Beach, VA): 1.51 times](owner-renter-income-gap-23456.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23456>
+- [The Owner–Renter Income Gap in ZIP Code 23602 (Newport News, VA): 1.66 times](owner-renter-income-gap-23602.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23602>
+- [The Owner–Renter Income Gap in ZIP Code 23666 (Hampton, VA): 1.42 times](owner-renter-income-gap-23666.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23666>
+- [The Owner–Renter Income Gap in ZIP Code 23831 (Chester, VA): 1.59 times](owner-renter-income-gap-23831.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23831>
+- [The Owner–Renter Income Gap in ZIP Code 24701 (Bluefield, WV): 1.93 times](owner-renter-income-gap-24701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/24701>
+- [The Owner–Renter Income Gap in ZIP Code 24740 (Princeton, WV): 1.77 times](owner-renter-income-gap-24740.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/24740>
+- [The Owner–Renter Income Gap in ZIP Code 25071 (Elkview, WV): 2.12 times](owner-renter-income-gap-25071.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25071>
+- [The Owner–Renter Income Gap in ZIP Code 25143 (Nitro, WV): 1.92 times](owner-renter-income-gap-25143.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25143>
+- [The Owner–Renter Income Gap in ZIP Code 25177 (Saint Albans, WV): 2.64 times](owner-renter-income-gap-25177.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25177>
+- [The Owner–Renter Income Gap in ZIP Code 25276 (Spencer, WV): 2.18 times](owner-renter-income-gap-25276.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25276>
+- [The Owner–Renter Income Gap in ZIP Code 25302 (Charleston, WV): 2.43 times](owner-renter-income-gap-25302.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25302>
+- [The Owner–Renter Income Gap in ZIP Code 25304 (Charleston, WV): 2.27 times](owner-renter-income-gap-25304.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25304>
+- [The Owner–Renter Income Gap in ZIP Code 25306 (Charleston, WV): 0.78 times](owner-renter-income-gap-25306.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25306>
+- [The Owner–Renter Income Gap in ZIP Code 25314 (Charleston, WV): 2.28 times](owner-renter-income-gap-25314.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25314>
+- [The Owner–Renter Income Gap in ZIP Code 25414 (Charles Town, WV): 2.70 times](owner-renter-income-gap-25414.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25414>
+- [The Owner–Renter Income Gap in ZIP Code 25428 (Inwood, WV): 1.20 times](owner-renter-income-gap-25428.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25428>
+- [The Owner–Renter Income Gap in ZIP Code 25508 (Chapmanville, WV): 2.56 times](owner-renter-income-gap-25508.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25508>
+- [The Owner–Renter Income Gap in ZIP Code 25530 (Kenova, WV): 1.41 times](owner-renter-income-gap-25530.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25530>
+- [The Owner–Renter Income Gap in ZIP Code 25560 (Scott Depot, WV): 3.17 times](owner-renter-income-gap-25560.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25560>
+- [The Owner–Renter Income Gap in ZIP Code 25570 (Wayne, WV): 3.65 times](owner-renter-income-gap-25570.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25570>
+- [The Owner–Renter Income Gap in ZIP Code 25702 (Huntington, WV): 2.51 times](owner-renter-income-gap-25702.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25702>
+- [The Owner–Renter Income Gap in ZIP Code 26105 (Vienna, WV): 2.48 times](owner-renter-income-gap-26105.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/26105>
+- [The Owner–Renter Income Gap in ZIP Code 26181 (Washington, WV): 1.93 times](owner-renter-income-gap-26181.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/26181>
+- [The Owner–Renter Income Gap in ZIP Code 26241 (Elkins, WV): 2.37 times](owner-renter-income-gap-26241.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/26241>
+- [The Owner–Renter Income Gap in ZIP Code 26505 (Morgantown, WV): 3.52 times](owner-renter-income-gap-26505.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/26505>
+- [The Owner–Renter Income Gap in ZIP Code 26508 (Morgantown, WV): 3.16 times](owner-renter-income-gap-26508.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/26508>
+- [The Owner–Renter Income Gap in ZIP Code 26554 (Fairmont, WV): 1.91 times](owner-renter-income-gap-26554.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/26554>
+- [The Owner–Renter Income Gap in ZIP Code 26651 (Summersville, WV): 2.44 times](owner-renter-income-gap-26651.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/26651>
+- [The Owner–Renter Income Gap in ZIP Code 27107 (Winston-Salem, NC): 2.15 times](owner-renter-income-gap-27107.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27107>
+- [The Owner–Renter Income Gap in ZIP Code 27127 (Winston-Salem, NC): 1.65 times](owner-renter-income-gap-27127.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27127>
+- [The Owner–Renter Income Gap in ZIP Code 27215 (Burlington, NC): 1.60 times](owner-renter-income-gap-27215.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27215>
+- [The Owner–Renter Income Gap in ZIP Code 27360 (Thomasville, NC): 1.64 times](owner-renter-income-gap-27360.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27360>
+- [The Owner–Renter Income Gap in ZIP Code 27410 (Greensboro, NC): 2.24 times](owner-renter-income-gap-27410.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27410>
+- [The Owner–Renter Income Gap in ZIP Code 27502 (Apex, NC): 1.62 times](owner-renter-income-gap-27502.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27502>
+- [The Owner–Renter Income Gap in ZIP Code 27513 (Cary, NC): 1.86 times](owner-renter-income-gap-27513.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27513>
+- [The Owner–Renter Income Gap in ZIP Code 27519 (Cary, NC): 1.63 times](owner-renter-income-gap-27519.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27519>
+- [The Owner–Renter Income Gap in ZIP Code 27520 (Clayton, NC): 1.45 times](owner-renter-income-gap-27520.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27520>
+- [The Owner–Renter Income Gap in ZIP Code 27540 (Holly Springs, NC): 1.94 times](owner-renter-income-gap-27540.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27540>
+- [The Owner–Renter Income Gap in ZIP Code 27613 (Raleigh, NC): 2.07 times](owner-renter-income-gap-27613.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27613>
+- [The Owner–Renter Income Gap in ZIP Code 27705 (Durham, NC): 2.55 times](owner-renter-income-gap-27705.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27705>
+- [The Owner–Renter Income Gap in ZIP Code 27713 (Durham, NC): 2.29 times](owner-renter-income-gap-27713.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27713>
+- [The Owner–Renter Income Gap in ZIP Code 27834 (Greenville, NC): 2.04 times](owner-renter-income-gap-27834.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27834>
+- [The Owner–Renter Income Gap in ZIP Code 28105 (Matthews, NC): 1.93 times](owner-renter-income-gap-28105.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28105>
+- [The Owner–Renter Income Gap in ZIP Code 28110 (Monroe, NC): 1.48 times](owner-renter-income-gap-28110.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28110>
+- [The Owner–Renter Income Gap in ZIP Code 28205 (Charlotte, NC): 2.27 times](owner-renter-income-gap-28205.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28205>
+- [The Owner–Renter Income Gap in ZIP Code 28215 (Charlotte, NC): 1.55 times](owner-renter-income-gap-28215.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28215>
+- [The Owner–Renter Income Gap in ZIP Code 28269 (Charlotte, NC): 1.57 times](owner-renter-income-gap-28269.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28269>
+- [The Owner–Renter Income Gap in ZIP Code 28273 (Charlotte, NC): 1.56 times](owner-renter-income-gap-28273.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28273>
+- [The Owner–Renter Income Gap in ZIP Code 28277 (Charlotte, NC): 1.76 times](owner-renter-income-gap-28277.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28277>
+- [The Owner–Renter Income Gap in ZIP Code 28306 (Fayetteville, NC): 2.13 times](owner-renter-income-gap-28306.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28306>
+- [The Owner–Renter Income Gap in ZIP Code 28403 (Wilmington, NC): 2.13 times](owner-renter-income-gap-28403.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28403>
+- [The Owner–Renter Income Gap in ZIP Code 28451 (Leland, NC): 1.65 times](owner-renter-income-gap-28451.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28451>
+- [The Owner–Renter Income Gap in ZIP Code 28645 (Lenoir, NC): 1.72 times](owner-renter-income-gap-28645.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28645>
+- [The Owner–Renter Income Gap in ZIP Code 28806 (Asheville, NC): 1.88 times](owner-renter-income-gap-28806.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28806>
+- [The Owner–Renter Income Gap in ZIP Code 29072 (Lexington, SC): 1.90 times](owner-renter-income-gap-29072.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29072>
+- [The Owner–Renter Income Gap in ZIP Code 29073 (Lexington, SC): 2.02 times](owner-renter-income-gap-29073.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29073>
+- [The Owner–Renter Income Gap in ZIP Code 29201 (Columbia, SC): 3.67 times](owner-renter-income-gap-29201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29201>
+- [The Owner–Renter Income Gap in ZIP Code 29203 (Columbia, SC): 1.55 times](owner-renter-income-gap-29203.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29203>
+- [The Owner–Renter Income Gap in ZIP Code 29209 (Columbia, SC): 1.70 times](owner-renter-income-gap-29209.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29209>
+- [The Owner–Renter Income Gap in ZIP Code 29212 (Columbia, SC): 1.74 times](owner-renter-income-gap-29212.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29212>
+- [The Owner–Renter Income Gap in ZIP Code 29229 (Columbia, SC): 1.74 times](owner-renter-income-gap-29229.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29229>
+- [The Owner–Renter Income Gap in ZIP Code 29405 (North Charleston, SC)](owner-renter-income-gap-29405.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29405>
+- [The Owner–Renter Income Gap in ZIP Code 29418 (North Charleston, SC)](owner-renter-income-gap-29418.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29418>
+- [The Owner–Renter Income Gap in ZIP Code 29440 (Georgetown, SC): 1.56 times](owner-renter-income-gap-29440.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29440>
+- [The Owner–Renter Income Gap in ZIP Code 29445 (Goose Creek, SC): 1.35 times](owner-renter-income-gap-29445.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29445>
+- [The Owner–Renter Income Gap in ZIP Code 29501 (Florence, SC): 2.08 times](owner-renter-income-gap-29501.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29501>
+- [The Owner–Renter Income Gap in ZIP Code 29505 (Florence, SC): 1.24 times](owner-renter-income-gap-29505.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29505>
+- [The Owner–Renter Income Gap in ZIP Code 29527 (Conway, SC): 1.74 times](owner-renter-income-gap-29527.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29527>
+- [The Owner–Renter Income Gap in ZIP Code 29577 (Myrtle Beach, SC): 1.80 times](owner-renter-income-gap-29577.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29577>
+- [The Owner–Renter Income Gap in ZIP Code 29607 (Greenville, SC): 1.75 times](owner-renter-income-gap-29607.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29607>
+- [The Owner–Renter Income Gap in ZIP Code 29611 (Greenville, SC): 2.06 times](owner-renter-income-gap-29611.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29611>
+- [The Owner–Renter Income Gap in ZIP Code 29615 (Greenville, SC): 2.35 times](owner-renter-income-gap-29615.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29615>
+- [The Owner–Renter Income Gap in ZIP Code 29621 (Anderson, SC): 2.01 times](owner-renter-income-gap-29621.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29621>
+- [The Owner–Renter Income Gap in ZIP Code 29625 (Anderson, SC): 1.86 times](owner-renter-income-gap-29625.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29625>
+- [The Owner–Renter Income Gap in ZIP Code 29650 (Greer, SC): 1.61 times](owner-renter-income-gap-29650.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29650>
+- [The Owner–Renter Income Gap in ZIP Code 29673 (Piedmont, SC): 1.95 times](owner-renter-income-gap-29673.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29673>
+- [The Owner–Renter Income Gap in ZIP Code 29707 (Fort Mill, SC): 1.85 times](owner-renter-income-gap-29707.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29707>
+- [The Owner–Renter Income Gap in ZIP Code 29710 (Clover, SC): 2.00 times](owner-renter-income-gap-29710.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29710>
+- [The Owner–Renter Income Gap in ZIP Code 29730 (Rock Hill, SC): 1.61 times](owner-renter-income-gap-29730.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29730>
+- [The Owner–Renter Income Gap in ZIP Code 29801 (Aiken, SC): 2.14 times](owner-renter-income-gap-29801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29801>
+- [The Owner–Renter Income Gap in ZIP Code 29926 (Hilton Head Island, SC)](owner-renter-income-gap-29926.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29926>
+- [The Owner–Renter Income Gap in ZIP Code 30004 (Alpharetta, GA): 1.79 times](owner-renter-income-gap-30004.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30004>
+- [The Owner–Renter Income Gap in ZIP Code 30034 (Decatur, GA): 1.65 times](owner-renter-income-gap-30034.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30034>
+- [The Owner–Renter Income Gap in ZIP Code 30039 (Snellville, GA): 1.43 times](owner-renter-income-gap-30039.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30039>
+- [The Owner–Renter Income Gap in ZIP Code 30041 (Cumming, GA): 2.03 times](owner-renter-income-gap-30041.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30041>
+- [The Owner–Renter Income Gap in ZIP Code 30046 (Lawrenceville, GA): 1.63 times](owner-renter-income-gap-30046.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30046>
+- [The Owner–Renter Income Gap in ZIP Code 30052 (Loganville, GA): 1.45 times](owner-renter-income-gap-30052.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30052>
+- [The Owner–Renter Income Gap in ZIP Code 30058 (Lithonia, GA): 1.83 times](owner-renter-income-gap-30058.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30058>
+- [The Owner–Renter Income Gap in ZIP Code 30062 (Marietta, GA): 2.08 times](owner-renter-income-gap-30062.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30062>
+- [The Owner–Renter Income Gap in ZIP Code 30080 (Smyrna, GA): 2.08 times](owner-renter-income-gap-30080.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30080>
+- [The Owner–Renter Income Gap in ZIP Code 30126 (Mableton, GA): 2.12 times](owner-renter-income-gap-30126.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30126>
+- [The Owner–Renter Income Gap in ZIP Code 30127 (Powder Springs, GA): 1.65 times](owner-renter-income-gap-30127.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30127>
+- [The Owner–Renter Income Gap in ZIP Code 30144 (Kennesaw, GA): 1.74 times](owner-renter-income-gap-30144.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30144>
+- [The Owner–Renter Income Gap in ZIP Code 30157 (Dallas, GA): 1.25 times](owner-renter-income-gap-30157.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30157>
+- [The Owner–Renter Income Gap in ZIP Code 30213 (Fairburn, GA): 1.53 times](owner-renter-income-gap-30213.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30213>
+- [The Owner–Renter Income Gap in ZIP Code 30238 (Jonesboro, GA): 1.65 times](owner-renter-income-gap-30238.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30238>
+- [The Owner–Renter Income Gap in ZIP Code 30281 (Stockbridge, GA): 1.48 times](owner-renter-income-gap-30281.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30281>
+- [The Owner–Renter Income Gap in ZIP Code 30318 (Atlanta, GA): 2.33 times](owner-renter-income-gap-30318.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30318>
+- [The Owner–Renter Income Gap in ZIP Code 30458 (Statesboro, GA): 2.21 times](owner-renter-income-gap-30458.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30458>
+- [The Owner–Renter Income Gap in ZIP Code 30701 (Calhoun, GA): 2.16 times](owner-renter-income-gap-30701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30701>
+- [The Owner–Renter Income Gap in ZIP Code 30736 (Ringgold, GA): 2.17 times](owner-renter-income-gap-30736.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30736>
+- [The Owner–Renter Income Gap in ZIP Code 30809 (Evans, GA): 2.10 times](owner-renter-income-gap-30809.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30809>
+- [The Owner–Renter Income Gap in ZIP Code 30907 (Augusta, GA): 1.51 times](owner-renter-income-gap-30907.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30907>
+- [The Owner–Renter Income Gap in ZIP Code 30909 (Augusta, GA): 1.73 times](owner-renter-income-gap-30909.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30909>
+- [The Owner–Renter Income Gap in ZIP Code 31419 (Savannah, GA): 1.76 times](owner-renter-income-gap-31419.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/31419>
+- [The Owner–Renter Income Gap in ZIP Code 31907 (Columbus, GA): 1.56 times](owner-renter-income-gap-31907.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/31907>
+- [The Owner–Renter Income Gap in ZIP Code 32092 (Saint Augustine, FL)](owner-renter-income-gap-32092.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32092>
+- [The Owner–Renter Income Gap in ZIP Code 32174 (Ormond Beach, FL): 1.55 times](owner-renter-income-gap-32174.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32174>
+- [The Owner–Renter Income Gap in ZIP Code 32218 (Jacksonville, FL): 1.52 times](owner-renter-income-gap-32218.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32218>
+- [The Owner–Renter Income Gap in ZIP Code 32246 (Jacksonville, FL): 1.36 times](owner-renter-income-gap-32246.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32246>
+- [The Owner–Renter Income Gap in ZIP Code 32259 (Saint Johns, FL): 1.74 times](owner-renter-income-gap-32259.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32259>
+- [The Owner–Renter Income Gap in ZIP Code 32608 (Gainesville, FL): 2.40 times](owner-renter-income-gap-32608.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32608>
+- [The Owner–Renter Income Gap in ZIP Code 32765 (Oviedo, FL): 1.91 times](owner-renter-income-gap-32765.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32765>
+- [The Owner–Renter Income Gap in ZIP Code 32940 (Melbourne, FL): 1.43 times](owner-renter-income-gap-32940.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32940>
+- [The Owner–Renter Income Gap in ZIP Code 33025 (Hollywood, FL): 1.21 times](owner-renter-income-gap-33025.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/33025>
+- [The Owner–Renter Income Gap in ZIP Code 33068 (Pompano Beach, FL): 1.64 times](owner-renter-income-gap-33068.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/33068>
+- [The Owner–Renter Income Gap in ZIP Code 33178 (Miami, FL): 1.42 times](owner-renter-income-gap-33178.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/33178>
+- [The Owner–Renter Income Gap in ZIP Code 33319 (Fort Lauderdale, FL)](owner-renter-income-gap-33319.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/33319>
+- [The Owner–Renter Income Gap in ZIP Code 33321 (Fort Lauderdale, FL)](owner-renter-income-gap-33321.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/33321>
+- [The Owner–Renter Income Gap in ZIP Code 33458 (Jupiter, FL): 1.63 times](owner-renter-income-gap-33458.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/33458>
+- [The Owner–Renter Income Gap in ZIP Code 33463 (Lake Worth, FL): 1.38 times](owner-renter-income-gap-33463.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/33463>
+- [The Owner–Renter Income Gap in ZIP Code 34746 (Kissimmee, FL): 1.39 times](owner-renter-income-gap-34746.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/34746>
+- [The Owner–Renter Income Gap in ZIP Code 35010 (Alexander City, AL): 2.73 times](owner-renter-income-gap-35010.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35010>
+- [The Owner–Renter Income Gap in ZIP Code 35040 (Calera, AL): 1.64 times](owner-renter-income-gap-35040.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35040>
+- [The Owner–Renter Income Gap in ZIP Code 35160 (Talladega, AL): 2.42 times](owner-renter-income-gap-35160.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35160>
+- [The Owner–Renter Income Gap in ZIP Code 35235 (Birmingham, AL): 1.33 times](owner-renter-income-gap-35235.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35235>
+- [The Owner–Renter Income Gap in ZIP Code 35611 (Athens, AL): 1.91 times](owner-renter-income-gap-35611.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35611>
+- [The Owner–Renter Income Gap in ZIP Code 35630 (Florence, AL): 2.13 times](owner-renter-income-gap-35630.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35630>
+- [The Owner–Renter Income Gap in ZIP Code 35640 (Hartselle, AL): 2.81 times](owner-renter-income-gap-35640.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35640>
+- [The Owner–Renter Income Gap in ZIP Code 35756 (Madison, AL): 1.60 times](owner-renter-income-gap-35756.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35756>
+- [The Owner–Renter Income Gap in ZIP Code 35805 (Huntsville, AL): 1.58 times](owner-renter-income-gap-35805.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35805>
+- [The Owner–Renter Income Gap in ZIP Code 35950 (Albertville, AL): 2.54 times](owner-renter-income-gap-35950.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35950>
+- [The Owner–Renter Income Gap in ZIP Code 36117 (Montgomery, AL): 2.03 times](owner-renter-income-gap-36117.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36117>
+- [The Owner–Renter Income Gap in ZIP Code 36360 (Ozark, AL): 3.08 times](owner-renter-income-gap-36360.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36360>
+- [The Owner–Renter Income Gap in ZIP Code 36507 (Bay Minette, AL): 1.35 times](owner-renter-income-gap-36507.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36507>
+- [The Owner–Renter Income Gap in ZIP Code 36526 (Daphne, AL): 1.61 times](owner-renter-income-gap-36526.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36526>
+- [The Owner–Renter Income Gap in ZIP Code 36535 (Foley, AL): 1.66 times](owner-renter-income-gap-36535.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36535>
+- [The Owner–Renter Income Gap in ZIP Code 36575 (Semmes, AL): 1.38 times](owner-renter-income-gap-36575.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36575>
+- [The Owner–Renter Income Gap in ZIP Code 36582 (Theodore, AL): 1.52 times](owner-renter-income-gap-36582.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36582>
+- [The Owner–Renter Income Gap in ZIP Code 36609 (Mobile, AL): 1.83 times](owner-renter-income-gap-36609.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36609>
+- [The Owner–Renter Income Gap in ZIP Code 36832 (Auburn, AL): 3.91 times](owner-renter-income-gap-36832.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36832>
+- [The Owner–Renter Income Gap in ZIP Code 37013 (Antioch, TN): 1.41 times](owner-renter-income-gap-37013.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37013>
+- [The Owner–Renter Income Gap in ZIP Code 37064 (Franklin, TN): 2.11 times](owner-renter-income-gap-37064.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37064>
+- [The Owner–Renter Income Gap in ZIP Code 37110 (Mcminnville, TN): 1.76 times](owner-renter-income-gap-37110.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37110>
+- [The Owner–Renter Income Gap in ZIP Code 37115 (Madison, TN): 1.88 times](owner-renter-income-gap-37115.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37115>
+- [The Owner–Renter Income Gap in ZIP Code 37128 (Murfreesboro, TN): 1.84 times](owner-renter-income-gap-37128.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37128>
+- [The Owner–Renter Income Gap in ZIP Code 37129 (Murfreesboro, TN): 1.85 times](owner-renter-income-gap-37129.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37129>
+- [The Owner–Renter Income Gap in ZIP Code 37160 (Shelbyville, TN): 1.74 times](owner-renter-income-gap-37160.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37160>
+- [The Owner–Renter Income Gap in ZIP Code 37209 (Nashville, TN): 2.12 times](owner-renter-income-gap-37209.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37209>
+- [The Owner–Renter Income Gap in ZIP Code 37214 (Nashville, TN): 1.21 times](owner-renter-income-gap-37214.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37214>
+- [The Owner–Renter Income Gap in ZIP Code 37363 (Ooltewah, TN): 1.79 times](owner-renter-income-gap-37363.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37363>
+- [The Owner–Renter Income Gap in ZIP Code 37421 (Chattanooga, TN): 1.72 times](owner-renter-income-gap-37421.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37421>
+- [The Owner–Renter Income Gap in ZIP Code 37660 (Kingsport, TN): 1.78 times](owner-renter-income-gap-37660.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37660>
+- [The Owner–Renter Income Gap in ZIP Code 37830 (Oak Ridge, TN): 2.01 times](owner-renter-income-gap-37830.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37830>
+- [The Owner–Renter Income Gap in ZIP Code 38017 (Collierville, TN): 1.80 times](owner-renter-income-gap-38017.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38017>
+- [The Owner–Renter Income Gap in ZIP Code 38109 (Memphis, TN): 1.78 times](owner-renter-income-gap-38109.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38109>
+- [The Owner–Renter Income Gap in ZIP Code 38111 (Memphis, TN): 2.59 times](owner-renter-income-gap-38111.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38111>
+- [The Owner–Renter Income Gap in ZIP Code 38115 (Memphis, TN): 1.65 times](owner-renter-income-gap-38115.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38115>
+- [The Owner–Renter Income Gap in ZIP Code 38116 (Memphis, TN): 1.90 times](owner-renter-income-gap-38116.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38116>
+- [The Owner–Renter Income Gap in ZIP Code 38128 (Memphis, TN): 1.52 times](owner-renter-income-gap-38128.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38128>
+- [The Owner–Renter Income Gap in ZIP Code 38134 (Memphis, TN): 1.61 times](owner-renter-income-gap-38134.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38134>
+- [The Owner–Renter Income Gap in ZIP Code 38135 (Memphis, TN): 1.54 times](owner-renter-income-gap-38135.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38135>
+- [The Owner–Renter Income Gap in ZIP Code 38301 (Jackson, TN): 1.75 times](owner-renter-income-gap-38301.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38301>
+- [The Owner–Renter Income Gap in ZIP Code 38606 (Batesville, MS): 1.95 times](owner-renter-income-gap-38606.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38606>
+- [The Owner–Renter Income Gap in ZIP Code 38611 (Byhalia, MS): 2.00 times](owner-renter-income-gap-38611.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38611>
+- [The Owner–Renter Income Gap in ZIP Code 38671 (Southaven, MS): 1.44 times](owner-renter-income-gap-38671.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38671>
+- [The Owner–Renter Income Gap in ZIP Code 38701 (Greenville, MS): 1.78 times](owner-renter-income-gap-38701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38701>
+- [The Owner–Renter Income Gap in ZIP Code 38732 (Cleveland, MS): 2.29 times](owner-renter-income-gap-38732.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38732>
+- [The Owner–Renter Income Gap in ZIP Code 38804 (Tupelo, MS): 3.25 times](owner-renter-income-gap-38804.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38804>
+- [The Owner–Renter Income Gap in ZIP Code 38930 (Greenwood, MS): 2.51 times](owner-renter-income-gap-38930.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38930>
+- [The Owner–Renter Income Gap in ZIP Code 39051 (Carthage, MS): 2.32 times](owner-renter-income-gap-39051.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39051>
+- [The Owner–Renter Income Gap in ZIP Code 39074 (Forest, MS): 1.87 times](owner-renter-income-gap-39074.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39074>
+- [The Owner–Renter Income Gap in ZIP Code 39120 (Natchez, MS): 2.00 times](owner-renter-income-gap-39120.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39120>
+- [The Owner–Renter Income Gap in ZIP Code 39204 (Jackson, MS): 1.38 times](owner-renter-income-gap-39204.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39204>
+- [The Owner–Renter Income Gap in ZIP Code 39301 (Meridian, MS): 2.02 times](owner-renter-income-gap-39301.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39301>
+- [The Owner–Renter Income Gap in ZIP Code 39305 (Meridian, MS): 1.83 times](owner-renter-income-gap-39305.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39305>
+- [The Owner–Renter Income Gap in ZIP Code 39350 (Philadelphia, MS): 2.17 times](owner-renter-income-gap-39350.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39350>
+- [The Owner–Renter Income Gap in ZIP Code 39440 (Laurel, MS): 1.72 times](owner-renter-income-gap-39440.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39440>
+- [The Owner–Renter Income Gap in ZIP Code 39443 (Laurel, MS): 1.99 times](owner-renter-income-gap-39443.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39443>
+- [The Owner–Renter Income Gap in ZIP Code 39452 (Lucedale, MS): 1.62 times](owner-renter-income-gap-39452.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39452>
+- [The Owner–Renter Income Gap in ZIP Code 39466 (Picayune, MS): 1.92 times](owner-renter-income-gap-39466.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39466>
+- [The Owner–Renter Income Gap in ZIP Code 39501 (Gulfport, MS): 1.56 times](owner-renter-income-gap-39501.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39501>
+- [The Owner–Renter Income Gap in ZIP Code 39520 (Bay Saint Louis, MS)](owner-renter-income-gap-39520.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39520>
+- [The Owner–Renter Income Gap in ZIP Code 39531 (Biloxi, MS): 1.88 times](owner-renter-income-gap-39531.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39531>
+- [The Owner–Renter Income Gap in ZIP Code 39532 (Biloxi, MS): 1.88 times](owner-renter-income-gap-39532.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39532>
+- [The Owner–Renter Income Gap in ZIP Code 39562 (Moss Point, MS): 2.31 times](owner-renter-income-gap-39562.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39562>
+- [The Owner–Renter Income Gap in ZIP Code 39571 (Pass Christian, MS): 1.75 times](owner-renter-income-gap-39571.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39571>
+- [The Owner–Renter Income Gap in ZIP Code 39648 (Mccomb, MS): 1.48 times](owner-renter-income-gap-39648.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39648>
+- [The Owner–Renter Income Gap in ZIP Code 39702 (Columbus, MS): 1.95 times](owner-renter-income-gap-39702.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39702>
+- [The Owner–Renter Income Gap in ZIP Code 39759 (Starkville, MS): 3.68 times](owner-renter-income-gap-39759.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39759>
+- [The Owner–Renter Income Gap in ZIP Code 40004 (Bardstown, KY): 1.97 times](owner-renter-income-gap-40004.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40004>
+- [The Owner–Renter Income Gap in ZIP Code 40207 (Louisville, KY): 2.29 times](owner-renter-income-gap-40207.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40207>
+- [The Owner–Renter Income Gap in ZIP Code 40215 (Louisville, KY): 1.66 times](owner-renter-income-gap-40215.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40215>
+- [The Owner–Renter Income Gap in ZIP Code 40216 (Louisville, KY): 2.07 times](owner-renter-income-gap-40216.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40216>
+- [The Owner–Renter Income Gap in ZIP Code 40218 (Louisville, KY): 1.79 times](owner-renter-income-gap-40218.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40218>
+- [The Owner–Renter Income Gap in ZIP Code 40222 (Louisville, KY): 1.71 times](owner-renter-income-gap-40222.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40222>
+- [The Owner–Renter Income Gap in ZIP Code 40241 (Louisville, KY): 1.84 times](owner-renter-income-gap-40241.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40241>
+- [The Owner–Renter Income Gap in ZIP Code 40245 (Louisville, KY): 2.70 times](owner-renter-income-gap-40245.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40245>
+- [The Owner–Renter Income Gap in ZIP Code 40258 (Louisville, KY): 1.59 times](owner-renter-income-gap-40258.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40258>
+- [The Owner–Renter Income Gap in ZIP Code 40330 (Harrodsburg, KY): 1.83 times](owner-renter-income-gap-40330.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40330>
+- [The Owner–Renter Income Gap in ZIP Code 40353 (Mount Sterling, KY): 1.86 times](owner-renter-income-gap-40353.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40353>
+- [The Owner–Renter Income Gap in ZIP Code 40403 (Berea, KY): 2.03 times](owner-renter-income-gap-40403.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40403>
+- [The Owner–Renter Income Gap in ZIP Code 40422 (Danville, KY): 2.50 times](owner-renter-income-gap-40422.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40422>
+- [The Owner–Renter Income Gap in ZIP Code 40505 (Lexington, KY): 2.32 times](owner-renter-income-gap-40505.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40505>
+- [The Owner–Renter Income Gap in ZIP Code 40517 (Lexington, KY): 2.05 times](owner-renter-income-gap-40517.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40517>
+- [The Owner–Renter Income Gap in ZIP Code 40741 (London, KY): 2.15 times](owner-renter-income-gap-40741.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40741>
+- [The Owner–Renter Income Gap in ZIP Code 41015 (Latonia, KY): 2.38 times](owner-renter-income-gap-41015.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/41015>
+- [The Owner–Renter Income Gap in ZIP Code 41071 (Newport, KY): 2.05 times](owner-renter-income-gap-41071.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/41071>
+- [The Owner–Renter Income Gap in ZIP Code 41091 (Union, KY): 1.57 times](owner-renter-income-gap-41091.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/41091>
+- [The Owner–Renter Income Gap in ZIP Code 41501 (Pikeville, KY): 2.88 times](owner-renter-income-gap-41501.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/41501>
+- [The Owner–Renter Income Gap in ZIP Code 42134 (Franklin, KY): 2.04 times](owner-renter-income-gap-42134.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/42134>
+- [The Owner–Renter Income Gap in ZIP Code 42141 (Glasgow, KY): 2.27 times](owner-renter-income-gap-42141.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/42141>
+- [The Owner–Renter Income Gap in ZIP Code 42301 (Owensboro, KY): 2.27 times](owner-renter-income-gap-42301.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/42301>
+- [The Owner–Renter Income Gap in ZIP Code 42420 (Henderson, KY): 2.23 times](owner-renter-income-gap-42420.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/42420>
+- [The Owner–Renter Income Gap in ZIP Code 42431 (Madisonville, KY): 2.01 times](owner-renter-income-gap-42431.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/42431>
+- [The Owner–Renter Income Gap in ZIP Code 42503 (Somerset, KY): 2.20 times](owner-renter-income-gap-42503.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/42503>
+- [The Owner–Renter Income Gap in ZIP Code 43015 (Delaware, OH): 2.04 times](owner-renter-income-gap-43015.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43015>
+- [The Owner–Renter Income Gap in ZIP Code 43017 (Dublin, OH): 2.56 times](owner-renter-income-gap-43017.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43017>
+- [The Owner–Renter Income Gap in ZIP Code 43026 (Hilliard, OH): 1.88 times](owner-renter-income-gap-43026.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43026>
+- [The Owner–Renter Income Gap in ZIP Code 43065 (Powell, OH): 2.59 times](owner-renter-income-gap-43065.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43065>
+- [The Owner–Renter Income Gap in ZIP Code 43082 (Westerville, OH): 2.46 times](owner-renter-income-gap-43082.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43082>
+- [The Owner–Renter Income Gap in ZIP Code 43201 (Columbus, OH): 3.36 times](owner-renter-income-gap-43201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43201>
+- [The Owner–Renter Income Gap in ZIP Code 43207 (Columbus, OH): 1.67 times](owner-renter-income-gap-43207.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43207>
+- [The Owner–Renter Income Gap in ZIP Code 43213 (Columbus, OH): 2.11 times](owner-renter-income-gap-43213.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43213>
+- [The Owner–Renter Income Gap in ZIP Code 43228 (Columbus, OH): 1.85 times](owner-renter-income-gap-43228.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43228>
+- [The Owner–Renter Income Gap in ZIP Code 43230 (Columbus, OH): 1.94 times](owner-renter-income-gap-43230.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43230>
+- [The Owner–Renter Income Gap in ZIP Code 43551 (Perrysburg, OH): 2.18 times](owner-renter-income-gap-43551.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43551>
+- [The Owner–Renter Income Gap in ZIP Code 43615 (Toledo, OH): 1.85 times](owner-renter-income-gap-43615.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43615>
+- [The Owner–Renter Income Gap in ZIP Code 43701 (Zanesville, OH): 2.14 times](owner-renter-income-gap-43701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43701>
+- [The Owner–Renter Income Gap in ZIP Code 44035 (Elyria, OH): 1.76 times](owner-renter-income-gap-44035.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44035>
+- [The Owner–Renter Income Gap in ZIP Code 44094 (Willoughby, OH): 1.87 times](owner-renter-income-gap-44094.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44094>
+- [The Owner–Renter Income Gap in ZIP Code 44111 (Cleveland, OH): 1.80 times](owner-renter-income-gap-44111.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44111>
+- [The Owner–Renter Income Gap in ZIP Code 44122 (Beachwood, OH): 2.18 times](owner-renter-income-gap-44122.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44122>
+- [The Owner–Renter Income Gap in ZIP Code 44145 (Westlake, OH): 2.16 times](owner-renter-income-gap-44145.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44145>
+- [The Owner–Renter Income Gap in ZIP Code 44224 (Stow, OH): 2.00 times](owner-renter-income-gap-44224.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44224>
+- [The Owner–Renter Income Gap in ZIP Code 44256 (Medina, OH): 2.07 times](owner-renter-income-gap-44256.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44256>
+- [The Owner–Renter Income Gap in ZIP Code 44720 (North Canton, OH): 1.98 times](owner-renter-income-gap-44720.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44720>
+- [The Owner–Renter Income Gap in ZIP Code 45013 (Hamilton, OH): 1.81 times](owner-renter-income-gap-45013.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45013>
+- [The Owner–Renter Income Gap in ZIP Code 45014 (Fairfield, OH): 1.93 times](owner-renter-income-gap-45014.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45014>
+- [The Owner–Renter Income Gap in ZIP Code 45044 (Middletown, OH): 2.52 times](owner-renter-income-gap-45044.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45044>
+- [The Owner–Renter Income Gap in ZIP Code 45069 (West Chester, OH): 1.89 times](owner-renter-income-gap-45069.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45069>
+- [The Owner–Renter Income Gap in ZIP Code 45103 (Batavia, OH): 1.78 times](owner-renter-income-gap-45103.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45103>
+- [The Owner–Renter Income Gap in ZIP Code 45140 (Loveland, OH): 1.74 times](owner-renter-income-gap-45140.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45140>
+- [The Owner–Renter Income Gap in ZIP Code 45231 (Cincinnati, OH): 1.74 times](owner-renter-income-gap-45231.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45231>
+- [The Owner–Renter Income Gap in ZIP Code 45385 (Xenia, OH): 3.15 times](owner-renter-income-gap-45385.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45385>
+- [The Owner–Renter Income Gap in ZIP Code 45458 (Dayton, OH): 2.12 times](owner-renter-income-gap-45458.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45458>
+- [The Owner–Renter Income Gap in ZIP Code 45840 (Findlay, OH): 2.02 times](owner-renter-income-gap-45840.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/45840>
+- [The Owner–Renter Income Gap in ZIP Code 46062 (Noblesville, IN): 1.88 times](owner-renter-income-gap-46062.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46062>
+- [The Owner–Renter Income Gap in ZIP Code 46077 (Zionsville, IN): 2.04 times](owner-renter-income-gap-46077.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46077>
+- [The Owner–Renter Income Gap in ZIP Code 46131 (Franklin, IN): 1.92 times](owner-renter-income-gap-46131.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46131>
+- [The Owner–Renter Income Gap in ZIP Code 46176 (Shelbyville, IN): 1.96 times](owner-renter-income-gap-46176.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46176>
+- [The Owner–Renter Income Gap in ZIP Code 46218 (Indianapolis, IN): 1.46 times](owner-renter-income-gap-46218.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46218>
+- [The Owner–Renter Income Gap in ZIP Code 46260 (Indianapolis, IN): 2.10 times](owner-renter-income-gap-46260.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46260>
+- [The Owner–Renter Income Gap in ZIP Code 46368 (Portage, IN): 1.94 times](owner-renter-income-gap-46368.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46368>
+- [The Owner–Renter Income Gap in ZIP Code 46383 (Valparaiso, IN): 2.18 times](owner-renter-income-gap-46383.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46383>
+- [The Owner–Renter Income Gap in ZIP Code 46514 (Elkhart, IN): 1.66 times](owner-renter-income-gap-46514.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46514>
+- [The Owner–Renter Income Gap in ZIP Code 46516 (Elkhart, IN): 2.01 times](owner-renter-income-gap-46516.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46516>
+- [The Owner–Renter Income Gap in ZIP Code 46526 (Goshen, IN): 1.81 times](owner-renter-income-gap-46526.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46526>
+- [The Owner–Renter Income Gap in ZIP Code 46628 (South Bend, IN): 2.17 times](owner-renter-income-gap-46628.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46628>
+- [The Owner–Renter Income Gap in ZIP Code 46815 (Fort Wayne, IN): 2.13 times](owner-renter-income-gap-46815.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46815>
+- [The Owner–Renter Income Gap in ZIP Code 46901 (Kokomo, IN): 2.08 times](owner-renter-income-gap-46901.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46901>
+- [The Owner–Renter Income Gap in ZIP Code 46947 (Logansport, IN): 1.91 times](owner-renter-income-gap-46947.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46947>
+- [The Owner–Renter Income Gap in ZIP Code 47201 (Columbus, IN): 1.62 times](owner-renter-income-gap-47201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/47201>
+- [The Owner–Renter Income Gap in ZIP Code 47304 (Muncie, IN): 2.21 times](owner-renter-income-gap-47304.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/47304>
+- [The Owner–Renter Income Gap in ZIP Code 47421 (Bedford, IN): 2.95 times](owner-renter-income-gap-47421.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/47421>
+- [The Owner–Renter Income Gap in ZIP Code 47630 (Newburgh, IN): 1.81 times](owner-renter-income-gap-47630.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/47630>
+- [The Owner–Renter Income Gap in ZIP Code 47905 (Lafayette, IN): 1.71 times](owner-renter-income-gap-47905.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/47905>
+- [The Owner–Renter Income Gap in ZIP Code 47909 (Lafayette, IN): 2.12 times](owner-renter-income-gap-47909.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/47909>
+- [The Owner–Renter Income Gap in ZIP Code 47933 (Crawfordsville, IN): 2.60 times](owner-renter-income-gap-47933.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/47933>
+- [The Owner–Renter Income Gap in ZIP Code 48124 (Dearborn, MI): 1.85 times](owner-renter-income-gap-48124.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48124>
+- [The Owner–Renter Income Gap in ZIP Code 48127 (Dearborn Heights, MI)](owner-renter-income-gap-48127.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48127>
+- [The Owner–Renter Income Gap in ZIP Code 48183 (Trenton, MI): 2.01 times](owner-renter-income-gap-48183.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48183>
+- [The Owner–Renter Income Gap in ZIP Code 48186 (Westland, MI): 1.78 times](owner-renter-income-gap-48186.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48186>
+- [The Owner–Renter Income Gap in ZIP Code 48197 (Ypsilanti, MI): 2.55 times](owner-renter-income-gap-48197.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48197>
+- [The Owner–Renter Income Gap in ZIP Code 48198 (Ypsilanti, MI): 1.83 times](owner-renter-income-gap-48198.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48198>
+- [The Owner–Renter Income Gap in ZIP Code 48205 (Detroit, MI): 1.24 times](owner-renter-income-gap-48205.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48205>
+- [The Owner–Renter Income Gap in ZIP Code 48234 (Detroit, MI): 1.82 times](owner-renter-income-gap-48234.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48234>
+- [The Owner–Renter Income Gap in ZIP Code 48239 (Redford, MI): 1.98 times](owner-renter-income-gap-48239.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48239>
+- [The Owner–Renter Income Gap in ZIP Code 48322 (West Bloomfield, MI)](owner-renter-income-gap-48322.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48322>
+- [The Owner–Renter Income Gap in ZIP Code 48601 (Saginaw, MI): 2.87 times](owner-renter-income-gap-48601.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48601>
+- [The Owner–Renter Income Gap in ZIP Code 48640 (Midland, MI): 2.86 times](owner-renter-income-gap-48640.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48640>
+- [The Owner–Renter Income Gap in ZIP Code 48706 (Bay City, MI): 1.97 times](owner-renter-income-gap-48706.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48706>
+- [The Owner–Renter Income Gap in ZIP Code 48843 (Howell, MI): 2.08 times](owner-renter-income-gap-48843.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48843>
+- [The Owner–Renter Income Gap in ZIP Code 48911 (Lansing, MI): 2.04 times](owner-renter-income-gap-48911.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48911>
+- [The Owner–Renter Income Gap in ZIP Code 48917 (Lansing, MI): 1.70 times](owner-renter-income-gap-48917.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48917>
+- [The Owner–Renter Income Gap in ZIP Code 49201 (Jackson, MI): 2.07 times](owner-renter-income-gap-49201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49201>
+- [The Owner–Renter Income Gap in ZIP Code 49203 (Jackson, MI): 1.78 times](owner-renter-income-gap-49203.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49203>
+- [The Owner–Renter Income Gap in ZIP Code 49221 (Adrian, MI): 1.85 times](owner-renter-income-gap-49221.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49221>
+- [The Owner–Renter Income Gap in ZIP Code 49341 (Rockford, MI): 2.62 times](owner-renter-income-gap-49341.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49341>
+- [The Owner–Renter Income Gap in ZIP Code 49424 (Holland, MI): 1.92 times](owner-renter-income-gap-49424.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49424>
+- [The Owner–Renter Income Gap in ZIP Code 49426 (Hudsonville, MI): 1.67 times](owner-renter-income-gap-49426.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49426>
+- [The Owner–Renter Income Gap in ZIP Code 49441 (Muskegon, MI): 1.76 times](owner-renter-income-gap-49441.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49441>
+- [The Owner–Renter Income Gap in ZIP Code 49442 (Muskegon, MI): 2.25 times](owner-renter-income-gap-49442.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49442>
+- [The Owner–Renter Income Gap in ZIP Code 49508 (Grand Rapids, MI): 1.83 times](owner-renter-income-gap-49508.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49508>
+- [The Owner–Renter Income Gap in ZIP Code 49855 (Marquette, MI): 2.66 times](owner-renter-income-gap-49855.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49855>
+- [The Owner–Renter Income Gap in ZIP Code 50003 (Adel, IA): 2.74 times](owner-renter-income-gap-50003.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50003>
+- [The Owner–Renter Income Gap in ZIP Code 50010 (Ames, IA): 2.25 times](owner-renter-income-gap-50010.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50010>
+- [The Owner–Renter Income Gap in ZIP Code 50138 (Knoxville, IA): 2.08 times](owner-renter-income-gap-50138.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50138>
+- [The Owner–Renter Income Gap in ZIP Code 50211 (Norwalk, IA): 2.47 times](owner-renter-income-gap-50211.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50211>
+- [The Owner–Renter Income Gap in ZIP Code 50263 (Waukee, IA): 1.98 times](owner-renter-income-gap-50263.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50263>
+- [The Owner–Renter Income Gap in ZIP Code 50309 (Des Moines, IA): 2.52 times](owner-renter-income-gap-50309.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50309>
+- [The Owner–Renter Income Gap in ZIP Code 50310 (Des Moines, IA): 1.97 times](owner-renter-income-gap-50310.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50310>
+- [The Owner–Renter Income Gap in ZIP Code 50313 (Des Moines, IA): 2.44 times](owner-renter-income-gap-50313.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50313>
+- [The Owner–Renter Income Gap in ZIP Code 50322 (Urbandale, IA): 2.35 times](owner-renter-income-gap-50322.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50322>
+- [The Owner–Renter Income Gap in ZIP Code 50325 (Clive, IA): 2.92 times](owner-renter-income-gap-50325.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50325>
+- [The Owner–Renter Income Gap in ZIP Code 50588 (Storm Lake, IA): 1.81 times](owner-renter-income-gap-50588.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50588>
+- [The Owner–Renter Income Gap in ZIP Code 50677 (Waverly, IA): 1.74 times](owner-renter-income-gap-50677.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50677>
+- [The Owner–Renter Income Gap in ZIP Code 50703 (Waterloo, IA): 1.73 times](owner-renter-income-gap-50703.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50703>
+- [The Owner–Renter Income Gap in ZIP Code 51103 (Sioux City, IA): 2.14 times](owner-renter-income-gap-51103.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/51103>
+- [The Owner–Renter Income Gap in ZIP Code 51250 (Sioux Center, IA): 3.15 times](owner-renter-income-gap-51250.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/51250>
+- [The Owner–Renter Income Gap in ZIP Code 51501 (Council Bluffs, IA): 1.64 times](owner-renter-income-gap-51501.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/51501>
+- [The Owner–Renter Income Gap in ZIP Code 51503 (Council Bluffs, IA): 2.57 times](owner-renter-income-gap-51503.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/51503>
+- [The Owner–Renter Income Gap in ZIP Code 52002 (Dubuque, IA): 2.75 times](owner-renter-income-gap-52002.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52002>
+- [The Owner–Renter Income Gap in ZIP Code 52101 (Decorah, IA): 2.32 times](owner-renter-income-gap-52101.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52101>
+- [The Owner–Renter Income Gap in ZIP Code 52245 (Iowa City, IA): 2.97 times](owner-renter-income-gap-52245.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52245>
+- [The Owner–Renter Income Gap in ZIP Code 52402 (Cedar Rapids, IA): 1.66 times](owner-renter-income-gap-52402.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52402>
+- [The Owner–Renter Income Gap in ZIP Code 52556 (Fairfield, IA): 3.04 times](owner-renter-income-gap-52556.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52556>
+- [The Owner–Renter Income Gap in ZIP Code 52632 (Keokuk, IA): 2.30 times](owner-renter-income-gap-52632.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52632>
+- [The Owner–Renter Income Gap in ZIP Code 52732 (Clinton, IA): 2.70 times](owner-renter-income-gap-52732.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52732>
+- [The Owner–Renter Income Gap in ZIP Code 52804 (Davenport, IA): 1.99 times](owner-renter-income-gap-52804.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52804>
+- [The Owner–Renter Income Gap in ZIP Code 52807 (Davenport, IA): 2.96 times](owner-renter-income-gap-52807.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52807>
+- [The Owner–Renter Income Gap in ZIP Code 53051 (Menomonee Falls, WI)](owner-renter-income-gap-53051.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53051>
+- [The Owner–Renter Income Gap in ZIP Code 53066 (Oconomowoc, WI): 2.37 times](owner-renter-income-gap-53066.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53066>
+- [The Owner–Renter Income Gap in ZIP Code 53095 (West Bend, WI): 2.11 times](owner-renter-income-gap-53095.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53095>
+- [The Owner–Renter Income Gap in ZIP Code 53105 (Burlington, WI): 2.13 times](owner-renter-income-gap-53105.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53105>
+- [The Owner–Renter Income Gap in ZIP Code 53132 (Franklin, WI): 2.12 times](owner-renter-income-gap-53132.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53132>
+- [The Owner–Renter Income Gap in ZIP Code 53140 (Kenosha, WI): 1.79 times](owner-renter-income-gap-53140.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53140>
+- [The Owner–Renter Income Gap in ZIP Code 53150 (Muskego, WI): 2.15 times](owner-renter-income-gap-53150.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53150>
+- [The Owner–Renter Income Gap in ZIP Code 53202 (Milwaukee, WI): 1.58 times](owner-renter-income-gap-53202.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53202>
+- [The Owner–Renter Income Gap in ZIP Code 53204 (Milwaukee, WI): 1.51 times](owner-renter-income-gap-53204.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53204>
+- [The Owner–Renter Income Gap in ZIP Code 53208 (Milwaukee, WI): 2.38 times](owner-renter-income-gap-53208.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53208>
+- [The Owner–Renter Income Gap in ZIP Code 53212 (Milwaukee, WI): 1.97 times](owner-renter-income-gap-53212.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53212>
+- [The Owner–Renter Income Gap in ZIP Code 53213 (Milwaukee, WI): 2.10 times](owner-renter-income-gap-53213.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53213>
+- [The Owner–Renter Income Gap in ZIP Code 53215 (Milwaukee, WI): 1.76 times](owner-renter-income-gap-53215.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53215>
+- [The Owner–Renter Income Gap in ZIP Code 53218 (Milwaukee, WI): 1.61 times](owner-renter-income-gap-53218.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53218>
+- [The Owner–Renter Income Gap in ZIP Code 53222 (Milwaukee, WI): 1.66 times](owner-renter-income-gap-53222.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53222>
+- [The Owner–Renter Income Gap in ZIP Code 53225 (Milwaukee, WI): 1.79 times](owner-renter-income-gap-53225.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53225>
+- [The Owner–Renter Income Gap in ZIP Code 53403 (Racine, WI): 1.85 times](owner-renter-income-gap-53403.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53403>
+- [The Owner–Renter Income Gap in ZIP Code 53593 (Verona, WI): 1.86 times](owner-renter-income-gap-53593.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53593>
+- [The Owner–Renter Income Gap in ZIP Code 54130 (Kaukauna, WI): 2.09 times](owner-renter-income-gap-54130.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54130>
+- [The Owner–Renter Income Gap in ZIP Code 54220 (Manitowoc, WI): 1.73 times](owner-renter-income-gap-54220.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54220>
+- [The Owner–Renter Income Gap in ZIP Code 54302 (Green Bay, WI): 1.73 times](owner-renter-income-gap-54302.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54302>
+- [The Owner–Renter Income Gap in ZIP Code 54313 (Green Bay, WI): 2.31 times](owner-renter-income-gap-54313.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54313>
+- [The Owner–Renter Income Gap in ZIP Code 54481 (Stevens Point, WI): 2.11 times](owner-renter-income-gap-54481.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54481>
+- [The Owner–Renter Income Gap in ZIP Code 54751 (Menomonie, WI): 2.13 times](owner-renter-income-gap-54751.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54751>
+- [The Owner–Renter Income Gap in ZIP Code 54911 (Appleton, WI): 2.02 times](owner-renter-income-gap-54911.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54911>
+- [The Owner–Renter Income Gap in ZIP Code 54952 (Menasha, WI): 2.25 times](owner-renter-income-gap-54952.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54952>
+- [The Owner–Renter Income Gap in ZIP Code 55033 (Hastings, MN): 2.26 times](owner-renter-income-gap-55033.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55033>
+- [The Owner–Renter Income Gap in ZIP Code 55044 (Lakeville, MN): 3.12 times](owner-renter-income-gap-55044.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55044>
+- [The Owner–Renter Income Gap in ZIP Code 55106 (Saint Paul, MN): 1.97 times](owner-renter-income-gap-55106.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55106>
+- [The Owner–Renter Income Gap in ZIP Code 55116 (Saint Paul, MN): 2.81 times](owner-renter-income-gap-55116.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55116>
+- [The Owner–Renter Income Gap in ZIP Code 55128 (Saint Paul, MN): 1.97 times](owner-renter-income-gap-55128.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55128>
+- [The Owner–Renter Income Gap in ZIP Code 55304 (Andover, MN): 2.26 times](owner-renter-income-gap-55304.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55304>
+- [The Owner–Renter Income Gap in ZIP Code 55318 (Chaska, MN): 2.04 times](owner-renter-income-gap-55318.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55318>
+- [The Owner–Renter Income Gap in ZIP Code 55411 (Minneapolis, MN): 2.85 times](owner-renter-income-gap-55411.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55411>
+- [The Owner–Renter Income Gap in ZIP Code 55428 (Minneapolis, MN): 2.40 times](owner-renter-income-gap-55428.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55428>
+- [The Owner–Renter Income Gap in ZIP Code 55433 (Minneapolis, MN): 1.85 times](owner-renter-income-gap-55433.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55433>
+- [The Owner–Renter Income Gap in ZIP Code 55446 (Minneapolis, MN): 2.04 times](owner-renter-income-gap-55446.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55446>
+- [The Owner–Renter Income Gap in ZIP Code 55448 (Minneapolis, MN): 1.57 times](owner-renter-income-gap-55448.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55448>
+- [The Owner–Renter Income Gap in ZIP Code 55912 (Austin, MN): 1.95 times](owner-renter-income-gap-55912.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55912>
+- [The Owner–Renter Income Gap in ZIP Code 55987 (Winona, MN): 2.55 times](owner-renter-income-gap-55987.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55987>
+- [The Owner–Renter Income Gap in ZIP Code 56201 (Willmar, MN): 2.19 times](owner-renter-income-gap-56201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/56201>
+- [The Owner–Renter Income Gap in ZIP Code 56303 (Saint Cloud, MN): 2.03 times](owner-renter-income-gap-56303.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/56303>
+- [The Owner–Renter Income Gap in ZIP Code 56601 (Bemidji, MN): 1.85 times](owner-renter-income-gap-56601.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/56601>
+- [The Owner–Renter Income Gap in ZIP Code 57002 (Aurora, SD): 2.42 times](owner-renter-income-gap-57002.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57002>
+- [The Owner–Renter Income Gap in ZIP Code 57028 (Flandreau, SD): 1.99 times](owner-renter-income-gap-57028.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57028>
+- [The Owner–Renter Income Gap in ZIP Code 57029 (Freeman, SD): 1.85 times](owner-renter-income-gap-57029.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57029>
+- [The Owner–Renter Income Gap in ZIP Code 57053 (Parker, SD): 2.96 times](owner-renter-income-gap-57053.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57053>
+- [The Owner–Renter Income Gap in ZIP Code 57078 (Yankton, SD): 2.32 times](owner-renter-income-gap-57078.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57078>
+- [The Owner–Renter Income Gap in ZIP Code 57105 (Sioux Falls, SD): 2.08 times](owner-renter-income-gap-57105.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57105>
+- [The Owner–Renter Income Gap in ZIP Code 57106 (Sioux Falls, SD): 2.25 times](owner-renter-income-gap-57106.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57106>
+- [The Owner–Renter Income Gap in ZIP Code 57107 (Sioux Falls, SD): 1.72 times](owner-renter-income-gap-57107.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57107>
+- [The Owner–Renter Income Gap in ZIP Code 57108 (Sioux Falls, SD): 2.14 times](owner-renter-income-gap-57108.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57108>
+- [The Owner–Renter Income Gap in ZIP Code 57274 (Webster, SD): 2.65 times](owner-renter-income-gap-57274.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57274>
+- [The Owner–Renter Income Gap in ZIP Code 57301 (Mitchell, SD): 2.64 times](owner-renter-income-gap-57301.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57301>
+- [The Owner–Renter Income Gap in ZIP Code 57366 (Parkston, SD): 2.03 times](owner-renter-income-gap-57366.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57366>
+- [The Owner–Renter Income Gap in ZIP Code 57369 (Platte, SD): 1.56 times](owner-renter-income-gap-57369.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57369>
+- [The Owner–Renter Income Gap in ZIP Code 57451 (Ipswich, SD): 1.04 times](owner-renter-income-gap-57451.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57451>
+- [The Owner–Renter Income Gap in ZIP Code 57555 (Mission, SD): 2.46 times](owner-renter-income-gap-57555.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57555>
+- [The Owner–Renter Income Gap in ZIP Code 57702 (Rapid City, SD): 1.95 times](owner-renter-income-gap-57702.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57702>
+- [The Owner–Renter Income Gap in ZIP Code 57717 (Belle Fourche, SD): 2.43 times](owner-renter-income-gap-57717.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57717>
+- [The Owner–Renter Income Gap in ZIP Code 57719 (Box Elder, SD): 1.58 times](owner-renter-income-gap-57719.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57719>
+- [The Owner–Renter Income Gap in ZIP Code 57730 (Custer, SD): 0.95 times](owner-renter-income-gap-57730.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57730>
+- [The Owner–Renter Income Gap in ZIP Code 57735 (Edgemont, SD): 1.22 times](owner-renter-income-gap-57735.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57735>
+- [The Owner–Renter Income Gap in ZIP Code 57754 (Lead, SD): 1.84 times](owner-renter-income-gap-57754.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57754>
+- [The Owner–Renter Income Gap in ZIP Code 57769 (Piedmont, SD): 1.52 times](owner-renter-income-gap-57769.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57769>
+- [The Owner–Renter Income Gap in ZIP Code 57785 (Sturgis, SD): 1.45 times](owner-renter-income-gap-57785.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57785>
+- [The Owner–Renter Income Gap in ZIP Code 57793 (Whitewood, SD): 2.33 times](owner-renter-income-gap-57793.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57793>
+- [The Owner–Renter Income Gap in ZIP Code 58059 (Mapleton, ND): 2.64 times](owner-renter-income-gap-58059.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58059>
+- [The Owner–Renter Income Gap in ZIP Code 58060 (Milnor, ND): 2.35 times](owner-renter-income-gap-58060.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58060>
+- [The Owner–Renter Income Gap in ZIP Code 58103 (Fargo, ND): 2.24 times](owner-renter-income-gap-58103.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58103>
+- [The Owner–Renter Income Gap in ZIP Code 58104 (Fargo, ND): 2.36 times](owner-renter-income-gap-58104.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58104>
+- [The Owner–Renter Income Gap in ZIP Code 58203 (Grand Forks, ND): 1.92 times](owner-renter-income-gap-58203.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58203>
+- [The Owner–Renter Income Gap in ZIP Code 58204 (Grand Forks Afb, ND)](owner-renter-income-gap-58204.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58204>
+- [The Owner–Renter Income Gap in ZIP Code 58237 (Grafton, ND): 1.65 times](owner-renter-income-gap-58237.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58237>
+- [The Owner–Renter Income Gap in ZIP Code 58270 (Park River, ND): 1.74 times](owner-renter-income-gap-58270.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58270>
+- [The Owner–Renter Income Gap in ZIP Code 58282 (Walhalla, ND): 3.09 times](owner-renter-income-gap-58282.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58282>
+- [The Owner–Renter Income Gap in ZIP Code 58301 (Devils Lake, ND): 3.32 times](owner-renter-income-gap-58301.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58301>
+- [The Owner–Renter Income Gap in ZIP Code 58316 (Belcourt, ND): 1.18 times](owner-renter-income-gap-58316.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58316>
+- [The Owner–Renter Income Gap in ZIP Code 58318 (Bottineau, ND): 1.81 times](owner-renter-income-gap-58318.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58318>
+- [The Owner–Renter Income Gap in ZIP Code 58356 (New Rockford, ND): 2.01 times](owner-renter-income-gap-58356.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58356>
+- [The Owner–Renter Income Gap in ZIP Code 58436 (Ellendale, ND): 1.66 times](owner-renter-income-gap-58436.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58436>
+- [The Owner–Renter Income Gap in ZIP Code 58523 (Beulah, ND): 2.48 times](owner-renter-income-gap-58523.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58523>
+- [The Owner–Renter Income Gap in ZIP Code 58538 (Fort Yates, ND): 2.04 times](owner-renter-income-gap-58538.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58538>
+- [The Owner–Renter Income Gap in ZIP Code 58540 (Garrison, ND): 1.19 times](owner-renter-income-gap-58540.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58540>
+- [The Owner–Renter Income Gap in ZIP Code 58552 (Linton, ND): 3.44 times](owner-renter-income-gap-58552.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58552>
+- [The Owner–Renter Income Gap in ZIP Code 58577 (Washburn, ND): 2.49 times](owner-renter-income-gap-58577.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58577>
+- [The Owner–Renter Income Gap in ZIP Code 58622 (Belfield, ND): 1.09 times](owner-renter-income-gap-58622.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58622>
+- [The Owner–Renter Income Gap in ZIP Code 58647 (New England, ND): 1.49 times](owner-renter-income-gap-58647.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58647>
+- [The Owner–Renter Income Gap in ZIP Code 58701 (Minot, ND): 1.97 times](owner-renter-income-gap-58701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58701>
+- [The Owner–Renter Income Gap in ZIP Code 58722 (Burlington, ND): 1.85 times](owner-renter-income-gap-58722.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58722>
+- [The Owner–Renter Income Gap in ZIP Code 58763 (New Town, ND): 2.07 times](owner-renter-income-gap-58763.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58763>
+- [The Owner–Renter Income Gap in ZIP Code 58785 (Surrey, ND): 0.88 times](owner-renter-income-gap-58785.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58785>
+- [The Owner–Renter Income Gap in ZIP Code 58790 (Velva, ND): 1.69 times](owner-renter-income-gap-58790.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58790>
+- [The Owner–Renter Income Gap in ZIP Code 59019 (Columbus, MT): 2.48 times](owner-renter-income-gap-59019.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59019>
+- [The Owner–Renter Income Gap in ZIP Code 59047 (Livingston, MT): 1.72 times](owner-renter-income-gap-59047.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59047>
+- [The Owner–Renter Income Gap in ZIP Code 59230 (Glasgow, MT): 2.47 times](owner-renter-income-gap-59230.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59230>
+- [The Owner–Renter Income Gap in ZIP Code 59422 (Choteau, MT): 2.77 times](owner-renter-income-gap-59422.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59422>
+- [The Owner–Renter Income Gap in ZIP Code 59425 (Conrad, MT): 1.36 times](owner-renter-income-gap-59425.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59425>
+- [The Owner–Renter Income Gap in ZIP Code 59523 (Chinook, MT): 1.84 times](owner-renter-income-gap-59523.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59523>
+- [The Owner–Renter Income Gap in ZIP Code 59526 (Harlem, MT): 1.86 times](owner-renter-income-gap-59526.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59526>
+- [The Owner–Renter Income Gap in ZIP Code 59635 (East Helena, MT): 2.60 times](owner-renter-income-gap-59635.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59635>
+- [The Owner–Renter Income Gap in ZIP Code 59715 (Bozeman, MT): 2.44 times](owner-renter-income-gap-59715.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59715>
+- [The Owner–Renter Income Gap in ZIP Code 59725 (Dillon, MT): 1.64 times](owner-renter-income-gap-59725.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59725>
+- [The Owner–Renter Income Gap in ZIP Code 59729 (Ennis, MT): 0.99 times](owner-renter-income-gap-59729.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59729>
+- [The Owner–Renter Income Gap in ZIP Code 59752 (Three Forks, MT): 1.42 times](owner-renter-income-gap-59752.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59752>
+- [The Owner–Renter Income Gap in ZIP Code 59828 (Corvallis, MT): 1.27 times](owner-renter-income-gap-59828.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59828>
+- [The Owner–Renter Income Gap in ZIP Code 59840 (Hamilton, MT): 1.99 times](owner-renter-income-gap-59840.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59840>
+- [The Owner–Renter Income Gap in ZIP Code 59860 (Polson, MT): 2.12 times](owner-renter-income-gap-59860.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59860>
+- [The Owner–Renter Income Gap in ZIP Code 59865 (Saint Ignatius, MT): 1.38 times](owner-renter-income-gap-59865.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59865>
+- [The Owner–Renter Income Gap in ZIP Code 59901 (Kalispell, MT): 1.85 times](owner-renter-income-gap-59901.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59901>
+- [The Owner–Renter Income Gap in ZIP Code 60123 (Elgin, IL): 2.14 times](owner-renter-income-gap-60123.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60123>
+- [The Owner–Renter Income Gap in ZIP Code 60126 (Elmhurst, IL): 2.06 times](owner-renter-income-gap-60126.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60126>
+- [The Owner–Renter Income Gap in ZIP Code 60193 (Schaumburg, IL): 1.31 times](owner-renter-income-gap-60193.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60193>
+- [The Owner–Renter Income Gap in ZIP Code 60440 (Bolingbrook, IL): 2.08 times](owner-renter-income-gap-60440.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60440>
+- [The Owner–Renter Income Gap in ZIP Code 60446 (Romeoville, IL): 1.74 times](owner-renter-income-gap-60446.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60446>
+- [The Owner–Renter Income Gap in ZIP Code 60453 (Oak Lawn, IL): 1.74 times](owner-renter-income-gap-60453.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60453>
+- [The Owner–Renter Income Gap in ZIP Code 60506 (Aurora, IL): 1.98 times](owner-renter-income-gap-60506.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60506>
+- [The Owner–Renter Income Gap in ZIP Code 60540 (Naperville, IL): 2.19 times](owner-renter-income-gap-60540.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60540>
+- [The Owner–Renter Income Gap in ZIP Code 60610 (Chicago, IL): 1.80 times](owner-renter-income-gap-60610.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60610>
+- [The Owner–Renter Income Gap in ZIP Code 60616 (Chicago, IL): 1.97 times](owner-renter-income-gap-60616.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60616>
+- [The Owner–Renter Income Gap in ZIP Code 60617 (Chicago, IL): 2.84 times](owner-renter-income-gap-60617.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60617>
+- [The Owner–Renter Income Gap in ZIP Code 60630 (Chicago, IL): 1.72 times](owner-renter-income-gap-60630.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60630>
+- [The Owner–Renter Income Gap in ZIP Code 60637 (Chicago, IL): 2.45 times](owner-renter-income-gap-60637.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60637>
+- [The Owner–Renter Income Gap in ZIP Code 60638 (Chicago, IL): 1.91 times](owner-renter-income-gap-60638.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60638>
+- [The Owner–Renter Income Gap in ZIP Code 60647 (Chicago, IL): 2.05 times](owner-renter-income-gap-60647.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60647>
+- [The Owner–Renter Income Gap in ZIP Code 60651 (Chicago, IL): 2.23 times](owner-renter-income-gap-60651.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60651>
+- [The Owner–Renter Income Gap in ZIP Code 60660 (Chicago, IL): 2.18 times](owner-renter-income-gap-60660.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60660>
+- [The Owner–Renter Income Gap in ZIP Code 60804 (Cicero, IL): 1.78 times](owner-renter-income-gap-60804.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60804>
+- [The Owner–Renter Income Gap in ZIP Code 61265 (Moline, IL): 2.27 times](owner-renter-income-gap-61265.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/61265>
+- [The Owner–Renter Income Gap in ZIP Code 61554 (Pekin, IL): 1.83 times](owner-renter-income-gap-61554.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/61554>
+- [The Owner–Renter Income Gap in ZIP Code 61761 (Normal, IL): 3.78 times](owner-renter-income-gap-61761.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/61761>
+- [The Owner–Renter Income Gap in ZIP Code 63010 (Arnold, MO): 1.58 times](owner-renter-income-gap-63010.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63010>
+- [The Owner–Renter Income Gap in ZIP Code 63017 (Chesterfield, MO): 1.79 times](owner-renter-income-gap-63017.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63017>
+- [The Owner–Renter Income Gap in ZIP Code 63021 (Ballwin, MO): 2.02 times](owner-renter-income-gap-63021.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63021>
+- [The Owner–Renter Income Gap in ZIP Code 63109 (Saint Louis, MO): 2.11 times](owner-renter-income-gap-63109.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63109>
+- [The Owner–Renter Income Gap in ZIP Code 63116 (Saint Louis, MO): 1.94 times](owner-renter-income-gap-63116.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63116>
+- [The Owner–Renter Income Gap in ZIP Code 63118 (Saint Louis, MO): 2.33 times](owner-renter-income-gap-63118.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63118>
+- [The Owner–Renter Income Gap in ZIP Code 63121 (Saint Louis, MO): 1.73 times](owner-renter-income-gap-63121.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63121>
+- [The Owner–Renter Income Gap in ZIP Code 63130 (Saint Louis, MO): 2.22 times](owner-renter-income-gap-63130.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63130>
+- [The Owner–Renter Income Gap in ZIP Code 63640 (Farmington, MO): 1.99 times](owner-renter-income-gap-63640.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63640>
+- [The Owner–Renter Income Gap in ZIP Code 63755 (Jackson, MO): 2.13 times](owner-renter-income-gap-63755.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63755>
+- [The Owner–Renter Income Gap in ZIP Code 64081 (Lees Summit, MO): 2.65 times](owner-renter-income-gap-64081.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64081>
+- [The Owner–Renter Income Gap in ZIP Code 64083 (Raymore, MO): 2.57 times](owner-renter-income-gap-64083.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64083>
+- [The Owner–Renter Income Gap in ZIP Code 64093 (Warrensburg, MO): 2.31 times](owner-renter-income-gap-64093.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64093>
+- [The Owner–Renter Income Gap in ZIP Code 64138 (Kansas City, MO): 1.69 times](owner-renter-income-gap-64138.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64138>
+- [The Owner–Renter Income Gap in ZIP Code 64155 (Kansas City, MO): 2.03 times](owner-renter-income-gap-64155.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64155>
+- [The Owner–Renter Income Gap in ZIP Code 64157 (Kansas City, MO): 1.74 times](owner-renter-income-gap-64157.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64157>
+- [The Owner–Renter Income Gap in ZIP Code 64804 (Joplin, MO): 1.93 times](owner-renter-income-gap-64804.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64804>
+- [The Owner–Renter Income Gap in ZIP Code 64836 (Carthage, MO): 2.36 times](owner-renter-income-gap-64836.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64836>
+- [The Owner–Renter Income Gap in ZIP Code 65101 (Jefferson City, MO): 2.51 times](owner-renter-income-gap-65101.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/65101>
+- [The Owner–Renter Income Gap in ZIP Code 65251 (Fulton, MO): 2.08 times](owner-renter-income-gap-65251.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/65251>
+- [The Owner–Renter Income Gap in ZIP Code 65401 (Rolla, MO): 2.84 times](owner-renter-income-gap-65401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/65401>
+- [The Owner–Renter Income Gap in ZIP Code 65536 (Lebanon, MO): 1.81 times](owner-renter-income-gap-65536.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/65536>
+- [The Owner–Renter Income Gap in ZIP Code 65803 (Springfield, MO): 1.73 times](owner-renter-income-gap-65803.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/65803>
+- [The Owner–Renter Income Gap in ZIP Code 65804 (Springfield, MO): 2.09 times](owner-renter-income-gap-65804.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/65804>
+- [The Owner–Renter Income Gap in ZIP Code 66002 (Atchison, KS): 3.06 times](owner-renter-income-gap-66002.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66002>
+- [The Owner–Renter Income Gap in ZIP Code 66030 (Gardner, KS): 1.91 times](owner-renter-income-gap-66030.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66030>
+- [The Owner–Renter Income Gap in ZIP Code 66044 (Lawrence, KS): 2.49 times](owner-renter-income-gap-66044.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66044>
+- [The Owner–Renter Income Gap in ZIP Code 66046 (Lawrence, KS): 1.86 times](owner-renter-income-gap-66046.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66046>
+- [The Owner–Renter Income Gap in ZIP Code 66049 (Lawrence, KS): 2.95 times](owner-renter-income-gap-66049.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66049>
+- [The Owner–Renter Income Gap in ZIP Code 66083 (Spring Hill, KS): 2.92 times](owner-renter-income-gap-66083.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66083>
+- [The Owner–Renter Income Gap in ZIP Code 66203 (Shawnee, KS): 1.87 times](owner-renter-income-gap-66203.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66203>
+- [The Owner–Renter Income Gap in ZIP Code 66204 (Overland Park, KS): 1.45 times](owner-renter-income-gap-66204.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66204>
+- [The Owner–Renter Income Gap in ZIP Code 66209 (Leawood, KS): 2.41 times](owner-renter-income-gap-66209.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66209>
+- [The Owner–Renter Income Gap in ZIP Code 66212 (Overland Park, KS): 1.86 times](owner-renter-income-gap-66212.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66212>
+- [The Owner–Renter Income Gap in ZIP Code 66213 (Overland Park, KS): 2.19 times](owner-renter-income-gap-66213.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66213>
+- [The Owner–Renter Income Gap in ZIP Code 66441 (Junction City, KS): 1.81 times](owner-renter-income-gap-66441.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66441>
+- [The Owner–Renter Income Gap in ZIP Code 67010 (Augusta, KS): 2.70 times](owner-renter-income-gap-67010.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67010>
+- [The Owner–Renter Income Gap in ZIP Code 67060 (Haysville, KS): 1.18 times](owner-renter-income-gap-67060.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67060>
+- [The Owner–Renter Income Gap in ZIP Code 67208 (Wichita, KS): 1.89 times](owner-renter-income-gap-67208.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67208>
+- [The Owner–Renter Income Gap in ZIP Code 67209 (Wichita, KS): 2.51 times](owner-renter-income-gap-67209.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67209>
+- [The Owner–Renter Income Gap in ZIP Code 67212 (Wichita, KS): 2.00 times](owner-renter-income-gap-67212.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67212>
+- [The Owner–Renter Income Gap in ZIP Code 67213 (Wichita, KS): 1.48 times](owner-renter-income-gap-67213.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67213>
+- [The Owner–Renter Income Gap in ZIP Code 67216 (Wichita, KS): 1.78 times](owner-renter-income-gap-67216.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67216>
+- [The Owner–Renter Income Gap in ZIP Code 67219 (Wichita, KS): 1.63 times](owner-renter-income-gap-67219.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67219>
+- [The Owner–Renter Income Gap in ZIP Code 67235 (Wichita, KS): 2.97 times](owner-renter-income-gap-67235.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67235>
+- [The Owner–Renter Income Gap in ZIP Code 67301 (Independence, KS): 2.06 times](owner-renter-income-gap-67301.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67301>
+- [The Owner–Renter Income Gap in ZIP Code 67401 (Salina, KS): 2.01 times](owner-renter-income-gap-67401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67401>
+- [The Owner–Renter Income Gap in ZIP Code 67501 (Hutchinson, KS): 1.56 times](owner-renter-income-gap-67501.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67501>
+- [The Owner–Renter Income Gap in ZIP Code 67601 (Hays, KS): 2.58 times](owner-renter-income-gap-67601.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67601>
+- [The Owner–Renter Income Gap in ZIP Code 68025 (Fremont, NE): 1.72 times](owner-renter-income-gap-68025.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68025>
+- [The Owner–Renter Income Gap in ZIP Code 68028 (Gretna, NE): 2.38 times](owner-renter-income-gap-68028.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68028>
+- [The Owner–Renter Income Gap in ZIP Code 68066 (Wahoo, NE): 3.24 times](owner-renter-income-gap-68066.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68066>
+- [The Owner–Renter Income Gap in ZIP Code 68106 (Omaha, NE): 1.64 times](owner-renter-income-gap-68106.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68106>
+- [The Owner–Renter Income Gap in ZIP Code 68107 (Omaha, NE): 1.83 times](owner-renter-income-gap-68107.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68107>
+- [The Owner–Renter Income Gap in ZIP Code 68117 (Omaha, NE): 1.20 times](owner-renter-income-gap-68117.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68117>
+- [The Owner–Renter Income Gap in ZIP Code 68122 (Omaha, NE): 3.22 times](owner-renter-income-gap-68122.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68122>
+- [The Owner–Renter Income Gap in ZIP Code 68123 (Bellevue, NE): 1.80 times](owner-renter-income-gap-68123.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68123>
+- [The Owner–Renter Income Gap in ZIP Code 68124 (Omaha, NE): 2.23 times](owner-renter-income-gap-68124.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68124>
+- [The Owner–Renter Income Gap in ZIP Code 68128 (La Vista, NE): 2.23 times](owner-renter-income-gap-68128.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68128>
+- [The Owner–Renter Income Gap in ZIP Code 68132 (Omaha, NE): 2.83 times](owner-renter-income-gap-68132.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68132>
+- [The Owner–Renter Income Gap in ZIP Code 68133 (Papillion, NE): 1.76 times](owner-renter-income-gap-68133.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68133>
+- [The Owner–Renter Income Gap in ZIP Code 68135 (Omaha, NE): 1.43 times](owner-renter-income-gap-68135.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68135>
+- [The Owner–Renter Income Gap in ZIP Code 68136 (Omaha, NE): 1.77 times](owner-renter-income-gap-68136.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68136>
+- [The Owner–Renter Income Gap in ZIP Code 68137 (Omaha, NE): 1.50 times](owner-renter-income-gap-68137.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68137>
+- [The Owner–Renter Income Gap in ZIP Code 68138 (Omaha, NE): 1.73 times](owner-renter-income-gap-68138.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68138>
+- [The Owner–Renter Income Gap in ZIP Code 68152 (Omaha, NE): 4.75 times](owner-renter-income-gap-68152.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68152>
+- [The Owner–Renter Income Gap in ZIP Code 68310 (Beatrice, NE): 2.20 times](owner-renter-income-gap-68310.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68310>
+- [The Owner–Renter Income Gap in ZIP Code 68333 (Crete, NE): 2.36 times](owner-renter-income-gap-68333.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68333>
+- [The Owner–Renter Income Gap in ZIP Code 68410 (Nebraska City, NE): 1.57 times](owner-renter-income-gap-68410.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68410>
+- [The Owner–Renter Income Gap in ZIP Code 68505 (Lincoln, NE): 1.88 times](owner-renter-income-gap-68505.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68505>
+- [The Owner–Renter Income Gap in ZIP Code 68506 (Lincoln, NE): 1.88 times](owner-renter-income-gap-68506.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68506>
+- [The Owner–Renter Income Gap in ZIP Code 68510 (Lincoln, NE): 1.99 times](owner-renter-income-gap-68510.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68510>
+- [The Owner–Renter Income Gap in ZIP Code 68512 (Lincoln, NE): 1.94 times](owner-renter-income-gap-68512.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68512>
+- [The Owner–Renter Income Gap in ZIP Code 68701 (Norfolk, NE): 2.02 times](owner-renter-income-gap-68701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68701>
+- [The Owner–Renter Income Gap in ZIP Code 68787 (Wayne, NE): 2.91 times](owner-renter-income-gap-68787.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68787>
+- [The Owner–Renter Income Gap in ZIP Code 68847 (Kearney, NE): 2.23 times](owner-renter-income-gap-68847.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68847>
+- [The Owner–Renter Income Gap in ZIP Code 70072 (Marrero, LA): 2.41 times](owner-renter-income-gap-70072.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70072>
+- [The Owner–Renter Income Gap in ZIP Code 70094 (Westwego, LA): 2.11 times](owner-renter-income-gap-70094.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70094>
+- [The Owner–Renter Income Gap in ZIP Code 70115 (New Orleans, LA): 2.63 times](owner-renter-income-gap-70115.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70115>
+- [The Owner–Renter Income Gap in ZIP Code 70128 (New Orleans, LA): 2.81 times](owner-renter-income-gap-70128.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70128>
+- [The Owner–Renter Income Gap in ZIP Code 70401 (Hammond, LA): 2.78 times](owner-renter-income-gap-70401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70401>
+- [The Owner–Renter Income Gap in ZIP Code 70435 (Covington, LA): 2.43 times](owner-renter-income-gap-70435.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70435>
+- [The Owner–Renter Income Gap in ZIP Code 70448 (Mandeville, LA): 1.57 times](owner-renter-income-gap-70448.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70448>
+- [The Owner–Renter Income Gap in ZIP Code 70471 (Mandeville, LA): 2.89 times](owner-renter-income-gap-70471.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70471>
+- [The Owner–Renter Income Gap in ZIP Code 70510 (Abbeville, LA): 2.49 times](owner-renter-income-gap-70510.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70510>
+- [The Owner–Renter Income Gap in ZIP Code 70605 (Lake Charles, LA): 2.11 times](owner-renter-income-gap-70605.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70605>
+- [The Owner–Renter Income Gap in ZIP Code 70634 (Deridder, LA): 1.74 times](owner-renter-income-gap-70634.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70634>
+- [The Owner–Renter Income Gap in ZIP Code 70809 (Baton Rouge, LA): 2.00 times](owner-renter-income-gap-70809.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70809>
+- [The Owner–Renter Income Gap in ZIP Code 70810 (Baton Rouge, LA): 2.39 times](owner-renter-income-gap-70810.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70810>
+- [The Owner–Renter Income Gap in ZIP Code 71201 (Monroe, LA): 2.99 times](owner-renter-income-gap-71201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71201>
+- [The Owner–Renter Income Gap in ZIP Code 71203 (Monroe, LA): 2.56 times](owner-renter-income-gap-71203.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71203>
+- [The Owner–Renter Income Gap in ZIP Code 71292 (West Monroe, LA): 2.65 times](owner-renter-income-gap-71292.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71292>
+- [The Owner–Renter Income Gap in ZIP Code 71457 (Natchitoches, LA): 3.36 times](owner-renter-income-gap-71457.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71457>
+- [The Owner–Renter Income Gap in ZIP Code 71601 (Pine Bluff, AR): 1.42 times](owner-renter-income-gap-71601.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71601>
+- [The Owner–Renter Income Gap in ZIP Code 71602 (White Hall, AR): 1.71 times](owner-renter-income-gap-71602.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71602>
+- [The Owner–Renter Income Gap in ZIP Code 71753 (Magnolia, AR): 2.00 times](owner-renter-income-gap-71753.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71753>
+- [The Owner–Renter Income Gap in ZIP Code 71801 (Hope, AR): 2.02 times](owner-renter-income-gap-71801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71801>
+- [The Owner–Renter Income Gap in ZIP Code 71854 (Texarkana, AR): 2.02 times](owner-renter-income-gap-71854.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71854>
+- [The Owner–Renter Income Gap in ZIP Code 71923 (Arkadelphia, AR): 2.98 times](owner-renter-income-gap-71923.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71923>
+- [The Owner–Renter Income Gap in ZIP Code 71953 (Mena, AR): 1.63 times](owner-renter-income-gap-71953.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71953>
+- [The Owner–Renter Income Gap in ZIP Code 72015 (Benton, AR): 1.56 times](owner-renter-income-gap-72015.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72015>
+- [The Owner–Renter Income Gap in ZIP Code 72019 (Benton, AR): 1.85 times](owner-renter-income-gap-72019.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72019>
+- [The Owner–Renter Income Gap in ZIP Code 72022 (Bryant, AR): 1.98 times](owner-renter-income-gap-72022.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72022>
+- [The Owner–Renter Income Gap in ZIP Code 72023 (Cabot, AR): 2.12 times](owner-renter-income-gap-72023.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72023>
+- [The Owner–Renter Income Gap in ZIP Code 72034 (Conway, AR): 2.55 times](owner-renter-income-gap-72034.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72034>
+- [The Owner–Renter Income Gap in ZIP Code 72150 (Sheridan, AR): 3.14 times](owner-renter-income-gap-72150.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72150>
+- [The Owner–Renter Income Gap in ZIP Code 72205 (Little Rock, AR): 2.25 times](owner-renter-income-gap-72205.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72205>
+- [The Owner–Renter Income Gap in ZIP Code 72206 (Little Rock, AR): 2.29 times](owner-renter-income-gap-72206.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72206>
+- [The Owner–Renter Income Gap in ZIP Code 72211 (Little Rock, AR): 2.19 times](owner-renter-income-gap-72211.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72211>
+- [The Owner–Renter Income Gap in ZIP Code 72315 (Blytheville, AR): 2.44 times](owner-renter-income-gap-72315.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72315>
+- [The Owner–Renter Income Gap in ZIP Code 72396 (Wynne, AR): 2.40 times](owner-renter-income-gap-72396.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72396>
+- [The Owner–Renter Income Gap in ZIP Code 72404 (Jonesboro, AR): 2.33 times](owner-renter-income-gap-72404.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72404>
+- [The Owner–Renter Income Gap in ZIP Code 72405 (Jonesboro, AR): 2.78 times](owner-renter-income-gap-72405.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72405>
+- [The Owner–Renter Income Gap in ZIP Code 72455 (Pocahontas, AR): 2.25 times](owner-renter-income-gap-72455.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72455>
+- [The Owner–Renter Income Gap in ZIP Code 72501 (Batesville, AR): 1.95 times](owner-renter-income-gap-72501.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72501>
+- [The Owner–Renter Income Gap in ZIP Code 72601 (Harrison, AR): 1.99 times](owner-renter-income-gap-72601.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72601>
+- [The Owner–Renter Income Gap in ZIP Code 72719 (Centerton, AR): 1.28 times](owner-renter-income-gap-72719.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72719>
+- [The Owner–Renter Income Gap in ZIP Code 72761 (Siloam Springs, AR): 1.95 times](owner-renter-income-gap-72761.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72761>
+- [The Owner–Renter Income Gap in ZIP Code 72764 (Springdale, AR): 1.73 times](owner-renter-income-gap-72764.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72764>
+- [The Owner–Renter Income Gap in ZIP Code 72801 (Russellville, AR): 1.81 times](owner-renter-income-gap-72801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72801>
+- [The Owner–Renter Income Gap in ZIP Code 72802 (Russellville, AR): 2.44 times](owner-renter-income-gap-72802.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72802>
+- [The Owner–Renter Income Gap in ZIP Code 72901 (Fort Smith, AR): 1.80 times](owner-renter-income-gap-72901.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72901>
+- [The Owner–Renter Income Gap in ZIP Code 72903 (Fort Smith, AR): 2.13 times](owner-renter-income-gap-72903.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72903>
+- [The Owner–Renter Income Gap in ZIP Code 72904 (Fort Smith, AR): 1.66 times](owner-renter-income-gap-72904.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72904>
+- [The Owner–Renter Income Gap in ZIP Code 73064 (Mustang, OK): 1.80 times](owner-renter-income-gap-73064.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73064>
+- [The Owner–Renter Income Gap in ZIP Code 73071 (Norman, OK): 1.99 times](owner-renter-income-gap-73071.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73071>
+- [The Owner–Renter Income Gap in ZIP Code 73109 (Oklahoma City, OK): 2.13 times](owner-renter-income-gap-73109.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73109>
+- [The Owner–Renter Income Gap in ZIP Code 73135 (Oklahoma City, OK): 1.75 times](owner-renter-income-gap-73135.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73135>
+- [The Owner–Renter Income Gap in ZIP Code 73159 (Oklahoma City, OK): 1.40 times](owner-renter-income-gap-73159.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73159>
+- [The Owner–Renter Income Gap in ZIP Code 73401 (Ardmore, OK): 1.80 times](owner-renter-income-gap-73401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73401>
+- [The Owner–Renter Income Gap in ZIP Code 73505 (Lawton, OK): 1.85 times](owner-renter-income-gap-73505.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73505>
+- [The Owner–Renter Income Gap in ZIP Code 73521 (Altus, OK): 1.97 times](owner-renter-income-gap-73521.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73521>
+- [The Owner–Renter Income Gap in ZIP Code 73533 (Duncan, OK): 2.02 times](owner-renter-income-gap-73533.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73533>
+- [The Owner–Renter Income Gap in ZIP Code 74011 (Broken Arrow, OK): 1.80 times](owner-renter-income-gap-74011.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/74011>
+- [The Owner–Renter Income Gap in ZIP Code 74133 (Tulsa, OK): 2.28 times](owner-renter-income-gap-74133.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/74133>
+- [The Owner–Renter Income Gap in ZIP Code 74136 (Tulsa, OK): 2.91 times](owner-renter-income-gap-74136.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/74136>
+- [The Owner–Renter Income Gap in ZIP Code 74145 (Tulsa, OK): 1.60 times](owner-renter-income-gap-74145.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/74145>
+- [The Owner–Renter Income Gap in ZIP Code 74361 (Pryor, OK): 2.08 times](owner-renter-income-gap-74361.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/74361>
+- [The Owner–Renter Income Gap in ZIP Code 74429 (Coweta, OK): 2.42 times](owner-renter-income-gap-74429.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/74429>
+- [The Owner–Renter Income Gap in ZIP Code 74804 (Shawnee, OK): 1.70 times](owner-renter-income-gap-74804.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/74804>
+- [The Owner–Renter Income Gap in ZIP Code 75052 (Grand Prairie, TX): 1.80 times](owner-renter-income-gap-75052.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/75052>
+- [The Owner–Renter Income Gap in ZIP Code 75070 (Mckinney, TX): 2.03 times](owner-renter-income-gap-75070.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/75070>
+- [The Owner–Renter Income Gap in ZIP Code 75126 (Forney, TX): 1.75 times](owner-renter-income-gap-75126.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/75126>
+- [The Owner–Renter Income Gap in ZIP Code 75217 (Dallas, TX): 1.79 times](owner-renter-income-gap-75217.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/75217>
+- [The Owner–Renter Income Gap in ZIP Code 75243 (Dallas, TX): 2.29 times](owner-renter-income-gap-75243.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/75243>
+- [The Owner–Renter Income Gap in ZIP Code 76028 (Burleson, TX): 1.58 times](owner-renter-income-gap-76028.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/76028>
+- [The Owner–Renter Income Gap in ZIP Code 76137 (Fort Worth, TX): 1.58 times](owner-renter-income-gap-76137.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/76137>
+- [The Owner–Renter Income Gap in ZIP Code 76244 (Keller, TX): 1.66 times](owner-renter-income-gap-76244.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/76244>
+- [The Owner–Renter Income Gap in ZIP Code 77077 (Houston, TX): 2.76 times](owner-renter-income-gap-77077.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/77077>
+- [The Owner–Renter Income Gap in ZIP Code 77346 (Humble, TX): 2.08 times](owner-renter-income-gap-77346.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/77346>
+- [The Owner–Renter Income Gap in ZIP Code 77429 (Cypress, TX): 1.98 times](owner-renter-income-gap-77429.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/77429>
+- [The Owner–Renter Income Gap in ZIP Code 77469 (Richmond, TX): 1.81 times](owner-renter-income-gap-77469.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/77469>
+- [The Owner–Renter Income Gap in ZIP Code 77493 (Katy, TX): 1.68 times](owner-renter-income-gap-77493.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/77493>
+- [The Owner–Renter Income Gap in ZIP Code 77494 (Katy, TX): 2.45 times](owner-renter-income-gap-77494.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/77494>
+- [The Owner–Renter Income Gap in ZIP Code 78109 (Converse, TX): 1.89 times](owner-renter-income-gap-78109.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/78109>
+- [The Owner–Renter Income Gap in ZIP Code 78130 (New Braunfels, TX): 1.69 times](owner-renter-income-gap-78130.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/78130>
+- [The Owner–Renter Income Gap in ZIP Code 78245 (San Antonio, TX): 1.62 times](owner-renter-income-gap-78245.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/78245>
+- [The Owner–Renter Income Gap in ZIP Code 78254 (San Antonio, TX): 1.52 times](owner-renter-income-gap-78254.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/78254>
+- [The Owner–Renter Income Gap in ZIP Code 78526 (Brownsville, TX): 1.73 times](owner-renter-income-gap-78526.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/78526>
+- [The Owner–Renter Income Gap in ZIP Code 78542 (Edinburg, TX): 2.03 times](owner-renter-income-gap-78542.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/78542>
+- [The Owner–Renter Income Gap in ZIP Code 78574 (Mission, TX): 1.88 times](owner-renter-income-gap-78574.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/78574>
+- [The Owner–Renter Income Gap in ZIP Code 78664 (Round Rock, TX): 1.76 times](owner-renter-income-gap-78664.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/78664>
+- [The Owner–Renter Income Gap in ZIP Code 79912 (El Paso, TX): 2.20 times](owner-renter-income-gap-79912.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/79912>
+- [The Owner–Renter Income Gap in ZIP Code 79928 (El Paso, TX): 2.31 times](owner-renter-income-gap-79928.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/79928>
+- [The Owner–Renter Income Gap in ZIP Code 80003 (Arvada, CO): 2.02 times](owner-renter-income-gap-80003.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80003>
+- [The Owner–Renter Income Gap in ZIP Code 80010 (Aurora, CO): 1.88 times](owner-renter-income-gap-80010.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80010>
+- [The Owner–Renter Income Gap in ZIP Code 80011 (Aurora, CO): 1.69 times](owner-renter-income-gap-80011.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80011>
+- [The Owner–Renter Income Gap in ZIP Code 80015 (Aurora, CO): 1.64 times](owner-renter-income-gap-80015.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80015>
+- [The Owner–Renter Income Gap in ZIP Code 80017 (Aurora, CO): 1.79 times](owner-renter-income-gap-80017.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80017>
+- [The Owner–Renter Income Gap in ZIP Code 80020 (Broomfield, CO): 1.68 times](owner-renter-income-gap-80020.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80020>
+- [The Owner–Renter Income Gap in ZIP Code 80021 (Broomfield, CO): 1.47 times](owner-renter-income-gap-80021.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80021>
+- [The Owner–Renter Income Gap in ZIP Code 80022 (Commerce City, CO): 2.19 times](owner-renter-income-gap-80022.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80022>
+- [The Owner–Renter Income Gap in ZIP Code 80026 (Lafayette, CO): 1.94 times](owner-renter-income-gap-80026.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80026>
+- [The Owner–Renter Income Gap in ZIP Code 80031 (Westminster, CO): 1.71 times](owner-renter-income-gap-80031.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80031>
+- [The Owner–Renter Income Gap in ZIP Code 80111 (Englewood, CO): 2.41 times](owner-renter-income-gap-80111.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80111>
+- [The Owner–Renter Income Gap in ZIP Code 80112 (Englewood, CO): 1.82 times](owner-renter-income-gap-80112.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80112>
+- [The Owner–Renter Income Gap in ZIP Code 80122 (Littleton, CO): 1.36 times](owner-renter-income-gap-80122.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80122>
+- [The Owner–Renter Income Gap in ZIP Code 80126 (Littleton, CO): 2.00 times](owner-renter-income-gap-80126.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80126>
+- [The Owner–Renter Income Gap in ZIP Code 80138 (Parker, CO): 2.44 times](owner-renter-income-gap-80138.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80138>
+- [The Owner–Renter Income Gap in ZIP Code 80204 (Denver, CO): 1.93 times](owner-renter-income-gap-80204.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80204>
+- [The Owner–Renter Income Gap in ZIP Code 80238 (Denver, CO): 2.44 times](owner-renter-income-gap-80238.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80238>
+- [The Owner–Renter Income Gap in ZIP Code 80525 (Fort Collins, CO): 2.12 times](owner-renter-income-gap-80525.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80525>
+- [The Owner–Renter Income Gap in ZIP Code 80537 (Loveland, CO): 1.48 times](owner-renter-income-gap-80537.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80537>
+- [The Owner–Renter Income Gap in ZIP Code 80634 (Greeley, CO): 2.01 times](owner-renter-income-gap-80634.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80634>
+- [The Owner–Renter Income Gap in ZIP Code 80831 (Peyton, CO): 1.55 times](owner-renter-income-gap-80831.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80831>
+- [The Owner–Renter Income Gap in ZIP Code 80906 (Colorado Springs, CO)](owner-renter-income-gap-80906.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80906>
+- [The Owner–Renter Income Gap in ZIP Code 80910 (Colorado Springs, CO)](owner-renter-income-gap-80910.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80910>
+- [The Owner–Renter Income Gap in ZIP Code 80911 (Colorado Springs, CO)](owner-renter-income-gap-80911.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80911>
+- [The Owner–Renter Income Gap in ZIP Code 80917 (Colorado Springs, CO)](owner-renter-income-gap-80917.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80917>
+- [The Owner–Renter Income Gap in ZIP Code 80923 (Colorado Springs, CO)](owner-renter-income-gap-80923.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80923>
+- [The Owner–Renter Income Gap in ZIP Code 82009 (Cheyenne, WY): 2.26 times](owner-renter-income-gap-82009.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82009>
+- [The Owner–Renter Income Gap in ZIP Code 82201 (Wheatland, WY): 2.48 times](owner-renter-income-gap-82201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82201>
+- [The Owner–Renter Income Gap in ZIP Code 82301 (Rawlins, WY): 2.55 times](owner-renter-income-gap-82301.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82301>
+- [The Owner–Renter Income Gap in ZIP Code 82435 (Powell, WY): 2.55 times](owner-renter-income-gap-82435.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82435>
+- [The Owner–Renter Income Gap in ZIP Code 82604 (Casper, WY): 1.81 times](owner-renter-income-gap-82604.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82604>
+- [The Owner–Renter Income Gap in ZIP Code 82716 (Gillette, WY): 1.99 times](owner-renter-income-gap-82716.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82716>
+- [The Owner–Renter Income Gap in ZIP Code 82727 (Rozet, WY): 1.06 times](owner-renter-income-gap-82727.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82727>
+- [The Owner–Renter Income Gap in ZIP Code 82801 (Sheridan, WY): 2.39 times](owner-renter-income-gap-82801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82801>
+- [The Owner–Renter Income Gap in ZIP Code 82834 (Buffalo, WY): 1.27 times](owner-renter-income-gap-82834.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82834>
+- [The Owner–Renter Income Gap in ZIP Code 82935 (Green River, WY): 2.37 times](owner-renter-income-gap-82935.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82935>
+- [The Owner–Renter Income Gap in ZIP Code 82941 (Pinedale, WY): 2.14 times](owner-renter-income-gap-82941.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82941>
+- [The Owner–Renter Income Gap in ZIP Code 83001 (Jackson, WY): 1.26 times](owner-renter-income-gap-83001.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83001>
+- [The Owner–Renter Income Gap in ZIP Code 83014 (Wilson, WY): 1.49 times](owner-renter-income-gap-83014.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83014>
+- [The Owner–Renter Income Gap in ZIP Code 83101 (Kemmerer, WY): 1.90 times](owner-renter-income-gap-83101.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83101>
+- [The Owner–Renter Income Gap in ZIP Code 83113 (Big Piney, WY): 1.26 times](owner-renter-income-gap-83113.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83113>
+- [The Owner–Renter Income Gap in ZIP Code 83204 (Pocatello, ID): 1.92 times](owner-renter-income-gap-83204.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83204>
+- [The Owner–Renter Income Gap in ZIP Code 83211 (American Falls, ID): 1.27 times](owner-renter-income-gap-83211.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83211>
+- [The Owner–Renter Income Gap in ZIP Code 83221 (Blackfoot, ID): 2.07 times](owner-renter-income-gap-83221.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83221>
+- [The Owner–Renter Income Gap in ZIP Code 83263 (Preston, ID): 1.28 times](owner-renter-income-gap-83263.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83263>
+- [The Owner–Renter Income Gap in ZIP Code 83318 (Burley, ID): 2.16 times](owner-renter-income-gap-83318.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83318>
+- [The Owner–Renter Income Gap in ZIP Code 83330 (Gooding, ID): 2.82 times](owner-renter-income-gap-83330.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83330>
+- [The Owner–Renter Income Gap in ZIP Code 83333 (Hailey, ID): 1.83 times](owner-renter-income-gap-83333.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83333>
+- [The Owner–Renter Income Gap in ZIP Code 83350 (Rupert, ID): 1.77 times](owner-renter-income-gap-83350.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83350>
+- [The Owner–Renter Income Gap in ZIP Code 83355 (Wendell, ID): 1.67 times](owner-renter-income-gap-83355.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83355>
+- [The Owner–Renter Income Gap in ZIP Code 83401 (Idaho Falls, ID): 1.55 times](owner-renter-income-gap-83401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83401>
+- [The Owner–Renter Income Gap in ZIP Code 83404 (Idaho Falls, ID): 1.84 times](owner-renter-income-gap-83404.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83404>
+- [The Owner–Renter Income Gap in ZIP Code 83422 (Driggs, ID): 1.83 times](owner-renter-income-gap-83422.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83422>
+- [The Owner–Renter Income Gap in ZIP Code 83442 (Rigby, ID): 1.56 times](owner-renter-income-gap-83442.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83442>
+- [The Owner–Renter Income Gap in ZIP Code 83455 (Victor, ID): 2.12 times](owner-renter-income-gap-83455.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83455>
+- [The Owner–Renter Income Gap in ZIP Code 83530 (Grangeville, ID): 2.54 times](owner-renter-income-gap-83530.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83530>
+- [The Owner–Renter Income Gap in ZIP Code 83536 (Kamiah, ID): 1.54 times](owner-renter-income-gap-83536.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83536>
+- [The Owner–Renter Income Gap in ZIP Code 83617 (Emmett, ID): 1.39 times](owner-renter-income-gap-83617.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83617>
+- [The Owner–Renter Income Gap in ZIP Code 83619 (Fruitland, ID): 1.84 times](owner-renter-income-gap-83619.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83619>
+- [The Owner–Renter Income Gap in ZIP Code 83634 (Kuna, ID): 1.07 times](owner-renter-income-gap-83634.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83634>
+- [The Owner–Renter Income Gap in ZIP Code 83641 (Melba, ID): 1.96 times](owner-renter-income-gap-83641.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83641>
+- [The Owner–Renter Income Gap in ZIP Code 83642 (Meridian, ID): 1.67 times](owner-renter-income-gap-83642.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83642>
+- [The Owner–Renter Income Gap in ZIP Code 83655 (New Plymouth, ID): 1.85 times](owner-renter-income-gap-83655.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83655>
+- [The Owner–Renter Income Gap in ZIP Code 83661 (Payette, ID): 1.42 times](owner-renter-income-gap-83661.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83661>
+- [The Owner–Renter Income Gap in ZIP Code 83672 (Weiser, ID): 2.16 times](owner-renter-income-gap-83672.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83672>
+- [The Owner–Renter Income Gap in ZIP Code 83703 (Boise, ID): 2.21 times](owner-renter-income-gap-83703.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83703>
+- [The Owner–Renter Income Gap in ZIP Code 83712 (Boise, ID): 2.75 times](owner-renter-income-gap-83712.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83712>
+- [The Owner–Renter Income Gap in ZIP Code 83801 (Athol, ID): 1.14 times](owner-renter-income-gap-83801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83801>
+- [The Owner–Renter Income Gap in ZIP Code 83805 (Bonners Ferry, ID): 1.25 times](owner-renter-income-gap-83805.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83805>
+- [The Owner–Renter Income Gap in ZIP Code 83815 (Coeur d'Alene, ID): 1.60 times](owner-renter-income-gap-83815.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83815>
+- [The Owner–Renter Income Gap in ZIP Code 83835 (Hayden, ID): 1.55 times](owner-renter-income-gap-83835.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83835>
+- [The Owner–Renter Income Gap in ZIP Code 83854 (Post Falls, ID): 1.71 times](owner-renter-income-gap-83854.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83854>
+- [The Owner–Renter Income Gap in ZIP Code 83864 (Sandpoint, ID): 1.59 times](owner-renter-income-gap-83864.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83864>
+- [The Owner–Renter Income Gap in ZIP Code 84020 (Draper, UT): 1.84 times](owner-renter-income-gap-84020.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84020>
+- [The Owner–Renter Income Gap in ZIP Code 84025 (Farmington, UT): 1.40 times](owner-renter-income-gap-84025.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84025>
+- [The Owner–Renter Income Gap in ZIP Code 84037 (Kaysville, UT): 1.39 times](owner-renter-income-gap-84037.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84037>
+- [The Owner–Renter Income Gap in ZIP Code 84041 (Layton, UT): 1.88 times](owner-renter-income-gap-84041.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84041>
+- [The Owner–Renter Income Gap in ZIP Code 84043 (Lehi, UT): 1.67 times](owner-renter-income-gap-84043.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84043>
+- [The Owner–Renter Income Gap in ZIP Code 84044 (Magna, UT): 1.79 times](owner-renter-income-gap-84044.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84044>
+- [The Owner–Renter Income Gap in ZIP Code 84047 (Midvale, UT): 1.66 times](owner-renter-income-gap-84047.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84047>
+- [The Owner–Renter Income Gap in ZIP Code 84059 (Orem, UT): 2.12 times](owner-renter-income-gap-84059.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84059>
+- [The Owner–Renter Income Gap in ZIP Code 84065 (Riverton, UT): 1.59 times](owner-renter-income-gap-84065.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84065>
+- [The Owner–Renter Income Gap in ZIP Code 84087 (Woods Cross, UT): 1.64 times](owner-renter-income-gap-84087.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84087>
+- [The Owner–Renter Income Gap in ZIP Code 84093 (Sandy, UT): 1.55 times](owner-renter-income-gap-84093.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84093>
+- [The Owner–Renter Income Gap in ZIP Code 84094 (Sandy, UT): 1.51 times](owner-renter-income-gap-84094.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84094>
+- [The Owner–Renter Income Gap in ZIP Code 84096 (Herriman, UT): 1.72 times](owner-renter-income-gap-84096.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84096>
+- [The Owner–Renter Income Gap in ZIP Code 84097 (Orem, UT): 2.36 times](owner-renter-income-gap-84097.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84097>
+- [The Owner–Renter Income Gap in ZIP Code 84102 (Salt Lake City, UT): 2.27 times](owner-renter-income-gap-84102.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84102>
+- [The Owner–Renter Income Gap in ZIP Code 84103 (Salt Lake City, UT): 2.45 times](owner-renter-income-gap-84103.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84103>
+- [The Owner–Renter Income Gap in ZIP Code 84105 (Salt Lake City, UT): 1.60 times](owner-renter-income-gap-84105.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84105>
+- [The Owner–Renter Income Gap in ZIP Code 84106 (Salt Lake City, UT): 1.54 times](owner-renter-income-gap-84106.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84106>
+- [The Owner–Renter Income Gap in ZIP Code 84107 (Salt Lake City, UT): 1.63 times](owner-renter-income-gap-84107.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84107>
+- [The Owner–Renter Income Gap in ZIP Code 84108 (Salt Lake City, UT): 2.31 times](owner-renter-income-gap-84108.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84108>
+- [The Owner–Renter Income Gap in ZIP Code 84109 (Salt Lake City, UT): 2.26 times](owner-renter-income-gap-84109.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84109>
+- [The Owner–Renter Income Gap in ZIP Code 84116 (Salt Lake City, UT): 1.73 times](owner-renter-income-gap-84116.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84116>
+- [The Owner–Renter Income Gap in ZIP Code 84117 (Salt Lake City, UT): 2.03 times](owner-renter-income-gap-84117.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84117>
+- [The Owner–Renter Income Gap in ZIP Code 84118 (Salt Lake City, UT): 1.41 times](owner-renter-income-gap-84118.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84118>
+- [The Owner–Renter Income Gap in ZIP Code 84123 (Salt Lake City, UT): 1.79 times](owner-renter-income-gap-84123.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84123>
+- [The Owner–Renter Income Gap in ZIP Code 84129 (Salt Lake City, UT): 1.53 times](owner-renter-income-gap-84129.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84129>
+- [The Owner–Renter Income Gap in ZIP Code 84302 (Brigham City, UT): 2.01 times](owner-renter-income-gap-84302.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84302>
+- [The Owner–Renter Income Gap in ZIP Code 84414 (Ogden, UT): 1.30 times](owner-renter-income-gap-84414.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84414>
+- [The Owner–Renter Income Gap in ZIP Code 84606 (Provo, UT): 2.21 times](owner-renter-income-gap-84606.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84606>
+- [The Owner–Renter Income Gap in ZIP Code 84655 (Santaquin, UT): 1.27 times](owner-renter-income-gap-84655.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84655>
+- [The Owner–Renter Income Gap in ZIP Code 84721 (Cedar City, UT): 2.11 times](owner-renter-income-gap-84721.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84721>
+- [The Owner–Renter Income Gap in ZIP Code 84780 (Washington, UT): 1.81 times](owner-renter-income-gap-84780.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84780>
+- [The Owner–Renter Income Gap in ZIP Code 85008 (Phoenix, AZ): 1.47 times](owner-renter-income-gap-85008.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85008>
+- [The Owner–Renter Income Gap in ZIP Code 85021 (Phoenix, AZ): 2.15 times](owner-renter-income-gap-85021.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85021>
+- [The Owner–Renter Income Gap in ZIP Code 85037 (Phoenix, AZ): 1.07 times](owner-renter-income-gap-85037.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85037>
+- [The Owner–Renter Income Gap in ZIP Code 85142 (Queen Creek, AZ): 1.80 times](owner-renter-income-gap-85142.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85142>
+- [The Owner–Renter Income Gap in ZIP Code 85201 (Mesa, AZ): 1.57 times](owner-renter-income-gap-85201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85201>
+- [The Owner–Renter Income Gap in ZIP Code 85203 (Mesa, AZ): 2.06 times](owner-renter-income-gap-85203.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85203>
+- [The Owner–Renter Income Gap in ZIP Code 85204 (Mesa, AZ): 1.52 times](owner-renter-income-gap-85204.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85204>
+- [The Owner–Renter Income Gap in ZIP Code 85212 (Mesa, AZ): 1.91 times](owner-renter-income-gap-85212.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85212>
+- [The Owner–Renter Income Gap in ZIP Code 85224 (Chandler, AZ): 1.52 times](owner-renter-income-gap-85224.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85224>
+- [The Owner–Renter Income Gap in ZIP Code 85225 (Chandler, AZ): 1.47 times](owner-renter-income-gap-85225.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85225>
+- [The Owner–Renter Income Gap in ZIP Code 85226 (Chandler, AZ): 1.56 times](owner-renter-income-gap-85226.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85226>
+- [The Owner–Renter Income Gap in ZIP Code 85234 (Gilbert, AZ): 1.54 times](owner-renter-income-gap-85234.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85234>
+- [The Owner–Renter Income Gap in ZIP Code 85251 (Scottsdale, AZ): 1.35 times](owner-renter-income-gap-85251.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85251>
+- [The Owner–Renter Income Gap in ZIP Code 85260 (Scottsdale, AZ): 1.71 times](owner-renter-income-gap-85260.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85260>
+- [The Owner–Renter Income Gap in ZIP Code 85323 (Avondale, AZ): 1.66 times](owner-renter-income-gap-85323.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85323>
+- [The Owner–Renter Income Gap in ZIP Code 85345 (Peoria, AZ): 1.35 times](owner-renter-income-gap-85345.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85345>
+- [The Owner–Renter Income Gap in ZIP Code 85364 (Yuma, AZ): 1.74 times](owner-renter-income-gap-85364.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85364>
+- [The Owner–Renter Income Gap in ZIP Code 85365 (Yuma, AZ): 1.26 times](owner-renter-income-gap-85365.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85365>
+- [The Owner–Renter Income Gap in ZIP Code 85374 (Surprise, AZ): 1.19 times](owner-renter-income-gap-85374.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85374>
+- [The Owner–Renter Income Gap in ZIP Code 85383 (Peoria, AZ): 1.84 times](owner-renter-income-gap-85383.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85383>
+- [The Owner–Renter Income Gap in ZIP Code 85392 (Avondale, AZ): 1.54 times](owner-renter-income-gap-85392.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85392>
+- [The Owner–Renter Income Gap in ZIP Code 85396 (Buckeye, AZ): 1.31 times](owner-renter-income-gap-85396.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85396>
+- [The Owner–Renter Income Gap in ZIP Code 85706 (Tucson, AZ): 1.53 times](owner-renter-income-gap-85706.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85706>
+- [The Owner–Renter Income Gap in ZIP Code 85730 (Tucson, AZ): 1.52 times](owner-renter-income-gap-85730.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85730>
+- [The Owner–Renter Income Gap in ZIP Code 87015 (Edgewood, NM): 1.42 times](owner-renter-income-gap-87015.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87015>
+- [The Owner–Renter Income Gap in ZIP Code 87035 (Moriarty, NM): 1.25 times](owner-renter-income-gap-87035.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87035>
+- [The Owner–Renter Income Gap in ZIP Code 87059 (Tijeras, NM): 1.30 times](owner-renter-income-gap-87059.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87059>
+- [The Owner–Renter Income Gap in ZIP Code 87107 (Albuquerque, NM): 2.31 times](owner-renter-income-gap-87107.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87107>
+- [The Owner–Renter Income Gap in ZIP Code 87111 (Albuquerque, NM): 1.79 times](owner-renter-income-gap-87111.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87111>
+- [The Owner–Renter Income Gap in ZIP Code 87121 (Albuquerque, NM): 1.46 times](owner-renter-income-gap-87121.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87121>
+- [The Owner–Renter Income Gap in ZIP Code 87401 (Farmington, NM): 1.75 times](owner-renter-income-gap-87401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87401>
+- [The Owner–Renter Income Gap in ZIP Code 87413 (Bloomfield, NM): 1.45 times](owner-renter-income-gap-87413.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87413>
+- [The Owner–Renter Income Gap in ZIP Code 87420 (Shiprock, NM): 2.25 times](owner-renter-income-gap-87420.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87420>
+- [The Owner–Renter Income Gap in ZIP Code 87505 (Santa Fe, NM): 1.85 times](owner-renter-income-gap-87505.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87505>
+- [The Owner–Renter Income Gap in ZIP Code 87508 (Santa Fe, NM): 1.71 times](owner-renter-income-gap-87508.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87508>
+- [The Owner–Renter Income Gap in ZIP Code 87571 (Taos, NM): 2.46 times](owner-renter-income-gap-87571.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87571>
+- [The Owner–Renter Income Gap in ZIP Code 87901 (Truth Or Consequences, NM)](owner-renter-income-gap-87901.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87901>
+- [The Owner–Renter Income Gap in ZIP Code 88001 (Las Cruces, NM): 2.16 times](owner-renter-income-gap-88001.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88001>
+- [The Owner–Renter Income Gap in ZIP Code 88030 (Deming, NM): 1.71 times](owner-renter-income-gap-88030.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88030>
+- [The Owner–Renter Income Gap in ZIP Code 88101 (Clovis, NM): 1.88 times](owner-renter-income-gap-88101.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88101>
+- [The Owner–Renter Income Gap in ZIP Code 88130 (Portales, NM): 1.47 times](owner-renter-income-gap-88130.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88130>
+- [The Owner–Renter Income Gap in ZIP Code 88210 (Artesia, NM): 1.80 times](owner-renter-income-gap-88210.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88210>
+- [The Owner–Renter Income Gap in ZIP Code 88240 (Hobbs, NM): 2.26 times](owner-renter-income-gap-88240.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88240>
+- [The Owner–Renter Income Gap in ZIP Code 88340 (Mescalero, NM): 1.90 times](owner-renter-income-gap-88340.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88340>
+- [The Owner–Renter Income Gap in ZIP Code 88345 (Ruidoso, NM): 2.17 times](owner-renter-income-gap-88345.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88345>
+- [The Owner–Renter Income Gap in ZIP Code 88352 (Tularosa, NM): 0.87 times](owner-renter-income-gap-88352.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88352>
+- [The Owner–Renter Income Gap in ZIP Code 89005 (Boulder City, NV): 1.74 times](owner-renter-income-gap-89005.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89005>
+- [The Owner–Renter Income Gap in ZIP Code 89011 (Henderson, NV): 1.64 times](owner-renter-income-gap-89011.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89011>
+- [The Owner–Renter Income Gap in ZIP Code 89048 (Pahrump, NV): 1.78 times](owner-renter-income-gap-89048.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89048>
+- [The Owner–Renter Income Gap in ZIP Code 89060 (Pahrump, NV): 1.51 times](owner-renter-income-gap-89060.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89060>
+- [The Owner–Renter Income Gap in ZIP Code 89081 (North Las Vegas, NV)](owner-renter-income-gap-89081.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89081>
+- [The Owner–Renter Income Gap in ZIP Code 89101 (Las Vegas, NV): 2.25 times](owner-renter-income-gap-89101.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89101>
+- [The Owner–Renter Income Gap in ZIP Code 89102 (Las Vegas, NV): 2.04 times](owner-renter-income-gap-89102.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89102>
+- [The Owner–Renter Income Gap in ZIP Code 89103 (Las Vegas, NV): 1.28 times](owner-renter-income-gap-89103.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89103>
+- [The Owner–Renter Income Gap in ZIP Code 89119 (Las Vegas, NV): 1.68 times](owner-renter-income-gap-89119.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89119>
+- [The Owner–Renter Income Gap in ZIP Code 89122 (Las Vegas, NV): 1.32 times](owner-renter-income-gap-89122.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89122>
+- [The Owner–Renter Income Gap in ZIP Code 89128 (Las Vegas, NV): 1.50 times](owner-renter-income-gap-89128.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89128>
+- [The Owner–Renter Income Gap in ZIP Code 89130 (Las Vegas, NV): 1.65 times](owner-renter-income-gap-89130.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89130>
+- [The Owner–Renter Income Gap in ZIP Code 89131 (Las Vegas, NV): 1.54 times](owner-renter-income-gap-89131.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89131>
+- [The Owner–Renter Income Gap in ZIP Code 89134 (Las Vegas, NV): 1.14 times](owner-renter-income-gap-89134.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89134>
+- [The Owner–Renter Income Gap in ZIP Code 89141 (Las Vegas, NV): 1.52 times](owner-renter-income-gap-89141.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89141>
+- [The Owner–Renter Income Gap in ZIP Code 89144 (Las Vegas, NV): 1.62 times](owner-renter-income-gap-89144.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89144>
+- [The Owner–Renter Income Gap in ZIP Code 89145 (Las Vegas, NV): 1.69 times](owner-renter-income-gap-89145.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89145>
+- [The Owner–Renter Income Gap in ZIP Code 89179 (Las Vegas, NV): 1.44 times](owner-renter-income-gap-89179.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89179>
+- [The Owner–Renter Income Gap in ZIP Code 89431 (Sparks, NV): 1.53 times](owner-renter-income-gap-89431.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89431>
+- [The Owner–Renter Income Gap in ZIP Code 89441 (Sparks, NV): 2.48 times](owner-renter-income-gap-89441.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89441>
+- [The Owner–Renter Income Gap in ZIP Code 89445 (Winnemucca, NV): 1.87 times](owner-renter-income-gap-89445.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89445>
+- [The Owner–Renter Income Gap in ZIP Code 89521 (Reno, NV): 1.48 times](owner-renter-income-gap-89521.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89521>
+- [The Owner–Renter Income Gap in ZIP Code 89701 (Carson City, NV): 1.72 times](owner-renter-income-gap-89701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89701>
+- [The Owner–Renter Income Gap in ZIP Code 89706 (Carson City, NV): 1.55 times](owner-renter-income-gap-89706.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89706>
+- [The Owner–Renter Income Gap in ZIP Code 89801 (Elko, NV): 1.36 times](owner-renter-income-gap-89801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89801>
+- [The Owner–Renter Income Gap in ZIP Code 90011 (Los Angeles, CA): 1.80 times](owner-renter-income-gap-90011.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/90011>
+- [The Owner–Renter Income Gap in ZIP Code 90044 (Los Angeles, CA): 2.29 times](owner-renter-income-gap-90044.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/90044>
+- [The Owner–Renter Income Gap in ZIP Code 90280 (South Gate, CA): 1.73 times](owner-renter-income-gap-90280.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/90280>
+- [The Owner–Renter Income Gap in ZIP Code 90706 (Bellflower, CA): 1.79 times](owner-renter-income-gap-90706.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/90706>
+- [The Owner–Renter Income Gap in ZIP Code 91331 (Pacoima, CA): 1.96 times](owner-renter-income-gap-91331.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/91331>
+- [The Owner–Renter Income Gap in ZIP Code 91335 (Reseda, CA): 2.15 times](owner-renter-income-gap-91335.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/91335>
+- [The Owner–Renter Income Gap in ZIP Code 91710 (Chino, CA): 1.59 times](owner-renter-income-gap-91710.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/91710>
+- [The Owner–Renter Income Gap in ZIP Code 91911 (Chula Vista, CA): 1.62 times](owner-renter-income-gap-91911.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/91911>
+- [The Owner–Renter Income Gap in ZIP Code 92105 (San Diego, CA): 1.66 times](owner-renter-income-gap-92105.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/92105>
+- [The Owner–Renter Income Gap in ZIP Code 92201 (Indio, CA): 1.61 times](owner-renter-income-gap-92201.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/92201>
+- [The Owner–Renter Income Gap in ZIP Code 92376 (Rialto, CA): 1.64 times](owner-renter-income-gap-92376.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/92376>
+- [The Owner–Renter Income Gap in ZIP Code 92503 (Riverside, CA): 1.85 times](owner-renter-income-gap-92503.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/92503>
+- [The Owner–Renter Income Gap in ZIP Code 92683 (Westminster, CA): 1.84 times](owner-renter-income-gap-92683.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/92683>
+- [The Owner–Renter Income Gap in ZIP Code 92804 (Anaheim, CA): 1.88 times](owner-renter-income-gap-92804.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/92804>
+- [The Owner–Renter Income Gap in ZIP Code 92805 (Anaheim, CA): 1.62 times](owner-renter-income-gap-92805.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/92805>
+- [The Owner–Renter Income Gap in ZIP Code 93536 (Lancaster, CA): 1.70 times](owner-renter-income-gap-93536.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/93536>
+- [The Owner–Renter Income Gap in ZIP Code 94509 (Antioch, CA): 1.84 times](owner-renter-income-gap-94509.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/94509>
+- [The Owner–Renter Income Gap in ZIP Code 94513 (Brentwood, CA): 1.72 times](owner-renter-income-gap-94513.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/94513>
+- [The Owner–Renter Income Gap in ZIP Code 94533 (Fairfield, CA): 1.68 times](owner-renter-income-gap-94533.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/94533>
+- [The Owner–Renter Income Gap in ZIP Code 94536 (Fremont, CA): 1.78 times](owner-renter-income-gap-94536.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/94536>
+- [The Owner–Renter Income Gap in ZIP Code 94538 (Fremont, CA): 1.53 times](owner-renter-income-gap-94538.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/94538>
+- [The Owner–Renter Income Gap in ZIP Code 94541 (Hayward, CA): 1.81 times](owner-renter-income-gap-94541.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/94541>
+- [The Owner–Renter Income Gap in ZIP Code 94544 (Hayward, CA): 1.60 times](owner-renter-income-gap-94544.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/94544>
+- [The Owner–Renter Income Gap in ZIP Code 95035 (Milpitas, CA): 1.29 times](owner-renter-income-gap-95035.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/95035>
+- [The Owner–Renter Income Gap in ZIP Code 95206 (Stockton, CA): 1.65 times](owner-renter-income-gap-95206.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/95206>
+- [The Owner–Renter Income Gap in ZIP Code 95624 (Elk Grove, CA): 1.82 times](owner-renter-income-gap-95624.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/95624>
+- [The Owner–Renter Income Gap in ZIP Code 95747 (Roseville, CA): 2.02 times](owner-renter-income-gap-95747.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/95747>
+- [The Owner–Renter Income Gap in ZIP Code 96701 (Aiea, HI): 1.53 times](owner-renter-income-gap-96701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96701>
+- [The Owner–Renter Income Gap in ZIP Code 96707 (Kapolei, HI): 1.67 times](owner-renter-income-gap-96707.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96707>
+- [The Owner–Renter Income Gap in ZIP Code 96713 (Hana, HI): 1.69 times](owner-renter-income-gap-96713.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96713>
+- [The Owner–Renter Income Gap in ZIP Code 96717 (Hauula, HI): 1.78 times](owner-renter-income-gap-96717.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96717>
+- [The Owner–Renter Income Gap in ZIP Code 96730 (Kaaawa, HI): 2.08 times](owner-renter-income-gap-96730.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96730>
+- [The Owner–Renter Income Gap in ZIP Code 96731 (Kahuku, HI): 2.39 times](owner-renter-income-gap-96731.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96731>
+- [The Owner–Renter Income Gap in ZIP Code 96738 (Waikoloa, HI): 1.88 times](owner-renter-income-gap-96738.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96738>
+- [The Owner–Renter Income Gap in ZIP Code 96744 (Kaneohe, HI): 1.45 times](owner-renter-income-gap-96744.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96744>
+- [The Owner–Renter Income Gap in ZIP Code 96750 (Kealakekua, HI): 1.42 times](owner-renter-income-gap-96750.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96750>
+- [The Owner–Renter Income Gap in ZIP Code 96752 (Kekaha, HI): 1.23 times](owner-renter-income-gap-96752.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96752>
+- [The Owner–Renter Income Gap in ZIP Code 96754 (Kilauea, HI): 1.51 times](owner-renter-income-gap-96754.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96754>
+- [The Owner–Renter Income Gap in ZIP Code 96755 (Kapaau, HI): 1.71 times](owner-renter-income-gap-96755.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96755>
+- [The Owner–Renter Income Gap in ZIP Code 96760 (Kurtistown, HI): 1.37 times](owner-renter-income-gap-96760.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96760>
+- [The Owner–Renter Income Gap in ZIP Code 96762 (Laie, HI): 2.30 times](owner-renter-income-gap-96762.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96762>
+- [The Owner–Renter Income Gap in ZIP Code 96786 (Wahiawa, HI): 1.69 times](owner-renter-income-gap-96786.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96786>
+- [The Owner–Renter Income Gap in ZIP Code 96793 (Wailuku, HI): 2.12 times](owner-renter-income-gap-96793.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96793>
+- [The Owner–Renter Income Gap in ZIP Code 96817 (Honolulu, HI): 2.30 times](owner-renter-income-gap-96817.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96817>
+- [The Owner–Renter Income Gap in ZIP Code 96818 (Honolulu, HI): 1.33 times](owner-renter-income-gap-96818.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96818>
+- [The Owner–Renter Income Gap in ZIP Code 96825 (Honolulu, HI): 1.51 times](owner-renter-income-gap-96825.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96825>
+- [The Owner–Renter Income Gap in ZIP Code 96826 (Honolulu, HI): 1.43 times](owner-renter-income-gap-96826.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96826>
+- [The Owner–Renter Income Gap in ZIP Code 97003 (Beaverton, OR): 1.33 times](owner-renter-income-gap-97003.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97003>
+- [The Owner–Renter Income Gap in ZIP Code 97005 (Beaverton, OR): 1.40 times](owner-renter-income-gap-97005.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97005>
+- [The Owner–Renter Income Gap in ZIP Code 97008 (Beaverton, OR): 2.07 times](owner-renter-income-gap-97008.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97008>
+- [The Owner–Renter Income Gap in ZIP Code 97015 (Clackamas, OR): 1.62 times](owner-renter-income-gap-97015.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97015>
+- [The Owner–Renter Income Gap in ZIP Code 97035 (Lake Oswego, OR): 1.50 times](owner-renter-income-gap-97035.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97035>
+- [The Owner–Renter Income Gap in ZIP Code 97045 (Oregon City, OR): 1.82 times](owner-renter-income-gap-97045.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97045>
+- [The Owner–Renter Income Gap in ZIP Code 97086 (Happy Valley, OR): 2.33 times](owner-renter-income-gap-97086.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97086>
+- [The Owner–Renter Income Gap in ZIP Code 97116 (Forest Grove, OR): 2.51 times](owner-renter-income-gap-97116.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97116>
+- [The Owner–Renter Income Gap in ZIP Code 97202 (Portland, OR): 2.55 times](owner-renter-income-gap-97202.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97202>
+- [The Owner–Renter Income Gap in ZIP Code 97206 (Portland, OR): 1.65 times](owner-renter-income-gap-97206.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97206>
+- [The Owner–Renter Income Gap in ZIP Code 97209 (Portland, OR): 2.71 times](owner-renter-income-gap-97209.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97209>
+- [The Owner–Renter Income Gap in ZIP Code 97211 (Portland, OR): 1.91 times](owner-renter-income-gap-97211.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97211>
+- [The Owner–Renter Income Gap in ZIP Code 97214 (Portland, OR): 2.80 times](owner-renter-income-gap-97214.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97214>
+- [The Owner–Renter Income Gap in ZIP Code 97219 (Portland, OR): 2.37 times](owner-renter-income-gap-97219.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97219>
+- [The Owner–Renter Income Gap in ZIP Code 97220 (Portland, OR): 2.12 times](owner-renter-income-gap-97220.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97220>
+- [The Owner–Renter Income Gap in ZIP Code 97267 (Portland, OR): 2.12 times](owner-renter-income-gap-97267.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97267>
+- [The Owner–Renter Income Gap in ZIP Code 97305 (Salem, OR): 1.59 times](owner-renter-income-gap-97305.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97305>
+- [The Owner–Renter Income Gap in ZIP Code 97355 (Lebanon, OR): 1.84 times](owner-renter-income-gap-97355.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97355>
+- [The Owner–Renter Income Gap in ZIP Code 97405 (Eugene, OR): 2.35 times](owner-renter-income-gap-97405.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97405>
+- [The Owner–Renter Income Gap in ZIP Code 97478 (Springfield, OR): 1.37 times](owner-renter-income-gap-97478.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97478>
+- [The Owner–Renter Income Gap in ZIP Code 97526 (Grants Pass, OR): 1.92 times](owner-renter-income-gap-97526.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97526>
+- [The Owner–Renter Income Gap in ZIP Code 97527 (Grants Pass, OR): 1.49 times](owner-renter-income-gap-97527.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97527>
+- [The Owner–Renter Income Gap in ZIP Code 97703 (Bend, OR): 1.95 times](owner-renter-income-gap-97703.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97703>
+- [The Owner–Renter Income Gap in ZIP Code 97754 (Prineville, OR): 1.81 times](owner-renter-income-gap-97754.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97754>
+- [The Owner–Renter Income Gap in ZIP Code 98004 (Bellevue, WA): 1.45 times](owner-renter-income-gap-98004.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98004>
+- [The Owner–Renter Income Gap in ZIP Code 98012 (Bothell, WA): 1.66 times](owner-renter-income-gap-98012.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98012>
+- [The Owner–Renter Income Gap in ZIP Code 98023 (Federal Way, WA): 1.73 times](owner-renter-income-gap-98023.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98023>
+- [The Owner–Renter Income Gap in ZIP Code 98042 (Kent, WA): 1.73 times](owner-renter-income-gap-98042.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98042>
+- [The Owner–Renter Income Gap in ZIP Code 98058 (Renton, WA): 1.79 times](owner-renter-income-gap-98058.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98058>
+- [The Owner–Renter Income Gap in ZIP Code 98059 (Renton, WA): 1.88 times](owner-renter-income-gap-98059.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98059>
+- [The Owner–Renter Income Gap in ZIP Code 98092 (Auburn, WA): 1.75 times](owner-renter-income-gap-98092.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98092>
+- [The Owner–Renter Income Gap in ZIP Code 98109 (Seattle, WA): 1.66 times](owner-renter-income-gap-98109.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98109>
+- [The Owner–Renter Income Gap in ZIP Code 98115 (Seattle, WA): 2.29 times](owner-renter-income-gap-98115.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98115>
+- [The Owner–Renter Income Gap in ZIP Code 98117 (Seattle, WA): 2.04 times](owner-renter-income-gap-98117.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98117>
+- [The Owner–Renter Income Gap in ZIP Code 98125 (Seattle, WA): 2.17 times](owner-renter-income-gap-98125.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98125>
+- [The Owner–Renter Income Gap in ZIP Code 98144 (Seattle, WA): 2.98 times](owner-renter-income-gap-98144.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98144>
+- [The Owner–Renter Income Gap in ZIP Code 98155 (Seattle, WA): 2.13 times](owner-renter-income-gap-98155.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98155>
+- [The Owner–Renter Income Gap in ZIP Code 98168 (Seattle, WA): 1.84 times](owner-renter-income-gap-98168.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98168>
+- [The Owner–Renter Income Gap in ZIP Code 98225 (Bellingham, WA): 2.42 times](owner-renter-income-gap-98225.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98225>
+- [The Owner–Renter Income Gap in ZIP Code 98290 (Snohomish, WA): 2.45 times](owner-renter-income-gap-98290.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98290>
+- [The Owner–Renter Income Gap in ZIP Code 98391 (Bonney Lake, WA): 1.48 times](owner-renter-income-gap-98391.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98391>
+- [The Owner–Renter Income Gap in ZIP Code 98444 (Tacoma, WA): 1.88 times](owner-renter-income-gap-98444.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98444>
+- [The Owner–Renter Income Gap in ZIP Code 98445 (Tacoma, WA): 1.66 times](owner-renter-income-gap-98445.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98445>
+- [The Owner–Renter Income Gap in ZIP Code 98632 (Longview, WA): 1.96 times](owner-renter-income-gap-98632.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98632>
+- [The Owner–Renter Income Gap in ZIP Code 98661 (Vancouver, WA): 1.86 times](owner-renter-income-gap-98661.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98661>
+- [The Owner–Renter Income Gap in ZIP Code 98662 (Vancouver, WA): 1.34 times](owner-renter-income-gap-98662.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98662>
+- [The Owner–Renter Income Gap in ZIP Code 98684 (Vancouver, WA): 1.39 times](owner-renter-income-gap-98684.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98684>
+- [The Owner–Renter Income Gap in ZIP Code 98801 (Wenatchee, WA): 1.97 times](owner-renter-income-gap-98801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98801>
+- [The Owner–Renter Income Gap in ZIP Code 98837 (Moses Lake, WA): 1.73 times](owner-renter-income-gap-98837.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98837>
+- [The Owner–Renter Income Gap in ZIP Code 98908 (Yakima, WA): 1.73 times](owner-renter-income-gap-98908.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98908>
+- [The Owner–Renter Income Gap in ZIP Code 99205 (Spokane, WA): 1.64 times](owner-renter-income-gap-99205.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99205>
+- [The Owner–Renter Income Gap in ZIP Code 99501 (Anchorage, AK): 2.28 times](owner-renter-income-gap-99501.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99501>
+- [The Owner–Renter Income Gap in ZIP Code 99503 (Anchorage, AK): 2.17 times](owner-renter-income-gap-99503.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99503>
+- [The Owner–Renter Income Gap in ZIP Code 99516 (Anchorage, AK): 1.89 times](owner-renter-income-gap-99516.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99516>
+- [The Owner–Renter Income Gap in ZIP Code 99517 (Anchorage, AK): 1.85 times](owner-renter-income-gap-99517.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99517>
+- [The Owner–Renter Income Gap in ZIP Code 99559 (Bethel, AK): 1.49 times](owner-renter-income-gap-99559.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99559>
+- [The Owner–Renter Income Gap in ZIP Code 99576 (Dillingham, AK): 1.50 times](owner-renter-income-gap-99576.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99576>
+- [The Owner–Renter Income Gap in ZIP Code 99645 (Palmer, AK): 2.04 times](owner-renter-income-gap-99645.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99645>
+- [The Owner–Renter Income Gap in ZIP Code 99654 (Wasilla, AK): 2.24 times](owner-renter-income-gap-99654.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99654>
+- [The Owner–Renter Income Gap in ZIP Code 99672 (Sterling, AK): 1.73 times](owner-renter-income-gap-99672.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99672>
+- [The Owner–Renter Income Gap in ZIP Code 99676 (Talkeetna, AK): 2.60 times](owner-renter-income-gap-99676.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99676>
+- [The Owner–Renter Income Gap in ZIP Code 99686 (Valdez, AK): 1.25 times](owner-renter-income-gap-99686.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99686>
+- [The Owner–Renter Income Gap in ZIP Code 99694 (Houston, AK): 2.71 times](owner-renter-income-gap-99694.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99694>
+- [The Owner–Renter Income Gap in ZIP Code 99752 (Kotzebue, AK): 1.32 times](owner-renter-income-gap-99752.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99752>
+- [The Owner–Renter Income Gap in ZIP Code 99801 (Juneau, AK): 1.77 times](owner-renter-income-gap-99801.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99801>
+- [The Owner–Renter Income Gap in ZIP Code 99833 (Petersburg, AK): 1.53 times](owner-renter-income-gap-99833.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99833>
+- [The Owner–Renter Income Gap in ZIP Code 99901 (Ketchikan, AK): 1.86 times](owner-renter-income-gap-99901.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99901>
+- [The Owner–Renter Income Gap in ZIP Code 99929 (Wrangell, AK): 1.77 times](owner-renter-income-gap-99929.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99929>
+- [The Owner–Renter Income Gap in Ada County, ID: 1.72 times](owner-renter-income-gap-ada-county-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ada-county-id>
+- [The Owner–Renter Income Gap in Ada, OK: 2.20 times](owner-renter-income-gap-ada-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ada-ok>
+- [The Owner–Renter Income Gap in Adair County, MO: 2.44 times](owner-renter-income-gap-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adair-county-mo>
+- [The Owner–Renter Income Gap in Adams County, CO: 1.89 times](owner-renter-income-gap-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adams-county-co>
