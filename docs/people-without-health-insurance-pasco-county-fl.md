@@ -1,0 +1,118 @@
+---
+title: "People Without Health Insurance in Pasco County, FL: 9.9% Are Uninsured"
+description: "In Pasco County, FL, 9.9% of residents have no health insurance. That is 1.5 percentage points above the U.S. share (8.4%). Pasco County has the 19th "
+---
+
+# People Without Health Insurance in Pasco County, FL: 9.9% Are Uninsured
+
+In Pasco County, FL, 9.9% of residents have no health insurance. That is 1.5 percentage points above the U.S. share (8.4%). Pasco County has the 19th lowes
+
+In Pasco County, FL, 9.9% of residents have no health insurance. That is 1.5 percentage points above the U.S. share (8.4%). Pasco County has the 19th lowest…
+
+## People Without Health Insurance in Pasco County, FL
+
+In Pasco County, FL, 9.9% of residents have no health insurance. That is 1.5 percentage points above the U.S. share (8.4%).
+
+Pasco County has the 19th lowest share of 67 Florida counties.
+
+## How it compares
+
+Pasco County 9.9% Florida 11.5% United States 8.4%
+
+## The full picture in Pasco County
+
+The dark line marks the U.S. share.
+
+Insured 90.1% Uninsured, under 19 1.3% Uninsured, 19–25 1.3% Uninsured, 26–34 2.1% Uninsured, 35–44 1.8% Uninsured, 45–54 1.6% Uninsured, 55–64 1.6% Uninsured, 65 and older 0.2% Group Civilian residents Share Florida U.S.
+
+Insured 545,503 90.1% 88.5% 91.6%
+
+Uninsured, under 19 7,765 1.3% 1.6% 1.3%
+
+Uninsured, 19–25 7,642 1.3% 1.6% 1.2%
+
+Uninsured, 26–34 12,961 2.1% 2.4% 1.8%
+
+Uninsured, 35–44 10,933 1.8% 2.3% 1.6%
+
+Uninsured, 45–54 9,533 1.6% 1.8% 1.3%
+
+Uninsured, 55–64 9,969 1.6% 1.6% 1.0%
+
+Uninsured, 65 and older 1,398 0.2% 0.2% 0.1%
+
+## Where Pasco County falls among Florida counties
+
+Each bar counts Florida counties. The purple bar is where Pasco County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 67 Florida counties with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a lower share of residents without health insurance (correlation -0.60). Pasco County's share of workers in management, science and arts is 42.0%. Going by that alone, you would expect its share of residents without health insurance to be about 9.8%. It is 9.9%, close to what you would expect.
+
+↑ Share of residents without health insurance (5.2% to 22.8%) Share of workers in management, science and arts (22.9% to 52.9%) → Each dot is one of the Florida counties. The purple dot is Pasco County. Two things moving together does not mean one causes the other.
+
+## Pasco County's statistical twins
+
+We compared Pasco County with 66 other Florida counties across up to 35 measures of housing, income, work and daily life. The closest match is Lake County.
+
+County Residents Share of residents without health insurance
+
+Pasco County 611,444 9.9%
+
+Lake County 412,924 9.6%
+
+Volusia County 579,622 10.2%
+
+Brevard County 632,780 9.8%
+
+St. Lucie County 360,500 11.4%
+
+Polk County 790,694 12.4%
+
+## What else is unusual about Pasco County
+
+Measure Pasco County Against U.S. counties
+
+Share of homes heated with electricity 90.8% higher than about 99%
+
+Share of workers who work from home 20.3% higher than about 97%
+
+## Cities and towns in Pasco County
+
+City or town Residents Share of residents without health insurance
+
+Wesley Chapel 76,011 7.1%
+
+Land O' Lakes 38,910 6.4%
+
+Bayonet Point 23,822 11.6%
+
+Jasmine Estates 23,571 17.5%
+
+Holiday 22,785 15.4%
+
+Zephyrhills 19,668 7.6%
+
+Trinity 18,907 5.0%
+
+New Port Richey 17,425 12.3%
+
+Elfers 15,006 19.4%
+
+Pasadena Hills 13,505 9.7%
+
+Shady Hills 11,983 14.7%
+
+New Port Richey East 11,939 14.3%
+
+Hudson 11,254 6.9%
+
+Odessa 8,381 11.8%
+
+Dade City 8,152 10.3%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/pasco-county-fl](https://www.aptologia.com/us/studies/people-without-health-insurance/pasco-county-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

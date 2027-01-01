@@ -1,0 +1,122 @@
+---
+title: "People Without Health Insurance in Punta Rassa, FL: 0.0% Are Uninsured"
+description: "In Punta Rassa, FL, 0.0% of residents have no health insurance, against 8.4% for the U.S. share. It is the lowest of the 35 cities and towns measured "
+---
+
+# People Without Health Insurance in Punta Rassa, FL: 0.0% Are Uninsured
+
+In Punta Rassa, FL, 0.0% of residents have no health insurance, against 8.4% for the U.S. share. It is the lowest of the 35 cities and towns measured in Le
+
+In Punta Rassa, FL, 0.0% of residents have no health insurance, against 8.4% for the U.S. share. It is the lowest of the 35 cities and towns measured in Lee…
+
+## People Without Health Insurance in Punta Rassa, FL
+
+In Punta Rassa, FL, 0.0% of residents have no health insurance, against 8.4% for the U.S. share.
+
+It is the lowest of the 35 cities and towns measured in Lee County.
+
+It is lower than in about 99% of U.S. cities and towns.
+
+It also stands out on “Insured”: 100.0%, against 91.6% nationwide.
+
+## How it compares
+
+Punta Rassa 0.0% Lee County 12.9% Florida 11.5% United States 8.4%
+
+## The full picture in Punta Rassa
+
+The dark line marks the U.S. share.
+
+Insured 100.0% Uninsured, under 19 0.0% Uninsured, 19–25 0.0% Uninsured, 26–34 0.0% Uninsured, 35–44 0.0% Uninsured, 45–54 0.0% Uninsured, 55–64 0.0% Uninsured, 65 and older 0.0% Group Civilian residents Share Florida U.S.
+
+Insured 1,254 100.0% 88.5% 91.6%
+
+Uninsured, under 19 0 0.0% 1.6% 1.3%
+
+Uninsured, 19–25 0 0.0% 1.6% 1.2%
+
+Uninsured, 26–34 0 0.0% 2.4% 1.8%
+
+Uninsured, 35–44 0 0.0% 2.3% 1.6%
+
+Uninsured, 45–54 0 0.0% 1.8% 1.3%
+
+Uninsured, 55–64 0 0.0% 1.6% 1.0%
+
+Uninsured, 65 and older 0 0.0% 0.2% 0.1%
+
+## Where Punta Rassa falls among Florida cities and towns
+
+Each bar counts Florida cities and towns. The purple bar is where Punta Rassa falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 779 Florida cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of residents without health insurance (correlation -0.59). Punta Rassa's share of adults with a bachelor's degree is 55.7%. Going by that alone, you would expect its share of residents without health insurance to be about 5.5%. It is 0.0%.
+
+↑ Share of residents without health insurance (0.0% to 38.3%) Share of adults with a bachelor's degree (4.2% to 72.4%) → Each dot is one of the Florida cities and towns; 260 of 779 are drawn. The purple dot is Punta Rassa. Two things moving together does not mean one causes the other.
+
+## Punta Rassa's statistical twins
+
+We compared Punta Rassa with 779 other Florida cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Vamo.
+
+City or town Residents Share of residents without health insurance
+
+Punta Rassa 1,335 0.0%
+
+Vamo 2,936 6.8%
+
+Juno Beach 3,890 6.5%
+
+South Pasadena 5,320 7.6%
+
+Hillsboro Beach 2,271 0.7%
+
+Iona 13,631 8.0%
+
+## What else is unusual about Punta Rassa
+
+Measure Punta Rassa Against U.S. cities and towns
+
+Median age 80.9 years higher than about 99%
+
+Share of homeowners with no mortgage 89.9% higher than about 99%
+
+Share of renters paying $2,000 or more 91.4% higher than about 99%
+
+Share of homes in buildings with 10 or more units 87.9% higher than about 99%
+
+Share of renters spending 30% or more on rent 76.5% higher than about 99%
+
+Share of homes with four or more bedrooms 3.5% lower than about 99%
+
+## Highest and lowest in Lee County
+
+City or town Share of residents without health insurance
+
+Tice 42.4%
+
+Page Park 40.9%
+
+Pine Manor 38.3%
+
+Palmona Park 34.9%
+
+Suncoast Estates 27.3%
+
+Florida Gulf Coast University 3.9%
+
+Burnt Store Marina 1.9%
+
+Verandah 1.7%
+
+Sanibel 1.4%
+
+Punta Rassa 0.0%
+
+35 cities and towns in Lee County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/punta-rassa-fl](https://www.aptologia.com/us/studies/people-without-health-insurance/punta-rassa-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
