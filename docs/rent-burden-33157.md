@@ -1,0 +1,96 @@
+---
+title: "Rent Burden in ZIP Code 33157 (Miami, FL): 61.6% Spend 30% or More"
+description: "In ZIP Code 33157 (Miami, FL), 61.6% of renters spend 30% or more of income on rent. That is 10.5 percentage points above the U.S. share (51.1%). It a"
+---
+
+# Rent Burden in ZIP Code 33157 (Miami, FL): 61.6% Spend 30% or More
+
+In ZIP Code 33157 (Miami, FL), 61.6% of renters spend 30% or more of income on rent. That is 10.5 percentage points above the U.S. share (51.1%). It also…
+
+## Rent Burden in ZIP Code 33157 (Miami, FL)
+
+In ZIP Code 33157 (Miami, FL), 61.6% of renters spend 30% or more of income on rent. That is 10.5 percentage points above the U.S. share (51.1%).
+
+It also stands out on “Under 20% of income”: 12.7%, against 24.8% nationwide.
+
+ZIP 33157 has the 288th highest share of 720 Florida ZIP codes.
+
+## How it compares
+
+ZIP 33157 61.6% Miami-Dade County 64.4% Florida 60.1% United States 51.1%
+
+## The full picture in ZIP 33157
+
+The dark line marks the U.S. share.
+
+Under 20% of income 12.7% 20–29.9% 25.7% 30–34.9% 9.9% 35–49.9% 19.2% 50% or more 32.5% Group Renter households Share Florida U.S.
+
+Under 20% of income 919 12.7% 17.3% 24.8%
+
+20–29.9% 1,852 25.7% 22.6% 24.1%
+
+30–34.9% 717 9.9% 9.8% 9.2%
+
+35–49.9% 1,383 19.2% 18.9% 16.0%
+
+50% or more 2,340 32.5% 31.3% 25.9%
+
+## Where ZIP 33157 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 33157 falls. The ends group the lowest and highest 1%.
+
+## ZIP 33157's statistical twins
+
+We compared ZIP 33157 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 33189.
+
+ZIP code Residents Share of renters spending 30% or more on rent
+
+ZIP 33157 70,596 61.6%
+
+ZIP 33189 26,128 70.8%
+
+ZIP 33176 51,804 61.4%
+
+ZIP 33193 47,494 63.2%
+
+ZIP 33024 76,585 63.8%
+
+ZIP 33165 48,817 67.1%
+
+## What else is unusual about ZIP 33157
+
+Measure ZIP 33157 Against U.S. ZIP codes
+
+Share of homes heated with electricity 89.0% higher than about 96%
+
+## Highest and lowest in Miami-Dade County
+
+ZIP code Share of renters spending 30% or more on rent
+
+ZIP 33154 79.8%
+
+ZIP 33184 79.6%
+
+ZIP 33182 79.4%
+
+ZIP 33054 72.5%
+
+ZIP 33181 72.5%
+
+ZIP 33185 56.3%
+
+ZIP 33132 55.8%
+
+ZIP 33168 55.5%
+
+ZIP 33170 54.7%
+
+ZIP 33131 48.4%
+
+73 ZIP codes in Miami-Dade County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/33157](https://www.aptologia.com/us/studies/rent-burden/33157)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,96 @@
+---
+title: "Rent Burden in ZIP Code 18974 (Warminster, PA): 50.8% Spend 30% or More"
+description: "In ZIP Code 18974 (Warminster, PA), 50.8% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%). ZIP 18974 "
+---
+
+# Rent Burden in ZIP Code 18974 (Warminster, PA): 50.8% Spend 30% or More
+
+In ZIP Code 18974 (Warminster, PA), 50.8% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%). ZIP 18974 has t
+
+In ZIP Code 18974 (Warminster, PA), 50.8% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%). ZIP 18974 has the…
+
+## Rent Burden in ZIP Code 18974 (Warminster, PA)
+
+In ZIP Code 18974 (Warminster, PA), 50.8% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%).
+
+ZIP 18974 has the 181st highest share of 541 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 18974 50.8% Bucks County 47.9% Pennsylvania 48.2% United States 51.1%
+
+## The full picture in ZIP 18974
+
+The dark line marks the U.S. share.
+
+Under 20% of income 26.6% 20–29.9% 22.6% 30–34.9% 8.9% 35–49.9% 15.4% 50% or more 26.6% Group Renter households Share Pennsylvania U.S.
+
+Under 20% of income 1,081 26.6% 27.5% 24.8%
+
+20–29.9% 920 22.6% 24.3% 24.1%
+
+30–34.9% 361 8.9% 8.7% 9.2%
+
+35–49.9% 625 15.4% 14.7% 16.0%
+
+50% or more 1,080 26.6% 24.9% 25.9%
+
+## Where ZIP 18974 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 18974 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 905 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher income gap between owners and renters tend to have a higher share of renters spending 30% or more on rent (correlation 0.44). ZIP 18974's income gap between owners and renters is 1.90 times. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 42.5%. It is 50.8%.
+
+↑ Share of renters spending 30% or more on rent (10.3% to 74.0%) Income gap between owners and renters (0.87 times to 3.93 times) → Each dot is one of the Pennsylvania ZIP codes; 227 of 905 are drawn. The purple dot is ZIP 18974. Two things moving together does not mean one causes the other.
+
+## ZIP 18974's statistical twins
+
+We compared ZIP 18974 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 19446.
+
+ZIP code Residents Share of renters spending 30% or more on rent
+
+ZIP 18974 43,122 50.8%
+
+ZIP 19446 61,848 53.8%
+
+ZIP 19047 34,563 59.2%
+
+ZIP 17543 45,912 50.6%
+
+ZIP 19348 23,621 51.1%
+
+ZIP 19403 44,017 47.6%
+
+## Highest and lowest in Bucks County
+
+ZIP code Share of renters spending 30% or more on rent
+
+ZIP 19056 63.0%
+
+ZIP 18938 61.1%
+
+ZIP 19057 60.4%
+
+ZIP 19030 59.5%
+
+ZIP 19047 59.2%
+
+ZIP 19053 42.4%
+
+ZIP 18951 42.1%
+
+ZIP 18944 40.6%
+
+ZIP 19055 38.0%
+
+ZIP 19067 35.3%
+
+22 ZIP codes in Bucks County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/18974](https://www.aptologia.com/us/studies/rent-burden/18974)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
