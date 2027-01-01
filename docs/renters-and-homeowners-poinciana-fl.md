@@ -1,0 +1,100 @@
+---
+title: "Renters and Homeowners in Poinciana, FL: 22.8% Rent"
+description: "In Poinciana, FL, 22.8% of households rent their home. That is 12.1 percentage points below the U.S. share (34.8%). It also stands out on “Own”: 77.2%"
+---
+
+# Renters and Homeowners in Poinciana, FL: 22.8% Rent
+
+In Poinciana, FL, 22.8% of households rent their home. That is 12.1 percentage points below the U.S. share (34.8%). It also stands out on “Own”: 77.2%…
+
+## Renters and Homeowners in Poinciana, FL
+
+In Poinciana, FL, 22.8% of households rent their home. That is 12.1 percentage points below the U.S. share (34.8%).
+
+It also stands out on “Own”: 77.2%, against 65.2% nationwide.
+
+Poinciana has the 302nd lowest share of 746 Florida cities and towns.
+
+## How it compares
+
+Poinciana 22.8% Polk County 29.5% Florida 32.4% United States 34.8%
+
+## The full picture in Poinciana
+
+The dark line marks the U.S. share.
+
+Own 77.2% Rent 22.8% Group Occupied homes Share Florida U.S.
+
+Own 19,019 77.2% 67.6% 65.2%
+
+Rent 5,607 22.8% 32.4% 34.8%
+
+## Where Poinciana falls among Florida cities and towns
+
+Each bar counts Florida cities and towns. The purple bar is where Poinciana falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 779 Florida cities and towns with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of households that rent (correlation 0.53). Poinciana's share of households without a car is 3.1%. Going by that alone, you would expect its share of households that rent to be about 24.8%. It is 22.8%, close to what you would expect.
+
+↑ Share of households that rent (1.5% to 87.1%) Share of households without a car (0.0% to 24.3%) → Each dot is one of the Florida cities and towns; 260 of 779 are drawn. The purple dot is Poinciana. Two things moving together does not mean one causes the other.
+
+## Poinciana's statistical twins
+
+We compared Poinciana with 779 other Florida cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Ruskin.
+
+City or town Residents Share of households that rent
+
+Poinciana 75,068 22.8%
+
+Ruskin 29,834 24.6%
+
+Lehigh Acres 132,353 30.0%
+
+Deltona 97,334 19.8%
+
+Princeton 42,625 30.7%
+
+St. Cloud 65,130 27.5%
+
+## What else is unusual about Poinciana
+
+Measure Poinciana Against U.S. cities and towns
+
+Share of commuters traveling an hour or more 34.0% higher than about 99%
+
+Share of remote workers aged 25 to 44 66.1% higher than about 97%
+
+Share of homes heated with electricity 92.6% higher than about 96%
+
+## Highest and lowest in Polk County
+
+City or town Share of households that rent
+
+Loughman 56.7%
+
+Crystal Lake 53.8%
+
+Willow Oak 50.3%
+
+Combee Settlement 50.1%
+
+Lakeland 43.6%
+
+Kathleen 20.4%
+
+Polk City 16.6%
+
+Lakeland Highlands 16.0%
+
+Alturas 12.3%
+
+Davenport 10.7%
+
+33 cities and towns in Polk County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/poinciana-fl](https://www.aptologia.com/us/studies/renters-and-homeowners/poinciana-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
