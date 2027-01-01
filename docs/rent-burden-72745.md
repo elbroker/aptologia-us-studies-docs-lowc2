@@ -1,0 +1,106 @@
+---
+title: "Rent Burden in ZIP Code 72745 (Lowell, AR): 31.3% Spend 30% or More"
+description: "In ZIP Code 72745 (Lowell, AR), 31.3% of renters spend 30% or more of income on rent. That is 19.8 percentage points below the U.S. share (51.1%). It "
+---
+
+# Rent Burden in ZIP Code 72745 (Lowell, AR): 31.3% Spend 30% or More
+
+In ZIP Code 72745 (Lowell, AR), 31.3% of renters spend 30% or more of income on rent. That is 19.8 percentage points below the U.S. share (51.1%). It also…
+
+## Rent Burden in ZIP Code 72745 (Lowell, AR)
+
+In ZIP Code 72745 (Lowell, AR), 31.3% of renters spend 30% or more of income on rent. That is 19.8 percentage points below the U.S. share (51.1%).
+
+It also stands out on “50% or more”: 9.3%, against 25.9% nationwide.
+
+It is lower than in about 95% of U.S. ZIP codes.
+
+ZIP 72745 has the 11th lowest share of 122 Arkansas ZIP codes.
+
+## How it compares
+
+ZIP 72745 31.3% Benton County 32.7% Arkansas 44.8% United States 51.1%
+
+## The full picture in ZIP 72745
+
+The dark line marks the U.S. share.
+
+Under 20% of income 30.6% 20–29.9% 38.1% 30–34.9% 7.5% 35–49.9% 14.4% 50% or more 9.3% Group Renter households Share Arkansas U.S.
+
+Under 20% of income 410 30.6% 30.8% 24.8%
+
+20–29.9% 511 38.1% 24.4% 24.1%
+
+30–34.9% 101 7.5% 8.9% 9.2%
+
+35–49.9% 193 14.4% 14.5% 16.0%
+
+50% or more 125 9.3% 21.4% 25.9%
+
+## Where ZIP 72745 falls among Arkansas ZIP codes
+
+Each bar counts Arkansas ZIP codes. The purple bar is where ZIP 72745 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 239 Arkansas ZIP codes with 1,000 or more residents, those with a higher income gap between owners and renters tend to have a higher share of renters spending 30% or more on rent (correlation 0.55). ZIP 72745's income gap between owners and renters is 1.93 times. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 42.9%. It is 31.3%.
+
+↑ Share of renters spending 30% or more on rent (6.0% to 77.0%) Income gap between owners and renters (0.75 times to 4.25 times) → Each dot is one of the Arkansas ZIP codes. The purple dot is ZIP 72745. Two things moving together does not mean one causes the other.
+
+## ZIP 72745's statistical twins
+
+We compared ZIP 72745 with 336 other Arkansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 72762.
+
+ZIP code Residents Share of renters spending 30% or more on rent
+
+ZIP 72745 15,447 31.3%
+
+ZIP 72762 46,092 38.2%
+
+ZIP 72730 11,570 44.4%
+
+ZIP 72756 41,791 43.4%
+
+ZIP 72019 30,055 31.7%
+
+ZIP 72002 21,495 50.9%
+
+## What else is unusual about ZIP 72745
+
+Measure ZIP 72745 Against U.S. ZIP codes
+
+Share of commuters traveling an hour or more 1.3% lower than about 97%
+
+Share of one-person households 15.4% lower than about 94%
+
+## Highest and lowest in Benton County
+
+ZIP code Share of renters spending 30% or more on rent
+
+ZIP 72734 43.9%
+
+ZIP 72756 43.4%
+
+ZIP 72761 40.4%
+
+ZIP 72712 32.6%
+
+ZIP 72758 32.4%
+
+ZIP 72715 30.3%
+
+ZIP 72751 30.1%
+
+ZIP 72714 27.9%
+
+ZIP 72719 27.5%
+
+ZIP 72713 22.3%
+
+11 ZIP codes in Benton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/72745](https://www.aptologia.com/us/studies/rent-burden/72745)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

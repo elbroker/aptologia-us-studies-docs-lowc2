@@ -1,0 +1,70 @@
+---
+title: "Rent Burden in Bend, OR: 47.9% Spend 30% or More"
+description: "In Bend, OR, 47.9% of renters spend 30% or more of income on rent. That is 3.2 percentage points below the U.S. share (51.1%). It also stands out on…"
+---
+
+# Rent Burden in Bend, OR: 47.9% Spend 30% or More
+
+In Bend, OR, 47.9% of renters spend 30% or more of income on rent. That is 3.2 percentage points below the U.S. share (51.1%). It also stands out on…
+
+## Rent Burden in Bend, OR
+
+In Bend, OR, 47.9% of renters spend 30% or more of income on rent. That is 3.2 percentage points below the U.S. share (51.1%).
+
+It also stands out on “20–29.9%”: 30.4%, against 24.1% nationwide.
+
+Bend has the 28th lowest share of 108 Oregon cities and towns.
+
+## How it compares
+
+Bend 47.9% Deschutes County 50.2% Oregon 52.5% United States 51.1%
+
+## The full picture in Bend
+
+The dark line marks the U.S. share.
+
+Under 20% of income 21.7% 20–29.9% 30.4% 30–34.9% 9.4% 35–49.9% 14.7% 50% or more 23.8% Group Renter households Share Oregon U.S.
+
+Under 20% of income 3,559 21.7% 22.6% 24.8%
+
+20–29.9% 4,972 30.4% 25.0% 24.1%
+
+30–34.9% 1,541 9.4% 9.4% 9.2%
+
+35–49.9% 2,402 14.7% 16.3% 16.0%
+
+50% or more 3,898 23.8% 26.8% 25.9%
+
+## Where Bend falls among Oregon cities and towns
+
+Each bar counts Oregon cities and towns. The purple bar is where Bend falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 170 Oregon cities and towns with 1,000 or more residents, those with a higher income gap between owners and renters tend to have a higher share of renters spending 30% or more on rent (correlation 0.48). Bend's income gap between owners and renters is 1.64 times. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 47.2%. It is 47.9%, close to what you would expect.
+
+↑ Share of renters spending 30% or more on rent (6.9% to 82.0%) Income gap between owners and renters (0.88 times to 5.36 times) → Each dot is one of the Oregon cities and towns. The purple dot is Bend. Two things moving together does not mean one causes the other.
+
+## Bend's statistical twins
+
+We compared Bend with 226 other Oregon cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Tigard.
+
+City or town Residents Share of renters spending 30% or more on rent
+
+Bend 103,390 47.9%
+
+Tigard 56,011 52.2%
+
+Hood River 8,361 52.9%
+
+Wilsonville 26,974 52.8%
+
+Beaverton 97,812 49.8%
+
+Tualatin 27,763 52.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/bend-or](https://www.aptologia.com/us/studies/rent-burden/bend-or)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
