@@ -1,0 +1,96 @@
+---
+title: "What People Do for Work in New Berlin, WI: 55.5% In Management and Science"
+description: "In New Berlin, WI, 55.5% of workers are in management, business, science or arts jobs. That is 12.9 percentage points above the U.S. share (42.6%). It"
+---
+
+# What People Do for Work in New Berlin, WI: 55.5% In Management and Science
+
+In New Berlin, WI, 55.5% of workers are in management, business, science or arts jobs. That is 12.9 percentage points above the U.S. share (42.6%). It also
+
+## What People Do for Work in New Berlin, WI
+
+In New Berlin, WI, 55.5% of workers are in management, business, science or arts jobs. That is 12.9 percentage points above the U.S. share (42.6%).
+
+It also stands out on “Service”: 11.7%, against 16.3% nationwide.
+
+New Berlin has the 29th highest share of 395 Wisconsin cities and towns.
+
+## How it compares
+
+New Berlin 55.5% Waukesha County 51.0% Wisconsin 40.2% United States 42.6%
+
+## The full picture in New Berlin
+
+The dark line marks the U.S. share.
+
+Management, science and arts 55.5% Service 11.7% Sales and office 16.5% Construction, farming, repair 6.6% Production and transportation 9.7% Group Workers Share Wisconsin U.S.
+
+Management, science and arts 11,375 55.5% 40.2% 42.6%
+
+Service 2,391 11.7% 15.1% 16.3%
+
+Sales and office 3,369 16.5% 18.8% 19.7%
+
+Construction, farming, repair 1,351 6.6% 8.6% 8.5%
+
+Production and transportation 1,993 9.7% 17.3% 12.9%
+
+## Where New Berlin falls among Wisconsin cities and towns
+
+Each bar counts Wisconsin cities and towns. The purple bar is where New Berlin falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 396 Wisconsin cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers in management, science and arts (correlation 0.89). New Berlin's share of adults with a bachelor's degree is 47.3%. Going by that alone, you would expect its share of workers in management, science and arts to be about 49.0%. It is 55.5%.
+
+↑ Share of workers in management, science and arts (15.5% to 70.9%) Share of adults with a bachelor's degree (8.2% to 78.9%) → Each dot is one of the Wisconsin cities and towns; 198 of 396 are drawn. The purple dot is New Berlin. Two things moving together does not mean one causes the other.
+
+## New Berlin's statistical twins
+
+We compared New Berlin with 395 other Wisconsin cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Franklin.
+
+City or town Residents Share of workers in management, science and arts
+
+New Berlin 40,270 55.5%
+
+Franklin 35,886 52.7%
+
+Germantown 20,962 53.7%
+
+Pleasant Prairie 21,669 48.9%
+
+Muskego 25,406 49.3%
+
+Menomonee Falls 39,539 51.8%
+
+## Highest and lowest in Waukesha County
+
+City or town Share of workers in management, science and arts
+
+Elm Grove 65.5%
+
+Brookfield 63.2%
+
+Pewaukee 59.1%
+
+Merton 57.5%
+
+Summit 56.7%
+
+Waukesha 44.0%
+
+Dousman 41.1%
+
+Mukwonago 40.2%
+
+Butler 38.9%
+
+Eagle 31.7%
+
+25 cities and towns in Waukesha County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/occupations/new-berlin-wi](https://www.aptologia.com/us/studies/occupations/new-berlin-wi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
