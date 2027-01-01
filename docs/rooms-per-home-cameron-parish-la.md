@@ -1,0 +1,100 @@
+---
+title: "Rooms per Home in Cameron Parish, LA: 9.7% Have 9 or More Rooms"
+description: "In Cameron Parish, LA, 9.7% of homes have nine or more rooms. That is 2.7 percentage points below the U.S. share (12.5%). It also stands out on “4 roo"
+---
+
+# Rooms per Home in Cameron Parish, LA: 9.7% Have 9 or More Rooms
+
+In Cameron Parish, LA, 9.7% of homes have nine or more rooms. That is 2.7 percentage points below the U.S. share (12.5%). It also stands out on “4 rooms”…
+
+## Rooms per Home in Cameron Parish, LA
+
+In Cameron Parish, LA, 9.7% of homes have nine or more rooms. That is 2.7 percentage points below the U.S. share (12.5%).
+
+It also stands out on “4 rooms”: 24.4%, against 15.8% nationwide.
+
+Cameron Parish has the 14th highest share of 64 Louisiana counties.
+
+## How it compares
+
+Cameron Parish 9.7% Louisiana 9.0% United States 12.5%
+
+## The full picture in Cameron Parish
+
+The dark line marks the U.S. share.
+
+1–2 rooms 0.7% 3 rooms 4.4% 4 rooms 24.4% 5 rooms 26.0% 6 rooms 15.0% 7 rooms 11.3% 8 rooms 8.4% 9 or more 9.7% Group Homes Share Louisiana U.S.
+
+1–2 rooms 25 0.7% 3.9% 5.8%
+
+3 rooms 153 4.4% 7.7% 9.2%
+
+4 rooms 846 24.4% 16.5% 15.8%
+
+5 rooms 900 26.0% 22.5% 18.4%
+
+6 rooms 520 15.0% 19.5% 17.4%
+
+7 rooms 393 11.3% 12.6% 11.9%
+
+8 rooms 290 8.4% 8.4% 9.0%
+
+9 or more 336 9.7% 9.0% 12.5%
+
+## Where Cameron Parish falls among Louisiana counties
+
+Each bar counts Louisiana counties. The purple bar is where Cameron Parish falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 64 Louisiana counties with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with nine or more rooms (correlation 0.67). Cameron Parish's median household income is $75,278. Going by that alone, you would expect its share of homes with nine or more rooms to be about 10.0%. It is 9.7%, close to what you would expect.
+
+↑ Share of homes with nine or more rooms (4.2% to 15.3%) Median household income ($32,831 to $91,549) → Each dot is one of the Louisiana counties. The purple dot is Cameron Parish. Two things moving together does not mean one causes the other.
+
+## Cameron Parish's statistical twins
+
+We compared Cameron Parish with 63 other Louisiana counties across up to 35 measures of housing, income, work and daily life. The closest match is Beauregard Parish.
+
+County Residents Share of homes with nine or more rooms
+
+Cameron Parish 5,015 9.7%
+
+Beauregard Parish 36,676 12.1%
+
+St. James Parish 19,528 8.4%
+
+Lafourche Parish 96,252 11.1%
+
+Livingston Parish 148,115 8.4%
+
+LaSalle Parish 14,789 6.1%
+
+## What else is unusual about Cameron Parish
+
+Measure Cameron Parish Against U.S. counties
+
+Share of homes built since 2010 35.9% higher than about 99%
+
+Share of workers who work from home 0.4% lower than about 99%
+
+Share of residents without health insurance 2.4% lower than about 99%
+
+Share of one-person households 16.0% lower than about 99%
+
+Share of households that rent 4.6% lower than about 99%
+
+Share of homeowners spending 30% or more on housing 11.4% lower than about 98%
+
+## Cities and towns in Cameron Parish
+
+City or town Residents Share of homes with nine or more rooms
+
+Hackberry 899 12.1%
+
+Cameron 169 5.2%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/cameron-parish-la](https://www.aptologia.com/us/studies/rooms-per-home/cameron-parish-la)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
