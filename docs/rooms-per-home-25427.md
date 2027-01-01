@@ -1,0 +1,106 @@
+---
+title: "Rooms per Home in ZIP Code 25427 (Hedgesville, WV): 15.1% Have 9 or More Rooms"
+description: "In ZIP Code 25427 (Hedgesville, WV), 15.1% of homes have nine or more rooms. That is 2.6 percentage points above the U.S. share (12.5%). It also stand"
+---
+
+# Rooms per Home in ZIP Code 25427 (Hedgesville, WV): 15.1% Have 9 or More Rooms
+
+In ZIP Code 25427 (Hedgesville, WV), 15.1% of homes have nine or more rooms. That is 2.6 percentage points above the U.S. share (12.5%). It also stands out
+
+## Rooms per Home in ZIP Code 25427 (Hedgesville, WV)
+
+In ZIP Code 25427 (Hedgesville, WV), 15.1% of homes have nine or more rooms. That is 2.6 percentage points above the U.S. share (12.5%).
+
+It also stands out on “1–2 rooms”: 0.4%, against 5.8% nationwide.
+
+ZIP 25427 has the 100th highest share of 288 West Virginia ZIP codes.
+
+## How it compares
+
+ZIP 25427 15.1% Berkeley County 15.7% West Virginia 13.6% United States 12.5%
+
+## The full picture in ZIP 25427
+
+The dark line marks the U.S. share.
+
+1–2 rooms 0.4% 3 rooms 4.4% 4 rooms 13.0% 5 rooms 23.3% 6 rooms 18.1% 7 rooms 13.6% 8 rooms 12.2% 9 or more 15.1% Group Homes Share West Virginia U.S.
+
+1–2 rooms 27 0.4% 3.3% 5.8%
+
+3 rooms 323 4.4% 5.3% 9.2%
+
+4 rooms 952 13.0% 13.1% 15.8%
+
+5 rooms 1,712 23.3% 20.2% 18.4%
+
+6 rooms 1,326 18.1% 20.6% 17.4%
+
+7 rooms 997 13.6% 13.9% 11.9%
+
+8 rooms 891 12.2% 10.0% 9.0%
+
+9 or more 1,104 15.1% 13.6% 12.5%
+
+## Where ZIP 25427 falls among West Virginia ZIP codes
+
+Each bar counts West Virginia ZIP codes. The purple bar is where ZIP 25427 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 289 West Virginia ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with nine or more rooms (correlation 0.47). ZIP 25427's median household income is $87,184. Going by that alone, you would expect its share of homes with nine or more rooms to be about 18.4%. It is 15.1%.
+
+↑ Share of homes with nine or more rooms (0.0% to 37.0%) Median household income ($25,014 to $111,419) → Each dot is one of the West Virginia ZIP codes; 145 of 289 are drawn. The purple dot is ZIP 25427. Two things moving together does not mean one causes the other.
+
+## ZIP 25427's statistical twins
+
+We compared ZIP 25427 with 295 other West Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 25526.
+
+ZIP code Residents Share of homes with nine or more rooms
+
+ZIP 25427 16,595 15.1%
+
+ZIP 25526 22,514 16.2%
+
+ZIP 25419 13,201 15.9%
+
+ZIP 25405 14,266 14.3%
+
+ZIP 26133 1,210 11.5%
+
+ZIP 25413 9,618 11.7%
+
+## What else is unusual about ZIP 25427
+
+Measure ZIP 25427 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 29.7% lower than about 98%
+
+## Highest and lowest in Berkeley County
+
+ZIP code Share of homes with nine or more rooms
+
+ZIP 25403 21.9%
+
+ZIP 25420 20.5%
+
+ZIP 25428 16.3%
+
+ZIP 25419 15.9%
+
+ZIP 25427 15.1%
+
+ZIP 25401 15.0%
+
+ZIP 25405 14.3%
+
+ZIP 25413 11.7%
+
+ZIP 25404 10.5%
+
+9 ZIP codes in Berkeley County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/25427](https://www.aptologia.com/us/studies/rooms-per-home/25427)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
