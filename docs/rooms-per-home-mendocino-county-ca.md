@@ -1,0 +1,122 @@
+---
+title: "Rooms per Home in Mendocino County, CA: 3.7% Have 9 or More Rooms"
+description: "In Mendocino County, CA, 3.7% of homes have nine or more rooms. That is less than half the U.S. share (12.5%). Mendocino County has the 2nd lowest sha"
+---
+
+# Rooms per Home in Mendocino County, CA: 3.7% Have 9 or More Rooms
+
+In Mendocino County, CA, 3.7% of homes have nine or more rooms. That is less than half the U.S. share (12.5%). Mendocino County has the 2nd lowest share of
+
+## Rooms per Home in Mendocino County, CA
+
+In Mendocino County, CA, 3.7% of homes have nine or more rooms. That is less than half the U.S. share (12.5%).
+
+Mendocino County has the 2nd lowest share of 58 California counties.
+
+It is lower than in about 95% of U.S. counties.
+
+It also stands out on “4 rooms”: 22.3%, against 15.8% nationwide.
+
+## How it compares
+
+Mendocino County 3.7% California 7.0% United States 12.5%
+
+## The full picture in Mendocino County
+
+The dark line marks the U.S. share.
+
+1–2 rooms 9.7% 3 rooms 11.2% 4 rooms 22.3% 5 rooms 25.1% 6 rooms 15.5% 7 rooms 7.8% 8 rooms 4.6% 9 or more 3.7% Group Homes Share California U.S.
+
+1–2 rooms 4,030 9.7% 9.1% 5.8%
+
+3 rooms 4,685 11.2% 11.9% 9.2%
+
+4 rooms 9,308 22.3% 19.2% 15.8%
+
+5 rooms 10,440 25.1% 18.8% 18.4%
+
+6 rooms 6,468 15.5% 16.7% 17.4%
+
+7 rooms 3,268 7.8% 10.1% 11.9%
+
+8 rooms 1,920 4.6% 7.3% 9.0%
+
+9 or more 1,556 3.7% 7.0% 12.5%
+
+## Where Mendocino County falls among California counties
+
+Each bar counts California counties. The purple bar is where Mendocino County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 58 California counties with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with nine or more rooms (correlation 0.47). Mendocino County's median household income is $68,092. Going by that alone, you would expect its share of homes with nine or more rooms to be about 6.2%. It is 3.7%.
+
+↑ Share of homes with nine or more rooms (3.3% to 13.1%) Median household income ($53,002 to $164,281) → Each dot is one of the California counties. The purple dot is Mendocino County. Two things moving together does not mean one causes the other.
+
+## Mendocino County's statistical twins
+
+We compared Mendocino County with 57 other California counties across up to 35 measures of housing, income, work and daily life. The closest match is Shasta County.
+
+County Residents Share of homes with nine or more rooms
+
+Mendocino County 90,244 3.7%
+
+Shasta County 181,436 6.0%
+
+Humboldt County 134,541 5.7%
+
+Tuolumne County 54,498 4.2%
+
+Tehama County 65,167 5.0%
+
+Siskiyou County 43,466 6.2%
+
+## What else is unusual about Mendocino County
+
+Measure Mendocino County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 32.8% higher than about 99%
+
+Median home value $512,200 higher than about 96%
+
+Unemployment rate 9.0% higher than about 94%
+
+## Cities and towns in Mendocino County
+
+City or town Residents Share of homes with nine or more rooms
+
+Ukiah 16,304 3.3%
+
+Fort Bragg 7,032 1.7%
+
+Willits 4,920 0.0%
+
+Brooktrails 4,398 3.4%
+
+Redwood Valley 1,898 16.7%
+
+Covelo 1,286 1.3%
+
+Talmage 1,128 0.0%
+
+Hopland 983 1.8%
+
+Point Arena 789 0.0%
+
+Anchor Bay 771 14.8%
+
+Laytonville 720 0.0%
+
+Boonville 667 4.8%
+
+Cleone 613 9.1%
+
+Mendocino 574 0.0%
+
+Calpella 474 11.4%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/mendocino-county-ca](https://www.aptologia.com/us/studies/rooms-per-home/mendocino-county-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
