@@ -1,0 +1,84 @@
+---
+title: "Rent Price Distribution in ZIP Code 59714 (Belgrade, MT)"
+description: "In ZIP Code 59714 (Belgrade, MT), 39.8% of renters pay $2,000 or more a month. That is 15.5 percentage points above the U.S. share (24.3%). ZIP 59714 "
+---
+
+# Rent Price Distribution in ZIP Code 59714 (Belgrade, MT)
+
+In ZIP Code 59714 (Belgrade, MT), 39.8% of renters pay $2,000 or more a month. That is 15.5 percentage points above the U.S. share (24.3%). ZIP 59714 has t
+
+In ZIP Code 59714 (Belgrade, MT), 39.8% of renters pay $2,000 or more a month. That is 15.5 percentage points above the U.S. share (24.3%). ZIP 59714 has the…
+
+In ZIP Code 59714 (Belgrade, MT), 39.8% of renters pay $2,000 or more a month. That is 15.5 percentage points above the U.S. share (24.3%).
+
+ZIP 59714 has the 2nd highest share of 41 Montana ZIP codes.
+
+It also stands out on “$2,000–$2,499”: 23.0%, against 12.0% nationwide.
+
+## How it compares
+
+ZIP 59714 39.8% Gallatin County 36.0% Montana 11.4% United States 24.3%
+
+## The full picture in ZIP 59714
+
+The dark line marks the U.S. share.
+
+Under $500 1.0% $500–$999 11.5% $1,000–$1,499 22.9% $1,500–$1,999 24.7% $2,000–$2,499 23.0% $2,500–$2,999 12.3% $3,000 or more 4.5% Group Renter homes Share Montana U.S.
+
+Under $500 29 1.0% 9.8% 6.3%
+
+$500–$999 320 11.5% 34.2% 20.2%
+
+$1,000–$1,499 635 22.9% 30.2% 28.1%
+
+$1,500–$1,999 685 24.7% 14.4% 21.1%
+
+$2,000–$2,499 637 23.0% 7.1% 12.0%
+
+$2,500–$2,999 342 12.3% 2.0% 5.5%
+
+$3,000 or more 126 4.5% 2.3% 6.8%
+
+## Where ZIP 59714 falls among Montana ZIP codes
+
+Each bar counts Montana ZIP codes. The purple bar is where ZIP 59714 falls. The ends group the lowest and highest 1%.
+
+## ZIP 59714 breaks a Montana pattern
+
+Across 103 Montana ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of renters paying $2,000 or more (correlation 0.56). ZIP 59714's median home value is $548,600. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 13.3%. It is 39.8%, much higher than expected.
+
+↑ Share of renters paying $2,000 or more (0.0% to 44.3%) Median home value ($76,400 to $848,400) → Each dot is one of the Montana ZIP codes. The purple dot is ZIP 59714. Two things moving together does not mean one causes the other.
+
+## ZIP 59714's statistical twins
+
+We compared ZIP 59714 with 132 other Montana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 59741.
+
+ZIP code Residents Share of renters paying $2,000 or more
+
+ZIP 59714 24,282 39.8%
+
+ZIP 59741 5,748 36.5%
+
+ZIP 59718 44,585 49.9%
+
+ZIP 59847 6,015 16.3%
+
+ZIP 59047 14,092 12.8%
+
+ZIP 59820 1,834 –
+
+## What else is unusual about ZIP 59714
+
+Measure ZIP 59714 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 22.9% lower than about 98%
+
+Share of homes built since 2010 25.3% higher than about 94%
+
+Share of households without a car 0.9% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/59714](https://www.aptologia.com/us/studies/rent-price-distribution/59714)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
