@@ -1,0 +1,116 @@
+---
+title: "When People Leave for Work in ZIP Code 03049 (Hollis, NH)"
+description: "In ZIP Code 03049 (Hollis, NH), 10.3% of commuters leave home before 6 a.m.. That is 4.1 percentage points below the U.S. share (14.4%). It also stand"
+---
+
+# When People Leave for Work in ZIP Code 03049 (Hollis, NH)
+
+In ZIP Code 03049 (Hollis, NH), 10.3% of commuters leave home before 6 a.m.. That is 4.1 percentage points below the U.S. share (14.4%). It also stands out
+
+In ZIP Code 03049 (Hollis, NH), 10.3% of commuters leave home before 6 a.m.. That is 4.1 percentage points below the U.S. share (14.4%).
+
+It also stands out on “4 p.m.–midnight”: 1.8%, against 6.2% nationwide.
+
+ZIP 03049 has the 40th lowest share of 182 New Hampshire ZIP codes.
+
+## How it compares
+
+ZIP 03049 10.3% Hillsborough County 15.0% New Hampshire 14.3% United States 14.4%
+
+## The full picture in ZIP 03049
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 3.3% 5:00–5:59 7.0% 6:00–6:59 20.1% 7:00–7:59 27.9% 8:00–8:59 17.2% 9:00–9:59 9.9% 10 a.m.–3:59 p.m. 12.8% 4 p.m.–midnight 1.8% Group Workers Share New Hampshire U.S.
+
+Midnight–4:59 a.m. 110 3.3% 5.2% 5.5%
+
+5:00–5:59 230 7.0% 9.1% 8.9%
+
+6:00–6:59 666 20.1% 20.2% 18.1%
+
+7:00–7:59 923 27.9% 28.0% 26.3%
+
+8:00–8:59 570 17.2% 16.2% 16.9%
+
+9:00–9:59 327 9.9% 5.8% 6.8%
+
+10 a.m.–3:59 p.m. 423 12.8% 10.8% 11.4%
+
+4 p.m.–midnight 59 1.8% 4.7% 6.2%
+
+## Where ZIP 03049 falls among New Hampshire ZIP codes
+
+Each bar counts New Hampshire ZIP codes. The purple bar is where ZIP 03049 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 199 New Hampshire ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of commuters who leave before 6 a.m. (correlation -0.47). ZIP 03049's share of adults with a bachelor's degree is 57.3%. Going by that alone, you would expect its share of commuters who leave before 6 a.m. to be about 10.8%. It is 10.3%, close to what you would expect.
+
+↑ Share of commuters who leave before 6 a.m. (2.5% to 31.8%) Share of adults with a bachelor's degree (12.6% to 87.0%) → Each dot is one of the New Hampshire ZIP codes. The purple dot is ZIP 03049. Two things moving together does not mean one causes the other.
+
+## ZIP 03049's statistical twins
+
+We compared ZIP 03049 with 198 other New Hampshire ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 03031.
+
+ZIP code Residents Share of commuters who leave before 6 a.m.
+
+ZIP 03049 8,603 10.3%
+
+ZIP 03031 11,849 10.7%
+
+ZIP 03844 2,370 7.2%
+
+ZIP 03110 23,746 9.4%
+
+ZIP 03057 2,709 11.1%
+
+ZIP 03032 6,119 10.1%
+
+## What else is unusual about ZIP 03049
+
+Measure ZIP 03049 Against U.S. ZIP codes
+
+Share of households with only a smartphone 0.3% lower than about 99%
+
+Share of homes with nine or more rooms 38.3% higher than about 99%
+
+Share of households earning $200,000 or more 43.8% higher than about 98%
+
+Share of residents without health insurance 0.6% lower than about 98%
+
+Share of homes heated with electricity 5.1% lower than about 97%
+
+Share of renters spending 30% or more on rent 31.3% lower than about 96%
+
+## Highest and lowest in Hillsborough County
+
+ZIP code Share of commuters who leave before 6 a.m.
+
+ZIP 03442 30.5%
+
+ZIP 03084 28.9%
+
+ZIP 03048 24.6%
+
+ZIP 03060 21.4%
+
+ZIP 03033 20.1%
+
+ZIP 03031 10.7%
+
+ZIP 03052 10.6%
+
+ZIP 03049 10.3%
+
+ZIP 03110 9.4%
+
+ZIP 03458 8.9%
+
+34 ZIP codes in Hillsborough County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/03049](https://www.aptologia.com/us/studies/when-people-leave-for-work/03049)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -31001,3 +31001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Veterans in Pawnee County, KS: 8.7% Are Veterans](veterans-pawnee-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/pawnee-county-ks>
 - [Veterans in Payette, ID: 11.1% Are Veterans](veterans-payette-id.md) — source: <https://www.aptologia.com/us/studies/veterans/payette-id>
 - [Veterans in Payne County, OK: 5.1% Are Veterans](veterans-payne-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/payne-county-ok>
+- [Veterans in Payson, AZ: 14.2% Are Veterans](veterans-payson-az.md) — source: <https://www.aptologia.com/us/studies/veterans/payson-az>
+- [Veterans in Peach County, GA: 11.4% Are Veterans](veterans-peach-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/peach-county-ga>
+- [Veterans in Pearl, MS: 5.6% Are Veterans](veterans-pearl-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/pearl-ms>
+- [Veterans in Peculiar, MO: 12.2% Are Veterans](veterans-peculiar-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/peculiar-mo>
+- [Veterans in Pembroke Pines, FL: 4.3% Are Veterans](veterans-pembroke-pines-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/pembroke-pines-fl>
+- [Veterans in Pender County, NC: 9.4% Are Veterans](veterans-pender-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/pender-county-nc>
+- [Veterans in Pendleton County, KY: 6.5% Are Veterans](veterans-pendleton-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/pendleton-county-ky>
+- [Veterans in Pendleton County, WV: 8.9% Are Veterans](veterans-pendleton-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/pendleton-county-wv>
+- [Veterans in Pennington County, SD: 12.3% Are Veterans](veterans-pennington-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/pennington-county-sd>
+- [Veterans in Pequot Lakes, MN: 11.7% Are Veterans](veterans-pequot-lakes-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/pequot-lakes-mn>
+- [Veterans in Perry County, KY: 5.0% Are Veterans](veterans-perry-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/perry-county-ky>
+- [Veterans in Perry County, MS: 7.5% Are Veterans](veterans-perry-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/perry-county-ms>
+- [Veterans in Perry County, PA: 8.0% Are Veterans](veterans-perry-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/perry-county-pa>
+- [Veterans in Perry, GA: 13.9% Are Veterans](veterans-perry-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/perry-ga>
+- [Veterans in Peterborough, NH: 5.1% Are Veterans](veterans-peterborough-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/peterborough-nh>
+- [Veterans in Petersburg, AK: 6.9% Are Veterans](veterans-petersburg-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/petersburg-ak>
+- [Veterans in Petersburg, VA: 10.5% Are Veterans](veterans-petersburg-va.md) — source: <https://www.aptologia.com/us/studies/veterans/petersburg-va>
+- [Veterans in Pharr, TX: 2.5% Are Veterans](veterans-pharr-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/pharr-tx>
+- [Veterans in Phelps County, MO: 8.5% Are Veterans](veterans-phelps-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/phelps-county-mo>
+- [Veterans in Philadelphia, MS: 7.2% Are Veterans](veterans-philadelphia-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/philadelphia-ms>
+- [Veterans in Philippi, WV: 4.7% Are Veterans](veterans-philippi-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/philippi-wv>
+- [Veterans in Phoenix, AZ: 5.2% Are Veterans](veterans-phoenix-az.md) — source: <https://www.aptologia.com/us/studies/veterans/phoenix-az>
+- [Veterans in Phoenixville, PA: 2.9% Are Veterans](veterans-phoenixville-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/phoenixville-pa>
+- [Veterans in Pickaway County, OH: 7.0% Are Veterans](veterans-pickaway-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/pickaway-county-oh>
+- [Veterans in Pickens County, GA: 7.5% Are Veterans](veterans-pickens-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/pickens-county-ga>
+- [Veterans in Pickett County, TN: 11.7% Are Veterans](veterans-pickett-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/pickett-county-tn>
+- [Veterans in Pierce County, GA: 6.5% Are Veterans](veterans-pierce-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/pierce-county-ga>
+- [Veterans in Pierce County, WI: 5.6% Are Veterans](veterans-pierce-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/pierce-county-wi>
+- [Veterans in Pierre Part, LA: 1.2% Are Veterans](veterans-pierre-part-la.md) — source: <https://www.aptologia.com/us/studies/veterans/pierre-part-la>
+- [Veterans in Pierre, SD: 9.9% Are Veterans](veterans-pierre-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/pierre-sd>
+- [Veterans in Pike County, AL: 7.0% Are Veterans](veterans-pike-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/pike-county-al>
+- [Veterans in Pike County, IL: 8.1% Are Veterans](veterans-pike-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/pike-county-il>
+- [Veterans in Pike County, KY: 4.2% Are Veterans](veterans-pike-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/pike-county-ky>
+- [Veterans in Pike County, MS: 5.6% Are Veterans](veterans-pike-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/pike-county-ms>
+- [Veterans in Pike County, PA: 7.3% Are Veterans](veterans-pike-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/pike-county-pa>
+- [Veterans in Pima County, AZ: 9.4% Are Veterans](veterans-pima-county-az.md) — source: <https://www.aptologia.com/us/studies/veterans/pima-county-az>
+- [Veterans in Pine Ridge at Crestwood, NJ: 14.7% Are Veterans](veterans-pine-ridge-at-crestwood-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/pine-ridge-at-crestwood-nj>
+- [Veterans in Pine Ridge, SD: 9.1% Are Veterans](veterans-pine-ridge-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/pine-ridge-sd>
+- [Veterans in Piperton, TN: 14.5% Are Veterans](veterans-piperton-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/piperton-tn>
+- [Veterans in Pipestone County, MN: 7.7% Are Veterans](veterans-pipestone-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/pipestone-county-mn>
+- [Veterans in Pitkin County, CO: 4.6% Are Veterans](veterans-pitkin-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/pitkin-county-co>
+- [Veterans in Pittsburg County, OK: 10.1% Are Veterans](veterans-pittsburg-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/pittsburg-county-ok>
+- [Veterans in Pittsburgh, PA: 4.4% Are Veterans](veterans-pittsburgh-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/pittsburgh-pa>
+- [Veterans in Pittsfield, NH: 13.2% Are Veterans](veterans-pittsfield-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/pittsfield-nh>
+- [Veterans in Piute County, UT: 9.3% Are Veterans](veterans-piute-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/piute-county-ut>
+- [Veterans in Pixley, CA: 0.0% Are Veterans](veterans-pixley-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/pixley-ca>
+- [Veterans in Placer County, CA: 7.3% Are Veterans](veterans-placer-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/placer-county-ca>
+- [Veterans in Plainfield, IN: 7.1% Are Veterans](veterans-plainfield-in.md) — source: <https://www.aptologia.com/us/studies/veterans/plainfield-in>
+- [Veterans in Plainfield, NJ: 2.0% Are Veterans](veterans-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/plainfield-nj>
+- [Veterans in Plantsville, CT: 1.2% Are Veterans](veterans-plantsville-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/plantsville-ct>
+- [Veterans in Pleasant Hill, IA: 4.4% Are Veterans](veterans-pleasant-hill-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/pleasant-hill-ia>
+- [Veterans in Pleasants County, WV: 11.1% Are Veterans](veterans-pleasants-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/pleasants-county-wv>
+- [Veterans in Plum, PA: 7.1% Are Veterans](veterans-plum-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/plum-pa>
+- [Veterans in Plymouth County, MA: 5.7% Are Veterans](veterans-plymouth-county-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/plymouth-county-ma>
+- [Veterans in Plymouth, MN: 4.7% Are Veterans](veterans-plymouth-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/plymouth-mn>
+- [Veterans in Pocahontas County, IA: 9.0% Are Veterans](veterans-pocahontas-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/pocahontas-county-ia>
+- [Veterans in Point of Rocks, MD: 17.0% Are Veterans](veterans-point-of-rocks-md.md) — source: <https://www.aptologia.com/us/studies/veterans/point-of-rocks-md>
+- [Veterans in Point Pleasant, WV: 6.2% Are Veterans](veterans-point-pleasant-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/point-pleasant-wv>
+- [Veterans in Pointe Coupee Parish, LA: 5.2% Are Veterans](veterans-pointe-coupee-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/pointe-coupee-parish-la>
+- [Veterans in Polk County, IA: 5.6% Are Veterans](veterans-polk-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/polk-county-ia>
+- [Veterans in Polk County, NE: 7.4% Are Veterans](veterans-polk-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/polk-county-ne>
+- [Veterans in Polson, MT: 10.8% Are Veterans](veterans-polson-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/polson-mt>
+- [Veterans in Pontotoc County, MS: 4.3% Are Veterans](veterans-pontotoc-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/pontotoc-county-ms>
+- [Veterans in Pope County, IL: 10.7% Are Veterans](veterans-pope-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/pope-county-il>
+- [Veterans in Pope County, MN: 7.9% Are Veterans](veterans-pope-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/pope-county-mn>
+- [Veterans in Port Charlotte, FL: 10.6% Are Veterans](veterans-port-charlotte-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/port-charlotte-fl>
+- [Veterans in Port Chester, NY: 2.3% Are Veterans](veterans-port-chester-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/port-chester-ny>
+- [Veterans in Port Huron, MI: 6.9% Are Veterans](veterans-port-huron-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/port-huron-mi>
+- [Veterans in Portage County, WI: 6.6% Are Veterans](veterans-portage-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/portage-county-wi>
+- [Veterans in Portage, IN: 5.9% Are Veterans](veterans-portage-in.md) — source: <https://www.aptologia.com/us/studies/veterans/portage-in>
+- [Veterans in Portage, MI: 6.5% Are Veterans](veterans-portage-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/portage-mi>
+- [Veterans in Portland, OR: 4.4% Are Veterans](veterans-portland-or.md) — source: <https://www.aptologia.com/us/studies/veterans/portland-or>
+- [Veterans in Portsmouth city, VA: 12.8% Are Veterans](veterans-portsmouth-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/portsmouth-city-va>
+- [Veterans in Portsmouth, VA: 12.8% Are Veterans](veterans-portsmouth-va.md) — source: <https://www.aptologia.com/us/studies/veterans/portsmouth-va>
+- [Veterans in Potomac, MD: 4.7% Are Veterans](veterans-potomac-md.md) — source: <https://www.aptologia.com/us/studies/veterans/potomac-md>
+- [Veterans in Pottawatomie County, OK: 7.8% Are Veterans](veterans-pottawatomie-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/pottawatomie-county-ok>
+- [Veterans in Pottawattamie County, IA: 8.4% Are Veterans](veterans-pottawattamie-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/pottawattamie-county-ia>
+- [Veterans in Potter County, SD: 5.3% Are Veterans](veterans-potter-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/potter-county-sd>
+- [Veterans in Powell County, MT: 12.2% Are Veterans](veterans-powell-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/powell-county-mt>
+- [Veterans in Powell, TN: 7.5% Are Veterans](veterans-powell-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/powell-tn>
+- [Veterans in Powell, WY: 8.4% Are Veterans](veterans-powell-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/powell-wy>
+- [Veterans in Powhatan County, VA: 9.3% Are Veterans](veterans-powhatan-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/powhatan-county-va>
+- [Veterans in Poydras, LA: 1.3% Are Veterans](veterans-poydras-la.md) — source: <https://www.aptologia.com/us/studies/veterans/poydras-la>
+- [Veterans in Prairie County, MT: 8.8% Are Veterans](veterans-prairie-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/prairie-county-mt>
+- [Veterans in Prairie Village, KS: 6.0% Are Veterans](veterans-prairie-village-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/prairie-village-ks>
+- [Veterans in Pratt, KS: 5.4% Are Veterans](veterans-pratt-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/pratt-ks>
+- [Veterans in Prescott Valley, AZ: 12.1% Are Veterans](veterans-prescott-valley-az.md) — source: <https://www.aptologia.com/us/studies/veterans/prescott-valley-az>
+- [Veterans in Presidential Lakes Estates, NJ: 21.0% Are Veterans](veterans-presidential-lakes-estates-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/presidential-lakes-estates-nj>
+- [Veterans in Presidio County, TX: 2.9% Are Veterans](veterans-presidio-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/presidio-county-tx>
+- [Veterans in Presque Isle County, MI: 11.3% Are Veterans](veterans-presque-isle-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/presque-isle-county-mi>
+- [Veterans in Prince of Wales-Hyder Census Area, AK: 9.0% Are Veterans](veterans-prince-of-wales-hyder-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/prince-of-wales-hyder-census-area-ak>
+- [Veterans in Prospect Park, NJ: 0.3% Are Veterans](veterans-prospect-park-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/prospect-park-nj>
+- [Veterans in Providence County, RI: 4.0% Are Veterans](veterans-providence-county-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/providence-county-ri>
+- [Veterans in Providence, RI: 2.3% Are Veterans](veterans-providence-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/providence-ri>
+- [Veterans in Pueblo West, CO: 10.9% Are Veterans](veterans-pueblo-west-co.md) — source: <https://www.aptologia.com/us/studies/veterans/pueblo-west-co>
+- [Veterans in Pulaski County, GA: 12.4% Are Veterans](veterans-pulaski-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/pulaski-county-ga>
+- [Veterans in Pulaski County, IL: 11.5% Are Veterans](veterans-pulaski-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/pulaski-county-il>
+- [Veterans in Pulaski County, MO: 18.9% Are Veterans](veterans-pulaski-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/pulaski-county-mo>
+- [Veterans in Putnam County, IN: 8.4% Are Veterans](veterans-putnam-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/putnam-county-in>
+- [Veterans in Putnam County, MO: 8.5% Are Veterans](veterans-putnam-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/putnam-county-mo>
+- [Veterans in Putnam County, OH: 4.6% Are Veterans](veterans-putnam-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/putnam-county-oh>
+- [Veterans in Putnam, CT: 7.0% Are Veterans](veterans-putnam-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/putnam-ct>
+- [Veterans in Queens Gate, PA: 25.4% Are Veterans](veterans-queens-gate-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/queens-gate-pa>
+- [Veterans in Quinnipiac University, CT: 0.0% Are Veterans](veterans-quinnipiac-university-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/quinnipiac-university-ct>
+- [Veterans in Racine County, WI: 6.4% Are Veterans](veterans-racine-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/racine-county-wi>
+- [Veterans in Rafter J Ranch, WY: 7.8% Are Veterans](veterans-rafter-j-ranch-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/rafter-j-ranch-wy>
+- [Veterans in Rainbow Lakes, NJ: 0.0% Are Veterans](veterans-rainbow-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/rainbow-lakes-nj>
+- [Veterans in Raleigh County, WV: 6.4% Are Veterans](veterans-raleigh-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/raleigh-county-wv>
+- [Veterans in Raleigh, NC: 4.7% Are Veterans](veterans-raleigh-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/raleigh-nc>
+- [Veterans in Ramsey County, MN: 4.5% Are Veterans](veterans-ramsey-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/ramsey-county-mn>
+- [Veterans in Rancho Cucamonga, CA: 5.1% Are Veterans](veterans-rancho-cucamonga-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/rancho-cucamonga-ca>
+- [Veterans in Ranson, WV: 7.7% Are Veterans](veterans-ranson-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/ranson-wv>
+- [Veterans in Rapid City, SD: 11.5% Are Veterans](veterans-rapid-city-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/rapid-city-sd>
+- [Veterans in Ray County, MO: 8.2% Are Veterans](veterans-ray-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/ray-county-mo>
+- [Veterans in Rayville, LA: 1.9% Are Veterans](veterans-rayville-la.md) — source: <https://www.aptologia.com/us/studies/veterans/rayville-la>
+- [Veterans in Reading, PA: 3.1% Are Veterans](veterans-reading-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/reading-pa>
+- [Veterans in Redan, GA: 5.2% Are Veterans](veterans-redan-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/redan-ga>
+- [Veterans in Redland, AL: 16.0% Are Veterans](veterans-redland-al.md) — source: <https://www.aptologia.com/us/studies/veterans/redland-al>
+- [Veterans in Reedsport, OR: 14.3% Are Veterans](veterans-reedsport-or.md) — source: <https://www.aptologia.com/us/studies/veterans/reedsport-or>
+- [Veterans in Renville County, ND: 9.0% Are Veterans](veterans-renville-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/renville-county-nd>
+- [Veterans in Reston, VA: 5.8% Are Veterans](veterans-reston-va.md) — source: <https://www.aptologia.com/us/studies/veterans/reston-va>
+- [Veterans in Reynolds County, MO: 8.2% Are Veterans](veterans-reynolds-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/reynolds-county-mo>
+- [Veterans in Reynoldsburg, OH: 7.0% Are Veterans](veterans-reynoldsburg-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/reynoldsburg-oh>
+- [Veterans in Rhea County, TN: 9.2% Are Veterans](veterans-rhea-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/rhea-county-tn>
+- [Veterans in Rice County, KS: 7.4% Are Veterans](veterans-rice-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/rice-county-ks>
+- [Veterans in Rice County, MN: 5.8% Are Veterans](veterans-rice-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/rice-county-mn>
+- [Veterans in Richfield, MN: 4.5% Are Veterans](veterans-richfield-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/richfield-mn>
+- [Veterans in Richford, VT: 9.5% Are Veterans](veterans-richford-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/richford-vt>
+- [Veterans in Richland County, SC: 9.7% Are Veterans](veterans-richland-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/richland-county-sc>
+- [Veterans in Richland, MS: 10.4% Are Veterans](veterans-richland-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/richland-ms>
+- [Veterans in Richland, WA: 8.1% Are Veterans](veterans-richland-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/richland-wa>
+- [Veterans in Richmond, CA: 2.6% Are Veterans](veterans-richmond-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/richmond-ca>
+- [Veterans in Ridgeland, MS: 4.2% Are Veterans](veterans-ridgeland-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/ridgeland-ms>
+- [Veterans in Ridgely, TN: 2.6% Are Veterans](veterans-ridgely-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/ridgely-tn>
+- [Veterans in Riley County, KS: 7.7% Are Veterans](veterans-riley-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/riley-county-ks>
+- [Veterans in Rineyville, KY: 24.5% Are Veterans](veterans-rineyville-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/rineyville-ky>
+- [Veterans in Rio, FL: 24.5% Are Veterans](veterans-rio-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/rio-fl>
+- [Veterans in River Falls, WI: 3.3% Are Veterans](veterans-river-falls-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/river-falls-wi>
+- [Veterans in Riverside, CA: 4.0% Are Veterans](veterans-riverside-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/riverside-ca>
+- [Veterans in Riverview, MO: 3.4% Are Veterans](veterans-riverview-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/riverview-mo>
+- [Veterans in Roane County, TN: 8.4% Are Veterans](veterans-roane-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/roane-county-tn>
+- [Veterans in Roanoke city, VA: 7.3% Are Veterans](veterans-roanoke-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/roanoke-city-va>
+- [Veterans in Robertson County, TX: 7.4% Are Veterans](veterans-robertson-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/robertson-county-tx>
+- [Veterans in Rock County, MN: 6.1% Are Veterans](veterans-rock-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/rock-county-mn>
+- [Veterans in Rock County, WI: 6.9% Are Veterans](veterans-rock-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/rock-county-wi>
+- [Veterans in Rock Hill, SC: 7.4% Are Veterans](veterans-rock-hill-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/rock-hill-sc>
+- [Veterans in Rock Island County, IL: 7.1% Are Veterans](veterans-rock-island-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/rock-island-county-il>
+- [Veterans in Rockbridge County, VA: 8.1% Are Veterans](veterans-rockbridge-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/rockbridge-county-va>
+- [Veterans in Rockcastle County, KY: 4.6% Are Veterans](veterans-rockcastle-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/rockcastle-county-ky>
+- [Veterans in Rockdale County, GA: 8.6% Are Veterans](veterans-rockdale-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/rockdale-county-ga>
+- [Veterans in Rockdale, IL: 1.6% Are Veterans](veterans-rockdale-il.md) — source: <https://www.aptologia.com/us/studies/veterans/rockdale-il>
+- [Veterans in Rockland County, NY: 2.7% Are Veterans](veterans-rockland-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/rockland-county-ny>
+- [Veterans in Rodney Village, DE: 1.4% Are Veterans](veterans-rodney-village-de.md) — source: <https://www.aptologia.com/us/studies/veterans/rodney-village-de>
+- [Veterans in Roger Mills County, OK: 5.7% Are Veterans](veterans-roger-mills-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/roger-mills-county-ok>
+- [Veterans in Rogers, AR: 4.8% Are Veterans](veterans-rogers-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/rogers-ar>
+- [Veterans in Rome, NY: 7.8% Are Veterans](veterans-rome-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/rome-ny>
+- [Veterans in Romeoville, IL: 4.4% Are Veterans](veterans-romeoville-il.md) — source: <https://www.aptologia.com/us/studies/veterans/romeoville-il>
+- [Veterans in Romulus, MI: 4.0% Are Veterans](veterans-romulus-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/romulus-mi>
+- [Veterans in Ronan, MT: 11.6% Are Veterans](veterans-ronan-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/ronan-mt>
+- [Veterans in Roosevelt County, NM: 8.6% Are Veterans](veterans-roosevelt-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/roosevelt-county-nm>
+- [Veterans in Roseburg, OR: 13.6% Are Veterans](veterans-roseburg-or.md) — source: <https://www.aptologia.com/us/studies/veterans/roseburg-or>
+- [Veterans in Rosepine, LA: 15.1% Are Veterans](veterans-rosepine-la.md) — source: <https://www.aptologia.com/us/studies/veterans/rosepine-la>
+- [Veterans in Roseville, MI: 4.4% Are Veterans](veterans-roseville-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/roseville-mi>
+- [Veterans in Roseville, MN: 5.4% Are Veterans](veterans-roseville-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/roseville-mn>
+- [Veterans in Ross County, OH: 7.8% Are Veterans](veterans-ross-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/ross-county-oh>
+- [Veterans in Roswell, GA: 5.3% Are Veterans](veterans-roswell-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/roswell-ga>
+- [Veterans in Roswell, NM: 6.6% Are Veterans](veterans-roswell-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/roswell-nm>
+- [Veterans in Round Lake, IL: 2.0% Are Veterans](veterans-round-lake-il.md) — source: <https://www.aptologia.com/us/studies/veterans/round-lake-il>
+- [Veterans in Rowan County, NC: 7.2% Are Veterans](veterans-rowan-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/rowan-county-nc>
+- [Veterans in Roy, UT: 7.4% Are Veterans](veterans-roy-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/roy-ut>
+- [Veterans in Rupert, ID: 6.3% Are Veterans](veterans-rupert-id.md) — source: <https://www.aptologia.com/us/studies/veterans/rupert-id>
+- [Veterans in Rush County, KS: 7.6% Are Veterans](veterans-rush-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/rush-county-ks>
+- [Veterans in Russell County, KS: 8.4% Are Veterans](veterans-russell-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/russell-county-ks>
+- [Veterans in Russells Point, OH: 15.6% Are Veterans](veterans-russells-point-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/russells-point-oh>
+- [Veterans in Rutgers University-Busch Campus, NJ: 0.5% Are Veterans](veterans-rutgers-university-busch-campus-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/rutgers-university-busch-campus-nj>
+- [Veterans in Sabine County, TX: 12.9% Are Veterans](veterans-sabine-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/sabine-county-tx>
+- [Veterans in Saddlebrooke, AZ: 16.4% Are Veterans](veterans-saddlebrooke-az.md) — source: <https://www.aptologia.com/us/studies/veterans/saddlebrooke-az>
+- [Veterans in Sagadahoc County, ME: 10.7% Are Veterans](veterans-sagadahoc-county-me.md) — source: <https://www.aptologia.com/us/studies/veterans/sagadahoc-county-me>
+- [Veterans in Saginaw, MI: 6.3% Are Veterans](veterans-saginaw-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/saginaw-mi>
+- [Veterans in Saguache County, CO: 8.6% Are Veterans](veterans-saguache-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/saguache-county-co>
+- [Veterans in Salem, OR: 6.4% Are Veterans](veterans-salem-or.md) — source: <https://www.aptologia.com/us/studies/veterans/salem-or>
+- [Veterans in Salem, VA: 7.1% Are Veterans](veterans-salem-va.md) — source: <https://www.aptologia.com/us/studies/veterans/salem-va>
+- [Veterans in Salida del Sol Estates, TX: 0.0% Are Veterans](veterans-salida-del-sol-estates-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/salida-del-sol-estates-tx>
+- [Veterans in Salina, UT: 11.0% Are Veterans](veterans-salina-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/salina-ut>
+- [Veterans in Salisbury, NC: 6.6% Are Veterans](veterans-salisbury-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/salisbury-nc>
+- [Veterans in San Antonio, TX: 8.1% Are Veterans](veterans-san-antonio-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/san-antonio-tx>
+- [Veterans in San Bernardino County, CA: 4.7% Are Veterans](veterans-san-bernardino-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/san-bernardino-county-ca>
+- [Veterans in San Carlos, AZ: 2.8% Are Veterans](veterans-san-carlos-az.md) — source: <https://www.aptologia.com/us/studies/veterans/san-carlos-az>
+- [Veterans in San Diego County, CA: 7.3% Are Veterans](veterans-san-diego-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/san-diego-county-ca>
+- [Veterans in San Francisco County, CA: 2.5% Are Veterans](veterans-san-francisco-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/san-francisco-county-ca>
+- [Veterans in San Luis Obispo County, CA: 6.3% Are Veterans](veterans-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/san-luis-obispo-county-ca>
+- [Veterans in San Mateo County, CA: 2.9% Are Veterans](veterans-san-mateo-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/san-mateo-county-ca>
+- [Veterans in San Miguel County, CO: 5.8% Are Veterans](veterans-san-miguel-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/san-miguel-county-co>
+- [Veterans in San Miguel County, NM: 7.5% Are Veterans](veterans-san-miguel-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/san-miguel-county-nm>
+- [Veterans in San Saba County, TX: 5.3% Are Veterans](veterans-san-saba-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/san-saba-county-tx>
+- [Veterans in San Tan Valley, AZ: 7.5% Are Veterans](veterans-san-tan-valley-az.md) — source: <https://www.aptologia.com/us/studies/veterans/san-tan-valley-az>
+- [Veterans in Sanders County, MT: 13.4% Are Veterans](veterans-sanders-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/sanders-county-mt>
+- [Veterans in Sandusky County, OH: 7.2% Are Veterans](veterans-sandusky-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/sandusky-county-oh>
+- [Veterans in Sandy Hook, CT: 5.3% Are Veterans](veterans-sandy-hook-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/sandy-hook-ct>
+- [Veterans in Sandy Springs, GA: 3.9% Are Veterans](veterans-sandy-springs-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/sandy-springs-ga>
+- [Veterans in Sandy Valley, NV: 14.0% Are Veterans](veterans-sandy-valley-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/sandy-valley-nv>
+- [Veterans in Sanford, ME: 9.1% Are Veterans](veterans-sanford-me.md) — source: <https://www.aptologia.com/us/studies/veterans/sanford-me>
+- [Veterans in Sanilac County, MI: 7.5% Are Veterans](veterans-sanilac-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/sanilac-county-mi>
+- [Veterans in Sanpete County, UT: 5.0% Are Veterans](veterans-sanpete-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/sanpete-county-ut>
+- [Veterans in Santa Clara, CA: 2.1% Are Veterans](veterans-santa-clara-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/santa-clara-ca>
+- [Veterans in Santa Fe, NM: 5.9% Are Veterans](veterans-santa-fe-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/santa-fe-nm>
+- [Veterans in Santa Rosa County, FL: 16.5% Are Veterans](veterans-santa-rosa-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/santa-rosa-county-fl>
+- [Veterans in Santaquin, UT: 3.6% Are Veterans](veterans-santaquin-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/santaquin-ut>
+- [Veterans in Saratoga Springs, NY: 4.8% Are Veterans](veterans-saratoga-springs-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/saratoga-springs-ny>
+- [Veterans in Sargent County, ND: 7.0% Are Veterans](veterans-sargent-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/sargent-county-nd>
+- [Veterans in Saticoy, CA: 20.4% Are Veterans](veterans-saticoy-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/saticoy-ca>
+- [Veterans in Saunders County, NE: 7.5% Are Veterans](veterans-saunders-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/saunders-county-ne>
+- [Veterans in Savage, MN: 3.9% Are Veterans](veterans-savage-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/savage-mn>
+- [Veterans in Schenectady County, NY: 5.3% Are Veterans](veterans-schenectady-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/schenectady-county-ny>
+- [Veterans in Schiller Park, IL: 0.5% Are Veterans](veterans-schiller-park-il.md) — source: <https://www.aptologia.com/us/studies/veterans/schiller-park-il>
+- [Veterans in Schleicher County, TX: 7.7% Are Veterans](veterans-schleicher-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/schleicher-county-tx>
+- [Veterans in Schley County, GA: 6.8% Are Veterans](veterans-schley-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/schley-county-ga>
+- [Veterans in Schlusser, PA: 14.9% Are Veterans](veterans-schlusser-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/schlusser-pa>
+- [Veterans in Schuyler County, IL: 11.4% Are Veterans](veterans-schuyler-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/schuyler-county-il>
+- [Veterans in Scotland County, MO: 5.9% Are Veterans](veterans-scotland-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/scotland-county-mo>
+- [Veterans in Scottsbluff, NE: 6.1% Are Veterans](veterans-scottsbluff-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/scottsbluff-ne>
+- [Veterans in Screven County, GA: 8.2% Are Veterans](veterans-screven-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/screven-county-ga>
+- [Veterans in SeaTac, WA: 4.9% Are Veterans](veterans-seatac-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/seatac-wa>
+- [Veterans in Seattle, WA: 3.3% Are Veterans](veterans-seattle-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/seattle-wa>
+- [Veterans in Sebastian County, AR: 7.5% Are Veterans](veterans-sebastian-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/sebastian-county-ar>
+- [Veterans in Sebree, KY: 2.3% Are Veterans](veterans-sebree-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/sebree-ky>
+- [Veterans in Secaucus, NJ: 1.8% Are Veterans](veterans-secaucus-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/secaucus-nj>
+- [Veterans in Sedalia, MO: 9.5% Are Veterans](veterans-sedalia-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/sedalia-mo>
+- [Veterans in Sedgwick County, KS: 6.9% Are Veterans](veterans-sedgwick-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/sedgwick-county-ks>
+- [Veterans in Seeley Lake, MT: 18.6% Are Veterans](veterans-seeley-lake-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/seeley-lake-mt>
+- [Veterans in Selma, AL: 5.9% Are Veterans](veterans-selma-al.md) — source: <https://www.aptologia.com/us/studies/veterans/selma-al>
+- [Veterans in Seminole County, GA: 5.6% Are Veterans](veterans-seminole-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/seminole-county-ga>
+- [Veterans in Senatobia, MS: 3.9% Are Veterans](veterans-senatobia-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/senatobia-ms>
+- [Veterans in Severn, MD: 12.2% Are Veterans](veterans-severn-md.md) — source: <https://www.aptologia.com/us/studies/veterans/severn-md>
+- [Veterans in Sevier County, AR: 4.7% Are Veterans](veterans-sevier-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/sevier-county-ar>
+- [Veterans in Sevier County, UT: 7.4% Are Veterans](veterans-sevier-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/sevier-county-ut>
+- [Veterans in Sewanee, TN: 2.5% Are Veterans](veterans-sewanee-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/sewanee-tn>
+- [Veterans in Seward County, NE: 6.2% Are Veterans](veterans-seward-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/seward-county-ne>
+- [Veterans in Seward, NE: 5.1% Are Veterans](veterans-seward-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/seward-ne>
+- [Veterans in Shackelford County, TX: 5.9% Are Veterans](veterans-shackelford-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/shackelford-county-tx>
+- [Veterans in Shakopee, MN: 4.5% Are Veterans](veterans-shakopee-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/shakopee-mn>
+- [Veterans in Shawsville, VA: 1.8% Are Veterans](veterans-shawsville-va.md) — source: <https://www.aptologia.com/us/studies/veterans/shawsville-va>
+- [Veterans in Shelby County, AL: 6.3% Are Veterans](veterans-shelby-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/shelby-county-al>
+- [Veterans in Shelby County, KY: 7.0% Are Veterans](veterans-shelby-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/shelby-county-ky>
+- [Veterans in Shelby County, TN: 5.9% Are Veterans](veterans-shelby-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/shelby-county-tn>
+- [Veterans in Shelbyville, IN: 7.4% Are Veterans](veterans-shelbyville-in.md) — source: <https://www.aptologia.com/us/studies/veterans/shelbyville-in>
+- [Veterans in Shelter Island, NY: 0.0% Are Veterans](veterans-shelter-island-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/shelter-island-ny>
+- [Veterans in Shenandoah County, VA: 9.4% Are Veterans](veterans-shenandoah-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/shenandoah-county-va>
+- [Veterans in Shenandoah, LA: 6.0% Are Veterans](veterans-shenandoah-la.md) — source: <https://www.aptologia.com/us/studies/veterans/shenandoah-la>
+- [Veterans in Sheridan County, KS: 6.1% Are Veterans](veterans-sheridan-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/sheridan-county-ks>
+- [Veterans in Sheridan County, MT: 5.0% Are Veterans](veterans-sheridan-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/sheridan-county-mt>
+- [Veterans in Sheridan County, ND: 6.9% Are Veterans](veterans-sheridan-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/sheridan-county-nd>
+- [Veterans in Sherman County, NE: 7.6% Are Veterans](veterans-sherman-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/sherman-county-ne>
+- [Veterans in Shiawassee County, MI: 6.4% Are Veterans](veterans-shiawassee-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/shiawassee-county-mi>
+- [Veterans in Shiloh, IL: 15.2% Are Veterans](veterans-shiloh-il.md) — source: <https://www.aptologia.com/us/studies/veterans/shiloh-il>
+- [Veterans in Shippensburg University, PA: 0.0% Are Veterans](veterans-shippensburg-university-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/shippensburg-university-pa>
+- [Veterans in Shirley, NY: 3.3% Are Veterans](veterans-shirley-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/shirley-ny>
+- [Veterans in Shively, KY: 10.0% Are Veterans](veterans-shively-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/shively-ky>
+- [Veterans in Shoshone County, ID: 10.5% Are Veterans](veterans-shoshone-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/shoshone-county-id>
+- [Veterans in Sidney, NE: 5.8% Are Veterans](veterans-sidney-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/sidney-ne>
+- [Veterans in Sierra County, CA: 5.6% Are Veterans](veterans-sierra-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/sierra-county-ca>
+- [Veterans in Silver Ridge, NJ: 13.0% Are Veterans](veterans-silver-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/silver-ridge-nj>
+- [Veterans in Silver Spring, MD: 2.2% Are Veterans](veterans-silver-spring-md.md) — source: <https://www.aptologia.com/us/studies/veterans/silver-spring-md>
+- [Veterans in Simpson County, MS: 6.2% Are Veterans](veterans-simpson-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/simpson-county-ms>
+- [Veterans in Sioux County, IA: 3.7% Are Veterans](veterans-sioux-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/sioux-county-ia>
+- [Veterans in Sioux County, ND: 5.2% Are Veterans](veterans-sioux-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/sioux-county-nd>
+- [Veterans in Sioux Falls, SD: 6.1% Are Veterans](veterans-sioux-falls-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/sioux-falls-sd>
+- [Veterans in Siskiyou County, CA: 9.3% Are Veterans](veterans-siskiyou-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/siskiyou-county-ca>
+- [Veterans in Sissonville, WV: 8.5% Are Veterans](veterans-sissonville-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/sissonville-wv>
+- [Veterans in Sitka, AK: 8.3% Are Veterans](veterans-sitka-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/sitka-ak>
+- [Veterans in Skagit County, WA: 9.4% Are Veterans](veterans-skagit-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/skagit-county-wa>
+- [Veterans in Skiatook, OK: 7.1% Are Veterans](veterans-skiatook-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/skiatook-ok>
+- [Veterans in Skidway Lake, MI: 12.5% Are Veterans](veterans-skidway-lake-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/skidway-lake-mi>
+- [Veterans in Sleepy Hollow, WY: 1.2% Are Veterans](veterans-sleepy-hollow-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/sleepy-hollow-wy>
+- [Veterans in Smith Valley, NV: 17.0% Are Veterans](veterans-smith-valley-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/smith-valley-nv>
+- [Veterans in Smithfield, UT: 3.2% Are Veterans](veterans-smithfield-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/smithfield-ut>
+- [Veterans in Smyrna, DE: 7.3% Are Veterans](veterans-smyrna-de.md) — source: <https://www.aptologia.com/us/studies/veterans/smyrna-de>
+- [Veterans in Smyrna, GA: 4.3% Are Veterans](veterans-smyrna-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/smyrna-ga>
+- [Veterans in Smyth County, VA: 6.9% Are Veterans](veterans-smyth-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/smyth-county-va>
+- [Veterans in Sneedville, TN: 1.6% Are Veterans](veterans-sneedville-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/sneedville-tn>
+- [Veterans in Snyder County, PA: 5.2% Are Veterans](veterans-snyder-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/snyder-county-pa>
+- [Veterans in Socastee, SC: 10.9% Are Veterans](veterans-socastee-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/socastee-sc>
+- [Veterans in Soddy-Daisy, TN: 10.2% Are Veterans](veterans-soddy-daisy-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/soddy-daisy-tn>
+- [Veterans in Solano County, CA: 8.2% Are Veterans](veterans-solano-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/solano-county-ca>
+- [Veterans in Soldotna, AK: 9.4% Are Veterans](veterans-soldotna-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/soldotna-ak>
+- [Veterans in Solon, IA: 3.4% Are Veterans](veterans-solon-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/solon-ia>
+- [Veterans in Somerset County, MD: 6.7% Are Veterans](veterans-somerset-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/somerset-county-md>
+- [Veterans in Somerset, KY: 5.2% Are Veterans](veterans-somerset-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/somerset-ky>
+- [Veterans in Sophia, WV: 1.2% Are Veterans](veterans-sophia-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/sophia-wv>
+- [Veterans in South Barre, VT: 2.2% Are Veterans](veterans-south-barre-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/south-barre-vt>
+- [Veterans in South Burlington, VT: 4.6% Are Veterans](veterans-south-burlington-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/south-burlington-vt>
+- [Veterans in South Charleston, WV: 4.9% Are Veterans](veterans-south-charleston-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/south-charleston-wv>
+- [Veterans in South Fulton, GA: 7.9% Are Veterans](veterans-south-fulton-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/south-fulton-ga>
+- [Veterans in South Jordan, UT: 4.2% Are Veterans](veterans-south-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/south-jordan-ut>
+- [Veterans in South Lakes, AK: 12.6% Are Veterans](veterans-south-lakes-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/south-lakes-ak>
+- [Veterans in South Lansing, NY: 0.0% Are Veterans](veterans-south-lansing-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/south-lansing-ny>
+- [Veterans in South Ogden, UT: 7.7% Are Veterans](veterans-south-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/south-ogden-ut>
+- [Veterans in South Park, WY: 3.1% Are Veterans](veterans-south-park-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/south-park-wy>
+- [Veterans in South Portland, ME: 5.3% Are Veterans](veterans-south-portland-me.md) — source: <https://www.aptologia.com/us/studies/veterans/south-portland-me>
+- [Veterans in South Willard, UT: 1.9% Are Veterans](veterans-south-willard-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/south-willard-ut>
+- [Veterans in South Zanesville, OH: 1.8% Are Veterans](veterans-south-zanesville-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/south-zanesville-oh>
+- [Veterans in Southampton County, VA: 11.2% Are Veterans](veterans-southampton-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/southampton-county-va>
+- [Veterans in Southaven, MS: 8.1% Are Veterans](veterans-southaven-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/southaven-ms>
+- [Veterans in Southeast Fairbanks Census Area, AK: 14.1% Are Veterans](veterans-southeast-fairbanks-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/southeast-fairbanks-census-area-ak>
+- [Veterans in Southern Shops, SC: 1.9% Are Veterans](veterans-southern-shops-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/southern-shops-sc>
+- [Veterans in Southfield, MI: 5.4% Are Veterans](veterans-southfield-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/southfield-mi>
+- [Veterans in Spanish Springs, NV: 11.9% Are Veterans](veterans-spanish-springs-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/spanish-springs-nv>
+- [Veterans in Sparks, NV: 7.5% Are Veterans](veterans-sparks-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/sparks-nv>
+- [Veterans in Spartanburg County, SC: 6.6% Are Veterans](veterans-spartanburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/spartanburg-county-sc>
+- [Veterans in Spencer, IA: 7.0% Are Veterans](veterans-spencer-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/spencer-ia>
+- [Veterans in Spirit Lake, ID: 16.1% Are Veterans](veterans-spirit-lake-id.md) — source: <https://www.aptologia.com/us/studies/veterans/spirit-lake-id>
+- [Veterans in Spring Creek, NV: 9.1% Are Veterans](veterans-spring-creek-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/spring-creek-nv>
+- [Veterans in Spring Hill, FL: 10.0% Are Veterans](veterans-spring-hill-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/spring-hill-fl>
+- [Veterans in Spring Hill, KS: 5.8% Are Veterans](veterans-spring-hill-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/spring-hill-ks>
+- [Veterans in Spring Lake, NC: 21.4% Are Veterans](veterans-spring-lake-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/spring-lake-nc>
+- [Veterans in Spring Valley, NY: 1.0% Are Veterans](veterans-spring-valley-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/spring-valley-ny>
+- [Veterans in Springdale, AR: 4.2% Are Veterans](veterans-springdale-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/springdale-ar>
+- [Veterans in Springfield, IL: 6.5% Are Veterans](veterans-springfield-il.md) — source: <https://www.aptologia.com/us/studies/veterans/springfield-il>
+- [Veterans in Springfield, MO: 6.1% Are Veterans](veterans-springfield-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/springfield-mo>
+- [Veterans in Springfield, OH: 7.7% Are Veterans](veterans-springfield-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/springfield-oh>
+- [Veterans in Springfield, TN: 4.8% Are Veterans](veterans-springfield-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/springfield-tn>
+- [Veterans in St. Charles, MO: 6.7% Are Veterans](veterans-st-charles-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/st-charles-mo>
+- [Veterans in St. Charles Parish, LA: 5.9% Are Veterans](veterans-st-charles-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/st-charles-parish-la>
+- [Veterans in St. Clair County, AL: 6.8% Are Veterans](veterans-st-clair-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/st-clair-county-al>
+- [Veterans in St. Clair County, IL: 11.5% Are Veterans](veterans-st-clair-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/st-clair-county-il>
+- [Veterans in St. Clair County, MI: 7.1% Are Veterans](veterans-st-clair-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/st-clair-county-mi>
+- [Veterans in St. Clair Shores, MI: 6.2% Are Veterans](veterans-st-clair-shores-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/st-clair-shores-mi>
+- [Veterans in St. Croix Falls, WI: 13.3% Are Veterans](veterans-st-croix-falls-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/st-croix-falls-wi>
+- [Veterans in St. Helena Parish, LA: 4.5% Are Veterans](veterans-st-helena-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/st-helena-parish-la>
+- [Veterans in St. James City, FL: 19.2% Are Veterans](veterans-st-james-city-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/st-james-city-fl>
+- [Veterans in St. James Parish, LA: 3.7% Are Veterans](veterans-st-james-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/st-james-parish-la>
+- [Veterans in St. Johns, AZ: 0.3% Are Veterans](veterans-st-johns-az.md) — source: <https://www.aptologia.com/us/studies/veterans/st-johns-az>
+- [Veterans in St. Joseph County, MI: 6.6% Are Veterans](veterans-st-joseph-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/st-joseph-county-mi>
+- [Veterans in St. Joseph, MO: 6.9% Are Veterans](veterans-st-joseph-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/st-joseph-mo>
+- [Veterans in St. Louis County, MO: 6.0% Are Veterans](veterans-st-louis-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/st-louis-county-mo>
+- [Veterans in St. Lucie County, FL: 8.6% Are Veterans](veterans-st-lucie-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/st-lucie-county-fl>
+- [Veterans in St. Martin, MS: 8.6% Are Veterans](veterans-st-martin-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/st-martin-ms>
+- [Veterans in St. Mary Parish, LA: 5.1% Are Veterans](veterans-st-mary-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/st-mary-parish-la>
+- [Veterans in St. Paul, MN: 3.9% Are Veterans](veterans-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/st-paul-mn>
+- [Veterans in St. Tammany Parish, LA: 7.5% Are Veterans](veterans-st-tammany-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/st-tammany-parish-la>
+- [Veterans in St. Vincent College, PA: 0.6% Are Veterans](veterans-st-vincent-college-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/st-vincent-college-pa>
+- [Veterans in Stafford County, VA: 17.1% Are Veterans](veterans-stafford-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/stafford-county-va>
+- [Veterans in Stallion Springs, CA: 18.4% Are Veterans](veterans-stallion-springs-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/stallion-springs-ca>
+- [Veterans in Stamford, CT: 2.1% Are Veterans](veterans-stamford-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/stamford-ct>
+- [Veterans in Stanley County, SD: 5.8% Are Veterans](veterans-stanley-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/stanley-county-sd>
+- [Veterans in Stanley, ND: 9.4% Are Veterans](veterans-stanley-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/stanley-nd>
+- [Veterans in Stanton County, KS: 5.6% Are Veterans](veterans-stanton-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/stanton-county-ks>
+- [Veterans in Starbuck, MN: 11.9% Are Veterans](veterans-starbuck-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/starbuck-mn>
+- [Veterans in Starke County, IN: 7.4% Are Veterans](veterans-starke-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/starke-county-in>
+- [Veterans in Statesboro, GA: 3.1% Are Veterans](veterans-statesboro-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/statesboro-ga>
+- [Veterans in Staunton, VA: 8.3% Are Veterans](veterans-staunton-va.md) — source: <https://www.aptologia.com/us/studies/veterans/staunton-va>
+- [Veterans in Stearns County, MN: 6.3% Are Veterans](veterans-stearns-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/stearns-county-mn>
+- [Veterans in Stephens County, TX: 3.3% Are Veterans](veterans-stephens-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/stephens-county-tx>
+- [Veterans in Sterling, GA: 2.4% Are Veterans](veterans-sterling-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/sterling-ga>
+- [Veterans in Sterling Heights, MI: 3.8% Are Veterans](veterans-sterling-heights-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/sterling-heights-mi>
+- [Veterans in Steuben County, IN: 7.7% Are Veterans](veterans-steuben-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/steuben-county-in>
+- [Veterans in Stevens County, MN: 4.0% Are Veterans](veterans-stevens-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/stevens-county-mn>
+- [Veterans in Stevens County, WA: 11.0% Are Veterans](veterans-stevens-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/stevens-county-wa>
+- [Veterans in Stewart County, GA: 6.0% Are Veterans](veterans-stewart-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/stewart-county-ga>
+- [Veterans in Stewart County, TN: 12.7% Are Veterans](veterans-stewart-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/stewart-county-tn>
+- [Veterans in Stillwater County, MT: 11.3% Are Veterans](veterans-stillwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/stillwater-county-mt>
+- [Veterans in Stockbridge, GA: 9.7% Are Veterans](veterans-stockbridge-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/stockbridge-ga>
+- [Veterans in Stone County, AR: 10.4% Are Veterans](veterans-stone-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/stone-county-ar>
+- [Veterans in Stone Park, IL: 0.5% Are Veterans](veterans-stone-park-il.md) — source: <https://www.aptologia.com/us/studies/veterans/stone-park-il>
+- [Veterans in Storey County, NV: 13.7% Are Veterans](veterans-storey-county-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/storey-county-nv>
+- [Veterans in Storm Lake, IA: 2.4% Are Veterans](veterans-storm-lake-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/storm-lake-ia>
+- [Veterans in Sturgis, SD: 11.1% Are Veterans](veterans-sturgis-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/sturgis-sd>
+- [Veterans in Sublette County, WY: 11.6% Are Veterans](veterans-sublette-county-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/sublette-county-wy>
+- [Veterans in Suffolk city, VA: 15.4% Are Veterans](veterans-suffolk-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/suffolk-city-va>
+- [Veterans in Suffolk County, MA: 2.2% Are Veterans](veterans-suffolk-county-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/suffolk-county-ma>
+- [Veterans in Suffolk County, NY: 4.0% Are Veterans](veterans-suffolk-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/suffolk-county-ny>
+- [Veterans in Sullivan City, TX: 0.1% Are Veterans](veterans-sullivan-city-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/sullivan-city-tx>
+- [Veterans in Sullivan County, MO: 6.6% Are Veterans](veterans-sullivan-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/sullivan-county-mo>
+- [Veterans in Sully County, SD: 3.4% Are Veterans](veterans-sully-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/sully-county-sd>
+- [Veterans in Sulphur, LA: 8.5% Are Veterans](veterans-sulphur-la.md) — source: <https://www.aptologia.com/us/studies/veterans/sulphur-la>
+- [Veterans in Summerlin South, NV: 6.8% Are Veterans](veterans-summerlin-south-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/summerlin-south-nv>
+- [Veterans in Summerset, SD: 12.8% Are Veterans](veterans-summerset-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/summerset-sd>
+- [Veterans in Summit County, UT: 4.8% Are Veterans](veterans-summit-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/summit-county-ut>
+- [Veterans in Summit, IL: 1.9% Are Veterans](veterans-summit-il.md) — source: <https://www.aptologia.com/us/studies/veterans/summit-il>
+- [Veterans in Sumner County, KS: 8.8% Are Veterans](veterans-sumner-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/sumner-county-ks>
+- [Veterans in Sumter County, FL: 13.7% Are Veterans](veterans-sumter-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/sumter-county-fl>
+- [Veterans in Sumter County, GA: 5.8% Are Veterans](veterans-sumter-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/sumter-county-ga>
+- [Veterans in Sumter County, SC: 14.2% Are Veterans](veterans-sumter-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/sumter-county-sc>
+- [Veterans in Sun Lakes, AZ: 13.4% Are Veterans](veterans-sun-lakes-az.md) — source: <https://www.aptologia.com/us/studies/veterans/sun-lakes-az>
+- [Veterans in Sun Prairie, WI: 6.1% Are Veterans](veterans-sun-prairie-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/sun-prairie-wi>
+- [Veterans in Suncook, NH: 8.7% Are Veterans](veterans-suncook-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/suncook-nh>
+- [Veterans in Sunflower County, MS: 3.7% Are Veterans](veterans-sunflower-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/sunflower-county-ms>
+- [Veterans in Sunland Park, NM: 4.1% Are Veterans](veterans-sunland-park-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/sunland-park-nm>
+- [Veterans in Sunnyvale, CA: 2.7% Are Veterans](veterans-sunnyvale-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/sunnyvale-ca>
+- [Veterans in Sunrise, FL: 3.1% Are Veterans](veterans-sunrise-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/sunrise-fl>
+- [Veterans in Superior, WI: 7.0% Are Veterans](veterans-superior-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/superior-wi>
+- [Veterans in Surprise, AZ: 10.8% Are Veterans](veterans-surprise-az.md) — source: <https://www.aptologia.com/us/studies/veterans/surprise-az>
+- [Veterans in Sussex County, DE: 8.5% Are Veterans](veterans-sussex-county-de.md) — source: <https://www.aptologia.com/us/studies/veterans/sussex-county-de>
+- [Veterans in Sweet Grass County, MT: 11.2% Are Veterans](veterans-sweet-grass-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/sweet-grass-county-mt>
+- [Veterans in Swisher County, TX: 3.5% Are Veterans](veterans-swisher-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/swisher-county-tx>
+- [Veterans in Sylacauga, AL: 5.5% Are Veterans](veterans-sylacauga-al.md) — source: <https://www.aptologia.com/us/studies/veterans/sylacauga-al>
+- [Veterans in Tahlequah, OK: 4.3% Are Veterans](veterans-tahlequah-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/tahlequah-ok>
+- [Veterans in Talladega County, AL: 7.0% Are Veterans](veterans-talladega-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/talladega-county-al>
+- [Veterans in Tallahassee, FL: 4.5% Are Veterans](veterans-tallahassee-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/tallahassee-fl>
+- [Veterans in Tampa, FL: 6.1% Are Veterans](veterans-tampa-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/tampa-fl>
+- [Veterans in Tangipahoa Parish, LA: 6.2% Are Veterans](veterans-tangipahoa-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/tangipahoa-parish-la>
+- [Veterans in Tanque Verde, AZ: 14.7% Are Veterans](veterans-tanque-verde-az.md) — source: <https://www.aptologia.com/us/studies/veterans/tanque-verde-az>
+- [Veterans in Tarrant County, TX: 6.2% Are Veterans](veterans-tarrant-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/tarrant-county-tx>
+- [Veterans in Taylor County, FL: 9.5% Are Veterans](veterans-taylor-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/taylor-county-fl>
+- [Veterans in Taylor County, IA: 8.7% Are Veterans](veterans-taylor-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/taylor-county-ia>
+- [Veterans in Taylor County, KY: 7.4% Are Veterans](veterans-taylor-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/taylor-county-ky>
+- [Veterans in Taylor County, TX: 9.0% Are Veterans](veterans-taylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/taylor-county-tx>
+- [Veterans in Taylor County, WI: 7.3% Are Veterans](veterans-taylor-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/taylor-county-wi>
+- [Veterans in Taylor County, WV: 7.2% Are Veterans](veterans-taylor-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/taylor-county-wv>
+- [Veterans in Tazewell County, VA: 6.8% Are Veterans](veterans-tazewell-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/tazewell-county-va>
+- [Veterans in Tega Cay, SC: 7.5% Are Veterans](veterans-tega-cay-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/tega-cay-sc>
+- [Veterans in Tehama County, CA: 6.9% Are Veterans](veterans-tehama-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/tehama-county-ca>
+- [Veterans in Teller County, CO: 16.0% Are Veterans](veterans-teller-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/teller-county-co>
+- [Veterans in Temecula, CA: 8.3% Are Veterans](veterans-temecula-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/temecula-ca>
+- [Veterans in Temple, TX: 11.9% Are Veterans](veterans-temple-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/temple-tx>
+- [Veterans in Ten Mile Creek, MD: 0.0% Are Veterans](veterans-ten-mile-creek-md.md) — source: <https://www.aptologia.com/us/studies/veterans/ten-mile-creek-md>
+- [Veterans in Terrell County, TX: 9.1% Are Veterans](veterans-terrell-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/terrell-county-tx>
+- [Veterans in Terrytown, LA: 5.0% Are Veterans](veterans-terrytown-la.md) — source: <https://www.aptologia.com/us/studies/veterans/terrytown-la>
+- [Veterans in Teton County, MT: 7.6% Are Veterans](veterans-teton-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/teton-county-mt>
+- [Veterans in The Dalles, OR: 8.6% Are Veterans](veterans-the-dalles-or.md) — source: <https://www.aptologia.com/us/studies/veterans/the-dalles-or>
+- [Veterans in The Pinehills, MA: 13.5% Are Veterans](veterans-the-pinehills-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/the-pinehills-ma>
+- [Veterans in The Pinery, CO: 9.0% Are Veterans](veterans-the-pinery-co.md) — source: <https://www.aptologia.com/us/studies/veterans/the-pinery-co>
+- [Veterans in Thomas County, KS: 2.8% Are Veterans](veterans-thomas-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/thomas-county-ks>
+- [Veterans in Thompson's Station, TN: 2.8% Are Veterans](veterans-thompsons-station-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/thompsons-station-tn>
+- [Veterans in Thompsonville, CT: 8.1% Are Veterans](veterans-thompsonville-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/thompsonville-ct>
+- [Veterans in Thorsby, AL: 2.5% Are Veterans](veterans-thorsby-al.md) — source: <https://www.aptologia.com/us/studies/veterans/thorsby-al>
+- [Veterans in Thousand Oaks, CA: 5.1% Are Veterans](veterans-thousand-oaks-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/thousand-oaks-ca>
+- [Veterans in Throckmorton County, TX: 7.5% Are Veterans](veterans-throckmorton-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/throckmorton-county-tx>
+- [Veterans in Thurston County, WA: 12.6% Are Veterans](veterans-thurston-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/thurston-county-wa>
+- [Veterans in Tigerville, SC: 0.2% Are Veterans](veterans-tigerville-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/tigerville-sc>
+- [Veterans in Tillamook County, OR: 8.6% Are Veterans](veterans-tillamook-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/tillamook-county-or>
+- [Veterans in Tillmans Corner, AL: 10.8% Are Veterans](veterans-tillmans-corner-al.md) — source: <https://www.aptologia.com/us/studies/veterans/tillmans-corner-al>
+- [Veterans in Tinley Park, IL: 5.6% Are Veterans](veterans-tinley-park-il.md) — source: <https://www.aptologia.com/us/studies/veterans/tinley-park-il>
+- [Veterans in Tippecanoe County, IN: 4.3% Are Veterans](veterans-tippecanoe-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/tippecanoe-county-in>
+- [Veterans in Tipton County, IN: 6.6% Are Veterans](veterans-tipton-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/tipton-county-in>
+- [Veterans in Tishomingo, OK: 2.2% Are Veterans](veterans-tishomingo-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/tishomingo-ok>
+- [Veterans in Tiverton, RI: 7.0% Are Veterans](veterans-tiverton-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/tiverton-ri>
+- [Veterans in Todd County, KY: 6.8% Are Veterans](veterans-todd-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/todd-county-ky>
+- [Veterans in Tok, AK: 18.1% Are Veterans](veterans-tok-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/tok-ak>
+- [Veterans in Tom Green County, TX: 9.6% Are Veterans](veterans-tom-green-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/tom-green-county-tx>
+- [Veterans in Tomah, WI: 17.7% Are Veterans](veterans-tomah-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/tomah-wi>
+- [Veterans in Tompkinsville, KY: 2.5% Are Veterans](veterans-tompkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/tompkinsville-ky>
+- [Veterans in Toms River, NJ: 6.2% Are Veterans](veterans-toms-river-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/toms-river-nj>
+- [Veterans in Tonganoxie, KS: 14.7% Are Veterans](veterans-tonganoxie-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/tonganoxie-ks>
+- [Veterans in Topsham, ME: 11.5% Are Veterans](veterans-topsham-me.md) — source: <https://www.aptologia.com/us/studies/veterans/topsham-me>
+- [Veterans in Torrance, CA: 4.1% Are Veterans](veterans-torrance-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/torrance-ca>
+- [Veterans in Torrington, WY: 9.6% Are Veterans](veterans-torrington-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/torrington-wy>
+- [Veterans in Traill County, ND: 7.0% Are Veterans](veterans-traill-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/traill-county-nd>
+- [Veterans in Trempealeau County, WI: 7.2% Are Veterans](veterans-trempealeau-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/trempealeau-county-wi>
+- [Veterans in Trigg County, KY: 8.9% Are Veterans](veterans-trigg-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/trigg-county-ky>
+- [Veterans in Trinity County, CA: 9.1% Are Veterans](veterans-trinity-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/trinity-county-ca>
+- [Veterans in Tripp County, SD: 4.6% Are Veterans](veterans-tripp-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/tripp-county-sd>
+- [Veterans in Troutdale, OR: 6.3% Are Veterans](veterans-troutdale-or.md) — source: <https://www.aptologia.com/us/studies/veterans/troutdale-or>
+- [Veterans in Troy, NY: 4.6% Are Veterans](veterans-troy-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/troy-ny>
+- [Veterans in Trumbull County, OH: 8.4% Are Veterans](veterans-trumbull-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/trumbull-county-oh>
+- [Veterans in Tsaile, AZ: 0.0% Are Veterans](veterans-tsaile-az.md) — source: <https://www.aptologia.com/us/studies/veterans/tsaile-az>
+- [Veterans in Tucker County, WV: 8.7% Are Veterans](veterans-tucker-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/tucker-county-wv>
+- [Veterans in Tuckerman, AR: 3.5% Are Veterans](veterans-tuckerman-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/tuckerman-ar>
+- [Veterans in Tucson, AZ: 7.8% Are Veterans](veterans-tucson-az.md) — source: <https://www.aptologia.com/us/studies/veterans/tucson-az>
+- [Veterans in Tulare County, CA: 3.9% Are Veterans](veterans-tulare-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/tulare-county-ca>
+- [Veterans in Tumwater, WA: 10.7% Are Veterans](veterans-tumwater-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/tumwater-wa>
+- [Veterans in Tupelo, MS: 5.3% Are Veterans](veterans-tupelo-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/tupelo-ms>
+- [Veterans in Turner County, SD: 8.4% Are Veterans](veterans-turner-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/turner-county-sd>
+- [Veterans in Tuscarawas County, OH: 6.7% Are Veterans](veterans-tuscarawas-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/tuscarawas-county-oh>
+- [Veterans in Tuscola County, MI: 6.6% Are Veterans](veterans-tuscola-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/tuscola-county-mi>
+- [Veterans in Twin Falls County, ID: 7.4% Are Veterans](veterans-twin-falls-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/twin-falls-county-id>
+- [Veterans in Tyler County, WV: 8.8% Are Veterans](veterans-tyler-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/tyler-county-wv>
+- [Veterans in Tyler, TX: 4.4% Are Veterans](veterans-tyler-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/tyler-tx>
+- [Veterans in Ulysses, KS: 0.8% Are Veterans](veterans-ulysses-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/ulysses-ks>
+- [Veterans in Unalaska, AK: 4.7% Are Veterans](veterans-unalaska-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/unalaska-ak>
+- [Veterans in Union City, NJ: 1.1% Are Veterans](veterans-union-city-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/union-city-nj>
+- [Veterans in Union County, MS: 4.8% Are Veterans](veterans-union-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/union-county-ms>
+- [Veterans in Union County, NJ: 2.5% Are Veterans](veterans-union-county-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/union-county-nj>
+- [Veterans in Union County, NM: 6.2% Are Veterans](veterans-union-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/union-county-nm>
+- [Veterans in Union County, OR: 7.9% Are Veterans](veterans-union-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/union-county-or>
+- [Veterans in Union County, PA: 6.4% Are Veterans](veterans-union-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/union-county-pa>
+- [Veterans in Union County, SC: 7.8% Are Veterans](veterans-union-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/union-county-sc>
+- [Veterans in Union Parish, LA: 6.5% Are Veterans](veterans-union-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/union-parish-la>
+- [Veterans in University City, MO: 5.1% Are Veterans](veterans-university-city-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/university-city-mo>
+- [Veterans in University, MS: 0.2% Are Veterans](veterans-university-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/university-ms>
+- [Veterans in University of Virginia, VA: 1.0% Are Veterans](veterans-university-of-virginia-va.md) — source: <https://www.aptologia.com/us/studies/veterans/university-of-virginia-va>
+- [Veterans in Upper Arlington, OH: 4.0% Are Veterans](veterans-upper-arlington-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/upper-arlington-oh>
+- [Veterans in Upper Lake, CA: 16.9% Are Veterans](veterans-upper-lake-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/upper-lake-ca>
+- [Veterans in Urbana, IL: 3.3% Are Veterans](veterans-urbana-il.md) — source: <https://www.aptologia.com/us/studies/veterans/urbana-il>
+- [Veterans in Urbandale, IA: 6.5% Are Veterans](veterans-urbandale-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/urbandale-ia>
+- [Veterans in Utqiaġvik, AK: 4.9% Are Veterans](veterans-utqiagvik-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/utqiagvik-ak>
+- [Veterans in Vado, NM: 1.5% Are Veterans](veterans-vado-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/vado-nm>
+- [Veterans in Valley County, NE: 5.5% Are Veterans](veterans-valley-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/valley-county-ne>
+- [Veterans in Valley, NE: 6.8% Are Veterans](veterans-valley-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/valley-ne>
+- [Veterans in Valparaiso, FL: 24.7% Are Veterans](veterans-valparaiso-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/valparaiso-fl>
+- [Veterans in Van Buren County, AR: 11.1% Are Veterans](veterans-van-buren-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/van-buren-county-ar>
+- [Veterans in Van Zandt County, TX: 8.5% Are Veterans](veterans-van-zandt-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/van-zandt-county-tx>
+- [Veterans in Vance County, NC: 6.7% Are Veterans](veterans-vance-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/vance-county-nc>
+- [Veterans in Vander, NC: 19.9% Are Veterans](veterans-vander-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/vander-nc>
+- [Veterans in Vermilion Parish, LA: 5.0% Are Veterans](veterans-vermilion-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/vermilion-parish-la>
+- [Veterans in Vermillion, SD: 4.6% Are Veterans](veterans-vermillion-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/vermillion-sd>
+- [Veterans in Verona, WI: 5.8% Are Veterans](veterans-verona-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/verona-wi>
+- [Veterans in Vestavia Hills, AL: 3.9% Are Veterans](veterans-vestavia-hills-al.md) — source: <https://www.aptologia.com/us/studies/veterans/vestavia-hills-al>
+- [Veterans in Vicksburg, MS: 6.4% Are Veterans](veterans-vicksburg-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/vicksburg-ms>
+- [Veterans in Victor, ID: 4.3% Are Veterans](veterans-victor-id.md) — source: <https://www.aptologia.com/us/studies/veterans/victor-id>
+- [Veterans in Victoria County, TX: 6.5% Are Veterans](veterans-victoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/victoria-county-tx>
+- [Veterans in Victorville, CA: 5.7% Are Veterans](veterans-victorville-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/victorville-ca>
+- [Veterans in Vienna, GA: 0.7% Are Veterans](veterans-vienna-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/vienna-ga>
+- [Veterans in Vine Grove, KY: 26.9% Are Veterans](veterans-vine-grove-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/vine-grove-ky>
+- [Veterans in Vinton County, OH: 5.4% Are Veterans](veterans-vinton-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/vinton-county-oh>
+- [Veterans in Wabaunsee County, KS: 10.0% Are Veterans](veterans-wabaunsee-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/wabaunsee-county-ks>
+- [Veterans in Waco, TX: 6.4% Are Veterans](veterans-waco-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/waco-tx>
+- [Veterans in Wade Hampton, SC: 6.7% Are Veterans](veterans-wade-hampton-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/wade-hampton-sc>
+- [Veterans in Wadena County, MN: 8.0% Are Veterans](veterans-wadena-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/wadena-county-mn>
+- [Veterans in Waggaman, LA: 9.2% Are Veterans](veterans-waggaman-la.md) — source: <https://www.aptologia.com/us/studies/veterans/waggaman-la>
+- [Veterans in Wagoner, OK: 7.5% Are Veterans](veterans-wagoner-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/wagoner-ok>
+- [Veterans in Wahiawa, HI: 10.6% Are Veterans](veterans-wahiawa-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/wahiawa-hi>
+- [Veterans in Wahkiakum County, WA: 15.7% Are Veterans](veterans-wahkiakum-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/wahkiakum-county-wa>
+- [Veterans in Wahoo, NE: 5.7% Are Veterans](veterans-wahoo-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/wahoo-ne>
+- [Veterans in Waialua, HI: 4.3% Are Veterans](veterans-waialua-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/waialua-hi>
+- [Veterans in Waikoloa Village, HI: 6.9% Are Veterans](veterans-waikoloa-village-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/waikoloa-village-hi>
+- [Veterans in Wailea, HI: 7.6% Are Veterans](veterans-wailea-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/wailea-hi>
+- [Veterans in Waimalu, HI: 12.6% Are Veterans](veterans-waimalu-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/waimalu-hi>
+- [Veterans in Waipio, HI: 10.3% Are Veterans](veterans-waipio-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/waipio-hi>
+- [Veterans in Wakefield-Peace Dale, RI: 5.6% Are Veterans](veterans-wakefield-peace-dale-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/wakefield-peace-dale-ri>
+- [Veterans in Walker County, TX: 5.9% Are Veterans](veterans-walker-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/walker-county-tx>
+- [Veterans in Wallace County, KS: 8.8% Are Veterans](veterans-wallace-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/wallace-county-ks>
+- [Veterans in Wallowa County, OR: 10.4% Are Veterans](veterans-wallowa-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/wallowa-county-or>
+- [Veterans in Walnut Cove, NC: 2.5% Are Veterans](veterans-walnut-cove-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/walnut-cove-nc>
+- [Veterans in Walsh County, ND: 7.0% Are Veterans](veterans-walsh-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/walsh-county-nd>
+- [Veterans in Waltham, MA: 2.6% Are Veterans](veterans-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/waltham-ma>
+- [Veterans in Walton County, FL: 10.3% Are Veterans](veterans-walton-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/walton-county-fl>
+- [Veterans in Walworth County, SD: 8.1% Are Veterans](veterans-walworth-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/walworth-county-sd>
+- [Veterans in Walworth County, WI: 5.8% Are Veterans](veterans-walworth-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/walworth-county-wi>
+- [Veterans in Wapello County, IA: 5.4% Are Veterans](veterans-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/wapello-county-ia>
+- [Veterans in Ward, AR: 7.4% Are Veterans](veterans-ward-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/ward-ar>
+- [Veterans in Warner Robins, GA: 14.8% Are Veterans](veterans-warner-robins-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/warner-robins-ga>
+- [Veterans in Warr Acres, OK: 7.1% Are Veterans](veterans-warr-acres-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/warr-acres-ok>
+- [Veterans in Warren County, NC: 9.6% Are Veterans](veterans-warren-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/warren-county-nc>
+- [Veterans in Warren County, NJ: 5.4% Are Veterans](veterans-warren-county-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/warren-county-nj>
+- [Veterans in Warren County, NY: 7.1% Are Veterans](veterans-warren-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/warren-county-ny>
+- [Veterans in Warren County, PA: 11.2% Are Veterans](veterans-warren-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/warren-county-pa>
+- [Veterans in Warren, OH: 8.2% Are Veterans](veterans-warren-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/warren-oh>
+- [Veterans in Wasatch County, UT: 3.8% Are Veterans](veterans-wasatch-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/wasatch-county-ut>
+- [Veterans in Wasco County, OR: 8.9% Are Veterans](veterans-wasco-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/wasco-county-or>
+- [Veterans in Washburn, ND: 5.3% Are Veterans](veterans-washburn-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/washburn-nd>
+- [Veterans in Washington County, AL: 5.8% Are Veterans](veterans-washington-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/washington-county-al>
+- [Veterans in Washington County, FL: 9.1% Are Veterans](veterans-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/washington-county-fl>
+- [Veterans in Washington County, KY: 4.5% Are Veterans](veterans-washington-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/washington-county-ky>
+- [Veterans in Washington County, OH: 9.1% Are Veterans](veterans-washington-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/washington-county-oh>
+- [Veterans in Washington County, OR: 5.6% Are Veterans](veterans-washington-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/washington-county-or>
+- [Veterans in Washington County, TX: 6.8% Are Veterans](veterans-washington-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/washington-county-tx>
+- [Veterans in Washington County, VA: 8.4% Are Veterans](veterans-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/washington-county-va>
+- [Veterans in Washington, UT: 5.9% Are Veterans](veterans-washington-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/washington-ut>
+- [Veterans in Washita County, OK: 7.1% Are Veterans](veterans-washita-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/washita-county-ok>
+- [Veterans in Washoe Valley, NV: 10.7% Are Veterans](veterans-washoe-valley-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/washoe-valley-nv>
+- [Veterans in Washtenaw County, MI: 4.0% Are Veterans](veterans-washtenaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/washtenaw-county-mi>
+- [Veterans in Wasilla, AK: 10.3% Are Veterans](veterans-wasilla-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/wasilla-ak>
+- [Veterans in Watauga County, NC: 4.4% Are Veterans](veterans-watauga-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/watauga-county-nc>
+- [Veterans in Waterbury, CT: 3.6% Are Veterans](veterans-waterbury-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/waterbury-ct>
+- [Veterans in Waterloo, NY: 12.5% Are Veterans](veterans-waterloo-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/waterloo-ny>
+- [Veterans in Watertown, FL: 20.1% Are Veterans](veterans-watertown-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/watertown-fl>
+- [Veterans in Watertown, WI: 8.8% Are Veterans](veterans-watertown-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/watertown-wi>
+- [Veterans in Watford City, ND: 5.3% Are Veterans](veterans-watford-city-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/watford-city-nd>
+- [Veterans in Waukee, IA: 5.3% Are Veterans](veterans-waukee-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/waukee-ia>
+- [Veterans in Waunakee, WI: 4.2% Are Veterans](veterans-waunakee-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/waunakee-wi>
+- [Veterans in Wausau, WI: 5.8% Are Veterans](veterans-wausau-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/wausau-wi>
+- [Veterans in Waushara County, WI: 8.2% Are Veterans](veterans-waushara-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/waushara-county-wi>
+- [Veterans in Wauwatosa, WI: 3.8% Are Veterans](veterans-wauwatosa-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/wauwatosa-wi>
+- [Veterans in Waverly, IA: 5.8% Are Veterans](veterans-waverly-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/waverly-ia>
+- [Veterans in Waverly, MI: 6.7% Are Veterans](veterans-waverly-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/waverly-mi>
+- [Veterans in Waxhaw, NC: 4.9% Are Veterans](veterans-waxhaw-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/waxhaw-nc>
+- [Veterans in Wayne County, MO: 9.2% Are Veterans](veterans-wayne-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/wayne-county-mo>
+- [Veterans in Wayne County, NY: 6.8% Are Veterans](veterans-wayne-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/wayne-county-ny>
+- [Veterans in Wayne County, TN: 6.9% Are Veterans](veterans-wayne-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/wayne-county-tn>
+- [Veterans in Wayne County, UT: 5.6% Are Veterans](veterans-wayne-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/wayne-county-ut>
+- [Veterans in Waynesboro, VA: 7.2% Are Veterans](veterans-waynesboro-va.md) — source: <https://www.aptologia.com/us/studies/veterans/waynesboro-va>
+- [Veterans in Webb County, TX: 2.9% Are Veterans](veterans-webb-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/webb-county-tx>
+- [Veterans in Webster County, GA: 5.9% Are Veterans](veterans-webster-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/webster-county-ga>
+- [Veterans in Webster County, MS: 5.6% Are Veterans](veterans-webster-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/webster-county-ms>
+- [Veterans in Webster County, NE: 8.1% Are Veterans](veterans-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/webster-county-ne>
+- [Veterans in Welby, CO: 2.3% Are Veterans](veterans-welby-co.md) — source: <https://www.aptologia.com/us/studies/veterans/welby-co>
+- [Veterans in Welch, WV: 3.4% Are Veterans](veterans-welch-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/welch-wv>
+- [Veterans in Wellington, UT: 8.5% Are Veterans](veterans-wellington-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/wellington-ut>
+- [Veterans in Wellton, AZ: 18.4% Are Veterans](veterans-wellton-az.md) — source: <https://www.aptologia.com/us/studies/veterans/wellton-az>
+- [Veterans in West Baton Rouge Parish, LA: 4.9% Are Veterans](veterans-west-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/west-baton-rouge-parish-la>
+- [Veterans in West Bend, WI: 5.6% Are Veterans](veterans-west-bend-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/west-bend-wi>
+- [Veterans in West Falmouth, MA: 12.1% Are Veterans](veterans-west-falmouth-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/west-falmouth-ma>
+- [Veterans in West Fargo, ND: 4.2% Are Veterans](veterans-west-fargo-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/west-fargo-nd>
+- [Veterans in West Islip, NY: 2.6% Are Veterans](veterans-west-islip-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/west-islip-ny>
+- [Veterans in West Lafayette, IN: 1.8% Are Veterans](veterans-west-lafayette-in.md) — source: <https://www.aptologia.com/us/studies/veterans/west-lafayette-in>
+- [Veterans in West Liberty, WV: 1.0% Are Veterans](veterans-west-liberty-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/west-liberty-wv>
+- [Veterans in West Linn, OR: 5.0% Are Veterans](veterans-west-linn-or.md) — source: <https://www.aptologia.com/us/studies/veterans/west-linn-or>
+- [Veterans in West Monroe, LA: 4.4% Are Veterans](veterans-west-monroe-la.md) — source: <https://www.aptologia.com/us/studies/veterans/west-monroe-la>
+- [Veterans in West New York, NJ: 0.7% Are Veterans](veterans-west-new-york-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/west-new-york-nj>
+- [Veterans in West Point, MS: 5.9% Are Veterans](veterans-west-point-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/west-point-ms>
+- [Veterans in West Springfield Town, MA: 6.4% Are Veterans](veterans-west-springfield-town-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/west-springfield-town-ma>
+- [Veterans in West Springfield, VA: 9.3% Are Veterans](veterans-west-springfield-va.md) — source: <https://www.aptologia.com/us/studies/veterans/west-springfield-va>
+- [Veterans in West Valley City, UT: 3.2% Are Veterans](veterans-west-valley-city-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/west-valley-city-ut>
+- [Veterans in Westchester County, NY: 2.9% Are Veterans](veterans-westchester-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/westchester-county-ny>
+- [Veterans in Westfield, IN: 4.3% Are Veterans](veterans-westfield-in.md) — source: <https://www.aptologia.com/us/studies/veterans/westfield-in>
+- [Veterans in Westlake, LA: 17.7% Are Veterans](veterans-westlake-la.md) — source: <https://www.aptologia.com/us/studies/veterans/westlake-la>
+- [Veterans in Westlake, OH: 5.3% Are Veterans](veterans-westlake-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/westlake-oh>
+- [Veterans in Westmoreland County, PA: 7.3% Are Veterans](veterans-westmoreland-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/westmoreland-county-pa>
+- [Veterans in Weston, WI: 6.4% Are Veterans](veterans-weston-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/weston-wi>
+- [Veterans in Westover, WV: 8.4% Are Veterans](veterans-westover-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/westover-wv>
+- [Veterans in Westwood Lakes, FL: 0.8% Are Veterans](veterans-westwood-lakes-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/westwood-lakes-fl>
+- [Veterans in Wexford County, MI: 8.9% Are Veterans](veterans-wexford-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/wexford-county-mi>
+- [Veterans in Wheat Ridge, CO: 6.8% Are Veterans](veterans-wheat-ridge-co.md) — source: <https://www.aptologia.com/us/studies/veterans/wheat-ridge-co>
+- [Veterans in Wheatland, CA: 19.2% Are Veterans](veterans-wheatland-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/wheatland-ca>
+- [Veterans in Wheaton, IL: 2.8% Are Veterans](veterans-wheaton-il.md) — source: <https://www.aptologia.com/us/studies/veterans/wheaton-il>
+- [Veterans in Wheeler County, GA: 8.3% Are Veterans](veterans-wheeler-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/wheeler-county-ga>
+- [Veterans in White Bear Lake, MN: 4.7% Are Veterans](veterans-white-bear-lake-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/white-bear-lake-mn>
+- [Veterans in White County, AR: 7.4% Are Veterans](veterans-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/white-county-ar>
+- [Veterans in White County, IL: 8.5% Are Veterans](veterans-white-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/white-county-il>
+- [Veterans in White County, IN: 7.7% Are Veterans](veterans-white-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/white-county-in>
+- [Veterans in Whitefish Bay, WI: 2.3% Are Veterans](veterans-whitefish-bay-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/whitefish-bay-wi>
+- [Veterans in Whitehall, PA: 4.3% Are Veterans](veterans-whitehall-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/whitehall-pa>
+- [Veterans in Whitehall, WI: 3.4% Are Veterans](veterans-whitehall-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/whitehall-wi>
+- [Veterans in Whitehorn Cove, OK: 12.2% Are Veterans](veterans-whitehorn-cove-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/whitehorn-cove-ok>
+- [Veterans in Whiteriver, AZ: 2.5% Are Veterans](veterans-whiteriver-az.md) — source: <https://www.aptologia.com/us/studies/veterans/whiteriver-az>
+- [Veterans in Whitley County, IN: 7.5% Are Veterans](veterans-whitley-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/whitley-county-in>
+- [Veterans in Whitman County, WA: 4.2% Are Veterans](veterans-whitman-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/whitman-county-wa>
+- [Veterans in Whitney, NV: 6.0% Are Veterans](veterans-whitney-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/whitney-nv>
+- [Veterans in Wichita, KS: 6.5% Are Veterans](veterans-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/wichita-ks>
+- [Veterans in Wilcox County, AL: 5.5% Are Veterans](veterans-wilcox-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/wilcox-county-al>
+- [Veterans in Wildwood, MO: 5.5% Are Veterans](veterans-wildwood-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/wildwood-mo>
+- [Veterans in Wilkes County, GA: 7.1% Are Veterans](veterans-wilkes-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/wilkes-county-ga>
+- [Veterans in Will County, IL: 4.8% Are Veterans](veterans-will-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/will-county-il>
+- [Veterans in William Paterson University of New Jersey, NJ: 0.0% Are Veterans](veterans-william-paterson-university-of-new-jersey-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/william-paterson-university-of-new-jersey-nj>
+- [Veterans in Williamsburg city, VA: 6.4% Are Veterans](veterans-williamsburg-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/williamsburg-city-va>
+- [Veterans in Williamsburg County, SC: 4.7% Are Veterans](veterans-williamsburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/williamsburg-county-sc>
+- [Veterans in Williamson County, IL: 8.7% Are Veterans](veterans-williamson-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/williamson-county-il>
+- [Veterans in Williamson County, TX: 7.6% Are Veterans](veterans-williamson-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/williamson-county-tx>
+- [Veterans in Williamsport, PA: 6.0% Are Veterans](veterans-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/williamsport-pa>
+- [Veterans in Williamston, SC: 1.3% Are Veterans](veterans-williamston-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/williamston-sc>
+- [Veterans in Williamstown, VT: 3.9% Are Veterans](veterans-williamstown-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/williamstown-vt>
+- [Veterans in Willow Grove, PA: 4.7% Are Veterans](veterans-willow-grove-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/willow-grove-pa>
+- [Veterans in Wilton, ME: 13.0% Are Veterans](veterans-wilton-me.md) — source: <https://www.aptologia.com/us/studies/veterans/wilton-me>
+- [Veterans in Winchester city, VA: 4.6% Are Veterans](veterans-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/winchester-city-va>
+- [Veterans in Winder, GA: 6.1% Are Veterans](veterans-winder-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/winder-ga>
+- [Veterans in Windham County, VT: 6.2% Are Veterans](veterans-windham-county-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/windham-county-vt>
+- [Veterans in Windsor, CO: 6.9% Are Veterans](veterans-windsor-co.md) — source: <https://www.aptologia.com/us/studies/veterans/windsor-co>
+- [Veterans in Windsor County, VT: 7.0% Are Veterans](veterans-windsor-county-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/windsor-county-vt>
+- [Veterans in Windsor Heights, IA: 11.4% Are Veterans](veterans-windsor-heights-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/windsor-heights-ia>
+- [Veterans in Windsor, VT: 3.0% Are Veterans](veterans-windsor-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/windsor-vt>
+- [Veterans in Wingate, NC: 1.4% Are Veterans](veterans-wingate-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/wingate-nc>
+- [Veterans in Winnemucca, NV: 6.2% Are Veterans](veterans-winnemucca-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/winnemucca-nv>
+- [Veterans in Winona County, MN: 5.8% Are Veterans](veterans-winona-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/winona-county-mn>
+- [Veterans in Winslow, ME: 12.8% Are Veterans](veterans-winslow-me.md) — source: <https://www.aptologia.com/us/studies/veterans/winslow-me>
+- [Veterans in Winsted, CT: 10.0% Are Veterans](veterans-winsted-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/winsted-ct>
+- [Veterans in Winston County, AL: 5.5% Are Veterans](veterans-winston-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/winston-county-al>
+- [Veterans in Wirt County, WV: 9.5% Are Veterans](veterans-wirt-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/wirt-county-wv>
+- [Veterans in Wisconsin Dells, WI: 11.0% Are Veterans](veterans-wisconsin-dells-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/wisconsin-dells-wi>
+- [Veterans in Wisconsin Rapids, WI: 8.4% Are Veterans](veterans-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/wisconsin-rapids-wi>
+- [Veterans in Wise County, VA: 7.0% Are Veterans](veterans-wise-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/wise-county-va>
+- [Veterans in Wolfdale, PA: 14.7% Are Veterans](veterans-wolfdale-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/wolfdale-pa>
+- [Veterans in Wood County, OH: 5.7% Are Veterans](veterans-wood-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/wood-county-oh>
+- [Veterans in Wood County, TX: 11.5% Are Veterans](veterans-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/wood-county-tx>
+- [Veterans in Wood County, WV: 8.3% Are Veterans](veterans-wood-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/wood-county-wv>
+- [Veterans in Woodburn, OR: 6.8% Are Veterans](veterans-woodburn-or.md) — source: <https://www.aptologia.com/us/studies/veterans/woodburn-or>
+- [Veterans in Woodcliff Lake, NJ: 0.6% Are Veterans](veterans-woodcliff-lake-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/woodcliff-lake-nj>
+- [Veterans in Woodford County, IL: 6.3% Are Veterans](veterans-woodford-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/woodford-county-il>
+- [Veterans in Woodlawn CDP (Baltimore County), MD: 5.2% Are Veterans](veterans-woodlawn-cdp-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/woodlawn-cdp-baltimore-county-md>
+- [Veterans in Woodlawn CDP (Fairfax County), VA: 6.8% Are Veterans](veterans-woodlawn-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/woodlawn-cdp-fairfax-county-va>
+- [Veterans in Woodlawn CDP (Prince George's County), MD: 1.4% Are Veterans](veterans-woodlawn-cdp-prince-georges-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/woodlawn-cdp-prince-georges-county-md>
+- [Veterans in Woodridge, IL: 4.1% Are Veterans](veterans-woodridge-il.md) — source: <https://www.aptologia.com/us/studies/veterans/woodridge-il>
+- [Veterans in Woods County, OK: 5.0% Are Veterans](veterans-woods-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/woods-county-ok>
+- [Veterans in Woodstock, GA: 5.3% Are Veterans](veterans-woodstock-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/woodstock-ga>
+- [Veterans in Woodsville, NH: 0.9% Are Veterans](veterans-woodsville-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/woodsville-nh>
+- [Veterans in Woodward County, OK: 5.7% Are Veterans](veterans-woodward-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/woodward-county-ok>
+- [Veterans in Woodward, OK: 5.4% Are Veterans](veterans-woodward-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/woodward-ok>
+- [Veterans in Wooster, OH: 5.7% Are Veterans](veterans-wooster-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/wooster-oh>
+- [Veterans in Worth County, IA: 9.1% Are Veterans](veterans-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/worth-county-ia>
+- [Veterans in Wright County, MO: 12.6% Are Veterans](veterans-wright-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/wright-county-mo>
+- [Veterans in Wyandotte County, KS: 5.3% Are Veterans](veterans-wyandotte-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/wyandotte-county-ks>
+- [Veterans in Wymore, NE: 10.4% Are Veterans](veterans-wymore-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/wymore-ne>
+- [Veterans in Yakima, WA: 6.1% Are Veterans](veterans-yakima-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/yakima-wa>
+- [Veterans in Yankton County, SD: 7.5% Are Veterans](veterans-yankton-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/yankton-county-sd>
+- [Veterans in Yates County, NY: 7.0% Are Veterans](veterans-yates-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/yates-county-ny>
+- [Veterans in Yellow Medicine County, MN: 7.6% Are Veterans](veterans-yellow-medicine-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/yellow-medicine-county-mn>
+- [Veterans in Yelm, WA: 18.6% Are Veterans](veterans-yelm-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/yelm-wa>
+- [Veterans in York County, ME: 8.7% Are Veterans](veterans-york-county-me.md) — source: <https://www.aptologia.com/us/studies/veterans/york-county-me>
+- [Veterans in York County, NE: 6.2% Are Veterans](veterans-york-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/york-county-ne>
+- [Veterans in York County, PA: 7.3% Are Veterans](veterans-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/york-county-pa>
+- [Veterans in York County, SC: 7.5% Are Veterans](veterans-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/york-county-sc>
+- [Veterans in York, PA: 4.7% Are Veterans](veterans-york-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/york-pa>
+- [Veterans in Young County, TX: 7.1% Are Veterans](veterans-young-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/young-county-tx>
+- [Veterans in Youngstown, OH: 6.2% Are Veterans](veterans-youngstown-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/youngstown-oh>
+- [Veterans in Ypsilanti, MI: 3.5% Are Veterans](veterans-ypsilanti-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/ypsilanti-mi>
+- [Veterans in Yukon-Koyukuk Census Area, AK: 7.5% Are Veterans](veterans-yukon-koyukuk-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/yukon-koyukuk-census-area-ak>
+- [Veterans in Zachary, LA: 5.2% Are Veterans](veterans-zachary-la.md) — source: <https://www.aptologia.com/us/studies/veterans/zachary-la>
+- [Veterans in Ziebach County, SD: 6.6% Are Veterans](veterans-ziebach-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/ziebach-county-sd>
+- [When People Leave for Work in ZIP Code 01020 (Chicopee, MA)](when-people-leave-for-work-01020.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01020>
+- [When People Leave for Work in ZIP Code 01089 (West Springfield, MA)](when-people-leave-for-work-01089.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01089>
+- [When People Leave for Work in ZIP Code 01201 (Pittsfield, MA)](when-people-leave-for-work-01201.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01201>
+- [When People Leave for Work in ZIP Code 01453 (Leominster, MA)](when-people-leave-for-work-01453.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01453>
+- [When People Leave for Work in ZIP Code 01604 (Worcester, MA)](when-people-leave-for-work-01604.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01604>
+- [When People Leave for Work in ZIP Code 01605 (Worcester, MA)](when-people-leave-for-work-01605.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01605>
+- [When People Leave for Work in ZIP Code 01702 (Framingham, MA)](when-people-leave-for-work-01702.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01702>
+- [When People Leave for Work in ZIP Code 01752 (Marlborough, MA)](when-people-leave-for-work-01752.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01752>
+- [When People Leave for Work in ZIP Code 01757 (Milford, MA)](when-people-leave-for-work-01757.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01757>
+- [When People Leave for Work in ZIP Code 01841 (Lawrence, MA)](when-people-leave-for-work-01841.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01841>
+- [When People Leave for Work in ZIP Code 01843 (Lawrence, MA)](when-people-leave-for-work-01843.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01843>
+- [When People Leave for Work in ZIP Code 01852 (Lowell, MA)](when-people-leave-for-work-01852.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01852>
+- [When People Leave for Work in ZIP Code 01854 (Lowell, MA)](when-people-leave-for-work-01854.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01854>
+- [When People Leave for Work in ZIP Code 01876 (Tewksbury, MA)](when-people-leave-for-work-01876.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01876>
+- [When People Leave for Work in ZIP Code 01915 (Beverly, MA)](when-people-leave-for-work-01915.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01915>
+- [When People Leave for Work in ZIP Code 01930 (Gloucester, MA)](when-people-leave-for-work-01930.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01930>
+- [When People Leave for Work in ZIP Code 01970 (Salem, MA)](when-people-leave-for-work-01970.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01970>
+- [When People Leave for Work in ZIP Code 02062 (Norwood, MA)](when-people-leave-for-work-02062.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02062>
+- [When People Leave for Work in ZIP Code 02072 (Stoughton, MA)](when-people-leave-for-work-02072.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02072>
+- [When People Leave for Work in ZIP Code 02115 (Boston, MA)](when-people-leave-for-work-02115.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02115>
+- [When People Leave for Work in ZIP Code 02121 (Dorchester, MA)](when-people-leave-for-work-02121.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02121>
+- [When People Leave for Work in ZIP Code 02127 (Boston, MA)](when-people-leave-for-work-02127.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02127>
+- [When People Leave for Work in ZIP Code 02128 (Boston, MA)](when-people-leave-for-work-02128.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02128>
+- [When People Leave for Work in ZIP Code 02130 (Jamaica Plain, MA)](when-people-leave-for-work-02130.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02130>
+- [When People Leave for Work in ZIP Code 02135 (Brighton, MA)](when-people-leave-for-work-02135.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02135>
+- [When People Leave for Work in ZIP Code 02139 (Cambridge, MA)](when-people-leave-for-work-02139.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02139>
+- [When People Leave for Work in ZIP Code 02148 (Malden, MA)](when-people-leave-for-work-02148.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02148>
+- [When People Leave for Work in ZIP Code 02169 (Quincy, MA)](when-people-leave-for-work-02169.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02169>
+- [When People Leave for Work in ZIP Code 02184 (Braintree, MA)](when-people-leave-for-work-02184.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02184>
+- [When People Leave for Work in ZIP Code 02186 (Milton, MA)](when-people-leave-for-work-02186.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02186>
+- [When People Leave for Work in ZIP Code 02301 (Brockton, MA)](when-people-leave-for-work-02301.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02301>
+- [When People Leave for Work in ZIP Code 02360 (Plymouth, MA)](when-people-leave-for-work-02360.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02360>
+- [When People Leave for Work in ZIP Code 02472 (Watertown, MA)](when-people-leave-for-work-02472.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02472>
+- [When People Leave for Work in ZIP Code 02804 (Ashaway, RI)](when-people-leave-for-work-02804.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02804>
+- [When People Leave for Work in ZIP Code 02809 (Bristol, RI)](when-people-leave-for-work-02809.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02809>
+- [When People Leave for Work in ZIP Code 02818 (East Greenwich, RI)](when-people-leave-for-work-02818.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02818>
+- [When People Leave for Work in ZIP Code 02832 (Hope Valley, RI)](when-people-leave-for-work-02832.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02832>
+- [When People Leave for Work in ZIP Code 02838 (Manville, RI)](when-people-leave-for-work-02838.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02838>
+- [When People Leave for Work in ZIP Code 02857 (North Scituate, RI)](when-people-leave-for-work-02857.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02857>
+- [When People Leave for Work in ZIP Code 02860 (Pawtucket, RI)](when-people-leave-for-work-02860.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02860>
+- [When People Leave for Work in ZIP Code 02874 (Saunderstown, RI)](when-people-leave-for-work-02874.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02874>
+- [When People Leave for Work in ZIP Code 02886 (Warwick, RI)](when-people-leave-for-work-02886.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02886>
+- [When People Leave for Work in ZIP Code 02888 (Warwick, RI)](when-people-leave-for-work-02888.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02888>
+- [When People Leave for Work in ZIP Code 02892 (West Kingston, RI)](when-people-leave-for-work-02892.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02892>
+- [When People Leave for Work in ZIP Code 02896 (North Smithfield, RI)](when-people-leave-for-work-02896.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02896>
+- [When People Leave for Work in ZIP Code 02898 (Wyoming, RI)](when-people-leave-for-work-02898.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02898>
+- [When People Leave for Work in ZIP Code 02906 (Providence, RI)](when-people-leave-for-work-02906.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02906>
+- [When People Leave for Work in ZIP Code 02907 (Providence, RI)](when-people-leave-for-work-02907.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02907>
+- [When People Leave for Work in ZIP Code 02910 (Cranston, RI)](when-people-leave-for-work-02910.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02910>
+- [When People Leave for Work in ZIP Code 02916 (Rumford, RI)](when-people-leave-for-work-02916.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02916>
+- [When People Leave for Work in ZIP Code 02917 (Smithfield, RI)](when-people-leave-for-work-02917.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02917>
+- [When People Leave for Work in ZIP Code 02921 (Cranston, RI)](when-people-leave-for-work-02921.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02921>
+- [When People Leave for Work in ZIP Code 03031 (Amherst, NH)](when-people-leave-for-work-03031.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03031>
+- [When People Leave for Work in ZIP Code 03049 (Hollis, NH)](when-people-leave-for-work-03049.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03049>
+- [When People Leave for Work in ZIP Code 03052 (Litchfield, NH)](when-people-leave-for-work-03052.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03052>
+- [When People Leave for Work in ZIP Code 03060 (Nashua, NH)](when-people-leave-for-work-03060.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03060>
+- [When People Leave for Work in ZIP Code 03063 (Nashua, NH)](when-people-leave-for-work-03063.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03063>
+- [When People Leave for Work in ZIP Code 03064 (Nashua, NH)](when-people-leave-for-work-03064.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03064>
+- [When People Leave for Work in ZIP Code 03070 (New Boston, NH)](when-people-leave-for-work-03070.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03070>
+- [When People Leave for Work in ZIP Code 03104 (Manchester, NH)](when-people-leave-for-work-03104.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03104>
+- [When People Leave for Work in ZIP Code 03110 (Bedford, NH)](when-people-leave-for-work-03110.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03110>
+- [When People Leave for Work in ZIP Code 03222 (Bristol, NH)](when-people-leave-for-work-03222.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03222>
+- [When People Leave for Work in ZIP Code 03229 (Contoocook, NH)](when-people-leave-for-work-03229.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03229>
+- [When People Leave for Work in ZIP Code 03235 (Franklin, NH)](when-people-leave-for-work-03235.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03235>
+- [When People Leave for Work in ZIP Code 03242 (Henniker, NH)](when-people-leave-for-work-03242.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03242>
+- [When People Leave for Work in ZIP Code 03275 (Suncook, NH)](when-people-leave-for-work-03275.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03275>
+- [When People Leave for Work in ZIP Code 03304 (Bow, NH)](when-people-leave-for-work-03304.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03304>
+- [When People Leave for Work in ZIP Code 03307 (Loudon, NH)](when-people-leave-for-work-03307.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03307>
+- [When People Leave for Work in ZIP Code 03446 (Swanzey, NH)](when-people-leave-for-work-03446.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03446>
+- [When People Leave for Work in ZIP Code 03461 (Rindge, NH)](when-people-leave-for-work-03461.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03461>
+- [When People Leave for Work in ZIP Code 03561 (Littleton, NH)](when-people-leave-for-work-03561.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03561>
+- [When People Leave for Work in ZIP Code 03766 (Lebanon, NH)](when-people-leave-for-work-03766.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03766>
+- [When People Leave for Work in ZIP Code 03824 (Durham, NH)](when-people-leave-for-work-03824.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03824>
+- [When People Leave for Work in ZIP Code 03825 (Barrington, NH)](when-people-leave-for-work-03825.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03825>
+- [When People Leave for Work in ZIP Code 03865 (Plaistow, NH)](when-people-leave-for-work-03865.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03865>
+- [When People Leave for Work in ZIP Code 03904 (Kittery, ME)](when-people-leave-for-work-03904.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03904>
+- [When People Leave for Work in ZIP Code 03908 (South Berwick, ME)](when-people-leave-for-work-03908.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03908>
+- [When People Leave for Work in ZIP Code 04005 (Biddeford, ME)](when-people-leave-for-work-04005.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04005>
+- [When People Leave for Work in ZIP Code 04039 (Gray, ME)](when-people-leave-for-work-04039.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04039>
+- [When People Leave for Work in ZIP Code 04062 (Windham, ME)](when-people-leave-for-work-04062.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04062>
+- [When People Leave for Work in ZIP Code 04074 (Scarborough, ME)](when-people-leave-for-work-04074.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04074>
+- [When People Leave for Work in ZIP Code 04084 (Standish, ME)](when-people-leave-for-work-04084.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04084>
+- [When People Leave for Work in ZIP Code 04086 (Topsham, ME)](when-people-leave-for-work-04086.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04086>
+- [When People Leave for Work in ZIP Code 04093 (Buxton, ME)](when-people-leave-for-work-04093.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04093>
+- [When People Leave for Work in ZIP Code 04101 (Portland, ME)](when-people-leave-for-work-04101.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04101>
+- [When People Leave for Work in ZIP Code 04105 (Falmouth, ME)](when-people-leave-for-work-04105.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04105>
+- [When People Leave for Work in ZIP Code 04106 (South Portland, ME)](when-people-leave-for-work-04106.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04106>
+- [When People Leave for Work in ZIP Code 04240 (Lewiston, ME)](when-people-leave-for-work-04240.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04240>
+- [When People Leave for Work in ZIP Code 04260 (New Gloucester, ME)](when-people-leave-for-work-04260.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04260>
+- [When People Leave for Work in ZIP Code 04268 (Norway, ME)](when-people-leave-for-work-04268.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04268>
+- [When People Leave for Work in ZIP Code 04274 (Poland, ME)](when-people-leave-for-work-04274.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04274>
+- [When People Leave for Work in ZIP Code 04330 (Augusta, ME)](when-people-leave-for-work-04330.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04330>
+- [When People Leave for Work in ZIP Code 04345 (Gardiner, ME)](when-people-leave-for-work-04345.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04345>
+- [When People Leave for Work in ZIP Code 04572 (Waldoboro, ME)](when-people-leave-for-work-04572.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04572>
+- [When People Leave for Work in ZIP Code 04938 (Farmington, ME)](when-people-leave-for-work-04938.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04938>
+- [When People Leave for Work in ZIP Code 04963 (Oakland, ME)](when-people-leave-for-work-04963.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04963>
+- [When People Leave for Work in ZIP Code 05091 (Woodstock, VT)](when-people-leave-for-work-05091.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05091>
+- [When People Leave for Work in ZIP Code 05101 (Bellows Falls, VT)](when-people-leave-for-work-05101.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05101>
+- [When People Leave for Work in ZIP Code 05156 (Springfield, VT)](when-people-leave-for-work-05156.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05156>
+- [When People Leave for Work in ZIP Code 05250 (Arlington, VT)](when-people-leave-for-work-05250.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05250>
+- [When People Leave for Work in ZIP Code 05257 (North Bennington, VT)](when-people-leave-for-work-05257.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05257>
+- [When People Leave for Work in ZIP Code 05403 (South Burlington, VT)](when-people-leave-for-work-05403.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05403>
+- [When People Leave for Work in ZIP Code 05408 (Burlington, VT)](when-people-leave-for-work-05408.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05408>
+- [When People Leave for Work in ZIP Code 05450 (Enosburg Falls, VT)](when-people-leave-for-work-05450.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05450>
+- [When People Leave for Work in ZIP Code 05452 (Essex Junction, VT)](when-people-leave-for-work-05452.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05452>
+- [When People Leave for Work in ZIP Code 05468 (Milton, VT)](when-people-leave-for-work-05468.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05468>
+- [When People Leave for Work in ZIP Code 05477 (Richmond, VT)](when-people-leave-for-work-05477.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05477>
+- [When People Leave for Work in ZIP Code 05489 (Underhill, VT)](when-people-leave-for-work-05489.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05489>
+- [When People Leave for Work in ZIP Code 05495 (Williston, VT)](when-people-leave-for-work-05495.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05495>
+- [When People Leave for Work in ZIP Code 05641 (Barre, VT)](when-people-leave-for-work-05641.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05641>
+- [When People Leave for Work in ZIP Code 05663 (Northfield, VT)](when-people-leave-for-work-05663.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05663>
+- [When People Leave for Work in ZIP Code 05673 (Waitsfield, VT)](when-people-leave-for-work-05673.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05673>
+- [When People Leave for Work in ZIP Code 05679 (Williamstown, VT)](when-people-leave-for-work-05679.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05679>
+- [When People Leave for Work in ZIP Code 05773 (Wallingford, VT)](when-people-leave-for-work-05773.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05773>
+- [When People Leave for Work in ZIP Code 05819 (Saint Johnsbury, VT)](when-people-leave-for-work-05819.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05819>
+- [When People Leave for Work in ZIP Code 05822 (Barton, VT)](when-people-leave-for-work-05822.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05822>
+- [When People Leave for Work in ZIP Code 05828 (Danville, VT)](when-people-leave-for-work-05828.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05828>
+- [When People Leave for Work in ZIP Code 05859 (North Troy, VT)](when-people-leave-for-work-05859.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05859>
+- [When People Leave for Work in ZIP Code 06002 (Bloomfield, CT)](when-people-leave-for-work-06002.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06002>
+- [When People Leave for Work in ZIP Code 06010 (Bristol, CT)](when-people-leave-for-work-06010.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06010>
+- [When People Leave for Work in ZIP Code 06032 (Farmington, CT)](when-people-leave-for-work-06032.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06032>
+- [When People Leave for Work in ZIP Code 06053 (New Britain, CT)](when-people-leave-for-work-06053.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06053>
+- [When People Leave for Work in ZIP Code 06067 (Rocky Hill, CT)](when-people-leave-for-work-06067.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06067>
+- [When People Leave for Work in ZIP Code 06082 (Enfield, CT)](when-people-leave-for-work-06082.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06082>
+- [When People Leave for Work in ZIP Code 06114 (Hartford, CT)](when-people-leave-for-work-06114.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06114>
+- [When People Leave for Work in ZIP Code 06118 (East Hartford, CT)](when-people-leave-for-work-06118.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06118>
+- [When People Leave for Work in ZIP Code 06340 (Groton, CT)](when-people-leave-for-work-06340.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06340>
+- [When People Leave for Work in ZIP Code 06401 (Ansonia, CT)](when-people-leave-for-work-06401.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06401>
+- [When People Leave for Work in ZIP Code 06405 (Branford, CT)](when-people-leave-for-work-06405.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06405>
+- [When People Leave for Work in ZIP Code 06460 (Milford, CT)](when-people-leave-for-work-06460.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06460>
+- [When People Leave for Work in ZIP Code 06484 (Shelton, CT)](when-people-leave-for-work-06484.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06484>
+- [When People Leave for Work in ZIP Code 06489 (Southington, CT)](when-people-leave-for-work-06489.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06489>
+- [When People Leave for Work in ZIP Code 06492 (Wallingford, CT)](when-people-leave-for-work-06492.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06492>
+- [When People Leave for Work in ZIP Code 06513 (New Haven, CT)](when-people-leave-for-work-06513.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06513>
+- [When People Leave for Work in ZIP Code 06518 (Hamden, CT)](when-people-leave-for-work-06518.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06518>
+- [When People Leave for Work in ZIP Code 06604 (Bridgeport, CT)](when-people-leave-for-work-06604.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06604>
+- [When People Leave for Work in ZIP Code 06605 (Bridgeport, CT)](when-people-leave-for-work-06605.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06605>
+- [When People Leave for Work in ZIP Code 06610 (Bridgeport, CT)](when-people-leave-for-work-06610.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06610>
+- [When People Leave for Work in ZIP Code 06611 (Trumbull, CT)](when-people-leave-for-work-06611.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06611>
+- [When People Leave for Work in ZIP Code 06614 (Stratford, CT)](when-people-leave-for-work-06614.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06614>
+- [When People Leave for Work in ZIP Code 06704 (Waterbury, CT)](when-people-leave-for-work-06704.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06704>
+- [When People Leave for Work in ZIP Code 06705 (Waterbury, CT)](when-people-leave-for-work-06705.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06705>
+- [When People Leave for Work in ZIP Code 06708 (Waterbury, CT)](when-people-leave-for-work-06708.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06708>
+- [When People Leave for Work in ZIP Code 06770 (Naugatuck, CT)](when-people-leave-for-work-06770.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06770>
+- [When People Leave for Work in ZIP Code 06776 (New Milford, CT)](when-people-leave-for-work-06776.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06776>
+- [When People Leave for Work in ZIP Code 06801 (Bethel, CT)](when-people-leave-for-work-06801.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06801>
+- [When People Leave for Work in ZIP Code 06804 (Brookfield, CT)](when-people-leave-for-work-06804.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06804>
+- [When People Leave for Work in ZIP Code 06810 (Danbury, CT)](when-people-leave-for-work-06810.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06810>
+- [When People Leave for Work in ZIP Code 06811 (Danbury, CT)](when-people-leave-for-work-06811.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06811>
+- [When People Leave for Work in ZIP Code 06850 (Norwalk, CT)](when-people-leave-for-work-06850.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06850>
+- [When People Leave for Work in ZIP Code 06851 (Norwalk, CT)](when-people-leave-for-work-06851.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06851>
+- [When People Leave for Work in ZIP Code 07003 (Bloomfield, NJ)](when-people-leave-for-work-07003.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07003>
+- [When People Leave for Work in ZIP Code 07032 (Kearny, NJ)](when-people-leave-for-work-07032.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07032>
+- [When People Leave for Work in ZIP Code 07036 (Linden, NJ)](when-people-leave-for-work-07036.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07036>
+- [When People Leave for Work in ZIP Code 07052 (West Orange, NJ)](when-people-leave-for-work-07052.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07052>
+- [When People Leave for Work in ZIP Code 07055 (Passaic, NJ)](when-people-leave-for-work-07055.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07055>
+- [When People Leave for Work in ZIP Code 07060 (Plainfield, NJ)](when-people-leave-for-work-07060.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07060>
+- [When People Leave for Work in ZIP Code 07087 (Union City, NJ)](when-people-leave-for-work-07087.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07087>
+- [When People Leave for Work in ZIP Code 07104 (Newark, NJ)](when-people-leave-for-work-07104.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07104>
+- [When People Leave for Work in ZIP Code 07111 (Irvington, NJ)](when-people-leave-for-work-07111.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07111>
+- [When People Leave for Work in ZIP Code 07302 (Jersey City, NJ)](when-people-leave-for-work-07302.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07302>
+- [When People Leave for Work in ZIP Code 07307 (Jersey City, NJ)](when-people-leave-for-work-07307.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07307>
+- [When People Leave for Work in ZIP Code 07470 (Wayne, NJ)](when-people-leave-for-work-07470.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07470>
+- [When People Leave for Work in ZIP Code 07740 (Long Branch, NJ)](when-people-leave-for-work-07740.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07740>
+- [When People Leave for Work in ZIP Code 08053 (Marlton, NJ)](when-people-leave-for-work-08053.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08053>
+- [When People Leave for Work in ZIP Code 08054 (Mount Laurel, NJ)](when-people-leave-for-work-08054.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08054>
+- [When People Leave for Work in ZIP Code 08094 (Williamstown, NJ)](when-people-leave-for-work-08094.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08094>
+- [When People Leave for Work in ZIP Code 08360 (Vineland, NJ)](when-people-leave-for-work-08360.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08360>
+- [When People Leave for Work in ZIP Code 08540 (Princeton, NJ)](when-people-leave-for-work-08540.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08540>
+- [When People Leave for Work in ZIP Code 08610 (Trenton, NJ)](when-people-leave-for-work-08610.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08610>
+- [When People Leave for Work in ZIP Code 08618 (Trenton, NJ)](when-people-leave-for-work-08618.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08618>
+- [When People Leave for Work in ZIP Code 08807 (Bridgewater, NJ)](when-people-leave-for-work-08807.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08807>
+- [When People Leave for Work in ZIP Code 08844 (Hillsborough, NJ)](when-people-leave-for-work-08844.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08844>
+- [When People Leave for Work in ZIP Code 08854 (Piscataway, NJ)](when-people-leave-for-work-08854.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08854>
+- [When People Leave for Work in ZIP Code 08861 (Perth Amboy, NJ)](when-people-leave-for-work-08861.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08861>
+- [When People Leave for Work in ZIP Code 08873 (Somerset, NJ)](when-people-leave-for-work-08873.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08873>
+- [When People Leave for Work in ZIP Code 08902 (North Brunswick, NJ)](when-people-leave-for-work-08902.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08902>
+- [When People Leave for Work in ZIP Code 10027 (New York, NY)](when-people-leave-for-work-10027.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/10027>
+- [When People Leave for Work in ZIP Code 10033 (New York, NY)](when-people-leave-for-work-10033.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/10033>
+- [When People Leave for Work in ZIP Code 10312 (Staten Island, NY)](when-people-leave-for-work-10312.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/10312>
+- [When People Leave for Work in ZIP Code 10469 (Bronx, NY)](when-people-leave-for-work-10469.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/10469>
+- [When People Leave for Work in ZIP Code 10472 (Bronx, NY)](when-people-leave-for-work-10472.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/10472>
+- [When People Leave for Work in ZIP Code 10950 (Monroe, NY)](when-people-leave-for-work-10950.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/10950>
+- [When People Leave for Work in ZIP Code 11203 (Brooklyn, NY)](when-people-leave-for-work-11203.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11203>
+- [When People Leave for Work in ZIP Code 11206 (Brooklyn, NY)](when-people-leave-for-work-11206.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11206>
+- [When People Leave for Work in ZIP Code 11208 (Brooklyn, NY)](when-people-leave-for-work-11208.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11208>
+- [When People Leave for Work in ZIP Code 11214 (Brooklyn, NY)](when-people-leave-for-work-11214.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11214>
+- [When People Leave for Work in ZIP Code 11215 (Brooklyn, NY)](when-people-leave-for-work-11215.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11215>
+- [When People Leave for Work in ZIP Code 11216 (Brooklyn, NY)](when-people-leave-for-work-11216.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11216>
+- [When People Leave for Work in ZIP Code 11220 (Brooklyn, NY)](when-people-leave-for-work-11220.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11220>
+- [When People Leave for Work in ZIP Code 11223 (Brooklyn, NY)](when-people-leave-for-work-11223.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11223>
+- [When People Leave for Work in ZIP Code 11226 (Brooklyn, NY)](when-people-leave-for-work-11226.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11226>
+- [When People Leave for Work in ZIP Code 11235 (Brooklyn, NY)](when-people-leave-for-work-11235.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11235>
+- [When People Leave for Work in ZIP Code 11432 (Jamaica, NY)](when-people-leave-for-work-11432.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11432>
+- [When People Leave for Work in ZIP Code 11434 (Jamaica, NY)](when-people-leave-for-work-11434.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11434>
+- [When People Leave for Work in ZIP Code 11550 (Hempstead, NY)](when-people-leave-for-work-11550.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11550>
+- [When People Leave for Work in ZIP Code 14580 (Webster, NY)](when-people-leave-for-work-14580.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/14580>
+- [When People Leave for Work in ZIP Code 14850 (Ithaca, NY)](when-people-leave-for-work-14850.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/14850>
+- [When People Leave for Work in ZIP Code 15068 (New Kensington, PA)](when-people-leave-for-work-15068.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/15068>
+- [When People Leave for Work in ZIP Code 15235 (Pittsburgh, PA)](when-people-leave-for-work-15235.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/15235>
+- [When People Leave for Work in ZIP Code 15317 (Canonsburg, PA)](when-people-leave-for-work-15317.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/15317>
+- [When People Leave for Work in ZIP Code 16066 (Cranberry Township, PA)](when-people-leave-for-work-16066.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/16066>
+- [When People Leave for Work in ZIP Code 17055 (Mechanicsburg, PA)](when-people-leave-for-work-17055.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/17055>
+- [When People Leave for Work in ZIP Code 17331 (Hanover, PA)](when-people-leave-for-work-17331.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/17331>
+- [When People Leave for Work in ZIP Code 17403 (York, PA)](when-people-leave-for-work-17403.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/17403>
+- [When People Leave for Work in ZIP Code 17543 (Lititz, PA)](when-people-leave-for-work-17543.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/17543>
+- [When People Leave for Work in ZIP Code 17601 (Lancaster, PA)](when-people-leave-for-work-17601.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/17601>
+- [When People Leave for Work in ZIP Code 17701 (Williamsport, PA)](when-people-leave-for-work-17701.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/17701>
+- [When People Leave for Work in ZIP Code 18966 (Southampton, PA)](when-people-leave-for-work-18966.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/18966>
+- [When People Leave for Work in ZIP Code 19020 (Bensalem, PA)](when-people-leave-for-work-19020.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19020>
+- [When People Leave for Work in ZIP Code 19063 (Media, PA)](when-people-leave-for-work-19063.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19063>
+- [When People Leave for Work in ZIP Code 19067 (Morrisville, PA)](when-people-leave-for-work-19067.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19067>
+- [When People Leave for Work in ZIP Code 19104 (Philadelphia, PA)](when-people-leave-for-work-19104.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19104>
+- [When People Leave for Work in ZIP Code 19111 (Philadelphia, PA)](when-people-leave-for-work-19111.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19111>
+- [When People Leave for Work in ZIP Code 19116 (Philadelphia, PA)](when-people-leave-for-work-19116.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19116>
+- [When People Leave for Work in ZIP Code 19121 (Philadelphia, PA)](when-people-leave-for-work-19121.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19121>
+- [When People Leave for Work in ZIP Code 19128 (Philadelphia, PA)](when-people-leave-for-work-19128.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19128>
+- [When People Leave for Work in ZIP Code 19134 (Philadelphia, PA)](when-people-leave-for-work-19134.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19134>
+- [When People Leave for Work in ZIP Code 19135 (Philadelphia, PA)](when-people-leave-for-work-19135.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19135>
+- [When People Leave for Work in ZIP Code 19143 (Philadelphia, PA)](when-people-leave-for-work-19143.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19143>
+- [When People Leave for Work in ZIP Code 19154 (Philadelphia, PA)](when-people-leave-for-work-19154.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19154>
+- [When People Leave for Work in ZIP Code 19320 (Coatesville, PA)](when-people-leave-for-work-19320.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19320>
+- [When People Leave for Work in ZIP Code 19335 (Downingtown, PA)](when-people-leave-for-work-19335.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19335>
+- [When People Leave for Work in ZIP Code 19380 (West Chester, PA)](when-people-leave-for-work-19380.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19380>
+- [When People Leave for Work in ZIP Code 19426 (Collegeville, PA)](when-people-leave-for-work-19426.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19426>
+- [When People Leave for Work in ZIP Code 19460 (Phoenixville, PA)](when-people-leave-for-work-19460.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19460>
+- [When People Leave for Work in ZIP Code 19703 (Claymont, DE)](when-people-leave-for-work-19703.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19703>
+- [When People Leave for Work in ZIP Code 19707 (Hockessin, DE)](when-people-leave-for-work-19707.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19707>
+- [When People Leave for Work in ZIP Code 19804 (Wilmington, DE)](when-people-leave-for-work-19804.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19804>
+- [When People Leave for Work in ZIP Code 19805 (Wilmington, DE)](when-people-leave-for-work-19805.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19805>
+- [When People Leave for Work in ZIP Code 19943 (Felton, DE)](when-people-leave-for-work-19943.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19943>
+- [When People Leave for Work in ZIP Code 19946 (Frederica, DE)](when-people-leave-for-work-19946.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19946>
+- [When People Leave for Work in ZIP Code 19950 (Greenwood, DE)](when-people-leave-for-work-19950.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19950>
+- [When People Leave for Work in ZIP Code 19953 (Hartly, DE)](when-people-leave-for-work-19953.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19953>
+- [When People Leave for Work in ZIP Code 19954 (Houston, DE)](when-people-leave-for-work-19954.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19954>
+- [When People Leave for Work in ZIP Code 19963 (Milford, DE)](when-people-leave-for-work-19963.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19963>
+- [When People Leave for Work in ZIP Code 19968 (Milton, DE)](when-people-leave-for-work-19968.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19968>
+- [When People Leave for Work in ZIP Code 19973 (Seaford, DE)](when-people-leave-for-work-19973.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19973>
+- [When People Leave for Work in ZIP Code 20001 (Washington, DC)](when-people-leave-for-work-20001.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20001>
+- [When People Leave for Work in ZIP Code 20004 (Washington, DC)](when-people-leave-for-work-20004.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20004>
+- [When People Leave for Work in ZIP Code 20011 (Washington, DC)](when-people-leave-for-work-20011.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20011>
+- [When People Leave for Work in ZIP Code 20016 (Washington, DC)](when-people-leave-for-work-20016.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20016>
+- [When People Leave for Work in ZIP Code 20018 (Washington, DC)](when-people-leave-for-work-20018.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20018>
+- [When People Leave for Work in ZIP Code 20024 (Washington, DC)](when-people-leave-for-work-20024.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20024>
+- [When People Leave for Work in ZIP Code 20052 (Washington, DC)](when-people-leave-for-work-20052.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20052>
+- [When People Leave for Work in ZIP Code 20105 (Aldie, VA)](when-people-leave-for-work-20105.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20105>
+- [When People Leave for Work in ZIP Code 20109 (Manassas, VA)](when-people-leave-for-work-20109.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20109>
+- [When People Leave for Work in ZIP Code 20164 (Sterling, VA)](when-people-leave-for-work-20164.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20164>
+- [When People Leave for Work in ZIP Code 20171 (Herndon, VA)](when-people-leave-for-work-20171.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20171>
+- [When People Leave for Work in ZIP Code 20176 (Leesburg, VA)](when-people-leave-for-work-20176.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20176>
+- [When People Leave for Work in ZIP Code 20721 (Bowie, MD)](when-people-leave-for-work-20721.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20721>
+- [When People Leave for Work in ZIP Code 20735 (Clinton, MD)](when-people-leave-for-work-20735.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20735>
+- [When People Leave for Work in ZIP Code 20774 (Upper Marlboro, MD)](when-people-leave-for-work-20774.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20774>
+- [When People Leave for Work in ZIP Code 20782 (Hyattsville, MD)](when-people-leave-for-work-20782.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20782>
+- [When People Leave for Work in ZIP Code 20784 (Hyattsville, MD)](when-people-leave-for-work-20784.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20784>
+- [When People Leave for Work in ZIP Code 20785 (Hyattsville, MD)](when-people-leave-for-work-20785.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20785>
+- [When People Leave for Work in ZIP Code 20817 (Bethesda, MD)](when-people-leave-for-work-20817.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20817>
+- [When People Leave for Work in ZIP Code 20854 (Potomac, MD)](when-people-leave-for-work-20854.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20854>
+- [When People Leave for Work in ZIP Code 20874 (Germantown, MD)](when-people-leave-for-work-20874.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20874>
+- [When People Leave for Work in ZIP Code 20878 (Gaithersburg, MD)](when-people-leave-for-work-20878.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20878>
+- [When People Leave for Work in ZIP Code 20902 (Silver Spring, MD)](when-people-leave-for-work-20902.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20902>
+- [When People Leave for Work in ZIP Code 20904 (Silver Spring, MD)](when-people-leave-for-work-20904.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20904>
+- [When People Leave for Work in ZIP Code 20910 (Silver Spring, MD)](when-people-leave-for-work-20910.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20910>
+- [When People Leave for Work in ZIP Code 21009 (Abingdon, MD)](when-people-leave-for-work-21009.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21009>
+- [When People Leave for Work in ZIP Code 21042 (Ellicott City, MD)](when-people-leave-for-work-21042.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21042>
+- [When People Leave for Work in ZIP Code 21113 (Odenton, MD)](when-people-leave-for-work-21113.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21113>
+- [When People Leave for Work in ZIP Code 21136 (Reisterstown, MD)](when-people-leave-for-work-21136.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21136>
+- [When People Leave for Work in ZIP Code 21208 (Pikesville, MD)](when-people-leave-for-work-21208.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21208>
+- [When People Leave for Work in ZIP Code 21212 (Baltimore, MD)](when-people-leave-for-work-21212.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21212>
+- [When People Leave for Work in ZIP Code 21218 (Baltimore, MD)](when-people-leave-for-work-21218.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21218>
+- [When People Leave for Work in ZIP Code 21220 (Middle River, MD)](when-people-leave-for-work-21220.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21220>
+- [When People Leave for Work in ZIP Code 21222 (Dundalk, MD)](when-people-leave-for-work-21222.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21222>
+- [When People Leave for Work in ZIP Code 21227 (Halethorpe, MD)](when-people-leave-for-work-21227.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21227>
+- [When People Leave for Work in ZIP Code 21228 (Catonsville, MD)](when-people-leave-for-work-21228.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21228>
+- [When People Leave for Work in ZIP Code 21230 (Baltimore, MD)](when-people-leave-for-work-21230.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21230>
+- [When People Leave for Work in ZIP Code 21244 (Windsor Mill, MD)](when-people-leave-for-work-21244.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21244>
+- [When People Leave for Work in ZIP Code 21703 (Frederick, MD)](when-people-leave-for-work-21703.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21703>
+- [When People Leave for Work in ZIP Code 22003 (Annandale, VA)](when-people-leave-for-work-22003.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22003>
+- [When People Leave for Work in ZIP Code 22015 (Burke, VA)](when-people-leave-for-work-22015.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22015>
+- [When People Leave for Work in ZIP Code 22030 (Fairfax, VA)](when-people-leave-for-work-22030.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22030>
+- [When People Leave for Work in ZIP Code 22031 (Fairfax, VA)](when-people-leave-for-work-22031.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22031>
+- [When People Leave for Work in ZIP Code 22042 (Falls Church, VA)](when-people-leave-for-work-22042.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22042>
+- [When People Leave for Work in ZIP Code 22192 (Woodbridge, VA)](when-people-leave-for-work-22192.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22192>
+- [When People Leave for Work in ZIP Code 22201 (Arlington, VA)](when-people-leave-for-work-22201.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22201>
+- [When People Leave for Work in ZIP Code 22314 (Alexandria, VA)](when-people-leave-for-work-22314.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22314>
+- [When People Leave for Work in ZIP Code 22801 (Harrisonburg, VA)](when-people-leave-for-work-22801.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22801>
+- [When People Leave for Work in ZIP Code 23223 (Richmond, VA)](when-people-leave-for-work-23223.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23223>
+- [When People Leave for Work in ZIP Code 23321 (Chesapeake, VA)](when-people-leave-for-work-23321.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23321>
+- [When People Leave for Work in ZIP Code 23435 (Suffolk, VA)](when-people-leave-for-work-23435.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23435>
+- [When People Leave for Work in ZIP Code 23451 (Virginia Beach, VA)](when-people-leave-for-work-23451.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23451>
+- [When People Leave for Work in ZIP Code 23462 (Virginia Beach, VA)](when-people-leave-for-work-23462.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23462>
+- [When People Leave for Work in ZIP Code 23464 (Virginia Beach, VA)](when-people-leave-for-work-23464.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23464>
+- [When People Leave for Work in ZIP Code 23602 (Newport News, VA)](when-people-leave-for-work-23602.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23602>
+- [When People Leave for Work in ZIP Code 23666 (Hampton, VA)](when-people-leave-for-work-23666.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23666>
+- [When People Leave for Work in ZIP Code 23803 (Petersburg, VA)](when-people-leave-for-work-23803.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23803>
+- [When People Leave for Work in ZIP Code 24502 (Lynchburg, VA)](when-people-leave-for-work-24502.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/24502>
+- [When People Leave for Work in ZIP Code 25064 (Dunbar, WV)](when-people-leave-for-work-25064.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25064>
+- [When People Leave for Work in ZIP Code 25071 (Elkview, WV)](when-people-leave-for-work-25071.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25071>
+- [When People Leave for Work in ZIP Code 25213 (Winfield, WV)](when-people-leave-for-work-25213.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25213>
+- [When People Leave for Work in ZIP Code 25271 (Ripley, WV)](when-people-leave-for-work-25271.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25271>
+- [When People Leave for Work in ZIP Code 25302 (Charleston, WV)](when-people-leave-for-work-25302.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25302>
+- [When People Leave for Work in ZIP Code 25303 (South Charleston, WV)](when-people-leave-for-work-25303.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25303>
+- [When People Leave for Work in ZIP Code 25311 (Charleston, WV)](when-people-leave-for-work-25311.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25311>
+- [When People Leave for Work in ZIP Code 25401 (Martinsburg, WV)](when-people-leave-for-work-25401.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25401>
+- [When People Leave for Work in ZIP Code 25404 (Martinsburg, WV)](when-people-leave-for-work-25404.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25404>
+- [When People Leave for Work in ZIP Code 25427 (Hedgesville, WV)](when-people-leave-for-work-25427.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25427>
+- [When People Leave for Work in ZIP Code 25428 (Inwood, WV)](when-people-leave-for-work-25428.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25428>
+- [When People Leave for Work in ZIP Code 25443 (Shepherdstown, WV)](when-people-leave-for-work-25443.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25443>
+- [When People Leave for Work in ZIP Code 25504 (Barboursville, WV)](when-people-leave-for-work-25504.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25504>
+- [When People Leave for Work in ZIP Code 25508 (Chapmanville, WV)](when-people-leave-for-work-25508.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25508>
+- [When People Leave for Work in ZIP Code 25541 (Milton, WV)](when-people-leave-for-work-25541.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25541>
+- [When People Leave for Work in ZIP Code 25704 (Huntington, WV)](when-people-leave-for-work-25704.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25704>
