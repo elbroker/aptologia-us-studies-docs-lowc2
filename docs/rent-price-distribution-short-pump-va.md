@@ -1,0 +1,116 @@
+---
+title: "Rent Price Distribution in Short Pump, VA: 35.8% Pay $2,000 or More"
+description: "In Short Pump, VA, 35.8% of renters pay $2,000 or more a month. That is 11.5 percentage points above the U.S. share (24.3%). It also stands out on…"
+---
+
+# Rent Price Distribution in Short Pump, VA: 35.8% Pay $2,000 or More
+
+In Short Pump, VA, 35.8% of renters pay $2,000 or more a month. That is 11.5 percentage points above the U.S. share (24.3%). It also stands out on…
+
+## Rent Price Distribution in Short Pump, VA
+
+In Short Pump, VA, 35.8% of renters pay $2,000 or more a month. That is 11.5 percentage points above the U.S. share (24.3%).
+
+It also stands out on “$1,500–$1,999”: 46.2%, against 21.1% nationwide.
+
+Short Pump has the 78th highest share of 190 Virginia cities and towns.
+
+## How it compares
+
+Short Pump 35.8% Henrico County 20.3% Virginia 29.5% United States 24.3%
+
+## The full picture in Short Pump
+
+The dark line marks the U.S. share.
+
+Under $500 0.2% $500–$999 0.4% $1,000–$1,499 17.4% $1,500–$1,999 46.2% $2,000–$2,499 21.8% $2,500–$2,999 8.7% $3,000 or more 5.3% Group Renter homes Share Virginia U.S.
+
+Under $500 8 0.2% 5.0% 6.3%
+
+$500–$999 17 0.4% 16.1% 20.2%
+
+$1,000–$1,499 831 17.4% 25.0% 28.1%
+
+$1,500–$1,999 2,204 46.2% 24.4% 21.1%
+
+$2,000–$2,499 1,040 21.8% 15.5% 12.0%
+
+$2,500–$2,999 415 8.7% 6.9% 5.5%
+
+$3,000 or more 253 5.3% 7.0% 6.8%
+
+## Where Short Pump falls among Virginia cities and towns
+
+Each bar counts Virginia cities and towns. The purple bar is where Short Pump falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 318 Virginia cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of renters paying $2,000 or more (correlation 0.87). Short Pump's median household income is $138,845. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 51.4%. It is 35.8%.
+
+↑ Share of renters paying $2,000 or more (0.0% to 100.0%) Median household income ($31,943 to $246,058) → Each dot is one of the Virginia cities and towns; 159 of 318 are drawn. The purple dot is Short Pump. Two things moving together does not mean one causes the other.
+
+## Short Pump's statistical twins
+
+We compared Short Pump with 378 other Virginia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Innsbrook.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Short Pump 29,026 35.8%
+
+Innsbrook 8,578 15.6%
+
+Leesburg 49,171 58.3%
+
+Ashburn 46,026 76.9%
+
+Reston 64,414 62.8%
+
+Midlothian 19,120 23.8%
+
+## What else is unusual about Short Pump
+
+Measure Short Pump Against U.S. cities and towns
+
+Share of adults with a bachelor's degree 75.1% higher than about 98%
+
+Share of households with only a smartphone 0.6% lower than about 97%
+
+Share of homes in buildings with 10 or more units 30.4% higher than about 97%
+
+Share of workers in management, science and arts 66.5% higher than about 96%
+
+Share of households that moved in since 2020 37.2% higher than about 95%
+
+Share of homeowners spending 30% or more on housing 10.5% lower than about 95%
+
+## Highest and lowest in Henrico County
+
+City or town Share of renters paying $2,000 or more
+
+Glen Allen 39.3%
+
+Short Pump 35.8%
+
+Tuckahoe 23.8%
+
+Laurel 22.1%
+
+Innsbrook 15.6%
+
+Dumbarton 9.9%
+
+East Highland Park 6.4%
+
+Highland Springs 4.8%
+
+Sandston 2.5%
+
+Montrose 1.1%
+
+11 cities and towns in Henrico County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/short-pump-va](https://www.aptologia.com/us/studies/rent-price-distribution/short-pump-va)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

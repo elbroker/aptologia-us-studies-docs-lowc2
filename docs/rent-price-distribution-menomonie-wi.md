@@ -1,0 +1,84 @@
+---
+title: "Rent Price Distribution in Menomonie, WI: 3.9% Pay $2,000 or More"
+description: "In Menomonie, WI, 3.9% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 45.5%…"
+---
+
+# Rent Price Distribution in Menomonie, WI: 3.9% Pay $2,000 or More
+
+In Menomonie, WI, 3.9% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 45.5%…
+
+## Rent Price Distribution in Menomonie, WI
+
+In Menomonie, WI, 3.9% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$500–$999”: 45.5%, against 20.2% nationwide.
+
+Menomonie has the 86th highest share of 171 Wisconsin cities and towns.
+
+## How it compares
+
+Menomonie 3.9% Dunn County 3.6% Wisconsin 6.7% United States 24.3%
+
+## The full picture in Menomonie
+
+The dark line marks the U.S. share.
+
+Under $500 7.9% $500–$999 45.5% $1,000–$1,499 29.3% $1,500–$1,999 13.3% $2,000–$2,499 2.8% $2,500–$2,999 0.4% $3,000 or more 0.8% Group Renter homes Share Wisconsin U.S.
+
+Under $500 290 7.9% 6.5% 6.3%
+
+$500–$999 1,666 45.5% 35.5% 20.2%
+
+$1,000–$1,499 1,072 29.3% 37.1% 28.1%
+
+$1,500–$1,999 488 13.3% 14.3% 21.1%
+
+$2,000–$2,499 101 2.8% 4.0% 12.0%
+
+$2,500–$2,999 14 0.4% 1.2% 5.5%
+
+$3,000 or more 29 0.8% 1.5% 6.8%
+
+## Where Menomonie falls among Wisconsin cities and towns
+
+Each bar counts Wisconsin cities and towns. The purple bar is where Menomonie falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 349 Wisconsin cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.66). Menomonie's share of households earning $200,000 or more is 3.9%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 2.2%. It is 3.9%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 41.3%) Share of households earning $200,000 or more (0.0% to 35.6%) → Each dot is one of the Wisconsin cities and towns; 175 of 349 are drawn. The purple dot is Menomonie. Two things moving together does not mean one causes the other.
+
+## Menomonie's statistical twins
+
+We compared Menomonie with 395 other Wisconsin cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is La Crosse.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Menomonie 16,539 3.9%
+
+La Crosse 51,356 8.1%
+
+Platteville 11,499 1.1%
+
+Whitewater 15,807 6.1%
+
+Eau Claire 70,322 3.6%
+
+Stevens Point 25,785 2.7%
+
+## What else is unusual about Menomonie
+
+Measure Menomonie Against U.S. cities and towns
+
+Median age 26.1 years lower than about 97%
+
+Share of households that rent 59.6% higher than about 97%
+
+Share of households that moved in since 2020 38.7% higher than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/menomonie-wi](https://www.aptologia.com/us/studies/rent-price-distribution/menomonie-wi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

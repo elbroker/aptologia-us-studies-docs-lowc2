@@ -1,0 +1,100 @@
+---
+title: "Rent Price Distribution in Trempealeau County, WI: 1.0% Pay $2,000 or More"
+description: "In Trempealeau County, WI, 1.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999"
+---
+
+# Rent Price Distribution in Trempealeau County, WI: 1.0% Pay $2,000 or More
+
+In Trempealeau County, WI, 1.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”…
+
+## Rent Price Distribution in Trempealeau County, WI
+
+In Trempealeau County, WI, 1.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$500–$999”: 46.1%, against 20.2% nationwide.
+
+Trempealeau County has the 14th lowest share of 68 Wisconsin counties.
+
+## How it compares
+
+Trempealeau County 1.0% Wisconsin 6.7% United States 24.3%
+
+## The full picture in Trempealeau County
+
+The dark line marks the U.S. share.
+
+Under $500 9.2% $500–$999 46.1% $1,000–$1,499 34.1% $1,500–$1,999 9.6% $2,000–$2,499 0.3% $2,500–$2,999 0.1% $3,000 or more 0.5% Group Renter homes Share Wisconsin U.S.
+
+Under $500 274 9.2% 6.5% 6.3%
+
+$500–$999 1,378 46.1% 35.5% 20.2%
+
+$1,000–$1,499 1,020 34.1% 37.1% 28.1%
+
+$1,500–$1,999 286 9.6% 14.3% 21.1%
+
+$2,000–$2,499 9 0.3% 4.0% 12.0%
+
+$2,500–$2,999 4 0.1% 1.2% 5.5%
+
+$3,000 or more 16 0.5% 1.5% 6.8%
+
+## Where Trempealeau County falls among Wisconsin counties
+
+Each bar counts Wisconsin counties. The purple bar is where Trempealeau County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 72 Wisconsin counties with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.81). Trempealeau County's share of households earning $200,000 or more is 6.8%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 3.0%. It is 1.0%.
+
+↑ Share of renters paying $2,000 or more (0.0% to 15.5%) Share of households earning $200,000 or more (2.9% to 18.8%) → Each dot is one of the Wisconsin counties. The purple dot is Trempealeau County. Two things moving together does not mean one causes the other.
+
+## Trempealeau County's statistical twins
+
+We compared Trempealeau County with 71 other Wisconsin counties across up to 35 measures of housing, income, work and daily life. The closest match is Chippewa County.
+
+County Residents Share of renters paying $2,000 or more
+
+Trempealeau County 30,839 1.0%
+
+Chippewa County 66,799 1.5%
+
+Taylor County 20,024 1.0%
+
+Dodge County 88,742 2.2%
+
+Sauk County 66,009 3.9%
+
+Barron County 46,797 1.8%
+
+## What else is unusual about Trempealeau County
+
+Measure Trempealeau County Against U.S. counties
+
+Share of commuters who leave before 6 a.m. 27.0% higher than about 95%
+
+## Cities and towns in Trempealeau County
+
+City or town Residents Share of renters paying $2,000 or more
+
+Arcadia 3,806 2.9%
+
+Trempealeau 1,864 0.0%
+
+Galesville 1,742 0.0%
+
+Osseo 1,687 1.8%
+
+Whitehall 1,555 0.0%
+
+Independence 1,462 0.0%
+
+Blair 1,254 0.0%
+
+Eleva 747 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/trempealeau-county-wi](https://www.aptologia.com/us/studies/rent-price-distribution/trempealeau-county-wi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

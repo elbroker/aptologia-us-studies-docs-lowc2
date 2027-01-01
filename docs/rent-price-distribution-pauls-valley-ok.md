@@ -1,0 +1,88 @@
+---
+title: "Rent Price Distribution in Pauls Valley, OK: 0.9% Pay $2,000 or More"
+description: "In Pauls Valley, OK, 0.9% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 54."
+---
+
+# Rent Price Distribution in Pauls Valley, OK: 0.9% Pay $2,000 or More
+
+In Pauls Valley, OK, 0.9% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 54.0%…
+
+## Rent Price Distribution in Pauls Valley, OK
+
+In Pauls Valley, OK, 0.9% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$500–$999”: 54.0%, against 20.2% nationwide.
+
+Pauls Valley has the 28th lowest share of 81 Oklahoma cities and towns.
+
+## How it compares
+
+Pauls Valley 0.9% Garvin County 1.4% Oklahoma 4.8% United States 24.3%
+
+## The full picture in Pauls Valley
+
+The dark line marks the U.S. share.
+
+Under $500 11.4% $500–$999 54.0% $1,000–$1,499 32.2% $1,500–$1,999 1.5% $2,000–$2,499 0.0% $2,500–$2,999 0.9% $3,000 or more 0.0% Group Renter homes Share Oklahoma U.S.
+
+Under $500 134 11.4% 8.2% 6.3%
+
+$500–$999 632 54.0% 40.5% 20.2%
+
+$1,000–$1,499 377 32.2% 35.3% 28.1%
+
+$1,500–$1,999 17 1.5% 11.1% 21.1%
+
+$2,000–$2,499 0 0.0% 2.9% 12.0%
+
+$2,500–$2,999 11 0.9% 0.8% 5.5%
+
+$3,000 or more 0 0.0% 1.1% 6.8%
+
+## Where Pauls Valley falls among Oklahoma cities and towns
+
+Each bar counts Oklahoma cities and towns. The purple bar is where Pauls Valley falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 197 Oklahoma cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.82). Pauls Valley's share of households earning $200,000 or more is 3.0%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 1.4%. It is 0.9%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 21.1%) Share of households earning $200,000 or more (0.0% to 20.5%) → Each dot is one of the Oklahoma cities and towns. The purple dot is Pauls Valley. Two things moving together does not mean one causes the other.
+
+## Pauls Valley's statistical twins
+
+We compared Pauls Valley with 236 other Oklahoma cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Seminole.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Pauls Valley 6,062 0.9%
+
+Seminole 7,194 1.4%
+
+Kingston 1,742 0.0%
+
+Lindsay 2,884 2.4%
+
+Davis 2,814 0.0%
+
+Sallisaw 8,605 1.5%
+
+## What else is unusual about Pauls Valley
+
+Measure Pauls Valley Against U.S. cities and towns
+
+Median home value $98,200 lower than about 96%
+
+Share of homeowners spending 30% or more on housing 10.9% lower than about 95%
+
+Share of homeowners with no mortgage 65.2% higher than about 95%
+
+Share of households with only a smartphone 23.4% higher than about 94%
+
+Share of workers in management, science and arts 19.9% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/pauls-valley-ok](https://www.aptologia.com/us/studies/rent-price-distribution/pauls-valley-ok)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
