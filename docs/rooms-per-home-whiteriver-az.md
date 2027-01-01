@@ -1,0 +1,120 @@
+---
+title: "Rooms per Home in Whiteriver, AZ: 0.6% Have 9 or More Rooms"
+description: "In Whiteriver, AZ, 0.6% of homes have nine or more rooms. That is less than half the U.S. share (12.5%). It also stands out on “4 rooms”: 29.4%, again"
+---
+
+# Rooms per Home in Whiteriver, AZ: 0.6% Have 9 or More Rooms
+
+In Whiteriver, AZ, 0.6% of homes have nine or more rooms. That is less than half the U.S. share (12.5%). It also stands out on “4 rooms”: 29.4%, against…
+
+## Rooms per Home in Whiteriver, AZ
+
+In Whiteriver, AZ, 0.6% of homes have nine or more rooms. That is less than half the U.S. share (12.5%).
+
+It also stands out on “4 rooms”: 29.4%, against 15.8% nationwide.
+
+It is lower than in about 97% of U.S. cities and towns.
+
+Whiteriver has the 25th lowest share of 211 Arizona cities and towns.
+
+## How it compares
+
+Whiteriver 0.6% Navajo County 5.2% Arizona 8.5% United States 12.5%
+
+## The full picture in Whiteriver
+
+The dark line marks the U.S. share.
+
+1–2 rooms 3.6% 3 rooms 4.5% 4 rooms 29.4% 5 rooms 31.9% 6 rooms 19.2% 7 rooms 7.6% 8 rooms 3.1% 9 or more 0.6% Group Homes Share Arizona U.S.
+
+1–2 rooms 57 3.6% 7.0% 5.8%
+
+3 rooms 71 4.5% 9.3% 9.2%
+
+4 rooms 460 29.4% 16.6% 15.8%
+
+5 rooms 498 31.9% 20.2% 18.4%
+
+6 rooms 300 19.2% 18.5% 17.4%
+
+7 rooms 119 7.6% 11.9% 11.9%
+
+8 rooms 48 3.1% 7.9% 9.0%
+
+9 or more 10 0.6% 8.5% 12.5%
+
+## Where Whiteriver falls among Arizona cities and towns
+
+Each bar counts Arizona cities and towns. The purple bar is where Whiteriver falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 202 Arizona cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with nine or more rooms (correlation 0.75). Whiteriver's median household income is $37,440. Going by that alone, you would expect its share of homes with nine or more rooms to be about 1.2%. It is 0.6%, close to what you would expect.
+
+↑ Share of homes with nine or more rooms (0.0% to 27.6%) Median household income ($26,490 to $147,165) → Each dot is one of the Arizona cities and towns. The purple dot is Whiteriver. Two things moving together does not mean one causes the other.
+
+## Whiteriver's statistical twins
+
+We compared Whiteriver with 206 other Arizona cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Cibecue.
+
+City or town Residents Share of homes with nine or more rooms
+
+Whiteriver 4,545 0.6%
+
+Cibecue 2,228 0.0%
+
+Fort Defiance 3,351 0.0%
+
+Canyon Day 1,182 0.0%
+
+San Carlos 4,973 1.9%
+
+Tuba City 7,960 1.0%
+
+## What else is unusual about Whiteriver
+
+Measure Whiteriver Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 16.7% lower than about 99%
+
+Share of homeowners with no mortgage 99.2% higher than about 99%
+
+Income gap between owners and renters 0.49 times lower than about 99%
+
+Share of households without internet 48.4% higher than about 99%
+
+Median home value $59,500 lower than about 99%
+
+Share of adults with a bachelor's degree 4.1% lower than about 99%
+
+## Highest and lowest in Navajo County
+
+City or town Share of homes with nine or more rooms
+
+Taylor 18.8%
+
+Linden 18.2%
+
+Joseph City 18.0%
+
+Snowflake 16.8%
+
+Holbrook 7.7%
+
+Pinetop-Lakeside 1.6%
+
+Dilkon 1.0%
+
+Whiteriver 0.6%
+
+Cibecue 0.0%
+
+North Fork 0.0%
+
+19 cities and towns in Navajo County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/whiteriver-az](https://www.aptologia.com/us/studies/rooms-per-home/whiteriver-az)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -28001,3 +28001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Rooms per Home in St. Louis city, MO: 6.9% Have 9 or More Rooms](rooms-per-home-st-louis-city-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-louis-city-mo>
 - [Rooms per Home in St. Louis, MO: 6.9% Have 9 or More Rooms](rooms-per-home-st-louis-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-louis-mo>
 - [Rooms per Home in St. Louis Park, MN: 14.1% Have 9 or More Rooms](rooms-per-home-st-louis-park-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-louis-park-mn>
+- [Rooms per Home in St. Maries, ID: 10.9% Have 9 or More Rooms](rooms-per-home-st-maries-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-maries-id>
+- [Rooms per Home in St. Mary Parish, LA: 8.1% Have 9 or More Rooms](rooms-per-home-st-mary-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-mary-parish-la>
+- [Rooms per Home in St. Paul, MN: 11.0% Have 9 or More Rooms](rooms-per-home-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-paul-mn>
+- [Rooms per Home in St. Paul, NE: 19.5% Have 9 or More Rooms](rooms-per-home-st-paul-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-paul-ne>
+- [Rooms per Home in St. Peters, MO: 13.6% Have 9 or More Rooms](rooms-per-home-st-peters-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-peters-mo>
+- [Rooms per Home in St. Tammany Parish, LA: 15.3% Have 9 or More Rooms](rooms-per-home-st-tammany-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/st-tammany-parish-la>
+- [Rooms per Home in Stafford County, KS: 17.7% Have 9 or More Rooms](rooms-per-home-stafford-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stafford-county-ks>
+- [Rooms per Home in Stafford County, VA: 37.3% Have 9 or More Rooms](rooms-per-home-stafford-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stafford-county-va>
+- [Rooms per Home in Stanton County, NE: 22.4% Have 9 or More Rooms](rooms-per-home-stanton-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stanton-county-ne>
+- [Rooms per Home in Star, ID: 15.3% Have 9 or More Rooms](rooms-per-home-star-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/star-id>
+- [Rooms per Home in Stark County, IL: 18.1% Have 9 or More Rooms](rooms-per-home-stark-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stark-county-il>
+- [Rooms per Home in Stark County, ND: 20.3% Have 9 or More Rooms](rooms-per-home-stark-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stark-county-nd>
+- [Rooms per Home in Statesboro, GA: 3.5% Have 9 or More Rooms](rooms-per-home-statesboro-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/statesboro-ga>
+- [Rooms per Home in Staunton, VA: 12.4% Have 9 or More Rooms](rooms-per-home-staunton-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/staunton-va>
+- [Rooms per Home in Steele County, MN: 24.5% Have 9 or More Rooms](rooms-per-home-steele-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/steele-county-mn>
+- [Rooms per Home in Stephens County, TX: 9.6% Have 9 or More Rooms](rooms-per-home-stephens-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stephens-county-tx>
+- [Rooms per Home in Stepping Stone, CO: 41.5% Have 9 or More Rooms](rooms-per-home-stepping-stone-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stepping-stone-co>
+- [Rooms per Home in Stevens County, KS: 18.5% Have 9 or More Rooms](rooms-per-home-stevens-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stevens-county-ks>
+- [Rooms per Home in Stevens County, WA: 14.2% Have 9 or More Rooms](rooms-per-home-stevens-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stevens-county-wa>
+- [Rooms per Home in Stevens Point, WI: 9.6% Have 9 or More Rooms](rooms-per-home-stevens-point-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stevens-point-wi>
+- [Rooms per Home in Stevenson, AL: 5.3% Have 9 or More Rooms](rooms-per-home-stevenson-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stevenson-al>
+- [Rooms per Home in Stewart County, TN: 11.2% Have 9 or More Rooms](rooms-per-home-stewart-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stewart-county-tn>
+- [Rooms per Home in Stillwater County, MT: 16.5% Have 9 or More Rooms](rooms-per-home-stillwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stillwater-county-mt>
+- [Rooms per Home in Stilwell, OK: 3.1% Have 9 or More Rooms](rooms-per-home-stilwell-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stilwell-ok>
+- [Rooms per Home in Stockton, CA: 6.0% Have 9 or More Rooms](rooms-per-home-stockton-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stockton-ca>
+- [Rooms per Home in Stonegate, CO: 47.2% Have 9 or More Rooms](rooms-per-home-stonegate-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stonegate-co>
+- [Rooms per Home in Stonewall, LA: 16.2% Have 9 or More Rooms](rooms-per-home-stonewall-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stonewall-la>
+- [Rooms per Home in Strafford County, NH: 10.4% Have 9 or More Rooms](rooms-per-home-strafford-county-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/strafford-county-nh>
+- [Rooms per Home in Streamwood, IL: 11.0% Have 9 or More Rooms](rooms-per-home-streamwood-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/streamwood-il>
+- [Rooms per Home in Sturbridge, MA: 30.2% Have 9 or More Rooms](rooms-per-home-sturbridge-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sturbridge-ma>
+- [Rooms per Home in Sturgis, SD: 18.1% Have 9 or More Rooms](rooms-per-home-sturgis-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sturgis-sd>
+- [Rooms per Home in Stuttgart, AR: 7.6% Have 9 or More Rooms](rooms-per-home-stuttgart-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/stuttgart-ar>
+- [Rooms per Home in Suamico, WI: 28.4% Have 9 or More Rooms](rooms-per-home-suamico-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/suamico-wi>
+- [Rooms per Home in Sullivan County, IN: 11.1% Have 9 or More Rooms](rooms-per-home-sullivan-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sullivan-county-in>
+- [Rooms per Home in Sullivan County, TN: 13.2% Have 9 or More Rooms](rooms-per-home-sullivan-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sullivan-county-tn>
+- [Rooms per Home in Sullivan's Island, SC: 35.8% Have 9 or More Rooms](rooms-per-home-sullivans-island-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sullivans-island-sc>
+- [Rooms per Home in Sully County, SD: 21.6% Have 9 or More Rooms](rooms-per-home-sully-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sully-county-sd>
+- [Rooms per Home in Summit County, CO: 7.2% Have 9 or More Rooms](rooms-per-home-summit-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/summit-county-co>
+- [Rooms per Home in Summit County, UT: 23.5% Have 9 or More Rooms](rooms-per-home-summit-county-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/summit-county-ut>
+- [Rooms per Home in Sumter County, AL: 7.4% Have 9 or More Rooms](rooms-per-home-sumter-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sumter-county-al>
+- [Rooms per Home in Sumter County, GA: 9.7% Have 9 or More Rooms](rooms-per-home-sumter-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sumter-county-ga>
+- [Rooms per Home in Sun City, AZ: 4.7% Have 9 or More Rooms](rooms-per-home-sun-city-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sun-city-az>
+- [Rooms per Home in Suncoast Estates, FL: 0.6% Have 9 or More Rooms](rooms-per-home-suncoast-estates-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/suncoast-estates-fl>
+- [Rooms per Home in Superior, WI: 10.2% Have 9 or More Rooms](rooms-per-home-superior-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/superior-wi>
+- [Rooms per Home in Surprise, AZ: 12.4% Have 9 or More Rooms](rooms-per-home-surprise-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/surprise-az>
+- [Rooms per Home in Sussex County, VA: 9.9% Have 9 or More Rooms](rooms-per-home-sussex-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/sussex-county-va>
+- [Rooms per Home in Swanton, VT: 12.5% Have 9 or More Rooms](rooms-per-home-swanton-vt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/swanton-vt>
+- [Rooms per Home in Switzerland County, IN: 12.9% Have 9 or More Rooms](rooms-per-home-switzerland-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/switzerland-county-in>
+- [Rooms per Home in Syracuse, NY: 9.6% Have 9 or More Rooms](rooms-per-home-syracuse-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/syracuse-ny>
+- [Rooms per Home in Tallahassee, FL: 6.0% Have 9 or More Rooms](rooms-per-home-tallahassee-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tallahassee-fl>
+- [Rooms per Home in Tallahatchie County, MS: 7.3% Have 9 or More Rooms](rooms-per-home-tallahatchie-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tallahatchie-county-ms>
+- [Rooms per Home in Tanaina, AK: 8.7% Have 9 or More Rooms](rooms-per-home-tanaina-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tanaina-ak>
+- [Rooms per Home in Taney County, MO: 12.2% Have 9 or More Rooms](rooms-per-home-taney-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/taney-county-mo>
+- [Rooms per Home in Tappahannock, VA: 1.8% Have 9 or More Rooms](rooms-per-home-tappahannock-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tappahannock-va>
+- [Rooms per Home in Tarrant, AL: 4.0% Have 9 or More Rooms](rooms-per-home-tarrant-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tarrant-al>
+- [Rooms per Home in Tarrant County, TX: 11.6% Have 9 or More Rooms](rooms-per-home-tarrant-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tarrant-county-tx>
+- [Rooms per Home in Taylor County, TX: 7.7% Have 9 or More Rooms](rooms-per-home-taylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/taylor-county-tx>
+- [Rooms per Home in Taylor County, WI: 11.8% Have 9 or More Rooms](rooms-per-home-taylor-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/taylor-county-wi>
+- [Rooms per Home in Taylor County, WV: 14.8% Have 9 or More Rooms](rooms-per-home-taylor-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/taylor-county-wv>
+- [Rooms per Home in Tazewell County, VA: 9.4% Have 9 or More Rooms](rooms-per-home-tazewell-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tazewell-county-va>
+- [Rooms per Home in Tehama County, CA: 5.0% Have 9 or More Rooms](rooms-per-home-tehama-county-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tehama-county-ca>
+- [Rooms per Home in Temelec, CA: 0.0% Have 9 or More Rooms](rooms-per-home-temelec-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/temelec-ca>
+- [Rooms per Home in Teton County, MT: 12.0% Have 9 or More Rooms](rooms-per-home-teton-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/teton-county-mt>
+- [Rooms per Home in Texarkana, AR: 6.7% Have 9 or More Rooms](rooms-per-home-texarkana-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/texarkana-ar>
+- [Rooms per Home in The Village of Indian Hill, OH: 66.2% Have 9 or More Rooms](rooms-per-home-the-village-of-indian-hill-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/the-village-of-indian-hill-oh>
+- [Rooms per Home in The Village, OK: 3.1% Have 9 or More Rooms](rooms-per-home-the-village-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/the-village-ok>
+- [Rooms per Home in Thermopolis, WY: 12.9% Have 9 or More Rooms](rooms-per-home-thermopolis-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/thermopolis-wy>
+- [Rooms per Home in Thomas County, KS: 21.4% Have 9 or More Rooms](rooms-per-home-thomas-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/thomas-county-ks>
+- [Rooms per Home in Thompson's Station, TN: 29.6% Have 9 or More Rooms](rooms-per-home-thompsons-station-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/thompsons-station-tn>
+- [Rooms per Home in Thompsonville, CT: 7.1% Have 9 or More Rooms](rooms-per-home-thompsonville-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/thompsonville-ct>
+- [Rooms per Home in Thornton, CO: 17.2% Have 9 or More Rooms](rooms-per-home-thornton-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/thornton-co>
+- [Rooms per Home in Thurston County, NE: 12.7% Have 9 or More Rooms](rooms-per-home-thurston-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/thurston-county-ne>
+- [Rooms per Home in Tiger Point, FL: 25.5% Have 9 or More Rooms](rooms-per-home-tiger-point-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tiger-point-fl>
+- [Rooms per Home in Tillman County, OK: 6.4% Have 9 or More Rooms](rooms-per-home-tillman-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tillman-county-ok>
+- [Rooms per Home in Tillmans Corner, AL: 6.6% Have 9 or More Rooms](rooms-per-home-tillmans-corner-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tillmans-corner-al>
+- [Rooms per Home in Timberlane, LA: 6.3% Have 9 or More Rooms](rooms-per-home-timberlane-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/timberlane-la>
+- [Rooms per Home in Tioga County, PA: 13.6% Have 9 or More Rooms](rooms-per-home-tioga-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tioga-county-pa>
+- [Rooms per Home in Tipton County, IN: 17.3% Have 9 or More Rooms](rooms-per-home-tipton-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tipton-county-in>
+- [Rooms per Home in Tishomingo County, MS: 9.6% Have 9 or More Rooms](rooms-per-home-tishomingo-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tishomingo-county-ms>
+- [Rooms per Home in Toftrees, PA: 2.4% Have 9 or More Rooms](rooms-per-home-toftrees-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/toftrees-pa>
+- [Rooms per Home in Toledo, OH: 8.6% Have 9 or More Rooms](rooms-per-home-toledo-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/toledo-oh>
+- [Rooms per Home in Toms River, NJ: 15.4% Have 9 or More Rooms](rooms-per-home-toms-river-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/toms-river-nj>
+- [Rooms per Home in Toombs County, GA: 9.0% Have 9 or More Rooms](rooms-per-home-toombs-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/toombs-county-ga>
+- [Rooms per Home in Topeka, KS: 10.7% Have 9 or More Rooms](rooms-per-home-topeka-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/topeka-ks>
+- [Rooms per Home in Torrance County, NM: 12.0% Have 9 or More Rooms](rooms-per-home-torrance-county-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/torrance-county-nm>
+- [Rooms per Home in Towson, MD: 20.0% Have 9 or More Rooms](rooms-per-home-towson-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/towson-md>
+- [Rooms per Home in Traverse County, MN: 21.1% Have 9 or More Rooms](rooms-per-home-traverse-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/traverse-county-mn>
+- [Rooms per Home in Trempealeau County, WI: 17.6% Have 9 or More Rooms](rooms-per-home-trempealeau-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/trempealeau-county-wi>
+- [Rooms per Home in Trenton, NJ: 5.7% Have 9 or More Rooms](rooms-per-home-trenton-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/trenton-nj>
+- [Rooms per Home in Trenton, TN: 2.0% Have 9 or More Rooms](rooms-per-home-trenton-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/trenton-tn>
+- [Rooms per Home in Trigg County, KY: 13.3% Have 9 or More Rooms](rooms-per-home-trigg-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/trigg-county-ky>
+- [Rooms per Home in Tripp County, SD: 19.9% Have 9 or More Rooms](rooms-per-home-tripp-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tripp-county-sd>
+- [Rooms per Home in Troutdale, OR: 10.7% Have 9 or More Rooms](rooms-per-home-troutdale-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/troutdale-or>
+- [Rooms per Home in Trumbull County, OH: 11.4% Have 9 or More Rooms](rooms-per-home-trumbull-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/trumbull-county-oh>
+- [Rooms per Home in Tuckahoe, VA: 29.7% Have 9 or More Rooms](rooms-per-home-tuckahoe-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tuckahoe-va>
+- [Rooms per Home in Tucker County, WV: 17.9% Have 9 or More Rooms](rooms-per-home-tucker-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tucker-county-wv>
+- [Rooms per Home in Tucson, AZ: 4.6% Have 9 or More Rooms](rooms-per-home-tucson-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tucson-az>
+- [Rooms per Home in Tucumcari, NM: 8.7% Have 9 or More Rooms](rooms-per-home-tucumcari-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tucumcari-nm>
+- [Rooms per Home in Tulsa County, OK: 11.9% Have 9 or More Rooms](rooms-per-home-tulsa-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tulsa-county-ok>
+- [Rooms per Home in Tumwater, WA: 11.8% Have 9 or More Rooms](rooms-per-home-tumwater-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tumwater-wa>
+- [Rooms per Home in Tunica County, MS: 10.1% Have 9 or More Rooms](rooms-per-home-tunica-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tunica-county-ms>
+- [Rooms per Home in Turley, OK: 2.5% Have 9 or More Rooms](rooms-per-home-turley-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/turley-ok>
+- [Rooms per Home in Turner County, GA: 13.6% Have 9 or More Rooms](rooms-per-home-turner-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/turner-county-ga>
+- [Rooms per Home in Turner County, SD: 24.3% Have 9 or More Rooms](rooms-per-home-turner-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/turner-county-sd>
+- [Rooms per Home in Tuscola County, MI: 14.6% Have 9 or More Rooms](rooms-per-home-tuscola-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tuscola-county-mi>
+- [Rooms per Home in Twin Falls, ID: 12.8% Have 9 or More Rooms](rooms-per-home-twin-falls-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/twin-falls-id>
+- [Rooms per Home in Tyler, TX: 7.6% Have 9 or More Rooms](rooms-per-home-tyler-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tyler-tx>
+- [Rooms per Home in Umatilla, OR: 3.6% Have 9 or More Rooms](rooms-per-home-umatilla-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/umatilla-or>
+- [Rooms per Home in Unalaska, AK: 3.4% Have 9 or More Rooms](rooms-per-home-unalaska-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/unalaska-ak>
+- [Rooms per Home in Union County, NJ: 13.8% Have 9 or More Rooms](rooms-per-home-union-county-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/union-county-nj>
+- [Rooms per Home in Union County, PA: 18.2% Have 9 or More Rooms](rooms-per-home-union-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/union-county-pa>
+- [Rooms per Home in Union County, TN: 12.3% Have 9 or More Rooms](rooms-per-home-union-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/union-county-tn>
+- [Rooms per Home in Union Hill-Novelty Hill, WA: 32.1% Have 9 or More Rooms](rooms-per-home-union-hill-novelty-hill-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/union-hill-novelty-hill-wa>
+- [Rooms per Home in University Center, VA: 2.6% Have 9 or More Rooms](rooms-per-home-university-center-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/university-center-va>
+- [Rooms per Home in University City, MO: 12.5% Have 9 or More Rooms](rooms-per-home-university-city-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/university-city-mo>
+- [Rooms per Home in University of Virginia, VA: 3.6% Have 9 or More Rooms](rooms-per-home-university-of-virginia-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/university-of-virginia-va>
+- [Rooms per Home in University Park, TX: 55.7% Have 9 or More Rooms](rooms-per-home-university-park-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/university-park-tx>
+- [Rooms per Home in Upper Arlington, OH: 26.7% Have 9 or More Rooms](rooms-per-home-upper-arlington-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/upper-arlington-oh>
+- [Rooms per Home in Upper Montclair, NJ: 52.3% Have 9 or More Rooms](rooms-per-home-upper-montclair-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/upper-montclair-nj>
+- [Rooms per Home in Upshur County, TX: 9.8% Have 9 or More Rooms](rooms-per-home-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/upshur-county-tx>
+- [Rooms per Home in Upton County, TX: 2.3% Have 9 or More Rooms](rooms-per-home-upton-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/upton-county-tx>
+- [Rooms per Home in Utica, NY: 7.7% Have 9 or More Rooms](rooms-per-home-utica-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/utica-ny>
+- [Rooms per Home in Uvalde County, TX: 4.2% Have 9 or More Rooms](rooms-per-home-uvalde-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/uvalde-county-tx>
+- [Rooms per Home in Val Verde County, TX: 9.0% Have 9 or More Rooms](rooms-per-home-val-verde-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/val-verde-county-tx>
+- [Rooms per Home in Valencia West, AZ: 12.0% Have 9 or More Rooms](rooms-per-home-valencia-west-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/valencia-west-az>
+- [Rooms per Home in Vallejo, CA: 6.5% Have 9 or More Rooms](rooms-per-home-vallejo-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vallejo-ca>
+- [Rooms per Home in Valley Stream, NY: 10.9% Have 9 or More Rooms](rooms-per-home-valley-stream-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/valley-stream-ny>
+- [Rooms per Home in Valparaiso, IN: 10.9% Have 9 or More Rooms](rooms-per-home-valparaiso-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/valparaiso-in>
+- [Rooms per Home in Van Buren County, IA: 15.6% Have 9 or More Rooms](rooms-per-home-van-buren-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/van-buren-county-ia>
+- [Rooms per Home in Vance County, NC: 6.8% Have 9 or More Rooms](rooms-per-home-vance-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vance-county-nc>
+- [Rooms per Home in Venango County, PA: 12.7% Have 9 or More Rooms](rooms-per-home-venango-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/venango-county-pa>
+- [Rooms per Home in Vermillion County, IN: 11.0% Have 9 or More Rooms](rooms-per-home-vermillion-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vermillion-county-in>
+- [Rooms per Home in Vernon County, WI: 15.8% Have 9 or More Rooms](rooms-per-home-vernon-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vernon-county-wi>
+- [Rooms per Home in Vernon Parish, LA: 8.0% Have 9 or More Rooms](rooms-per-home-vernon-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vernon-parish-la>
+- [Rooms per Home in Versailles, KY: 12.0% Have 9 or More Rooms](rooms-per-home-versailles-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/versailles-ky>
+- [Rooms per Home in Victor, ID: 5.3% Have 9 or More Rooms](rooms-per-home-victor-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/victor-id>
+- [Rooms per Home in Vienna, WV: 19.1% Have 9 or More Rooms](rooms-per-home-vienna-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vienna-wv>
+- [Rooms per Home in Vilas County, WI: 8.6% Have 9 or More Rooms](rooms-per-home-vilas-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vilas-county-wi>
+- [Rooms per Home in Villa Hills, KY: 42.9% Have 9 or More Rooms](rooms-per-home-villa-hills-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/villa-hills-ky>
+- [Rooms per Home in Vineyard Haven, MA: 4.1% Have 9 or More Rooms](rooms-per-home-vineyard-haven-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vineyard-haven-ma>
+- [Rooms per Home in Vinton County, OH: 8.1% Have 9 or More Rooms](rooms-per-home-vinton-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vinton-county-oh>
+- [Rooms per Home in Virginia Beach, VA: 16.5% Have 9 or More Rooms](rooms-per-home-virginia-beach-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/virginia-beach-va>
+- [Rooms per Home in Visalia, CA: 8.0% Have 9 or More Rooms](rooms-per-home-visalia-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/visalia-ca>
+- [Rooms per Home in Wabash County, IL: 12.8% Have 9 or More Rooms](rooms-per-home-wabash-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wabash-county-il>
+- [Rooms per Home in Wabash County, IN: 17.2% Have 9 or More Rooms](rooms-per-home-wabash-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wabash-county-in>
+- [Rooms per Home in Wabasha County, MN: 22.3% Have 9 or More Rooms](rooms-per-home-wabasha-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wabasha-county-mn>
+- [Rooms per Home in Wabaunsee County, KS: 16.8% Have 9 or More Rooms](rooms-per-home-wabaunsee-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wabaunsee-county-ks>
+- [Rooms per Home in Wade Hampton, SC: 20.4% Have 9 or More Rooms](rooms-per-home-wade-hampton-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wade-hampton-sc>
+- [Rooms per Home in Wadena County, MN: 17.8% Have 9 or More Rooms](rooms-per-home-wadena-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wadena-county-mn>
+- [Rooms per Home in Wahiawa, HI: 5.5% Have 9 or More Rooms](rooms-per-home-wahiawa-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wahiawa-hi>
+- [Rooms per Home in Wahkiakum County, WA: 11.8% Have 9 or More Rooms](rooms-per-home-wahkiakum-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wahkiakum-county-wa>
+- [Rooms per Home in Wahneta, FL: 0.1% Have 9 or More Rooms](rooms-per-home-wahneta-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wahneta-fl>
+- [Rooms per Home in Waihee-Waiehu, HI: 6.2% Have 9 or More Rooms](rooms-per-home-waihee-waiehu-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waihee-waiehu-hi>
+- [Rooms per Home in Wailua, HI: 0.5% Have 9 or More Rooms](rooms-per-home-wailua-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wailua-hi>
+- [Rooms per Home in Waite Park, MN: 3.8% Have 9 or More Rooms](rooms-per-home-waite-park-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waite-park-mn>
+- [Rooms per Home in Wake Forest, NC: 27.4% Have 9 or More Rooms](rooms-per-home-wake-forest-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wake-forest-nc>
+- [Rooms per Home in Wakefield-Peace Dale, RI: 10.8% Have 9 or More Rooms](rooms-per-home-wakefield-peace-dale-ri.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wakefield-peace-dale-ri>
+- [Rooms per Home in Wakulla County, FL: 5.3% Have 9 or More Rooms](rooms-per-home-wakulla-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wakulla-county-fl>
+- [Rooms per Home in Waldorf, MD: 22.5% Have 9 or More Rooms](rooms-per-home-waldorf-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waldorf-md>
+- [Rooms per Home in Waldron, AR: 1.8% Have 9 or More Rooms](rooms-per-home-waldron-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waldron-ar>
+- [Rooms per Home in Wales, WI: 26.9% Have 9 or More Rooms](rooms-per-home-wales-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wales-wi>
+- [Rooms per Home in Walla Walla County, WA: 15.0% Have 9 or More Rooms](rooms-per-home-walla-walla-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/walla-walla-county-wa>
+- [Rooms per Home in Walsh County, ND: 17.5% Have 9 or More Rooms](rooms-per-home-walsh-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/walsh-county-nd>
+- [Rooms per Home in Ware County, GA: 8.9% Have 9 or More Rooms](rooms-per-home-ware-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ware-county-ga>
+- [Rooms per Home in Warr Acres, OK: 2.4% Have 9 or More Rooms](rooms-per-home-warr-acres-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/warr-acres-ok>
+- [Rooms per Home in Warren County, IL: 16.0% Have 9 or More Rooms](rooms-per-home-warren-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/warren-county-il>
+- [Rooms per Home in Warren County, IN: 17.9% Have 9 or More Rooms](rooms-per-home-warren-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/warren-county-in>
+- [Rooms per Home in Warren County, NC: 10.0% Have 9 or More Rooms](rooms-per-home-warren-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/warren-county-nc>
+- [Rooms per Home in Warrick County, IN: 17.5% Have 9 or More Rooms](rooms-per-home-warrick-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/warrick-county-in>
+- [Rooms per Home in Warwick, RI: 8.4% Have 9 or More Rooms](rooms-per-home-warwick-ri.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/warwick-ri>
+- [Rooms per Home in Wasco County, OR: 11.6% Have 9 or More Rooms](rooms-per-home-wasco-county-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wasco-county-or>
+- [Rooms per Home in Washington County, CO: 21.0% Have 9 or More Rooms](rooms-per-home-washington-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-co>
+- [Rooms per Home in Washington County, IL: 10.0% Have 9 or More Rooms](rooms-per-home-washington-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-il>
+- [Rooms per Home in Washington County, KS: 17.3% Have 9 or More Rooms](rooms-per-home-washington-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-ks>
+- [Rooms per Home in Washington County, MD: 16.6% Have 9 or More Rooms](rooms-per-home-washington-county-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-md>
+- [Rooms per Home in Washington County, MO: 8.3% Have 9 or More Rooms](rooms-per-home-washington-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-mo>
+- [Rooms per Home in Washington County, MS: 7.3% Have 9 or More Rooms](rooms-per-home-washington-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-ms>
+- [Rooms per Home in Washington County, OK: 15.6% Have 9 or More Rooms](rooms-per-home-washington-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-ok>
+- [Rooms per Home in Washington County, PA: 16.2% Have 9 or More Rooms](rooms-per-home-washington-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-pa>
+- [Rooms per Home in Washington County, VT: 12.3% Have 9 or More Rooms](rooms-per-home-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-vt>
+- [Rooms per Home in Washington, DC: 8.7% Have 9 or More Rooms](rooms-per-home-washington-dc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-dc>
+- [Rooms per Home in Washington, UT: 18.4% Have 9 or More Rooms](rooms-per-home-washington-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-ut>
+- [Rooms per Home in Washoe County, NV: 8.7% Have 9 or More Rooms](rooms-per-home-washoe-county-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washoe-county-nv>
+- [Rooms per Home in Waterbury, CT: 4.2% Have 9 or More Rooms](rooms-per-home-waterbury-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waterbury-ct>
+- [Rooms per Home in Waterloo, IA: 9.2% Have 9 or More Rooms](rooms-per-home-waterloo-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waterloo-ia>
+- [Rooms per Home in Waterville, ME: 9.3% Have 9 or More Rooms](rooms-per-home-waterville-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waterville-me>
+- [Rooms per Home in Watford City, ND: 10.4% Have 9 or More Rooms](rooms-per-home-watford-city-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/watford-city-nd>
+- [Rooms per Home in Waukesha County, WI: 19.6% Have 9 or More Rooms](rooms-per-home-waukesha-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waukesha-county-wi>
+- [Rooms per Home in Waupaca County, WI: 12.5% Have 9 or More Rooms](rooms-per-home-waupaca-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waupaca-county-wi>
+- [Rooms per Home in Wausau, WI: 12.3% Have 9 or More Rooms](rooms-per-home-wausau-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wausau-wi>
+- [Rooms per Home in Wauwatosa, WI: 11.8% Have 9 or More Rooms](rooms-per-home-wauwatosa-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wauwatosa-wi>
+- [Rooms per Home in Wayne County, IN: 12.8% Have 9 or More Rooms](rooms-per-home-wayne-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wayne-county-in>
+- [Rooms per Home in Wayne County, MO: 7.7% Have 9 or More Rooms](rooms-per-home-wayne-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wayne-county-mo>
+- [Rooms per Home in Wayne County, NC: 9.6% Have 9 or More Rooms](rooms-per-home-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wayne-county-nc>
+- [Rooms per Home in Wayne County, WV: 14.7% Have 9 or More Rooms](rooms-per-home-wayne-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wayne-county-wv>
+- [Rooms per Home in Weakley County, TN: 13.0% Have 9 or More Rooms](rooms-per-home-weakley-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/weakley-county-tn>
+- [Rooms per Home in Weatherford, OK: 6.7% Have 9 or More Rooms](rooms-per-home-weatherford-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/weatherford-ok>
+- [Rooms per Home in Weber County, UT: 22.8% Have 9 or More Rooms](rooms-per-home-weber-county-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/weber-county-ut>
+- [Rooms per Home in Webster City, IA: 13.0% Have 9 or More Rooms](rooms-per-home-webster-city-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/webster-city-ia>
+- [Rooms per Home in Webster County, MS: 6.9% Have 9 or More Rooms](rooms-per-home-webster-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/webster-county-ms>
+- [Rooms per Home in Webster County, NE: 22.6% Have 9 or More Rooms](rooms-per-home-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/webster-county-ne>
+- [Rooms per Home in Weigelstown, PA: 12.7% Have 9 or More Rooms](rooms-per-home-weigelstown-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/weigelstown-pa>
+- [Rooms per Home in Weirton, WV: 8.5% Have 9 or More Rooms](rooms-per-home-weirton-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/weirton-wv>
+- [Rooms per Home in Wellesley, MA: 43.9% Have 9 or More Rooms](rooms-per-home-wellesley-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wellesley-ma>
+- [Rooms per Home in Wells County, IN: 14.9% Have 9 or More Rooms](rooms-per-home-wells-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wells-county-in>
+- [Rooms per Home in Wendell, ID: 9.1% Have 9 or More Rooms](rooms-per-home-wendell-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wendell-id>
+- [Rooms per Home in Wescosville, PA: 43.7% Have 9 or More Rooms](rooms-per-home-wescosville-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wescosville-pa>
+- [Rooms per Home in Wesley Hills, NY: 55.7% Have 9 or More Rooms](rooms-per-home-wesley-hills-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wesley-hills-ny>
+- [Rooms per Home in West Baton Rouge Parish, LA: 8.0% Have 9 or More Rooms](rooms-per-home-west-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-baton-rouge-parish-la>
+- [Rooms per Home in West Bend, WI: 11.9% Have 9 or More Rooms](rooms-per-home-west-bend-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-bend-wi>
+- [Rooms per Home in West Burlington, IA: 9.7% Have 9 or More Rooms](rooms-per-home-west-burlington-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-burlington-ia>
+- [Rooms per Home in West Chester, PA: 11.6% Have 9 or More Rooms](rooms-per-home-west-chester-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-chester-pa>
+- [Rooms per Home in West Hartford, CT: 16.2% Have 9 or More Rooms](rooms-per-home-west-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-hartford-ct>
+- [Rooms per Home in West Haven, CT: 5.6% Have 9 or More Rooms](rooms-per-home-west-haven-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-haven-ct>
+- [Rooms per Home in West Linn, OR: 32.4% Have 9 or More Rooms](rooms-per-home-west-linn-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-linn-or>
+- [Rooms per Home in West Loch Estate, HI: 4.9% Have 9 or More Rooms](rooms-per-home-west-loch-estate-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-loch-estate-hi>
+- [Rooms per Home in West Mifflin, PA: 8.5% Have 9 or More Rooms](rooms-per-home-west-mifflin-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-mifflin-pa>
+- [Rooms per Home in West Point, NE: 25.8% Have 9 or More Rooms](rooms-per-home-west-point-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-point-ne>
+- [Rooms per Home in West Samoset, FL: 0.3% Have 9 or More Rooms](rooms-per-home-west-samoset-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-samoset-fl>
+- [Rooms per Home in West Seneca, NY: 9.5% Have 9 or More Rooms](rooms-per-home-west-seneca-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-seneca-ny>
+- [Rooms per Home in West Valley City, UT: 19.6% Have 9 or More Rooms](rooms-per-home-west-valley-city-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-valley-city-ut>
+- [Rooms per Home in Western Connecticut Planning Region, CT](rooms-per-home-western-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/western-connecticut-planning-region-ct>
+- [Rooms per Home in Westfield, NJ: 39.5% Have 9 or More Rooms](rooms-per-home-westfield-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/westfield-nj>
+- [Rooms per Home in Westlake, OH: 31.8% Have 9 or More Rooms](rooms-per-home-westlake-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/westlake-oh>
+- [Rooms per Home in Westland, MI: 5.5% Have 9 or More Rooms](rooms-per-home-westland-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/westland-mi>
+- [Rooms per Home in Westminster, CO: 17.8% Have 9 or More Rooms](rooms-per-home-westminster-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/westminster-co>
+- [Rooms per Home in Weston County, WY: 14.8% Have 9 or More Rooms](rooms-per-home-weston-county-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/weston-county-wy>
+- [Rooms per Home in Westover, WV: 9.0% Have 9 or More Rooms](rooms-per-home-westover-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/westover-wv>
+- [Rooms per Home in Wethersfield, CT: 9.8% Have 9 or More Rooms](rooms-per-home-wethersfield-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wethersfield-ct>
+- [Rooms per Home in Wetzel County, WV: 14.3% Have 9 or More Rooms](rooms-per-home-wetzel-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wetzel-county-wv>
+- [Rooms per Home in Wheat Ridge, CO: 14.4% Have 9 or More Rooms](rooms-per-home-wheat-ridge-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wheat-ridge-co>
+- [Rooms per Home in Wheatland, WY: 17.1% Have 9 or More Rooms](rooms-per-home-wheatland-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wheatland-wy>
+- [Rooms per Home in Wheeler County, GA: 1.2% Have 9 or More Rooms](rooms-per-home-wheeler-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wheeler-county-ga>
+- [Rooms per Home in Wheeler County, TX: 7.0% Have 9 or More Rooms](rooms-per-home-wheeler-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wheeler-county-tx>
+- [Rooms per Home in White County, AR: 10.7% Have 9 or More Rooms](rooms-per-home-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/white-county-ar>
+- [Rooms per Home in White County, IN: 13.7% Have 9 or More Rooms](rooms-per-home-white-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/white-county-in>
+- [Rooms per Home in White County, TN: 12.0% Have 9 or More Rooms](rooms-per-home-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/white-county-tn>
+- [Rooms per Home in White House, TN: 8.1% Have 9 or More Rooms](rooms-per-home-white-house-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/white-house-tn>
+- [Rooms per Home in Whitefish, MT: 9.4% Have 9 or More Rooms](rooms-per-home-whitefish-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/whitefish-mt>
+- [Rooms per Home in Whiteriver, AZ: 0.6% Have 9 or More Rooms](rooms-per-home-whiteriver-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/whiteriver-az>
+- [Rooms per Home in Whitley County, KY: 9.0% Have 9 or More Rooms](rooms-per-home-whitley-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/whitley-county-ky>
+- [Rooms per Home in Whitman County, WA: 12.7% Have 9 or More Rooms](rooms-per-home-whitman-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/whitman-county-wa>
+- [Rooms per Home in Whitwell, TN: 3.4% Have 9 or More Rooms](rooms-per-home-whitwell-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/whitwell-tn>
+- [Rooms per Home in Wibaux County, MT: 17.8% Have 9 or More Rooms](rooms-per-home-wibaux-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wibaux-county-mt>
+- [Rooms per Home in Wilbarger County, TX: 7.7% Have 9 or More Rooms](rooms-per-home-wilbarger-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilbarger-county-tx>
+- [Rooms per Home in Wilkes-Barre, PA: 7.9% Have 9 or More Rooms](rooms-per-home-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilkes-barre-pa>
+- [Rooms per Home in Wilkes County, GA: 11.6% Have 9 or More Rooms](rooms-per-home-wilkes-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilkes-county-ga>
+- [Rooms per Home in Wilkes County, NC: 8.6% Have 9 or More Rooms](rooms-per-home-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilkes-county-nc>
+- [Rooms per Home in Wilkin County, MN: 23.7% Have 9 or More Rooms](rooms-per-home-wilkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilkin-county-mn>
+- [Rooms per Home in Wilkinson County, GA: 11.4% Have 9 or More Rooms](rooms-per-home-wilkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilkinson-county-ga>
+- [Rooms per Home in Williams County, ND: 11.7% Have 9 or More Rooms](rooms-per-home-williams-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/williams-county-nd>
+- [Rooms per Home in Williamsburg city, VA: 16.3% Have 9 or More Rooms](rooms-per-home-williamsburg-city-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/williamsburg-city-va>
+- [Rooms per Home in Williamsburg County, SC: 8.0% Have 9 or More Rooms](rooms-per-home-williamsburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/williamsburg-county-sc>
+- [Rooms per Home in Williamson County, IL: 11.4% Have 9 or More Rooms](rooms-per-home-williamson-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/williamson-county-il>
+- [Rooms per Home in Williamson County, TN: 35.7% Have 9 or More Rooms](rooms-per-home-williamson-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/williamson-county-tn>
+- [Rooms per Home in Williamson County, TX: 13.8% Have 9 or More Rooms](rooms-per-home-williamson-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/williamson-county-tx>
+- [Rooms per Home in Wilmington, DE: 6.5% Have 9 or More Rooms](rooms-per-home-wilmington-de.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilmington-de>
+- [Rooms per Home in Wilmington Manor, DE: 6.4% Have 9 or More Rooms](rooms-per-home-wilmington-manor-de.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilmington-manor-de>
+- [Rooms per Home in Wilson County, TX: 13.9% Have 9 or More Rooms](rooms-per-home-wilson-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilson-county-tx>
+- [Rooms per Home in Winchester city, VA: 16.4% Have 9 or More Rooms](rooms-per-home-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/winchester-city-va>
+- [Rooms per Home in Windsor, CO: 28.9% Have 9 or More Rooms](rooms-per-home-windsor-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/windsor-co>
+- [Rooms per Home in Winnebago County, IA: 19.4% Have 9 or More Rooms](rooms-per-home-winnebago-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/winnebago-county-ia>
+- [Rooms per Home in Winnebago County, WI: 12.8% Have 9 or More Rooms](rooms-per-home-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/winnebago-county-wi>
+- [Rooms per Home in Winona County, MN: 17.3% Have 9 or More Rooms](rooms-per-home-winona-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/winona-county-mn>
+- [Rooms per Home in Winslow, ME: 11.9% Have 9 or More Rooms](rooms-per-home-winslow-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/winslow-me>
+- [Rooms per Home in Winsted, CT: 6.3% Have 9 or More Rooms](rooms-per-home-winsted-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/winsted-ct>
+- [Rooms per Home in Winthrop, ME: 18.4% Have 9 or More Rooms](rooms-per-home-winthrop-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/winthrop-me>
+- [Rooms per Home in Wise County, VA: 12.0% Have 9 or More Rooms](rooms-per-home-wise-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wise-county-va>
+- [Rooms per Home in Woodbridge, NJ: 7.8% Have 9 or More Rooms](rooms-per-home-woodbridge-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodbridge-nj>
+- [Rooms per Home in Woodburn, OR: 4.9% Have 9 or More Rooms](rooms-per-home-woodburn-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodburn-or>
+- [Rooms per Home in Woodbury County, IA: 16.9% Have 9 or More Rooms](rooms-per-home-woodbury-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodbury-county-ia>
+- [Rooms per Home in Woodford County, IL: 23.1% Have 9 or More Rooms](rooms-per-home-woodford-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodford-county-il>
+- [Rooms per Home in Woodlawn CDP (Baltimore County), MD](rooms-per-home-woodlawn-cdp-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodlawn-cdp-baltimore-county-md>
+- [Rooms per Home in Woodmoor, CO: 62.8% Have 9 or More Rooms](rooms-per-home-woodmoor-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodmoor-co>
+- [Rooms per Home in Woodridge, IL: 16.5% Have 9 or More Rooms](rooms-per-home-woodridge-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodridge-il>
+- [Rooms per Home in Woodruff County, AR: 10.3% Have 9 or More Rooms](rooms-per-home-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodruff-county-ar>
+- [Rooms per Home in Woodson County, KS: 9.8% Have 9 or More Rooms](rooms-per-home-woodson-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodson-county-ks>
+- [Rooms per Home in Woodward County, OK: 11.6% Have 9 or More Rooms](rooms-per-home-woodward-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woodward-county-ok>
+- [Rooms per Home in Wright County, IA: 18.1% Have 9 or More Rooms](rooms-per-home-wright-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wright-county-ia>
+- [Rooms per Home in Wright County, MO: 14.6% Have 9 or More Rooms](rooms-per-home-wright-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wright-county-mo>
+- [Rooms per Home in Wyandotte, MI: 8.9% Have 9 or More Rooms](rooms-per-home-wyandotte-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wyandotte-mi>
+- [Rooms per Home in Wyncote, PA: 39.3% Have 9 or More Rooms](rooms-per-home-wyncote-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wyncote-pa>
+- [Rooms per Home in Wyoming, MI: 12.4% Have 9 or More Rooms](rooms-per-home-wyoming-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wyoming-mi>
+- [Rooms per Home in Yadkin County, NC: 9.0% Have 9 or More Rooms](rooms-per-home-yadkin-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yadkin-county-nc>
+- [Rooms per Home in Yalobusha County, MS: 8.3% Have 9 or More Rooms](rooms-per-home-yalobusha-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yalobusha-county-ms>
+- [Rooms per Home in Yankton, SD: 20.1% Have 9 or More Rooms](rooms-per-home-yankton-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yankton-sd>
+- [Rooms per Home in Yates County, NY: 18.1% Have 9 or More Rooms](rooms-per-home-yates-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yates-county-ny>
+- [Rooms per Home in Yellowstone County, MT: 20.2% Have 9 or More Rooms](rooms-per-home-yellowstone-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yellowstone-county-mt>
+- [Rooms per Home in Yerington, NV: 5.1% Have 9 or More Rooms](rooms-per-home-yerington-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yerington-nv>
+- [Rooms per Home in York County, ME: 10.7% Have 9 or More Rooms](rooms-per-home-york-county-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/york-county-me>
+- [Rooms per Home in Yuma County, AZ: 3.5% Have 9 or More Rooms](rooms-per-home-yuma-county-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yuma-county-az>
+- [Rooms per Home in Zapata County, TX: 3.1% Have 9 or More Rooms](rooms-per-home-zapata-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/zapata-county-tx>
+- [Rooms per Home in Ziebach County, SD: 4.2% Have 9 or More Rooms](rooms-per-home-ziebach-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ziebach-county-sd>
+- [Veterans in ZIP Code 01420 (Fitchburg, MA): 4.3% Are Veterans](veterans-01420.md) — source: <https://www.aptologia.com/us/studies/veterans/01420>
+- [Veterans in ZIP Code 01610 (Worcester, MA): 2.0% Are Veterans](veterans-01610.md) — source: <https://www.aptologia.com/us/studies/veterans/01610>
+- [Veterans in ZIP Code 01701 (Framingham, MA): 3.9% Are Veterans](veterans-01701.md) — source: <https://www.aptologia.com/us/studies/veterans/01701>
+- [Veterans in ZIP Code 01702 (Framingham, MA): 2.0% Are Veterans](veterans-01702.md) — source: <https://www.aptologia.com/us/studies/veterans/01702>
+- [Veterans in ZIP Code 01752 (Marlborough, MA): 4.0% Are Veterans](veterans-01752.md) — source: <https://www.aptologia.com/us/studies/veterans/01752>
+- [Veterans in ZIP Code 01757 (Milford, MA): 3.9% Are Veterans](veterans-01757.md) — source: <https://www.aptologia.com/us/studies/veterans/01757>
+- [Veterans in ZIP Code 01810 (Andover, MA): 3.3% Are Veterans](veterans-01810.md) — source: <https://www.aptologia.com/us/studies/veterans/01810>
+- [Veterans in ZIP Code 01821 (Billerica, MA): 4.8% Are Veterans](veterans-01821.md) — source: <https://www.aptologia.com/us/studies/veterans/01821>
+- [Veterans in ZIP Code 01826 (Dracut, MA): 4.9% Are Veterans](veterans-01826.md) — source: <https://www.aptologia.com/us/studies/veterans/01826>
+- [Veterans in ZIP Code 01841 (Lawrence, MA): 1.8% Are Veterans](veterans-01841.md) — source: <https://www.aptologia.com/us/studies/veterans/01841>
+- [Veterans in ZIP Code 01851 (Lowell, MA): 2.5% Are Veterans](veterans-01851.md) — source: <https://www.aptologia.com/us/studies/veterans/01851>
+- [Veterans in ZIP Code 01854 (Lowell, MA): 3.8% Are Veterans](veterans-01854.md) — source: <https://www.aptologia.com/us/studies/veterans/01854>
+- [Veterans in ZIP Code 01902 (Lynn, MA): 2.7% Are Veterans](veterans-01902.md) — source: <https://www.aptologia.com/us/studies/veterans/01902>
+- [Veterans in ZIP Code 01905 (Lynn, MA): 4.3% Are Veterans](veterans-01905.md) — source: <https://www.aptologia.com/us/studies/veterans/01905>
+- [Veterans in ZIP Code 01923 (Danvers, MA): 5.3% Are Veterans](veterans-01923.md) — source: <https://www.aptologia.com/us/studies/veterans/01923>
+- [Veterans in ZIP Code 02118 (Boston, MA): 1.5% Are Veterans](veterans-02118.md) — source: <https://www.aptologia.com/us/studies/veterans/02118>
+- [Veterans in ZIP Code 02121 (Dorchester, MA): 3.1% Are Veterans](veterans-02121.md) — source: <https://www.aptologia.com/us/studies/veterans/02121>
+- [Veterans in ZIP Code 02125 (Dorchester, MA): 1.9% Are Veterans](veterans-02125.md) — source: <https://www.aptologia.com/us/studies/veterans/02125>
+- [Veterans in ZIP Code 02127 (Boston, MA): 2.9% Are Veterans](veterans-02127.md) — source: <https://www.aptologia.com/us/studies/veterans/02127>
+- [Veterans in ZIP Code 02130 (Jamaica Plain, MA): 1.8% Are Veterans](veterans-02130.md) — source: <https://www.aptologia.com/us/studies/veterans/02130>
+- [Veterans in ZIP Code 02301 (Brockton, MA): 3.7% Are Veterans](veterans-02301.md) — source: <https://www.aptologia.com/us/studies/veterans/02301>
+- [Veterans in ZIP Code 02360 (Plymouth, MA): 6.7% Are Veterans](veterans-02360.md) — source: <https://www.aptologia.com/us/studies/veterans/02360>
+- [Veterans in ZIP Code 02478 (Belmont, MA): 2.2% Are Veterans](veterans-02478.md) — source: <https://www.aptologia.com/us/studies/veterans/02478>
+- [Veterans in ZIP Code 02703 (Attleboro, MA): 4.5% Are Veterans](veterans-02703.md) — source: <https://www.aptologia.com/us/studies/veterans/02703>
+- [Veterans in ZIP Code 02808 (Bradford, RI): 5.0% Are Veterans](veterans-02808.md) — source: <https://www.aptologia.com/us/studies/veterans/02808>
+- [Veterans in ZIP Code 02814 (Chepachet, RI): 8.7% Are Veterans](veterans-02814.md) — source: <https://www.aptologia.com/us/studies/veterans/02814>
+- [Veterans in ZIP Code 02818 (East Greenwich, RI): 6.7% Are Veterans](veterans-02818.md) — source: <https://www.aptologia.com/us/studies/veterans/02818>
+- [Veterans in ZIP Code 02828 (Greenville, RI): 8.0% Are Veterans](veterans-02828.md) — source: <https://www.aptologia.com/us/studies/veterans/02828>
+- [Veterans in ZIP Code 02840 (Newport, RI): 6.4% Are Veterans](veterans-02840.md) — source: <https://www.aptologia.com/us/studies/veterans/02840>
+- [Veterans in ZIP Code 02852 (North Kingstown, RI): 8.3% Are Veterans](veterans-02852.md) — source: <https://www.aptologia.com/us/studies/veterans/02852>
+- [Veterans in ZIP Code 02857 (North Scituate, RI): 8.0% Are Veterans](veterans-02857.md) — source: <https://www.aptologia.com/us/studies/veterans/02857>
+- [Veterans in ZIP Code 02860 (Pawtucket, RI): 2.9% Are Veterans](veterans-02860.md) — source: <https://www.aptologia.com/us/studies/veterans/02860>
+- [Veterans in ZIP Code 02863 (Central Falls, RI): 2.0% Are Veterans](veterans-02863.md) — source: <https://www.aptologia.com/us/studies/veterans/02863>
+- [Veterans in ZIP Code 02879 (Wakefield, RI): 5.8% Are Veterans](veterans-02879.md) — source: <https://www.aptologia.com/us/studies/veterans/02879>
+- [Veterans in ZIP Code 02881 (Kingston, RI): 0.8% Are Veterans](veterans-02881.md) — source: <https://www.aptologia.com/us/studies/veterans/02881>
+- [Veterans in ZIP Code 02885 (Warren, RI): 4.5% Are Veterans](veterans-02885.md) — source: <https://www.aptologia.com/us/studies/veterans/02885>
+- [Veterans in ZIP Code 02886 (Warwick, RI): 5.6% Are Veterans](veterans-02886.md) — source: <https://www.aptologia.com/us/studies/veterans/02886>
+- [Veterans in ZIP Code 02889 (Warwick, RI): 7.3% Are Veterans](veterans-02889.md) — source: <https://www.aptologia.com/us/studies/veterans/02889>
+- [Veterans in ZIP Code 02894 (Wood River Junction, RI): 8.3% Are Veterans](veterans-02894.md) — source: <https://www.aptologia.com/us/studies/veterans/02894>
+- [Veterans in ZIP Code 02896 (North Smithfield, RI): 8.4% Are Veterans](veterans-02896.md) — source: <https://www.aptologia.com/us/studies/veterans/02896>
+- [Veterans in ZIP Code 02898 (Wyoming, RI): 6.0% Are Veterans](veterans-02898.md) — source: <https://www.aptologia.com/us/studies/veterans/02898>
+- [Veterans in ZIP Code 02917 (Smithfield, RI): 3.1% Are Veterans](veterans-02917.md) — source: <https://www.aptologia.com/us/studies/veterans/02917>
+- [Veterans in ZIP Code 02918 (Providence, RI): 0.0% Are Veterans](veterans-02918.md) — source: <https://www.aptologia.com/us/studies/veterans/02918>
+- [Veterans in ZIP Code 03036 (Chester, NH): 10.5% Are Veterans](veterans-03036.md) — source: <https://www.aptologia.com/us/studies/veterans/03036>
+- [Veterans in ZIP Code 03045 (Goffstown, NH): 6.8% Are Veterans](veterans-03045.md) — source: <https://www.aptologia.com/us/studies/veterans/03045>
+- [Veterans in ZIP Code 03049 (Hollis, NH): 6.7% Are Veterans](veterans-03049.md) — source: <https://www.aptologia.com/us/studies/veterans/03049>
+- [Veterans in ZIP Code 03051 (Hudson, NH): 6.6% Are Veterans](veterans-03051.md) — source: <https://www.aptologia.com/us/studies/veterans/03051>
+- [Veterans in ZIP Code 03063 (Nashua, NH): 6.5% Are Veterans](veterans-03063.md) — source: <https://www.aptologia.com/us/studies/veterans/03063>
+- [Veterans in ZIP Code 03079 (Salem, NH): 6.6% Are Veterans](veterans-03079.md) — source: <https://www.aptologia.com/us/studies/veterans/03079>
+- [Veterans in ZIP Code 03110 (Bedford, NH): 5.2% Are Veterans](veterans-03110.md) — source: <https://www.aptologia.com/us/studies/veterans/03110>
+- [Veterans in ZIP Code 03220 (Belmont, NH): 8.8% Are Veterans](veterans-03220.md) — source: <https://www.aptologia.com/us/studies/veterans/03220>
+- [Veterans in ZIP Code 03229 (Contoocook, NH): 10.2% Are Veterans](veterans-03229.md) — source: <https://www.aptologia.com/us/studies/veterans/03229>
+- [Veterans in ZIP Code 03242 (Henniker, NH): 2.8% Are Veterans](veterans-03242.md) — source: <https://www.aptologia.com/us/studies/veterans/03242>
+- [Veterans in ZIP Code 03264 (Plymouth, NH): 2.4% Are Veterans](veterans-03264.md) — source: <https://www.aptologia.com/us/studies/veterans/03264>
+- [Veterans in ZIP Code 03303 (Concord, NH): 8.6% Are Veterans](veterans-03303.md) — source: <https://www.aptologia.com/us/studies/veterans/03303>
+- [Veterans in ZIP Code 03307 (Loudon, NH): 10.5% Are Veterans](veterans-03307.md) — source: <https://www.aptologia.com/us/studies/veterans/03307>
+- [Veterans in ZIP Code 03446 (Swanzey, NH): 12.2% Are Veterans](veterans-03446.md) — source: <https://www.aptologia.com/us/studies/veterans/03446>
+- [Veterans in ZIP Code 03743 (Claremont, NH): 10.3% Are Veterans](veterans-03743.md) — source: <https://www.aptologia.com/us/studies/veterans/03743>
+- [Veterans in ZIP Code 03755 (Hanover, NH): 2.9% Are Veterans](veterans-03755.md) — source: <https://www.aptologia.com/us/studies/veterans/03755>
+- [Veterans in ZIP Code 03820 (Dover, NH): 5.5% Are Veterans](veterans-03820.md) — source: <https://www.aptologia.com/us/studies/veterans/03820>
+- [Veterans in ZIP Code 03842 (Hampton, NH): 9.4% Are Veterans](veterans-03842.md) — source: <https://www.aptologia.com/us/studies/veterans/03842>
+- [Veterans in ZIP Code 03873 (Sandown, NH): 5.3% Are Veterans](veterans-03873.md) — source: <https://www.aptologia.com/us/studies/veterans/03873>
+- [Veterans in ZIP Code 03878 (Somersworth, NH): 9.5% Are Veterans](veterans-03878.md) — source: <https://www.aptologia.com/us/studies/veterans/03878>
+- [Veterans in ZIP Code 03901 (Berwick, ME): 14.0% Are Veterans](veterans-03901.md) — source: <https://www.aptologia.com/us/studies/veterans/03901>
+- [Veterans in ZIP Code 03903 (Eliot, ME): 9.0% Are Veterans](veterans-03903.md) — source: <https://www.aptologia.com/us/studies/veterans/03903>
+- [Veterans in ZIP Code 03906 (North Berwick, ME): 7.2% Are Veterans](veterans-03906.md) — source: <https://www.aptologia.com/us/studies/veterans/03906>
+- [Veterans in ZIP Code 04005 (Biddeford, ME): 7.6% Are Veterans](veterans-04005.md) — source: <https://www.aptologia.com/us/studies/veterans/04005>
+- [Veterans in ZIP Code 04009 (Bridgton, ME): 12.8% Are Veterans](veterans-04009.md) — source: <https://www.aptologia.com/us/studies/veterans/04009>
+- [Veterans in ZIP Code 04032 (Freeport, ME): 4.7% Are Veterans](veterans-04032.md) — source: <https://www.aptologia.com/us/studies/veterans/04032>
+- [Veterans in ZIP Code 04042 (Hollis Center, ME): 4.2% Are Veterans](veterans-04042.md) — source: <https://www.aptologia.com/us/studies/veterans/04042>
+- [Veterans in ZIP Code 04071 (Raymond, ME): 7.5% Are Veterans](veterans-04071.md) — source: <https://www.aptologia.com/us/studies/veterans/04071>
+- [Veterans in ZIP Code 04074 (Scarborough, ME): 8.8% Are Veterans](veterans-04074.md) — source: <https://www.aptologia.com/us/studies/veterans/04074>
+- [Veterans in ZIP Code 04083 (Springvale, ME): 9.6% Are Veterans](veterans-04083.md) — source: <https://www.aptologia.com/us/studies/veterans/04083>
+- [Veterans in ZIP Code 04096 (Yarmouth, ME): 7.0% Are Veterans](veterans-04096.md) — source: <https://www.aptologia.com/us/studies/veterans/04096>
+- [Veterans in ZIP Code 04252 (Lisbon Falls, ME): 12.3% Are Veterans](veterans-04252.md) — source: <https://www.aptologia.com/us/studies/veterans/04252>
+- [Veterans in ZIP Code 04268 (Norway, ME): 8.6% Are Veterans](veterans-04268.md) — source: <https://www.aptologia.com/us/studies/veterans/04268>
+- [Veterans in ZIP Code 04270 (Oxford, ME): 10.2% Are Veterans](veterans-04270.md) — source: <https://www.aptologia.com/us/studies/veterans/04270>
+- [Veterans in ZIP Code 04274 (Poland, ME): 9.8% Are Veterans](veterans-04274.md) — source: <https://www.aptologia.com/us/studies/veterans/04274>
+- [Veterans in ZIP Code 04281 (South Paris, ME): 12.1% Are Veterans](veterans-04281.md) — source: <https://www.aptologia.com/us/studies/veterans/04281>
+- [Veterans in ZIP Code 04330 (Augusta, ME): 8.6% Are Veterans](veterans-04330.md) — source: <https://www.aptologia.com/us/studies/veterans/04330>
+- [Veterans in ZIP Code 04345 (Gardiner, ME): 10.0% Are Veterans](veterans-04345.md) — source: <https://www.aptologia.com/us/studies/veterans/04345>
+- [Veterans in ZIP Code 04364 (Winthrop, ME): 8.9% Are Veterans](veterans-04364.md) — source: <https://www.aptologia.com/us/studies/veterans/04364>
+- [Veterans in ZIP Code 04426 (Dover Foxcroft, ME): 7.4% Are Veterans](veterans-04426.md) — source: <https://www.aptologia.com/us/studies/veterans/04426>
+- [Veterans in ZIP Code 04736 (Caribou, ME): 10.5% Are Veterans](veterans-04736.md) — source: <https://www.aptologia.com/us/studies/veterans/04736>
+- [Veterans in ZIP Code 04743 (Fort Kent, ME): 5.4% Are Veterans](veterans-04743.md) — source: <https://www.aptologia.com/us/studies/veterans/04743>
+- [Veterans in ZIP Code 04841 (Rockland, ME): 10.4% Are Veterans](veterans-04841.md) — source: <https://www.aptologia.com/us/studies/veterans/04841>
+- [Veterans in ZIP Code 04950 (Madison, ME): 9.7% Are Veterans](veterans-04950.md) — source: <https://www.aptologia.com/us/studies/veterans/04950>
+- [Veterans in ZIP Code 04963 (Oakland, ME): 10.0% Are Veterans](veterans-04963.md) — source: <https://www.aptologia.com/us/studies/veterans/04963>
+- [Veterans in ZIP Code 05032 (Bethel, VT): 8.0% Are Veterans](veterans-05032.md) — source: <https://www.aptologia.com/us/studies/veterans/05032>
+- [Veterans in ZIP Code 05089 (Windsor, VT): 8.3% Are Veterans](veterans-05089.md) — source: <https://www.aptologia.com/us/studies/veterans/05089>
+- [Veterans in ZIP Code 05101 (Bellows Falls, VT): 8.7% Are Veterans](veterans-05101.md) — source: <https://www.aptologia.com/us/studies/veterans/05101>
+- [Veterans in ZIP Code 05250 (Arlington, VT): 7.3% Are Veterans](veterans-05250.md) — source: <https://www.aptologia.com/us/studies/veterans/05250>
+- [Veterans in ZIP Code 05262 (Shaftsbury, VT): 1.4% Are Veterans](veterans-05262.md) — source: <https://www.aptologia.com/us/studies/veterans/05262>
+- [Veterans in ZIP Code 05301 (Brattleboro, VT): 5.1% Are Veterans](veterans-05301.md) — source: <https://www.aptologia.com/us/studies/veterans/05301>
+- [Veterans in ZIP Code 05404 (Winooski, VT): 4.1% Are Veterans](veterans-05404.md) — source: <https://www.aptologia.com/us/studies/veterans/05404>
+- [Veterans in ZIP Code 05446 (Colchester, VT): 5.1% Are Veterans](veterans-05446.md) — source: <https://www.aptologia.com/us/studies/veterans/05446>
+- [Veterans in ZIP Code 05452 (Essex Junction, VT): 5.3% Are Veterans](veterans-05452.md) — source: <https://www.aptologia.com/us/studies/veterans/05452>
+- [Veterans in ZIP Code 05458 (Grand Isle, VT): 4.0% Are Veterans](veterans-05458.md) — source: <https://www.aptologia.com/us/studies/veterans/05458>
+- [Veterans in ZIP Code 05464 (Jeffersonville, VT): 3.5% Are Veterans](veterans-05464.md) — source: <https://www.aptologia.com/us/studies/veterans/05464>
+- [Veterans in ZIP Code 05468 (Milton, VT): 7.9% Are Veterans](veterans-05468.md) — source: <https://www.aptologia.com/us/studies/veterans/05468>
+- [Veterans in ZIP Code 05472 (New Haven, VT): 4.4% Are Veterans](veterans-05472.md) — source: <https://www.aptologia.com/us/studies/veterans/05472>
+- [Veterans in ZIP Code 05488 (Swanton, VT): 6.8% Are Veterans](veterans-05488.md) — source: <https://www.aptologia.com/us/studies/veterans/05488>
+- [Veterans in ZIP Code 05602 (Montpelier, VT): 4.4% Are Veterans](veterans-05602.md) — source: <https://www.aptologia.com/us/studies/veterans/05602>
+- [Veterans in ZIP Code 05641 (Barre, VT): 7.3% Are Veterans](veterans-05641.md) — source: <https://www.aptologia.com/us/studies/veterans/05641>
+- [Veterans in ZIP Code 05663 (Northfield, VT): 7.3% Are Veterans](veterans-05663.md) — source: <https://www.aptologia.com/us/studies/veterans/05663>
+- [Veterans in ZIP Code 05667 (Plainfield, VT): 3.7% Are Veterans](veterans-05667.md) — source: <https://www.aptologia.com/us/studies/veterans/05667>
+- [Veterans in ZIP Code 05673 (Waitsfield, VT): 5.2% Are Veterans](veterans-05673.md) — source: <https://www.aptologia.com/us/studies/veterans/05673>
+- [Veterans in ZIP Code 05680 (Wolcott, VT): 6.2% Are Veterans](veterans-05680.md) — source: <https://www.aptologia.com/us/studies/veterans/05680>
+- [Veterans in ZIP Code 05733 (Brandon, VT): 9.7% Are Veterans](veterans-05733.md) — source: <https://www.aptologia.com/us/studies/veterans/05733>
+- [Veterans in ZIP Code 05763 (Pittsford, VT): 6.9% Are Veterans](veterans-05763.md) — source: <https://www.aptologia.com/us/studies/veterans/05763>
+- [Veterans in ZIP Code 05860 (Orleans, VT): 9.1% Are Veterans](veterans-05860.md) — source: <https://www.aptologia.com/us/studies/veterans/05860>
+- [Veterans in ZIP Code 06032 (Farmington, CT): 4.1% Are Veterans](veterans-06032.md) — source: <https://www.aptologia.com/us/studies/veterans/06032>
+- [Veterans in ZIP Code 06042 (Manchester, CT): 3.8% Are Veterans](veterans-06042.md) — source: <https://www.aptologia.com/us/studies/veterans/06042>
+- [Veterans in ZIP Code 06066 (Vernon Rockville, CT): 5.6% Are Veterans](veterans-06066.md) — source: <https://www.aptologia.com/us/studies/veterans/06066>
+- [Veterans in ZIP Code 06108 (East Hartford, CT): 3.8% Are Veterans](veterans-06108.md) — source: <https://www.aptologia.com/us/studies/veterans/06108>
+- [Veterans in ZIP Code 06226 (Willimantic, CT): 2.9% Are Veterans](veterans-06226.md) — source: <https://www.aptologia.com/us/studies/veterans/06226>
+- [Veterans in ZIP Code 06340 (Groton, CT): 9.9% Are Veterans](veterans-06340.md) — source: <https://www.aptologia.com/us/studies/veterans/06340>
+- [Veterans in ZIP Code 06401 (Ansonia, CT): 5.1% Are Veterans](veterans-06401.md) — source: <https://www.aptologia.com/us/studies/veterans/06401>
+- [Veterans in ZIP Code 06443 (Madison, CT): 5.4% Are Veterans](veterans-06443.md) — source: <https://www.aptologia.com/us/studies/veterans/06443>
+- [Veterans in ZIP Code 06450 (Meriden, CT): 6.1% Are Veterans](veterans-06450.md) — source: <https://www.aptologia.com/us/studies/veterans/06450>
+- [Veterans in ZIP Code 06451 (Meriden, CT): 4.2% Are Veterans](veterans-06451.md) — source: <https://www.aptologia.com/us/studies/veterans/06451>
+- [Veterans in ZIP Code 06484 (Shelton, CT): 4.7% Are Veterans](veterans-06484.md) — source: <https://www.aptologia.com/us/studies/veterans/06484>
+- [Veterans in ZIP Code 06513 (New Haven, CT): 1.9% Are Veterans](veterans-06513.md) — source: <https://www.aptologia.com/us/studies/veterans/06513>
+- [Veterans in ZIP Code 06518 (Hamden, CT): 5.5% Are Veterans](veterans-06518.md) — source: <https://www.aptologia.com/us/studies/veterans/06518>
+- [Veterans in ZIP Code 06610 (Bridgeport, CT): 2.8% Are Veterans](veterans-06610.md) — source: <https://www.aptologia.com/us/studies/veterans/06610>
+- [Veterans in ZIP Code 06790 (Torrington, CT): 4.5% Are Veterans](veterans-06790.md) — source: <https://www.aptologia.com/us/studies/veterans/06790>
+- [Veterans in ZIP Code 06801 (Bethel, CT): 3.5% Are Veterans](veterans-06801.md) — source: <https://www.aptologia.com/us/studies/veterans/06801>
+- [Veterans in ZIP Code 06820 (Darien, CT): 3.2% Are Veterans](veterans-06820.md) — source: <https://www.aptologia.com/us/studies/veterans/06820>
+- [Veterans in ZIP Code 06825 (Fairfield, CT): 3.7% Are Veterans](veterans-06825.md) — source: <https://www.aptologia.com/us/studies/veterans/06825>
+- [Veterans in ZIP Code 06851 (Norwalk, CT): 2.2% Are Veterans](veterans-06851.md) — source: <https://www.aptologia.com/us/studies/veterans/06851>
+- [Veterans in ZIP Code 06854 (Norwalk, CT): 2.3% Are Veterans](veterans-06854.md) — source: <https://www.aptologia.com/us/studies/veterans/06854>
+- [Veterans in ZIP Code 06877 (Ridgefield, CT): 4.5% Are Veterans](veterans-06877.md) — source: <https://www.aptologia.com/us/studies/veterans/06877>
+- [Veterans in ZIP Code 06905 (Stamford, CT): 3.0% Are Veterans](veterans-06905.md) — source: <https://www.aptologia.com/us/studies/veterans/06905>
+- [Veterans in ZIP Code 07003 (Bloomfield, NJ): 2.2% Are Veterans](veterans-07003.md) — source: <https://www.aptologia.com/us/studies/veterans/07003>
+- [Veterans in ZIP Code 07011 (Clifton, NJ): 2.8% Are Veterans](veterans-07011.md) — source: <https://www.aptologia.com/us/studies/veterans/07011>
+- [Veterans in ZIP Code 07036 (Linden, NJ): 3.7% Are Veterans](veterans-07036.md) — source: <https://www.aptologia.com/us/studies/veterans/07036>
+- [Veterans in ZIP Code 07083 (Union, NJ): 2.2% Are Veterans](veterans-07083.md) — source: <https://www.aptologia.com/us/studies/veterans/07083>
+- [Veterans in ZIP Code 07107 (Newark, NJ): 1.4% Are Veterans](veterans-07107.md) — source: <https://www.aptologia.com/us/studies/veterans/07107>
+- [Veterans in ZIP Code 07111 (Irvington, NJ): 3.7% Are Veterans](veterans-07111.md) — source: <https://www.aptologia.com/us/studies/veterans/07111>
+- [Veterans in ZIP Code 07304 (Jersey City, NJ): 1.7% Are Veterans](veterans-07304.md) — source: <https://www.aptologia.com/us/studies/veterans/07304>
+- [Veterans in ZIP Code 07307 (Jersey City, NJ): 1.9% Are Veterans](veterans-07307.md) — source: <https://www.aptologia.com/us/studies/veterans/07307>
+- [Veterans in ZIP Code 07410 (Fair Lawn, NJ): 3.1% Are Veterans](veterans-07410.md) — source: <https://www.aptologia.com/us/studies/veterans/07410>
+- [Veterans in ZIP Code 07470 (Wayne, NJ): 3.4% Are Veterans](veterans-07470.md) — source: <https://www.aptologia.com/us/studies/veterans/07470>
+- [Veterans in ZIP Code 07601 (Hackensack, NJ): 2.6% Are Veterans](veterans-07601.md) — source: <https://www.aptologia.com/us/studies/veterans/07601>
+- [Veterans in ZIP Code 07960 (Morristown, NJ): 2.2% Are Veterans](veterans-07960.md) — source: <https://www.aptologia.com/us/studies/veterans/07960>
+- [Veterans in ZIP Code 08012 (Blackwood, NJ): 5.1% Are Veterans](veterans-08012.md) — source: <https://www.aptologia.com/us/studies/veterans/08012>
+- [Veterans in ZIP Code 08081 (Sicklerville, NJ): 6.4% Are Veterans](veterans-08081.md) — source: <https://www.aptologia.com/us/studies/veterans/08081>
+- [Veterans in ZIP Code 08401 (Atlantic City, NJ): 3.6% Are Veterans](veterans-08401.md) — source: <https://www.aptologia.com/us/studies/veterans/08401>
+- [Veterans in ZIP Code 08618 (Trenton, NJ): 3.9% Are Veterans](veterans-08618.md) — source: <https://www.aptologia.com/us/studies/veterans/08618>
+- [Veterans in ZIP Code 08757 (Toms River, NJ): 8.9% Are Veterans](veterans-08757.md) — source: <https://www.aptologia.com/us/studies/veterans/08757>
+- [Veterans in ZIP Code 08807 (Bridgewater, NJ): 2.5% Are Veterans](veterans-08807.md) — source: <https://www.aptologia.com/us/studies/veterans/08807>
+- [Veterans in ZIP Code 08817 (Edison, NJ): 2.8% Are Veterans](veterans-08817.md) — source: <https://www.aptologia.com/us/studies/veterans/08817>
+- [Veterans in ZIP Code 08854 (Piscataway, NJ): 2.7% Are Veterans](veterans-08854.md) — source: <https://www.aptologia.com/us/studies/veterans/08854>
+- [Veterans in ZIP Code 08873 (Somerset, NJ): 3.2% Are Veterans](veterans-08873.md) — source: <https://www.aptologia.com/us/studies/veterans/08873>
+- [Veterans in ZIP Code 10023 (New York, NY): 1.5% Are Veterans](veterans-10023.md) — source: <https://www.aptologia.com/us/studies/veterans/10023>
+- [Veterans in ZIP Code 10027 (New York, NY): 1.8% Are Veterans](veterans-10027.md) — source: <https://www.aptologia.com/us/studies/veterans/10027>
+- [Veterans in ZIP Code 10031 (New York, NY): 1.3% Are Veterans](veterans-10031.md) — source: <https://www.aptologia.com/us/studies/veterans/10031>
+- [Veterans in ZIP Code 10128 (New York, NY): 1.7% Are Veterans](veterans-10128.md) — source: <https://www.aptologia.com/us/studies/veterans/10128>
+- [Veterans in ZIP Code 10306 (Staten Island, NY): 2.8% Are Veterans](veterans-10306.md) — source: <https://www.aptologia.com/us/studies/veterans/10306>
+- [Veterans in ZIP Code 10452 (Bronx, NY): 1.8% Are Veterans](veterans-10452.md) — source: <https://www.aptologia.com/us/studies/veterans/10452>
+- [Veterans in ZIP Code 10456 (Bronx, NY): 1.8% Are Veterans](veterans-10456.md) — source: <https://www.aptologia.com/us/studies/veterans/10456>
+- [Veterans in ZIP Code 10462 (Bronx, NY): 1.9% Are Veterans](veterans-10462.md) — source: <https://www.aptologia.com/us/studies/veterans/10462>
+- [Veterans in ZIP Code 10467 (Bronx, NY): 1.7% Are Veterans](veterans-10467.md) — source: <https://www.aptologia.com/us/studies/veterans/10467>
+- [Veterans in ZIP Code 10950 (Monroe, NY): 2.4% Are Veterans](veterans-10950.md) — source: <https://www.aptologia.com/us/studies/veterans/10950>
+- [Veterans in ZIP Code 11201 (Brooklyn, NY): 2.5% Are Veterans](veterans-11201.md) — source: <https://www.aptologia.com/us/studies/veterans/11201>
+- [Veterans in ZIP Code 11206 (Brooklyn, NY): 1.1% Are Veterans](veterans-11206.md) — source: <https://www.aptologia.com/us/studies/veterans/11206>
+- [Veterans in ZIP Code 11212 (Brooklyn, NY): 1.7% Are Veterans](veterans-11212.md) — source: <https://www.aptologia.com/us/studies/veterans/11212>
+- [Veterans in ZIP Code 11216 (Brooklyn, NY): 1.7% Are Veterans](veterans-11216.md) — source: <https://www.aptologia.com/us/studies/veterans/11216>
+- [Veterans in ZIP Code 11218 (Brooklyn, NY): 1.5% Are Veterans](veterans-11218.md) — source: <https://www.aptologia.com/us/studies/veterans/11218>
+- [Veterans in ZIP Code 11223 (Brooklyn, NY): 1.3% Are Veterans](veterans-11223.md) — source: <https://www.aptologia.com/us/studies/veterans/11223>
+- [Veterans in ZIP Code 11229 (Brooklyn, NY): 1.5% Are Veterans](veterans-11229.md) — source: <https://www.aptologia.com/us/studies/veterans/11229>
+- [Veterans in ZIP Code 11230 (Brooklyn, NY): 1.5% Are Veterans](veterans-11230.md) — source: <https://www.aptologia.com/us/studies/veterans/11230>
+- [Veterans in ZIP Code 11368 (Corona, NY): 1.3% Are Veterans](veterans-11368.md) — source: <https://www.aptologia.com/us/studies/veterans/11368>
+- [Veterans in ZIP Code 11375 (Forest Hills, NY): 1.9% Are Veterans](veterans-11375.md) — source: <https://www.aptologia.com/us/studies/veterans/11375>
+- [Veterans in ZIP Code 11377 (Woodside, NY): 1.2% Are Veterans](veterans-11377.md) — source: <https://www.aptologia.com/us/studies/veterans/11377>
+- [Veterans in ZIP Code 11434 (Jamaica, NY): 3.0% Are Veterans](veterans-11434.md) — source: <https://www.aptologia.com/us/studies/veterans/11434>
+- [Veterans in ZIP Code 11435 (Jamaica, NY): 1.0% Are Veterans](veterans-11435.md) — source: <https://www.aptologia.com/us/studies/veterans/11435>
+- [Veterans in ZIP Code 11550 (Hempstead, NY): 2.2% Are Veterans](veterans-11550.md) — source: <https://www.aptologia.com/us/studies/veterans/11550>
+- [Veterans in ZIP Code 14221 (Buffalo, NY): 5.7% Are Veterans](veterans-14221.md) — source: <https://www.aptologia.com/us/studies/veterans/14221>
+- [Veterans in ZIP Code 14580 (Webster, NY): 5.1% Are Veterans](veterans-14580.md) — source: <https://www.aptologia.com/us/studies/veterans/14580>
+- [Veterans in ZIP Code 14850 (Ithaca, NY): 2.7% Are Veterans](veterans-14850.md) — source: <https://www.aptologia.com/us/studies/veterans/14850>
+- [Veterans in ZIP Code 15108 (Coraopolis, PA): 6.2% Are Veterans](veterans-15108.md) — source: <https://www.aptologia.com/us/studies/veterans/15108>
+- [Veterans in ZIP Code 15237 (Pittsburgh, PA): 5.8% Are Veterans](veterans-15237.md) — source: <https://www.aptologia.com/us/studies/veterans/15237>
+- [Veterans in ZIP Code 15317 (Canonsburg, PA): 5.1% Are Veterans](veterans-15317.md) — source: <https://www.aptologia.com/us/studies/veterans/15317>
+- [Veterans in ZIP Code 15642 (Irwin, PA): 6.5% Are Veterans](veterans-15642.md) — source: <https://www.aptologia.com/us/studies/veterans/15642>
+- [Veterans in ZIP Code 16801 (State College, PA): 3.7% Are Veterans](veterans-16801.md) — source: <https://www.aptologia.com/us/studies/veterans/16801>
+- [Veterans in ZIP Code 17011 (Camp Hill, PA): 7.7% Are Veterans](veterans-17011.md) — source: <https://www.aptologia.com/us/studies/veterans/17011>
+- [Veterans in ZIP Code 17042 (Lebanon, PA): 7.7% Are Veterans](veterans-17042.md) — source: <https://www.aptologia.com/us/studies/veterans/17042>
+- [Veterans in ZIP Code 17055 (Mechanicsburg, PA): 9.9% Are Veterans](veterans-17055.md) — source: <https://www.aptologia.com/us/studies/veterans/17055>
+- [Veterans in ZIP Code 17111 (Harrisburg, PA): 5.7% Are Veterans](veterans-17111.md) — source: <https://www.aptologia.com/us/studies/veterans/17111>
+- [Veterans in ZIP Code 17402 (York, PA): 6.8% Are Veterans](veterans-17402.md) — source: <https://www.aptologia.com/us/studies/veterans/17402>
+- [Veterans in ZIP Code 17701 (Williamsport, PA): 7.3% Are Veterans](veterans-17701.md) — source: <https://www.aptologia.com/us/studies/veterans/17701>
+- [Veterans in ZIP Code 18015 (Bethlehem, PA): 3.7% Are Veterans](veterans-18015.md) — source: <https://www.aptologia.com/us/studies/veterans/18015>
+- [Veterans in ZIP Code 18042 (Easton, PA): 5.0% Are Veterans](veterans-18042.md) — source: <https://www.aptologia.com/us/studies/veterans/18042>
+- [Veterans in ZIP Code 18102 (Allentown, PA): 2.8% Are Veterans](veterans-18102.md) — source: <https://www.aptologia.com/us/studies/veterans/18102>
+- [Veterans in ZIP Code 19082 (Upper Darby, PA): 2.4% Are Veterans](veterans-19082.md) — source: <https://www.aptologia.com/us/studies/veterans/19082>
+- [Veterans in ZIP Code 19083 (Havertown, PA): 3.3% Are Veterans](veterans-19083.md) — source: <https://www.aptologia.com/us/studies/veterans/19083>
+- [Veterans in ZIP Code 19104 (Philadelphia, PA): 1.8% Are Veterans](veterans-19104.md) — source: <https://www.aptologia.com/us/studies/veterans/19104>
+- [Veterans in ZIP Code 19115 (Philadelphia, PA): 4.4% Are Veterans](veterans-19115.md) — source: <https://www.aptologia.com/us/studies/veterans/19115>
+- [Veterans in ZIP Code 19120 (Philadelphia, PA): 3.1% Are Veterans](veterans-19120.md) — source: <https://www.aptologia.com/us/studies/veterans/19120>
+- [Veterans in ZIP Code 19128 (Philadelphia, PA): 4.5% Are Veterans](veterans-19128.md) — source: <https://www.aptologia.com/us/studies/veterans/19128>
+- [Veterans in ZIP Code 19134 (Philadelphia, PA): 4.0% Are Veterans](veterans-19134.md) — source: <https://www.aptologia.com/us/studies/veterans/19134>
+- [Veterans in ZIP Code 19139 (Philadelphia, PA): 3.9% Are Veterans](veterans-19139.md) — source: <https://www.aptologia.com/us/studies/veterans/19139>
+- [Veterans in ZIP Code 19147 (Philadelphia, PA): 2.2% Are Veterans](veterans-19147.md) — source: <https://www.aptologia.com/us/studies/veterans/19147>
+- [Veterans in ZIP Code 19320 (Coatesville, PA): 6.9% Are Veterans](veterans-19320.md) — source: <https://www.aptologia.com/us/studies/veterans/19320>
+- [Veterans in ZIP Code 19335 (Downingtown, PA): 3.9% Are Veterans](veterans-19335.md) — source: <https://www.aptologia.com/us/studies/veterans/19335>
+- [Veterans in ZIP Code 19380 (West Chester, PA): 5.2% Are Veterans](veterans-19380.md) — source: <https://www.aptologia.com/us/studies/veterans/19380>
+- [Veterans in ZIP Code 19382 (West Chester, PA): 4.2% Are Veterans](veterans-19382.md) — source: <https://www.aptologia.com/us/studies/veterans/19382>
+- [Veterans in ZIP Code 19403 (Norristown, PA): 4.2% Are Veterans](veterans-19403.md) — source: <https://www.aptologia.com/us/studies/veterans/19403>
+- [Veterans in ZIP Code 19606 (Reading, PA): 6.1% Are Veterans](veterans-19606.md) — source: <https://www.aptologia.com/us/studies/veterans/19606>
+- [Veterans in ZIP Code 19703 (Claymont, DE): 4.3% Are Veterans](veterans-19703.md) — source: <https://www.aptologia.com/us/studies/veterans/19703>
+- [Veterans in ZIP Code 19713 (Newark, DE): 6.0% Are Veterans](veterans-19713.md) — source: <https://www.aptologia.com/us/studies/veterans/19713>
+- [Veterans in ZIP Code 19717 (Newark, DE): 0.1% Are Veterans](veterans-19717.md) — source: <https://www.aptologia.com/us/studies/veterans/19717>
+- [Veterans in ZIP Code 19720 (New Castle, DE): 6.9% Are Veterans](veterans-19720.md) — source: <https://www.aptologia.com/us/studies/veterans/19720>
+- [Veterans in ZIP Code 19734 (Townsend, DE): 8.9% Are Veterans](veterans-19734.md) — source: <https://www.aptologia.com/us/studies/veterans/19734>
+- [Veterans in ZIP Code 19806 (Wilmington, DE): 4.5% Are Veterans](veterans-19806.md) — source: <https://www.aptologia.com/us/studies/veterans/19806>
+- [Veterans in ZIP Code 19807 (Wilmington, DE): 4.6% Are Veterans](veterans-19807.md) — source: <https://www.aptologia.com/us/studies/veterans/19807>
+- [Veterans in ZIP Code 19810 (Wilmington, DE): 4.8% Are Veterans](veterans-19810.md) — source: <https://www.aptologia.com/us/studies/veterans/19810>
+- [Veterans in ZIP Code 19938 (Clayton, DE): 6.3% Are Veterans](veterans-19938.md) — source: <https://www.aptologia.com/us/studies/veterans/19938>
+- [Veterans in ZIP Code 19943 (Felton, DE): 11.3% Are Veterans](veterans-19943.md) — source: <https://www.aptologia.com/us/studies/veterans/19943>
+- [Veterans in ZIP Code 19944 (Fenwick Island, DE): 6.3% Are Veterans](veterans-19944.md) — source: <https://www.aptologia.com/us/studies/veterans/19944>
+- [Veterans in ZIP Code 19950 (Greenwood, DE): 8.2% Are Veterans](veterans-19950.md) — source: <https://www.aptologia.com/us/studies/veterans/19950>
+- [Veterans in ZIP Code 19951 (Harbeson, DE): 15.9% Are Veterans](veterans-19951.md) — source: <https://www.aptologia.com/us/studies/veterans/19951>
+- [Veterans in ZIP Code 19958 (Lewes, DE): 9.4% Are Veterans](veterans-19958.md) — source: <https://www.aptologia.com/us/studies/veterans/19958>
+- [Veterans in ZIP Code 19960 (Lincoln, DE): 4.9% Are Veterans](veterans-19960.md) — source: <https://www.aptologia.com/us/studies/veterans/19960>
+- [Veterans in ZIP Code 19964 (Marydel, DE): 6.5% Are Veterans](veterans-19964.md) — source: <https://www.aptologia.com/us/studies/veterans/19964>
+- [Veterans in ZIP Code 19967 (Millville, DE): 5.6% Are Veterans](veterans-19967.md) — source: <https://www.aptologia.com/us/studies/veterans/19967>
+- [Veterans in ZIP Code 19970 (Ocean View, DE): 9.5% Are Veterans](veterans-19970.md) — source: <https://www.aptologia.com/us/studies/veterans/19970>
+- [Veterans in ZIP Code 19977 (Smyrna, DE): 8.3% Are Veterans](veterans-19977.md) — source: <https://www.aptologia.com/us/studies/veterans/19977>
+- [Veterans in ZIP Code 20001 (Washington, DC): 2.8% Are Veterans](veterans-20001.md) — source: <https://www.aptologia.com/us/studies/veterans/20001>
+- [Veterans in ZIP Code 20005 (Washington, DC): 2.3% Are Veterans](veterans-20005.md) — source: <https://www.aptologia.com/us/studies/veterans/20005>
+- [Veterans in ZIP Code 20008 (Washington, DC): 3.5% Are Veterans](veterans-20008.md) — source: <https://www.aptologia.com/us/studies/veterans/20008>
+- [Veterans in ZIP Code 20015 (Washington, DC): 3.2% Are Veterans](veterans-20015.md) — source: <https://www.aptologia.com/us/studies/veterans/20015>
+- [Veterans in ZIP Code 20032 (Washington, DC): 6.1% Are Veterans](veterans-20032.md) — source: <https://www.aptologia.com/us/studies/veterans/20032>
+- [Veterans in ZIP Code 20059 (Washington, DC): 0.0% Are Veterans](veterans-20059.md) — source: <https://www.aptologia.com/us/studies/veterans/20059>
+- [Veterans in ZIP Code 20105 (Aldie, VA): 9.6% Are Veterans](veterans-20105.md) — source: <https://www.aptologia.com/us/studies/veterans/20105>
+- [Veterans in ZIP Code 20164 (Sterling, VA): 5.5% Are Veterans](veterans-20164.md) — source: <https://www.aptologia.com/us/studies/veterans/20164>
+- [Veterans in ZIP Code 20170 (Herndon, VA): 5.5% Are Veterans](veterans-20170.md) — source: <https://www.aptologia.com/us/studies/veterans/20170>
+- [Veterans in ZIP Code 20171 (Herndon, VA): 5.3% Are Veterans](veterans-20171.md) — source: <https://www.aptologia.com/us/studies/veterans/20171>
+- [Veterans in ZIP Code 20175 (Leesburg, VA): 7.0% Are Veterans](veterans-20175.md) — source: <https://www.aptologia.com/us/studies/veterans/20175>
+- [Veterans in ZIP Code 20706 (Lanham, MD): 4.9% Are Veterans](veterans-20706.md) — source: <https://www.aptologia.com/us/studies/veterans/20706>
+- [Veterans in ZIP Code 20721 (Bowie, MD): 9.5% Are Veterans](veterans-20721.md) — source: <https://www.aptologia.com/us/studies/veterans/20721>
+- [Veterans in ZIP Code 20735 (Clinton, MD): 10.6% Are Veterans](veterans-20735.md) — source: <https://www.aptologia.com/us/studies/veterans/20735>
+- [Veterans in ZIP Code 20740 (College Park, MD): 2.9% Are Veterans](veterans-20740.md) — source: <https://www.aptologia.com/us/studies/veterans/20740>
+- [Veterans in ZIP Code 20747 (District Heights, MD): 7.6% Are Veterans](veterans-20747.md) — source: <https://www.aptologia.com/us/studies/veterans/20747>
+- [Veterans in ZIP Code 20784 (Hyattsville, MD): 3.3% Are Veterans](veterans-20784.md) — source: <https://www.aptologia.com/us/studies/veterans/20784>
+- [Veterans in ZIP Code 20817 (Bethesda, MD): 4.2% Are Veterans](veterans-20817.md) — source: <https://www.aptologia.com/us/studies/veterans/20817>
+- [Veterans in ZIP Code 20901 (Silver Spring, MD): 3.9% Are Veterans](veterans-20901.md) — source: <https://www.aptologia.com/us/studies/veterans/20901>
+- [Veterans in ZIP Code 20906 (Silver Spring, MD): 4.5% Are Veterans](veterans-20906.md) — source: <https://www.aptologia.com/us/studies/veterans/20906>
+- [Veterans in ZIP Code 21075 (Elkridge, MD): 4.5% Are Veterans](veterans-21075.md) — source: <https://www.aptologia.com/us/studies/veterans/21075>
+- [Veterans in ZIP Code 21117 (Owings Mills, MD): 4.3% Are Veterans](veterans-21117.md) — source: <https://www.aptologia.com/us/studies/veterans/21117>
+- [Veterans in ZIP Code 21144 (Severn, MD): 12.1% Are Veterans](veterans-21144.md) — source: <https://www.aptologia.com/us/studies/veterans/21144>
+- [Veterans in ZIP Code 21157 (Westminster, MD): 7.5% Are Veterans](veterans-21157.md) — source: <https://www.aptologia.com/us/studies/veterans/21157>
+- [Veterans in ZIP Code 21218 (Baltimore, MD): 4.5% Are Veterans](veterans-21218.md) — source: <https://www.aptologia.com/us/studies/veterans/21218>
+- [Veterans in ZIP Code 21220 (Middle River, MD): 6.4% Are Veterans](veterans-21220.md) — source: <https://www.aptologia.com/us/studies/veterans/21220>
+- [Veterans in ZIP Code 21222 (Dundalk, MD): 5.6% Are Veterans](veterans-21222.md) — source: <https://www.aptologia.com/us/studies/veterans/21222>
+- [Veterans in ZIP Code 21227 (Halethorpe, MD): 7.2% Are Veterans](veterans-21227.md) — source: <https://www.aptologia.com/us/studies/veterans/21227>
+- [Veterans in ZIP Code 21229 (Baltimore, MD): 6.3% Are Veterans](veterans-21229.md) — source: <https://www.aptologia.com/us/studies/veterans/21229>
+- [Veterans in ZIP Code 21236 (Nottingham, MD): 4.5% Are Veterans](veterans-21236.md) — source: <https://www.aptologia.com/us/studies/veterans/21236>
+- [Veterans in ZIP Code 21237 (Rosedale, MD): 8.5% Are Veterans](veterans-21237.md) — source: <https://www.aptologia.com/us/studies/veterans/21237>
+- [Veterans in ZIP Code 21502 (Cumberland, MD): 8.6% Are Veterans](veterans-21502.md) — source: <https://www.aptologia.com/us/studies/veterans/21502>
+- [Veterans in ZIP Code 21784 (Sykesville, MD): 7.8% Are Veterans](veterans-21784.md) — source: <https://www.aptologia.com/us/studies/veterans/21784>
+- [Veterans in ZIP Code 22031 (Fairfax, VA): 6.3% Are Veterans](veterans-22031.md) — source: <https://www.aptologia.com/us/studies/veterans/22031>
+- [Veterans in ZIP Code 22079 (Lorton, VA): 11.8% Are Veterans](veterans-22079.md) — source: <https://www.aptologia.com/us/studies/veterans/22079>
+- [Veterans in ZIP Code 22193 (Woodbridge, VA): 10.6% Are Veterans](veterans-22193.md) — source: <https://www.aptologia.com/us/studies/veterans/22193>
+- [Veterans in ZIP Code 22207 (Arlington, VA): 5.5% Are Veterans](veterans-22207.md) — source: <https://www.aptologia.com/us/studies/veterans/22207>
+- [Veterans in ZIP Code 22304 (Alexandria, VA): 8.1% Are Veterans](veterans-22304.md) — source: <https://www.aptologia.com/us/studies/veterans/22304>
+- [Veterans in ZIP Code 22407 (Fredericksburg, VA): 13.1% Are Veterans](veterans-22407.md) — source: <https://www.aptologia.com/us/studies/veterans/22407>
+- [Veterans in ZIP Code 22554 (Stafford, VA): 18.7% Are Veterans](veterans-22554.md) — source: <https://www.aptologia.com/us/studies/veterans/22554>
+- [Veterans in ZIP Code 22630 (Front Royal, VA): 9.7% Are Veterans](veterans-22630.md) — source: <https://www.aptologia.com/us/studies/veterans/22630>
+- [Veterans in ZIP Code 23059 (Glen Allen, VA): 5.0% Are Veterans](veterans-23059.md) — source: <https://www.aptologia.com/us/studies/veterans/23059>
+- [Veterans in ZIP Code 23116 (Mechanicsville, VA): 6.9% Are Veterans](veterans-23116.md) — source: <https://www.aptologia.com/us/studies/veterans/23116>
+- [Veterans in ZIP Code 23188 (Williamsburg, VA): 14.3% Are Veterans](veterans-23188.md) — source: <https://www.aptologia.com/us/studies/veterans/23188>
+- [Veterans in ZIP Code 23224 (Richmond, VA): 8.1% Are Veterans](veterans-23224.md) — source: <https://www.aptologia.com/us/studies/veterans/23224>
+- [Veterans in ZIP Code 23228 (Henrico, VA): 5.4% Are Veterans](veterans-23228.md) — source: <https://www.aptologia.com/us/studies/veterans/23228>
+- [Veterans in ZIP Code 23323 (Chesapeake, VA): 18.4% Are Veterans](veterans-23323.md) — source: <https://www.aptologia.com/us/studies/veterans/23323>
+- [Veterans in ZIP Code 23434 (Suffolk, VA): 14.8% Are Veterans](veterans-23434.md) — source: <https://www.aptologia.com/us/studies/veterans/23434>
+- [Veterans in ZIP Code 23451 (Virginia Beach, VA): 11.8% Are Veterans](veterans-23451.md) — source: <https://www.aptologia.com/us/studies/veterans/23451>
+- [Veterans in ZIP Code 23453 (Virginia Beach, VA): 18.0% Are Veterans](veterans-23453.md) — source: <https://www.aptologia.com/us/studies/veterans/23453>
+- [Veterans in ZIP Code 23608 (Newport News, VA): 17.3% Are Veterans](veterans-23608.md) — source: <https://www.aptologia.com/us/studies/veterans/23608>
+- [Veterans in ZIP Code 23803 (Petersburg, VA): 8.4% Are Veterans](veterans-23803.md) — source: <https://www.aptologia.com/us/studies/veterans/23803>
+- [Veterans in ZIP Code 24018 (Roanoke, VA): 6.8% Are Veterans](veterans-24018.md) — source: <https://www.aptologia.com/us/studies/veterans/24018>
+- [Veterans in ZIP Code 25143 (Nitro, WV): 5.8% Are Veterans](veterans-25143.md) — source: <https://www.aptologia.com/us/studies/veterans/25143>
+- [Veterans in ZIP Code 25311 (Charleston, WV): 5.5% Are Veterans](veterans-25311.md) — source: <https://www.aptologia.com/us/studies/veterans/25311>
+- [Veterans in ZIP Code 25312 (Charleston, WV): 5.8% Are Veterans](veterans-25312.md) — source: <https://www.aptologia.com/us/studies/veterans/25312>
+- [Veterans in ZIP Code 25403 (Martinsburg, WV): 8.8% Are Veterans](veterans-25403.md) — source: <https://www.aptologia.com/us/studies/veterans/25403>
+- [Veterans in ZIP Code 25404 (Martinsburg, WV): 11.5% Are Veterans](veterans-25404.md) — source: <https://www.aptologia.com/us/studies/veterans/25404>
+- [Veterans in ZIP Code 25425 (Harpers Ferry, WV): 11.4% Are Veterans](veterans-25425.md) — source: <https://www.aptologia.com/us/studies/veterans/25425>
+- [Veterans in ZIP Code 25443 (Shepherdstown, WV): 8.1% Are Veterans](veterans-25443.md) — source: <https://www.aptologia.com/us/studies/veterans/25443>
+- [Veterans in ZIP Code 25541 (Milton, WV): 6.9% Are Veterans](veterans-25541.md) — source: <https://www.aptologia.com/us/studies/veterans/25541>
+- [Veterans in ZIP Code 25702 (Huntington, WV): 6.1% Are Veterans](veterans-25702.md) — source: <https://www.aptologia.com/us/studies/veterans/25702>
+- [Veterans in ZIP Code 25801 (Beckley, WV): 7.7% Are Veterans](veterans-25801.md) — source: <https://www.aptologia.com/us/studies/veterans/25801>
+- [Veterans in ZIP Code 25880 (Mount Hope, WV): 8.5% Are Veterans](veterans-25880.md) — source: <https://www.aptologia.com/us/studies/veterans/25880>
+- [Veterans in ZIP Code 26041 (Moundsville, WV): 8.4% Are Veterans](veterans-26041.md) — source: <https://www.aptologia.com/us/studies/veterans/26041>
+- [Veterans in ZIP Code 26104 (Parkersburg, WV): 7.0% Are Veterans](veterans-26104.md) — source: <https://www.aptologia.com/us/studies/veterans/26104>
+- [Veterans in ZIP Code 26201 (Buckhannon, WV): 8.0% Are Veterans](veterans-26201.md) — source: <https://www.aptologia.com/us/studies/veterans/26201>
+- [Veterans in ZIP Code 26301 (Clarksburg, WV): 7.6% Are Veterans](veterans-26301.md) — source: <https://www.aptologia.com/us/studies/veterans/26301>
+- [Veterans in ZIP Code 26426 (Salem, WV): 6.4% Are Veterans](veterans-26426.md) — source: <https://www.aptologia.com/us/studies/veterans/26426>
+- [Veterans in ZIP Code 26501 (Morgantown, WV): 6.2% Are Veterans](veterans-26501.md) — source: <https://www.aptologia.com/us/studies/veterans/26501>
+- [Veterans in ZIP Code 26554 (Fairmont, WV): 6.7% Are Veterans](veterans-26554.md) — source: <https://www.aptologia.com/us/studies/veterans/26554>
+- [Veterans in ZIP Code 26726 (Keyser, WV): 7.3% Are Veterans](veterans-26726.md) — source: <https://www.aptologia.com/us/studies/veterans/26726>
+- [Veterans in ZIP Code 27105 (Winston-Salem, NC): 6.9% Are Veterans](veterans-27105.md) — source: <https://www.aptologia.com/us/studies/veterans/27105>
+- [Veterans in ZIP Code 27107 (Winston-Salem, NC): 5.4% Are Veterans](veterans-27107.md) — source: <https://www.aptologia.com/us/studies/veterans/27107>
+- [Veterans in ZIP Code 27127 (Winston-Salem, NC): 6.4% Are Veterans](veterans-27127.md) — source: <https://www.aptologia.com/us/studies/veterans/27127>
+- [Veterans in ZIP Code 27292 (Lexington, NC): 7.1% Are Veterans](veterans-27292.md) — source: <https://www.aptologia.com/us/studies/veterans/27292>
+- [Veterans in ZIP Code 27360 (Thomasville, NC): 7.4% Are Veterans](veterans-27360.md) — source: <https://www.aptologia.com/us/studies/veterans/27360>
+- [Veterans in ZIP Code 27407 (Greensboro, NC): 5.5% Are Veterans](veterans-27407.md) — source: <https://www.aptologia.com/us/studies/veterans/27407>
+- [Veterans in ZIP Code 27526 (Fuquay Varina, NC): 8.0% Are Veterans](veterans-27526.md) — source: <https://www.aptologia.com/us/studies/veterans/27526>
+- [Veterans in ZIP Code 27529 (Garner, NC): 8.9% Are Veterans](veterans-27529.md) — source: <https://www.aptologia.com/us/studies/veterans/27529>
+- [Veterans in ZIP Code 27560 (Morrisville, NC): 3.1% Are Veterans](veterans-27560.md) — source: <https://www.aptologia.com/us/studies/veterans/27560>
+- [Veterans in ZIP Code 27587 (Wake Forest, NC): 7.9% Are Veterans](veterans-27587.md) — source: <https://www.aptologia.com/us/studies/veterans/27587>
+- [Veterans in ZIP Code 27612 (Raleigh, NC): 4.5% Are Veterans](veterans-27612.md) — source: <https://www.aptologia.com/us/studies/veterans/27612>
+- [Veterans in ZIP Code 27616 (Raleigh, NC): 5.2% Are Veterans](veterans-27616.md) — source: <https://www.aptologia.com/us/studies/veterans/27616>
+- [Veterans in ZIP Code 27705 (Durham, NC): 5.3% Are Veterans](veterans-27705.md) — source: <https://www.aptologia.com/us/studies/veterans/27705>
+- [Veterans in ZIP Code 27909 (Elizabeth City, NC): 10.9% Are Veterans](veterans-27909.md) — source: <https://www.aptologia.com/us/studies/veterans/27909>
+- [Veterans in ZIP Code 28078 (Huntersville, NC): 6.2% Are Veterans](veterans-28078.md) — source: <https://www.aptologia.com/us/studies/veterans/28078>
+- [Veterans in ZIP Code 28079 (Indian Trail, NC): 6.0% Are Veterans](veterans-28079.md) — source: <https://www.aptologia.com/us/studies/veterans/28079>
+- [Veterans in ZIP Code 28117 (Mooresville, NC): 6.7% Are Veterans](veterans-28117.md) — source: <https://www.aptologia.com/us/studies/veterans/28117>
+- [Veterans in ZIP Code 28213 (Charlotte, NC): 4.3% Are Veterans](veterans-28213.md) — source: <https://www.aptologia.com/us/studies/veterans/28213>
+- [Veterans in ZIP Code 28214 (Charlotte, NC): 6.1% Are Veterans](veterans-28214.md) — source: <https://www.aptologia.com/us/studies/veterans/28214>
+- [Veterans in ZIP Code 28273 (Charlotte, NC): 4.9% Are Veterans](veterans-28273.md) — source: <https://www.aptologia.com/us/studies/veterans/28273>
+- [Veterans in ZIP Code 28277 (Charlotte, NC): 4.3% Are Veterans](veterans-28277.md) — source: <https://www.aptologia.com/us/studies/veterans/28277>
+- [Veterans in ZIP Code 28306 (Fayetteville, NC): 18.0% Are Veterans](veterans-28306.md) — source: <https://www.aptologia.com/us/studies/veterans/28306>
+- [Veterans in ZIP Code 28314 (Fayetteville, NC): 21.6% Are Veterans](veterans-28314.md) — source: <https://www.aptologia.com/us/studies/veterans/28314>
+- [Veterans in ZIP Code 28376 (Raeford, NC): 20.8% Are Veterans](veterans-28376.md) — source: <https://www.aptologia.com/us/studies/veterans/28376>
+- [Veterans in ZIP Code 29016 (Blythewood, SC): 13.3% Are Veterans](veterans-29016.md) — source: <https://www.aptologia.com/us/studies/veterans/29016>
+- [Veterans in ZIP Code 29073 (Lexington, SC): 9.3% Are Veterans](veterans-29073.md) — source: <https://www.aptologia.com/us/studies/veterans/29073>
+- [Veterans in ZIP Code 29150 (Sumter, SC): 13.8% Are Veterans](veterans-29150.md) — source: <https://www.aptologia.com/us/studies/veterans/29150>
+- [Veterans in ZIP Code 29201 (Columbia, SC): 2.7% Are Veterans](veterans-29201.md) — source: <https://www.aptologia.com/us/studies/veterans/29201>
+- [Veterans in ZIP Code 29203 (Columbia, SC): 7.3% Are Veterans](veterans-29203.md) — source: <https://www.aptologia.com/us/studies/veterans/29203>
+- [Veterans in ZIP Code 29210 (Columbia, SC): 9.5% Are Veterans](veterans-29210.md) — source: <https://www.aptologia.com/us/studies/veterans/29210>
+- [Veterans in ZIP Code 29303 (Spartanburg, SC): 5.1% Are Veterans](veterans-29303.md) — source: <https://www.aptologia.com/us/studies/veterans/29303>
+- [Veterans in ZIP Code 29349 (Inman, SC): 6.1% Are Veterans](veterans-29349.md) — source: <https://www.aptologia.com/us/studies/veterans/29349>
+- [Veterans in ZIP Code 29405 (North Charleston, SC): 8.8% Are Veterans](veterans-29405.md) — source: <https://www.aptologia.com/us/studies/veterans/29405>
+- [Veterans in ZIP Code 29440 (Georgetown, SC): 6.6% Are Veterans](veterans-29440.md) — source: <https://www.aptologia.com/us/studies/veterans/29440>
+- [Veterans in ZIP Code 29456 (Ladson, SC): 12.6% Are Veterans](veterans-29456.md) — source: <https://www.aptologia.com/us/studies/veterans/29456>
+- [Veterans in ZIP Code 29464 (Mount Pleasant, SC): 7.5% Are Veterans](veterans-29464.md) — source: <https://www.aptologia.com/us/studies/veterans/29464>
+- [Veterans in ZIP Code 29486 (Summerville, SC): 13.6% Are Veterans](veterans-29486.md) — source: <https://www.aptologia.com/us/studies/veterans/29486>
+- [Veterans in ZIP Code 29501 (Florence, SC): 6.5% Are Veterans](veterans-29501.md) — source: <https://www.aptologia.com/us/studies/veterans/29501>
+- [Veterans in ZIP Code 29505 (Florence, SC): 9.1% Are Veterans](veterans-29505.md) — source: <https://www.aptologia.com/us/studies/veterans/29505>
+- [Veterans in ZIP Code 29526 (Conway, SC): 7.6% Are Veterans](veterans-29526.md) — source: <https://www.aptologia.com/us/studies/veterans/29526>
+- [Veterans in ZIP Code 29527 (Conway, SC): 8.1% Are Veterans](veterans-29527.md) — source: <https://www.aptologia.com/us/studies/veterans/29527>
+- [Veterans in ZIP Code 29576 (Murrells Inlet, SC): 11.5% Are Veterans](veterans-29576.md) — source: <https://www.aptologia.com/us/studies/veterans/29576>
+- [Veterans in ZIP Code 29577 (Myrtle Beach, SC): 7.7% Are Veterans](veterans-29577.md) — source: <https://www.aptologia.com/us/studies/veterans/29577>
+- [Veterans in ZIP Code 29579 (Myrtle Beach, SC): 7.5% Are Veterans](veterans-29579.md) — source: <https://www.aptologia.com/us/studies/veterans/29579>
+- [Veterans in ZIP Code 29609 (Greenville, SC): 5.9% Are Veterans](veterans-29609.md) — source: <https://www.aptologia.com/us/studies/veterans/29609>
+- [Veterans in ZIP Code 29615 (Greenville, SC): 6.1% Are Veterans](veterans-29615.md) — source: <https://www.aptologia.com/us/studies/veterans/29615>
+- [Veterans in ZIP Code 29617 (Greenville, SC): 7.7% Are Veterans](veterans-29617.md) — source: <https://www.aptologia.com/us/studies/veterans/29617>
+- [Veterans in ZIP Code 29621 (Anderson, SC): 8.3% Are Veterans](veterans-29621.md) — source: <https://www.aptologia.com/us/studies/veterans/29621>
+- [Veterans in ZIP Code 29649 (Greenwood, SC): 5.6% Are Veterans](veterans-29649.md) — source: <https://www.aptologia.com/us/studies/veterans/29649>
+- [Veterans in ZIP Code 29650 (Greer, SC): 5.5% Are Veterans](veterans-29650.md) — source: <https://www.aptologia.com/us/studies/veterans/29650>
+- [Veterans in ZIP Code 29687 (Taylors, SC): 7.1% Are Veterans](veterans-29687.md) — source: <https://www.aptologia.com/us/studies/veterans/29687>
+- [Veterans in ZIP Code 29690 (Travelers Rest, SC): 6.6% Are Veterans](veterans-29690.md) — source: <https://www.aptologia.com/us/studies/veterans/29690>
+- [Veterans in ZIP Code 29710 (Clover, SC): 8.3% Are Veterans](veterans-29710.md) — source: <https://www.aptologia.com/us/studies/veterans/29710>
+- [Veterans in ZIP Code 29720 (Lancaster, SC): 8.1% Are Veterans](veterans-29720.md) — source: <https://www.aptologia.com/us/studies/veterans/29720>
+- [Veterans in ZIP Code 29801 (Aiken, SC): 8.8% Are Veterans](veterans-29801.md) — source: <https://www.aptologia.com/us/studies/veterans/29801>
+- [Veterans in ZIP Code 29906 (Beaufort, SC): 12.3% Are Veterans](veterans-29906.md) — source: <https://www.aptologia.com/us/studies/veterans/29906>
+- [Veterans in ZIP Code 30005 (Alpharetta, GA): 3.5% Are Veterans](veterans-30005.md) — source: <https://www.aptologia.com/us/studies/veterans/30005>
+- [Veterans in ZIP Code 30034 (Decatur, GA): 8.3% Are Veterans](veterans-30034.md) — source: <https://www.aptologia.com/us/studies/veterans/30034>
+- [Veterans in ZIP Code 30039 (Snellville, GA): 9.2% Are Veterans](veterans-30039.md) — source: <https://www.aptologia.com/us/studies/veterans/30039>
+- [Veterans in ZIP Code 30041 (Cumming, GA): 5.0% Are Veterans](veterans-30041.md) — source: <https://www.aptologia.com/us/studies/veterans/30041>
+- [Veterans in ZIP Code 30043 (Lawrenceville, GA): 5.1% Are Veterans](veterans-30043.md) — source: <https://www.aptologia.com/us/studies/veterans/30043>
+- [Veterans in ZIP Code 30045 (Lawrenceville, GA): 5.2% Are Veterans](veterans-30045.md) — source: <https://www.aptologia.com/us/studies/veterans/30045>
+- [Veterans in ZIP Code 30047 (Lilburn, GA): 4.8% Are Veterans](veterans-30047.md) — source: <https://www.aptologia.com/us/studies/veterans/30047>
+- [Veterans in ZIP Code 30058 (Lithonia, GA): 6.7% Are Veterans](veterans-30058.md) — source: <https://www.aptologia.com/us/studies/veterans/30058>
+- [Veterans in ZIP Code 30067 (Marietta, GA): 4.2% Are Veterans](veterans-30067.md) — source: <https://www.aptologia.com/us/studies/veterans/30067>
+- [Veterans in ZIP Code 30093 (Norcross, GA): 1.8% Are Veterans](veterans-30093.md) — source: <https://www.aptologia.com/us/studies/veterans/30093>
+- [Veterans in ZIP Code 30096 (Duluth, GA): 4.6% Are Veterans](veterans-30096.md) — source: <https://www.aptologia.com/us/studies/veterans/30096>
+- [Veterans in ZIP Code 30115 (Canton, GA): 7.9% Are Veterans](veterans-30115.md) — source: <https://www.aptologia.com/us/studies/veterans/30115>
+- [Veterans in ZIP Code 30132 (Dallas, GA): 7.6% Are Veterans](veterans-30132.md) — source: <https://www.aptologia.com/us/studies/veterans/30132>
+- [Veterans in ZIP Code 30152 (Kennesaw, GA): 7.4% Are Veterans](veterans-30152.md) — source: <https://www.aptologia.com/us/studies/veterans/30152>
+- [Veterans in ZIP Code 30253 (Mcdonough, GA): 9.2% Are Veterans](veterans-30253.md) — source: <https://www.aptologia.com/us/studies/veterans/30253>
+- [Veterans in ZIP Code 30263 (Newnan, GA): 8.2% Are Veterans](veterans-30263.md) — source: <https://www.aptologia.com/us/studies/veterans/30263>
+- [Veterans in ZIP Code 30294 (Ellenwood, GA): 9.1% Are Veterans](veterans-30294.md) — source: <https://www.aptologia.com/us/studies/veterans/30294>
+- [Veterans in ZIP Code 30318 (Atlanta, GA): 3.1% Are Veterans](veterans-30318.md) — source: <https://www.aptologia.com/us/studies/veterans/30318>
+- [Veterans in ZIP Code 30331 (Atlanta, GA): 5.1% Are Veterans](veterans-30331.md) — source: <https://www.aptologia.com/us/studies/veterans/30331>
+- [Veterans in ZIP Code 30458 (Statesboro, GA): 4.0% Are Veterans](veterans-30458.md) — source: <https://www.aptologia.com/us/studies/veterans/30458>
+- [Veterans in ZIP Code 30506 (Gainesville, GA): 7.4% Are Veterans](veterans-30506.md) — source: <https://www.aptologia.com/us/studies/veterans/30506>
+- [Veterans in ZIP Code 30518 (Buford, GA): 5.6% Are Veterans](veterans-30518.md) — source: <https://www.aptologia.com/us/studies/veterans/30518>
+- [Veterans in ZIP Code 30721 (Dalton, GA): 4.2% Are Veterans](veterans-30721.md) — source: <https://www.aptologia.com/us/studies/veterans/30721>
+- [Veterans in ZIP Code 30809 (Evans, GA): 15.4% Are Veterans](veterans-30809.md) — source: <https://www.aptologia.com/us/studies/veterans/30809>
+- [Veterans in ZIP Code 30815 (Hephzibah, GA): 16.4% Are Veterans](veterans-30815.md) — source: <https://www.aptologia.com/us/studies/veterans/30815>
+- [Veterans in ZIP Code 30907 (Augusta, GA): 10.4% Are Veterans](veterans-30907.md) — source: <https://www.aptologia.com/us/studies/veterans/30907>
+- [Veterans in ZIP Code 31088 (Warner Robins, GA): 16.7% Are Veterans](veterans-31088.md) — source: <https://www.aptologia.com/us/studies/veterans/31088>
+- [Veterans in ZIP Code 31313 (Hinesville, GA): 21.8% Are Veterans](veterans-31313.md) — source: <https://www.aptologia.com/us/studies/veterans/31313>
+- [Veterans in ZIP Code 32174 (Ormond Beach, FL): 11.1% Are Veterans](veterans-32174.md) — source: <https://www.aptologia.com/us/studies/veterans/32174>
+- [Veterans in ZIP Code 32210 (Jacksonville, FL): 10.1% Are Veterans](veterans-32210.md) — source: <https://www.aptologia.com/us/studies/veterans/32210>
+- [Veterans in ZIP Code 32246 (Jacksonville, FL): 10.0% Are Veterans](veterans-32246.md) — source: <https://www.aptologia.com/us/studies/veterans/32246>
+- [Veterans in ZIP Code 32259 (Saint Johns, FL): 10.5% Are Veterans](veterans-32259.md) — source: <https://www.aptologia.com/us/studies/veterans/32259>
+- [Veterans in ZIP Code 32792 (Winter Park, FL): 6.2% Are Veterans](veterans-32792.md) — source: <https://www.aptologia.com/us/studies/veterans/32792>
+- [Veterans in ZIP Code 32808 (Orlando, FL): 3.9% Are Veterans](veterans-32808.md) — source: <https://www.aptologia.com/us/studies/veterans/32808>
+- [Veterans in ZIP Code 32818 (Orlando, FL): 4.9% Are Veterans](veterans-32818.md) — source: <https://www.aptologia.com/us/studies/veterans/32818>
+- [Veterans in ZIP Code 32824 (Orlando, FL): 5.8% Are Veterans](veterans-32824.md) — source: <https://www.aptologia.com/us/studies/veterans/32824>
+- [Veterans in ZIP Code 32825 (Orlando, FL): 5.2% Are Veterans](veterans-32825.md) — source: <https://www.aptologia.com/us/studies/veterans/32825>
+- [Veterans in ZIP Code 33063 (Pompano Beach, FL): 4.7% Are Veterans](veterans-33063.md) — source: <https://www.aptologia.com/us/studies/veterans/33063>
+- [Veterans in ZIP Code 33064 (Pompano Beach, FL): 2.7% Are Veterans](veterans-33064.md) — source: <https://www.aptologia.com/us/studies/veterans/33064>
+- [Veterans in ZIP Code 33125 (Miami, FL): 1.2% Are Veterans](veterans-33125.md) — source: <https://www.aptologia.com/us/studies/veterans/33125>
+- [Veterans in ZIP Code 33161 (Miami, FL): 1.5% Are Veterans](veterans-33161.md) — source: <https://www.aptologia.com/us/studies/veterans/33161>
+- [Veterans in ZIP Code 33176 (Miami, FL): 3.2% Are Veterans](veterans-33176.md) — source: <https://www.aptologia.com/us/studies/veterans/33176>
+- [Veterans in ZIP Code 33178 (Miami, FL): 1.2% Are Veterans](veterans-33178.md) — source: <https://www.aptologia.com/us/studies/veterans/33178>
+- [Veterans in ZIP Code 33311 (Fort Lauderdale, FL): 3.5% Are Veterans](veterans-33311.md) — source: <https://www.aptologia.com/us/studies/veterans/33311>
+- [Veterans in ZIP Code 33319 (Fort Lauderdale, FL): 4.4% Are Veterans](veterans-33319.md) — source: <https://www.aptologia.com/us/studies/veterans/33319>
+- [Veterans in ZIP Code 33415 (West Palm Beach, FL): 3.7% Are Veterans](veterans-33415.md) — source: <https://www.aptologia.com/us/studies/veterans/33415>
+- [Veterans in ZIP Code 33458 (Jupiter, FL): 5.1% Are Veterans](veterans-33458.md) — source: <https://www.aptologia.com/us/studies/veterans/33458>
+- [Veterans in ZIP Code 33467 (Lake Worth, FL): 5.2% Are Veterans](veterans-33467.md) — source: <https://www.aptologia.com/us/studies/veterans/33467>
+- [Veterans in ZIP Code 34746 (Kissimmee, FL): 6.5% Are Veterans](veterans-34746.md) — source: <https://www.aptologia.com/us/studies/veterans/34746>
+- [Veterans in ZIP Code 35022 (Bessemer, AL): 9.6% Are Veterans](veterans-35022.md) — source: <https://www.aptologia.com/us/studies/veterans/35022>
+- [Veterans in ZIP Code 35080 (Helena, AL): 5.4% Are Veterans](veterans-35080.md) — source: <https://www.aptologia.com/us/studies/veterans/35080>
+- [Veterans in ZIP Code 35205 (Birmingham, AL): 3.9% Are Veterans](veterans-35205.md) — source: <https://www.aptologia.com/us/studies/veterans/35205>
+- [Veterans in ZIP Code 35211 (Birmingham, AL): 5.9% Are Veterans](veterans-35211.md) — source: <https://www.aptologia.com/us/studies/veterans/35211>
+- [Veterans in ZIP Code 35215 (Birmingham, AL): 6.3% Are Veterans](veterans-35215.md) — source: <https://www.aptologia.com/us/studies/veterans/35215>
+- [Veterans in ZIP Code 35242 (Birmingham, AL): 5.4% Are Veterans](veterans-35242.md) — source: <https://www.aptologia.com/us/studies/veterans/35242>
+- [Veterans in ZIP Code 35244 (Birmingham, AL): 5.3% Are Veterans](veterans-35244.md) — source: <https://www.aptologia.com/us/studies/veterans/35244>
+- [Veterans in ZIP Code 35405 (Tuscaloosa, AL): 8.0% Are Veterans](veterans-35405.md) — source: <https://www.aptologia.com/us/studies/veterans/35405>
+- [Veterans in ZIP Code 35613 (Athens, AL): 10.9% Are Veterans](veterans-35613.md) — source: <https://www.aptologia.com/us/studies/veterans/35613>
+- [Veterans in ZIP Code 35749 (Harvest, AL): 11.8% Are Veterans](veterans-35749.md) — source: <https://www.aptologia.com/us/studies/veterans/35749>
+- [Veterans in ZIP Code 35763 (Owens Cross Roads, AL): 14.0% Are Veterans](veterans-35763.md) — source: <https://www.aptologia.com/us/studies/veterans/35763>
+- [Veterans in ZIP Code 35806 (Huntsville, AL): 8.8% Are Veterans](veterans-35806.md) — source: <https://www.aptologia.com/us/studies/veterans/35806>
+- [Veterans in ZIP Code 35810 (Huntsville, AL): 9.9% Are Veterans](veterans-35810.md) — source: <https://www.aptologia.com/us/studies/veterans/35810>
+- [Veterans in ZIP Code 36067 (Prattville, AL): 9.0% Are Veterans](veterans-36067.md) — source: <https://www.aptologia.com/us/studies/veterans/36067>
+- [Veterans in ZIP Code 36109 (Montgomery, AL): 9.8% Are Veterans](veterans-36109.md) — source: <https://www.aptologia.com/us/studies/veterans/36109>
+- [Veterans in ZIP Code 36207 (Anniston, AL): 11.4% Are Veterans](veterans-36207.md) — source: <https://www.aptologia.com/us/studies/veterans/36207>
+- [Veterans in ZIP Code 36265 (Jacksonville, AL): 7.1% Are Veterans](veterans-36265.md) — source: <https://www.aptologia.com/us/studies/veterans/36265>
+- [Veterans in ZIP Code 36360 (Ozark, AL): 13.4% Are Veterans](veterans-36360.md) — source: <https://www.aptologia.com/us/studies/veterans/36360>
+- [Veterans in ZIP Code 36526 (Daphne, AL): 10.0% Are Veterans](veterans-36526.md) — source: <https://www.aptologia.com/us/studies/veterans/36526>
+- [Veterans in ZIP Code 36575 (Semmes, AL): 8.5% Are Veterans](veterans-36575.md) — source: <https://www.aptologia.com/us/studies/veterans/36575>
+- [Veterans in ZIP Code 36605 (Mobile, AL): 6.8% Are Veterans](veterans-36605.md) — source: <https://www.aptologia.com/us/studies/veterans/36605>
+- [Veterans in ZIP Code 36695 (Mobile, AL): 7.9% Are Veterans](veterans-36695.md) — source: <https://www.aptologia.com/us/studies/veterans/36695>
+- [Veterans in ZIP Code 36701 (Selma, AL): 5.9% Are Veterans](veterans-36701.md) — source: <https://www.aptologia.com/us/studies/veterans/36701>
+- [Veterans in ZIP Code 36801 (Opelika, AL): 7.1% Are Veterans](veterans-36801.md) — source: <https://www.aptologia.com/us/studies/veterans/36801>
+- [Veterans in ZIP Code 36869 (Phenix City, AL): 11.5% Are Veterans](veterans-36869.md) — source: <https://www.aptologia.com/us/studies/veterans/36869>
+- [Veterans in ZIP Code 37013 (Antioch, TN): 4.1% Are Veterans](veterans-37013.md) — source: <https://www.aptologia.com/us/studies/veterans/37013>
+- [Veterans in ZIP Code 37040 (Clarksville, TN): 18.8% Are Veterans](veterans-37040.md) — source: <https://www.aptologia.com/us/studies/veterans/37040>
+- [Veterans in ZIP Code 37067 (Franklin, TN): 4.7% Are Veterans](veterans-37067.md) — source: <https://www.aptologia.com/us/studies/veterans/37067>
+- [Veterans in ZIP Code 37072 (Goodlettsville, TN): 6.3% Are Veterans](veterans-37072.md) — source: <https://www.aptologia.com/us/studies/veterans/37072>
+- [Veterans in ZIP Code 37110 (Mcminnville, TN): 6.4% Are Veterans](veterans-37110.md) — source: <https://www.aptologia.com/us/studies/veterans/37110>
+- [Veterans in ZIP Code 37130 (Murfreesboro, TN): 5.9% Are Veterans](veterans-37130.md) — source: <https://www.aptologia.com/us/studies/veterans/37130>
+- [Veterans in ZIP Code 37160 (Shelbyville, TN): 6.5% Are Veterans](veterans-37160.md) — source: <https://www.aptologia.com/us/studies/veterans/37160>
+- [Veterans in ZIP Code 37209 (Nashville, TN): 3.4% Are Veterans](veterans-37209.md) — source: <https://www.aptologia.com/us/studies/veterans/37209>
+- [Veterans in ZIP Code 37217 (Nashville, TN): 5.4% Are Veterans](veterans-37217.md) — source: <https://www.aptologia.com/us/studies/veterans/37217>
+- [Veterans in ZIP Code 37311 (Cleveland, TN): 6.9% Are Veterans](veterans-37311.md) — source: <https://www.aptologia.com/us/studies/veterans/37311>
+- [Veterans in ZIP Code 37343 (Hixson, TN): 8.1% Are Veterans](veterans-37343.md) — source: <https://www.aptologia.com/us/studies/veterans/37343>
+- [Veterans in ZIP Code 37363 (Ooltewah, TN): 7.6% Are Veterans](veterans-37363.md) — source: <https://www.aptologia.com/us/studies/veterans/37363>
+- [Veterans in ZIP Code 37643 (Elizabethton, TN): 8.3% Are Veterans](veterans-37643.md) — source: <https://www.aptologia.com/us/studies/veterans/37643>
+- [Veterans in ZIP Code 37659 (Jonesborough, TN): 10.1% Are Veterans](veterans-37659.md) — source: <https://www.aptologia.com/us/studies/veterans/37659>
+- [Veterans in ZIP Code 37664 (Kingsport, TN): 9.2% Are Veterans](veterans-37664.md) — source: <https://www.aptologia.com/us/studies/veterans/37664>
+- [Veterans in ZIP Code 37814 (Morristown, TN): 8.3% Are Veterans](veterans-37814.md) — source: <https://www.aptologia.com/us/studies/veterans/37814>
+- [Veterans in ZIP Code 37830 (Oak Ridge, TN): 9.9% Are Veterans](veterans-37830.md) — source: <https://www.aptologia.com/us/studies/veterans/37830>
+- [Veterans in ZIP Code 37919 (Knoxville, TN): 6.4% Are Veterans](veterans-37919.md) — source: <https://www.aptologia.com/us/studies/veterans/37919>
+- [Veterans in ZIP Code 37920 (Knoxville, TN): 5.7% Are Veterans](veterans-37920.md) — source: <https://www.aptologia.com/us/studies/veterans/37920>
+- [Veterans in ZIP Code 37921 (Knoxville, TN): 6.6% Are Veterans](veterans-37921.md) — source: <https://www.aptologia.com/us/studies/veterans/37921>
+- [Veterans in ZIP Code 37923 (Knoxville, TN): 5.9% Are Veterans](veterans-37923.md) — source: <https://www.aptologia.com/us/studies/veterans/37923>
+- [Veterans in ZIP Code 38016 (Cordova, TN): 7.8% Are Veterans](veterans-38016.md) — source: <https://www.aptologia.com/us/studies/veterans/38016>
+- [Veterans in ZIP Code 38109 (Memphis, TN): 5.0% Are Veterans](veterans-38109.md) — source: <https://www.aptologia.com/us/studies/veterans/38109>
+- [Veterans in ZIP Code 38401 (Columbia, TN): 6.2% Are Veterans](veterans-38401.md) — source: <https://www.aptologia.com/us/studies/veterans/38401>
+- [Veterans in ZIP Code 38506 (Cookeville, TN): 6.7% Are Veterans](veterans-38506.md) — source: <https://www.aptologia.com/us/studies/veterans/38506>
+- [Veterans in ZIP Code 38606 (Batesville, MS): 2.9% Are Veterans](veterans-38606.md) — source: <https://www.aptologia.com/us/studies/veterans/38606>
+- [Veterans in ZIP Code 38614 (Clarksdale, MS): 5.1% Are Veterans](veterans-38614.md) — source: <https://www.aptologia.com/us/studies/veterans/38614>
+- [Veterans in ZIP Code 38652 (New Albany, MS): 6.3% Are Veterans](veterans-38652.md) — source: <https://www.aptologia.com/us/studies/veterans/38652>
+- [Veterans in ZIP Code 38655 (Oxford, MS): 4.5% Are Veterans](veterans-38655.md) — source: <https://www.aptologia.com/us/studies/veterans/38655>
+- [Veterans in ZIP Code 38668 (Senatobia, MS): 4.8% Are Veterans](veterans-38668.md) — source: <https://www.aptologia.com/us/studies/veterans/38668>
+- [Veterans in ZIP Code 38701 (Greenville, MS): 5.9% Are Veterans](veterans-38701.md) — source: <https://www.aptologia.com/us/studies/veterans/38701>
+- [Veterans in ZIP Code 38829 (Booneville, MS): 5.7% Are Veterans](veterans-38829.md) — source: <https://www.aptologia.com/us/studies/veterans/38829>
+- [Veterans in ZIP Code 38901 (Grenada, MS): 6.7% Are Veterans](veterans-38901.md) — source: <https://www.aptologia.com/us/studies/veterans/38901>
+- [Veterans in ZIP Code 39073 (Florence, MS): 8.3% Are Veterans](veterans-39073.md) — source: <https://www.aptologia.com/us/studies/veterans/39073>
+- [Veterans in ZIP Code 39183 (Vicksburg, MS): 8.0% Are Veterans](veterans-39183.md) — source: <https://www.aptologia.com/us/studies/veterans/39183>
+- [Veterans in ZIP Code 39194 (Yazoo City, MS): 5.7% Are Veterans](veterans-39194.md) — source: <https://www.aptologia.com/us/studies/veterans/39194>
+- [Veterans in ZIP Code 39204 (Jackson, MS): 4.0% Are Veterans](veterans-39204.md) — source: <https://www.aptologia.com/us/studies/veterans/39204>
+- [Veterans in ZIP Code 39209 (Jackson, MS): 5.7% Are Veterans](veterans-39209.md) — source: <https://www.aptologia.com/us/studies/veterans/39209>
+- [Veterans in ZIP Code 39272 (Byram, MS): 12.0% Are Veterans](veterans-39272.md) — source: <https://www.aptologia.com/us/studies/veterans/39272>
+- [Veterans in ZIP Code 39301 (Meridian, MS): 7.0% Are Veterans](veterans-39301.md) — source: <https://www.aptologia.com/us/studies/veterans/39301>
+- [Veterans in ZIP Code 39307 (Meridian, MS): 8.0% Are Veterans](veterans-39307.md) — source: <https://www.aptologia.com/us/studies/veterans/39307>
+- [Veterans in ZIP Code 39339 (Louisville, MS): 6.0% Are Veterans](veterans-39339.md) — source: <https://www.aptologia.com/us/studies/veterans/39339>
+- [Veterans in ZIP Code 39367 (Waynesboro, MS): 5.0% Are Veterans](veterans-39367.md) — source: <https://www.aptologia.com/us/studies/veterans/39367>
+- [Veterans in ZIP Code 39402 (Hattiesburg, MS): 6.9% Are Veterans](veterans-39402.md) — source: <https://www.aptologia.com/us/studies/veterans/39402>
+- [Veterans in ZIP Code 39452 (Lucedale, MS): 7.4% Are Veterans](veterans-39452.md) — source: <https://www.aptologia.com/us/studies/veterans/39452>
+- [Veterans in ZIP Code 39501 (Gulfport, MS): 9.3% Are Veterans](veterans-39501.md) — source: <https://www.aptologia.com/us/studies/veterans/39501>
+- [Veterans in ZIP Code 39560 (Long Beach, MS): 11.0% Are Veterans](veterans-39560.md) — source: <https://www.aptologia.com/us/studies/veterans/39560>
+- [Veterans in ZIP Code 39565 (Vancleave, MS): 16.9% Are Veterans](veterans-39565.md) — source: <https://www.aptologia.com/us/studies/veterans/39565>
+- [Veterans in ZIP Code 39571 (Pass Christian, MS): 11.0% Are Veterans](veterans-39571.md) — source: <https://www.aptologia.com/us/studies/veterans/39571>
+- [Veterans in ZIP Code 39574 (Saucier, MS): 12.6% Are Veterans](veterans-39574.md) — source: <https://www.aptologia.com/us/studies/veterans/39574>
+- [Veterans in ZIP Code 39601 (Brookhaven, MS): 5.2% Are Veterans](veterans-39601.md) — source: <https://www.aptologia.com/us/studies/veterans/39601>
+- [Veterans in ZIP Code 39648 (Mccomb, MS): 6.5% Are Veterans](veterans-39648.md) — source: <https://www.aptologia.com/us/studies/veterans/39648>
+- [Veterans in ZIP Code 39705 (Columbus, MS): 12.8% Are Veterans](veterans-39705.md) — source: <https://www.aptologia.com/us/studies/veterans/39705>
+- [Veterans in ZIP Code 39759 (Starkville, MS): 5.8% Are Veterans](veterans-39759.md) — source: <https://www.aptologia.com/us/studies/veterans/39759>
+- [Veterans in ZIP Code 40014 (Crestwood, KY): 5.7% Are Veterans](veterans-40014.md) — source: <https://www.aptologia.com/us/studies/veterans/40014>
+- [Veterans in ZIP Code 40031 (La Grange, KY): 8.5% Are Veterans](veterans-40031.md) — source: <https://www.aptologia.com/us/studies/veterans/40031>
+- [Veterans in ZIP Code 40065 (Shelbyville, KY): 7.1% Are Veterans](veterans-40065.md) — source: <https://www.aptologia.com/us/studies/veterans/40065>
+- [Veterans in ZIP Code 40207 (Louisville, KY): 4.9% Are Veterans](veterans-40207.md) — source: <https://www.aptologia.com/us/studies/veterans/40207>
+- [Veterans in ZIP Code 40211 (Louisville, KY): 5.2% Are Veterans](veterans-40211.md) — source: <https://www.aptologia.com/us/studies/veterans/40211>
+- [Veterans in ZIP Code 40215 (Louisville, KY): 6.0% Are Veterans](veterans-40215.md) — source: <https://www.aptologia.com/us/studies/veterans/40215>
+- [Veterans in ZIP Code 40216 (Louisville, KY): 6.5% Are Veterans](veterans-40216.md) — source: <https://www.aptologia.com/us/studies/veterans/40216>
+- [Veterans in ZIP Code 40218 (Louisville, KY): 4.7% Are Veterans](veterans-40218.md) — source: <https://www.aptologia.com/us/studies/veterans/40218>
+- [Veterans in ZIP Code 40241 (Louisville, KY): 5.8% Are Veterans](veterans-40241.md) — source: <https://www.aptologia.com/us/studies/veterans/40241>
+- [Veterans in ZIP Code 40324 (Georgetown, KY): 6.5% Are Veterans](veterans-40324.md) — source: <https://www.aptologia.com/us/studies/veterans/40324>
+- [Veterans in ZIP Code 40353 (Mount Sterling, KY): 6.0% Are Veterans](veterans-40353.md) — source: <https://www.aptologia.com/us/studies/veterans/40353>
+- [Veterans in ZIP Code 40422 (Danville, KY): 7.3% Are Veterans](veterans-40422.md) — source: <https://www.aptologia.com/us/studies/veterans/40422>
+- [Veterans in ZIP Code 40475 (Richmond, KY): 7.5% Are Veterans](veterans-40475.md) — source: <https://www.aptologia.com/us/studies/veterans/40475>
+- [Veterans in ZIP Code 40502 (Lexington, KY): 5.5% Are Veterans](veterans-40502.md) — source: <https://www.aptologia.com/us/studies/veterans/40502>
+- [Veterans in ZIP Code 40505 (Lexington, KY): 7.9% Are Veterans](veterans-40505.md) — source: <https://www.aptologia.com/us/studies/veterans/40505>
+- [Veterans in ZIP Code 40515 (Lexington, KY): 4.9% Are Veterans](veterans-40515.md) — source: <https://www.aptologia.com/us/studies/veterans/40515>
+- [Veterans in ZIP Code 40601 (Frankfort, KY): 5.8% Are Veterans](veterans-40601.md) — source: <https://www.aptologia.com/us/studies/veterans/40601>
+- [Veterans in ZIP Code 40701 (Corbin, KY): 5.7% Are Veterans](veterans-40701.md) — source: <https://www.aptologia.com/us/studies/veterans/40701>
+- [Veterans in ZIP Code 41018 (Erlanger, KY): 5.4% Are Veterans](veterans-41018.md) — source: <https://www.aptologia.com/us/studies/veterans/41018>
+- [Veterans in ZIP Code 41501 (Pikeville, KY): 3.5% Are Veterans](veterans-41501.md) — source: <https://www.aptologia.com/us/studies/veterans/41501>
+- [Veterans in ZIP Code 42001 (Paducah, KY): 6.9% Are Veterans](veterans-42001.md) — source: <https://www.aptologia.com/us/studies/veterans/42001>
+- [Veterans in ZIP Code 42025 (Benton, KY): 7.5% Are Veterans](veterans-42025.md) — source: <https://www.aptologia.com/us/studies/veterans/42025>
+- [Veterans in ZIP Code 42071 (Murray, KY): 4.9% Are Veterans](veterans-42071.md) — source: <https://www.aptologia.com/us/studies/veterans/42071>
+- [Veterans in ZIP Code 42301 (Owensboro, KY): 5.8% Are Veterans](veterans-42301.md) — source: <https://www.aptologia.com/us/studies/veterans/42301>
+- [Veterans in ZIP Code 42701 (Elizabethtown, KY): 13.3% Are Veterans](veterans-42701.md) — source: <https://www.aptologia.com/us/studies/veterans/42701>
+- [Veterans in ZIP Code 43026 (Hilliard, OH): 5.9% Are Veterans](veterans-43026.md) — source: <https://www.aptologia.com/us/studies/veterans/43026>
+- [Veterans in ZIP Code 43040 (Marysville, OH): 6.0% Are Veterans](veterans-43040.md) — source: <https://www.aptologia.com/us/studies/veterans/43040>
+- [Veterans in ZIP Code 43065 (Powell, OH): 5.0% Are Veterans](veterans-43065.md) — source: <https://www.aptologia.com/us/studies/veterans/43065>
+- [Veterans in ZIP Code 43204 (Columbus, OH): 6.3% Are Veterans](veterans-43204.md) — source: <https://www.aptologia.com/us/studies/veterans/43204>
+- [Veterans in ZIP Code 43207 (Columbus, OH): 6.2% Are Veterans](veterans-43207.md) — source: <https://www.aptologia.com/us/studies/veterans/43207>
+- [Veterans in ZIP Code 43224 (Columbus, OH): 4.2% Are Veterans](veterans-43224.md) — source: <https://www.aptologia.com/us/studies/veterans/43224>
+- [Veterans in ZIP Code 43232 (Columbus, OH): 5.9% Are Veterans](veterans-43232.md) — source: <https://www.aptologia.com/us/studies/veterans/43232>
+- [Veterans in ZIP Code 43302 (Marion, OH): 8.0% Are Veterans](veterans-43302.md) — source: <https://www.aptologia.com/us/studies/veterans/43302>
+- [Veterans in ZIP Code 43560 (Sylvania, OH): 5.1% Are Veterans](veterans-43560.md) — source: <https://www.aptologia.com/us/studies/veterans/43560>
+- [Veterans in ZIP Code 43615 (Toledo, OH): 7.0% Are Veterans](veterans-43615.md) — source: <https://www.aptologia.com/us/studies/veterans/43615>
+- [Veterans in ZIP Code 43701 (Zanesville, OH): 6.9% Are Veterans](veterans-43701.md) — source: <https://www.aptologia.com/us/studies/veterans/43701>
+- [Veterans in ZIP Code 44035 (Elyria, OH): 6.7% Are Veterans](veterans-44035.md) — source: <https://www.aptologia.com/us/studies/veterans/44035>
+- [Veterans in ZIP Code 44102 (Cleveland, OH): 3.5% Are Veterans](veterans-44102.md) — source: <https://www.aptologia.com/us/studies/veterans/44102>
+- [Veterans in ZIP Code 44107 (Lakewood, OH): 4.8% Are Veterans](veterans-44107.md) — source: <https://www.aptologia.com/us/studies/veterans/44107>
+- [Veterans in ZIP Code 44109 (Cleveland, OH): 5.1% Are Veterans](veterans-44109.md) — source: <https://www.aptologia.com/us/studies/veterans/44109>
+- [Veterans in ZIP Code 44122 (Beachwood, OH): 3.9% Are Veterans](veterans-44122.md) — source: <https://www.aptologia.com/us/studies/veterans/44122>
+- [Veterans in ZIP Code 44145 (Westlake, OH): 5.3% Are Veterans](veterans-44145.md) — source: <https://www.aptologia.com/us/studies/veterans/44145>
+- [Veterans in ZIP Code 44203 (Barberton, OH): 7.2% Are Veterans](veterans-44203.md) — source: <https://www.aptologia.com/us/studies/veterans/44203>
+- [Veterans in ZIP Code 44240 (Kent, OH): 5.8% Are Veterans](veterans-44240.md) — source: <https://www.aptologia.com/us/studies/veterans/44240>
+- [Veterans in ZIP Code 44691 (Wooster, OH): 6.1% Are Veterans](veterans-44691.md) — source: <https://www.aptologia.com/us/studies/veterans/44691>
+- [Veterans in ZIP Code 44720 (North Canton, OH): 7.2% Are Veterans](veterans-44720.md) — source: <https://www.aptologia.com/us/studies/veterans/44720>
+- [Veterans in ZIP Code 44870 (Sandusky, OH): 7.5% Are Veterans](veterans-44870.md) — source: <https://www.aptologia.com/us/studies/veterans/44870>
+- [Veterans in ZIP Code 45013 (Hamilton, OH): 7.5% Are Veterans](veterans-45013.md) — source: <https://www.aptologia.com/us/studies/veterans/45013>
+- [Veterans in ZIP Code 45211 (Cincinnati, OH): 7.0% Are Veterans](veterans-45211.md) — source: <https://www.aptologia.com/us/studies/veterans/45211>
+- [Veterans in ZIP Code 45231 (Cincinnati, OH): 7.6% Are Veterans](veterans-45231.md) — source: <https://www.aptologia.com/us/studies/veterans/45231>
+- [Veterans in ZIP Code 45458 (Dayton, OH): 8.3% Are Veterans](veterans-45458.md) — source: <https://www.aptologia.com/us/studies/veterans/45458>
+- [Veterans in ZIP Code 45601 (Chillicothe, OH): 7.5% Are Veterans](veterans-45601.md) — source: <https://www.aptologia.com/us/studies/veterans/45601>
+- [Veterans in ZIP Code 46062 (Noblesville, IN): 4.7% Are Veterans](veterans-46062.md) — source: <https://www.aptologia.com/us/studies/veterans/46062>
+- [Veterans in ZIP Code 46140 (Greenfield, IN): 7.9% Are Veterans](veterans-46140.md) — source: <https://www.aptologia.com/us/studies/veterans/46140>
+- [Veterans in ZIP Code 46143 (Greenwood, IN): 5.7% Are Veterans](veterans-46143.md) — source: <https://www.aptologia.com/us/studies/veterans/46143>
+- [Veterans in ZIP Code 46168 (Plainfield, IN): 6.4% Are Veterans](veterans-46168.md) — source: <https://www.aptologia.com/us/studies/veterans/46168>
+- [Veterans in ZIP Code 46201 (Indianapolis, IN): 5.2% Are Veterans](veterans-46201.md) — source: <https://www.aptologia.com/us/studies/veterans/46201>
+- [Veterans in ZIP Code 46203 (Indianapolis, IN): 5.7% Are Veterans](veterans-46203.md) — source: <https://www.aptologia.com/us/studies/veterans/46203>
+- [Veterans in ZIP Code 46217 (Indianapolis, IN): 4.9% Are Veterans](veterans-46217.md) — source: <https://www.aptologia.com/us/studies/veterans/46217>
+- [Veterans in ZIP Code 46239 (Indianapolis, IN): 8.9% Are Veterans](veterans-46239.md) — source: <https://www.aptologia.com/us/studies/veterans/46239>
+- [Veterans in ZIP Code 46342 (Hobart, IN): 5.7% Are Veterans](veterans-46342.md) — source: <https://www.aptologia.com/us/studies/veterans/46342>
+- [Veterans in ZIP Code 46360 (Michigan City, IN): 7.2% Are Veterans](veterans-46360.md) — source: <https://www.aptologia.com/us/studies/veterans/46360>
+- [Veterans in ZIP Code 46383 (Valparaiso, IN): 4.7% Are Veterans](veterans-46383.md) — source: <https://www.aptologia.com/us/studies/veterans/46383>
+- [Veterans in ZIP Code 46514 (Elkhart, IN): 6.3% Are Veterans](veterans-46514.md) — source: <https://www.aptologia.com/us/studies/veterans/46514>
+- [Veterans in ZIP Code 46526 (Goshen, IN): 3.3% Are Veterans](veterans-46526.md) — source: <https://www.aptologia.com/us/studies/veterans/46526>
+- [Veterans in ZIP Code 46544 (Mishawaka, IN): 4.5% Are Veterans](veterans-46544.md) — source: <https://www.aptologia.com/us/studies/veterans/46544>
+- [Veterans in ZIP Code 46614 (South Bend, IN): 5.8% Are Veterans](veterans-46614.md) — source: <https://www.aptologia.com/us/studies/veterans/46614>
+- [Veterans in ZIP Code 46804 (Fort Wayne, IN): 7.0% Are Veterans](veterans-46804.md) — source: <https://www.aptologia.com/us/studies/veterans/46804>
+- [Veterans in ZIP Code 47130 (Jeffersonville, IN): 8.2% Are Veterans](veterans-47130.md) — source: <https://www.aptologia.com/us/studies/veterans/47130>
+- [Veterans in ZIP Code 47201 (Columbus, IN): 5.4% Are Veterans](veterans-47201.md) — source: <https://www.aptologia.com/us/studies/veterans/47201>
+- [Veterans in ZIP Code 47304 (Muncie, IN): 4.8% Are Veterans](veterans-47304.md) — source: <https://www.aptologia.com/us/studies/veterans/47304>
+- [Veterans in ZIP Code 47362 (New Castle, IN): 7.5% Are Veterans](veterans-47362.md) — source: <https://www.aptologia.com/us/studies/veterans/47362>
+- [Veterans in ZIP Code 47421 (Bedford, IN): 9.5% Are Veterans](veterans-47421.md) — source: <https://www.aptologia.com/us/studies/veterans/47421>
+- [Veterans in ZIP Code 47630 (Newburgh, IN): 6.6% Are Veterans](veterans-47630.md) — source: <https://www.aptologia.com/us/studies/veterans/47630>
+- [Veterans in ZIP Code 47711 (Evansville, IN): 7.5% Are Veterans](veterans-47711.md) — source: <https://www.aptologia.com/us/studies/veterans/47711>
+- [Veterans in ZIP Code 47906 (West Lafayette, IN): 2.8% Are Veterans](veterans-47906.md) — source: <https://www.aptologia.com/us/studies/veterans/47906>
+- [Veterans in ZIP Code 47909 (Lafayette, IN): 5.9% Are Veterans](veterans-47909.md) — source: <https://www.aptologia.com/us/studies/veterans/47909>
+- [Veterans in ZIP Code 48042 (Macomb, MI): 5.2% Are Veterans](veterans-48042.md) — source: <https://www.aptologia.com/us/studies/veterans/48042>
+- [Veterans in ZIP Code 48073 (Royal Oak, MI): 4.3% Are Veterans](veterans-48073.md) — source: <https://www.aptologia.com/us/studies/veterans/48073>
+- [Veterans in ZIP Code 48089 (Warren, MI): 4.9% Are Veterans](veterans-48089.md) — source: <https://www.aptologia.com/us/studies/veterans/48089>
+- [Veterans in ZIP Code 48103 (Ann Arbor, MI): 2.5% Are Veterans](veterans-48103.md) — source: <https://www.aptologia.com/us/studies/veterans/48103>
+- [Veterans in ZIP Code 48105 (Ann Arbor, MI): 2.9% Are Veterans](veterans-48105.md) — source: <https://www.aptologia.com/us/studies/veterans/48105>
+- [Veterans in ZIP Code 48178 (South Lyon, MI): 3.3% Are Veterans](veterans-48178.md) — source: <https://www.aptologia.com/us/studies/veterans/48178>
+- [Veterans in ZIP Code 48185 (Westland, MI): 5.5% Are Veterans](veterans-48185.md) — source: <https://www.aptologia.com/us/studies/veterans/48185>
+- [Veterans in ZIP Code 48197 (Ypsilanti, MI): 4.2% Are Veterans](veterans-48197.md) — source: <https://www.aptologia.com/us/studies/veterans/48197>
+- [Veterans in ZIP Code 48205 (Detroit, MI): 3.6% Are Veterans](veterans-48205.md) — source: <https://www.aptologia.com/us/studies/veterans/48205>
+- [Veterans in ZIP Code 48212 (Hamtramck, MI): 1.6% Are Veterans](veterans-48212.md) — source: <https://www.aptologia.com/us/studies/veterans/48212>
+- [Veterans in ZIP Code 48307 (Rochester, MI): 4.1% Are Veterans](veterans-48307.md) — source: <https://www.aptologia.com/us/studies/veterans/48307>
+- [Veterans in ZIP Code 48313 (Sterling Heights, MI): 4.5% Are Veterans](veterans-48313.md) — source: <https://www.aptologia.com/us/studies/veterans/48313>
+- [Veterans in ZIP Code 48601 (Saginaw, MI): 5.7% Are Veterans](veterans-48601.md) — source: <https://www.aptologia.com/us/studies/veterans/48601>
+- [Veterans in ZIP Code 48911 (Lansing, MI): 5.8% Are Veterans](veterans-48911.md) — source: <https://www.aptologia.com/us/studies/veterans/48911>
+- [Veterans in ZIP Code 49120 (Niles, MI): 7.4% Are Veterans](veterans-49120.md) — source: <https://www.aptologia.com/us/studies/veterans/49120>
+- [Veterans in ZIP Code 49221 (Adrian, MI): 5.5% Are Veterans](veterans-49221.md) — source: <https://www.aptologia.com/us/studies/veterans/49221>
+- [Veterans in ZIP Code 49426 (Hudsonville, MI): 4.3% Are Veterans](veterans-49426.md) — source: <https://www.aptologia.com/us/studies/veterans/49426>
+- [Veterans in ZIP Code 49505 (Grand Rapids, MI): 6.0% Are Veterans](veterans-49505.md) — source: <https://www.aptologia.com/us/studies/veterans/49505>
+- [Veterans in ZIP Code 49506 (Grand Rapids, MI): 3.1% Are Veterans](veterans-49506.md) — source: <https://www.aptologia.com/us/studies/veterans/49506>
+- [Veterans in ZIP Code 49546 (Grand Rapids, MI): 4.2% Are Veterans](veterans-49546.md) — source: <https://www.aptologia.com/us/studies/veterans/49546>
+- [Veterans in ZIP Code 50003 (Adel, IA): 5.5% Are Veterans](veterans-50003.md) — source: <https://www.aptologia.com/us/studies/veterans/50003>
+- [Veterans in ZIP Code 50112 (Grinnell, IA): 6.8% Are Veterans](veterans-50112.md) — source: <https://www.aptologia.com/us/studies/veterans/50112>
+- [Veterans in ZIP Code 50125 (Indianola, IA): 6.7% Are Veterans](veterans-50125.md) — source: <https://www.aptologia.com/us/studies/veterans/50125>
+- [Veterans in ZIP Code 50265 (West Des Moines, IA): 5.5% Are Veterans](veterans-50265.md) — source: <https://www.aptologia.com/us/studies/veterans/50265>
+- [Veterans in ZIP Code 50309 (Des Moines, IA): 2.1% Are Veterans](veterans-50309.md) — source: <https://www.aptologia.com/us/studies/veterans/50309>
+- [Veterans in ZIP Code 50315 (Des Moines, IA): 5.8% Are Veterans](veterans-50315.md) — source: <https://www.aptologia.com/us/studies/veterans/50315>
+- [Veterans in ZIP Code 50325 (Clive, IA): 5.3% Are Veterans](veterans-50325.md) — source: <https://www.aptologia.com/us/studies/veterans/50325>
+- [Veterans in ZIP Code 50327 (Pleasant Hill, IA): 4.8% Are Veterans](veterans-50327.md) — source: <https://www.aptologia.com/us/studies/veterans/50327>
+- [Veterans in ZIP Code 50588 (Storm Lake, IA): 2.6% Are Veterans](veterans-50588.md) — source: <https://www.aptologia.com/us/studies/veterans/50588>
+- [Veterans in ZIP Code 51105 (Sioux City, IA): 4.0% Are Veterans](veterans-51105.md) — source: <https://www.aptologia.com/us/studies/veterans/51105>
+- [Veterans in ZIP Code 51106 (Sioux City, IA): 5.6% Are Veterans](veterans-51106.md) — source: <https://www.aptologia.com/us/studies/veterans/51106>
+- [Veterans in ZIP Code 51401 (Carroll, IA): 6.8% Are Veterans](veterans-51401.md) — source: <https://www.aptologia.com/us/studies/veterans/51401>
+- [Veterans in ZIP Code 51503 (Council Bluffs, IA): 8.5% Are Veterans](veterans-51503.md) — source: <https://www.aptologia.com/us/studies/veterans/51503>
+- [Veterans in ZIP Code 52317 (North Liberty, IA): 4.7% Are Veterans](veterans-52317.md) — source: <https://www.aptologia.com/us/studies/veterans/52317>
+- [Veterans in ZIP Code 52402 (Cedar Rapids, IA): 7.2% Are Veterans](veterans-52402.md) — source: <https://www.aptologia.com/us/studies/veterans/52402>
+- [Veterans in ZIP Code 52501 (Ottumwa, IA): 5.1% Are Veterans](veterans-52501.md) — source: <https://www.aptologia.com/us/studies/veterans/52501>
+- [Veterans in ZIP Code 52601 (Burlington, IA): 8.1% Are Veterans](veterans-52601.md) — source: <https://www.aptologia.com/us/studies/veterans/52601>
+- [Veterans in ZIP Code 52632 (Keokuk, IA): 8.6% Are Veterans](veterans-52632.md) — source: <https://www.aptologia.com/us/studies/veterans/52632>
+- [Veterans in ZIP Code 52641 (Mount Pleasant, IA): 6.5% Are Veterans](veterans-52641.md) — source: <https://www.aptologia.com/us/studies/veterans/52641>
+- [Veterans in ZIP Code 52732 (Clinton, IA): 8.5% Are Veterans](veterans-52732.md) — source: <https://www.aptologia.com/us/studies/veterans/52732>
+- [Veterans in ZIP Code 52803 (Davenport, IA): 5.7% Are Veterans](veterans-52803.md) — source: <https://www.aptologia.com/us/studies/veterans/52803>
+- [Veterans in ZIP Code 52806 (Davenport, IA): 10.1% Are Veterans](veterans-52806.md) — source: <https://www.aptologia.com/us/studies/veterans/52806>
+- [Veterans in ZIP Code 52807 (Davenport, IA): 5.0% Are Veterans](veterans-52807.md) — source: <https://www.aptologia.com/us/studies/veterans/52807>
+- [Veterans in ZIP Code 53051 (Menomonee Falls, WI): 6.5% Are Veterans](veterans-53051.md) — source: <https://www.aptologia.com/us/studies/veterans/53051>
+- [Veterans in ZIP Code 53072 (Pewaukee, WI): 5.1% Are Veterans](veterans-53072.md) — source: <https://www.aptologia.com/us/studies/veterans/53072>
+- [Veterans in ZIP Code 53150 (Muskego, WI): 5.1% Are Veterans](veterans-53150.md) — source: <https://www.aptologia.com/us/studies/veterans/53150>
+- [Veterans in ZIP Code 53204 (Milwaukee, WI): 2.1% Are Veterans](veterans-53204.md) — source: <https://www.aptologia.com/us/studies/veterans/53204>
+- [Veterans in ZIP Code 53211 (Milwaukee, WI): 3.1% Are Veterans](veterans-53211.md) — source: <https://www.aptologia.com/us/studies/veterans/53211>
+- [Veterans in ZIP Code 53216 (Milwaukee, WI): 2.7% Are Veterans](veterans-53216.md) — source: <https://www.aptologia.com/us/studies/veterans/53216>
+- [Veterans in ZIP Code 53220 (Milwaukee, WI): 5.2% Are Veterans](veterans-53220.md) — source: <https://www.aptologia.com/us/studies/veterans/53220>
+- [Veterans in ZIP Code 53222 (Milwaukee, WI): 4.7% Are Veterans](veterans-53222.md) — source: <https://www.aptologia.com/us/studies/veterans/53222>
+- [Veterans in ZIP Code 53223 (Milwaukee, WI): 7.0% Are Veterans](veterans-53223.md) — source: <https://www.aptologia.com/us/studies/veterans/53223>
+- [Veterans in ZIP Code 53402 (Racine, WI): 6.4% Are Veterans](veterans-53402.md) — source: <https://www.aptologia.com/us/studies/veterans/53402>
+- [Veterans in ZIP Code 53511 (Beloit, WI): 5.6% Are Veterans](veterans-53511.md) — source: <https://www.aptologia.com/us/studies/veterans/53511>
+- [Veterans in ZIP Code 53593 (Verona, WI): 4.6% Are Veterans](veterans-53593.md) — source: <https://www.aptologia.com/us/studies/veterans/53593>
+- [Veterans in ZIP Code 53703 (Madison, WI): 1.7% Are Veterans](veterans-53703.md) — source: <https://www.aptologia.com/us/studies/veterans/53703>
+- [Veterans in ZIP Code 54022 (River Falls, WI): 4.5% Are Veterans](veterans-54022.md) — source: <https://www.aptologia.com/us/studies/veterans/54022>
+- [Veterans in ZIP Code 54303 (Green Bay, WI): 8.2% Are Veterans](veterans-54303.md) — source: <https://www.aptologia.com/us/studies/veterans/54303>
+- [Veterans in ZIP Code 54313 (Green Bay, WI): 8.3% Are Veterans](veterans-54313.md) — source: <https://www.aptologia.com/us/studies/veterans/54313>
+- [Veterans in ZIP Code 54403 (Wausau, WI): 5.6% Are Veterans](veterans-54403.md) — source: <https://www.aptologia.com/us/studies/veterans/54403>
+- [Veterans in ZIP Code 54729 (Chippewa Falls, WI): 7.7% Are Veterans](veterans-54729.md) — source: <https://www.aptologia.com/us/studies/veterans/54729>
+- [Veterans in ZIP Code 54914 (Appleton, WI): 6.6% Are Veterans](veterans-54914.md) — source: <https://www.aptologia.com/us/studies/veterans/54914>
+- [Veterans in ZIP Code 54935 (Fond Du Lac, WI): 6.5% Are Veterans](veterans-54935.md) — source: <https://www.aptologia.com/us/studies/veterans/54935>
+- [Veterans in ZIP Code 55014 (Circle Pines, MN): 6.3% Are Veterans](veterans-55014.md) — source: <https://www.aptologia.com/us/studies/veterans/55014>
+- [Veterans in ZIP Code 55068 (Rosemount, MN): 5.7% Are Veterans](veterans-55068.md) — source: <https://www.aptologia.com/us/studies/veterans/55068>
+- [Veterans in ZIP Code 55109 (Saint Paul, MN): 5.5% Are Veterans](veterans-55109.md) — source: <https://www.aptologia.com/us/studies/veterans/55109>
+- [Veterans in ZIP Code 55110 (Saint Paul, MN): 5.7% Are Veterans](veterans-55110.md) — source: <https://www.aptologia.com/us/studies/veterans/55110>
+- [Veterans in ZIP Code 55117 (Saint Paul, MN): 3.8% Are Veterans](veterans-55117.md) — source: <https://www.aptologia.com/us/studies/veterans/55117>
+- [Veterans in ZIP Code 55118 (Saint Paul, MN): 5.5% Are Veterans](veterans-55118.md) — source: <https://www.aptologia.com/us/studies/veterans/55118>
+- [Veterans in ZIP Code 55126 (Saint Paul, MN): 5.7% Are Veterans](veterans-55126.md) — source: <https://www.aptologia.com/us/studies/veterans/55126>
+- [Veterans in ZIP Code 55128 (Saint Paul, MN): 5.6% Are Veterans](veterans-55128.md) — source: <https://www.aptologia.com/us/studies/veterans/55128>
+- [Veterans in ZIP Code 55337 (Burnsville, MN): 5.7% Are Veterans](veterans-55337.md) — source: <https://www.aptologia.com/us/studies/veterans/55337>
+- [Veterans in ZIP Code 55343 (Hopkins, MN): 5.7% Are Veterans](veterans-55343.md) — source: <https://www.aptologia.com/us/studies/veterans/55343>
+- [Veterans in ZIP Code 55369 (Osseo, MN): 5.0% Are Veterans](veterans-55369.md) — source: <https://www.aptologia.com/us/studies/veterans/55369>
+- [Veterans in ZIP Code 55372 (Prior Lake, MN): 6.6% Are Veterans](veterans-55372.md) — source: <https://www.aptologia.com/us/studies/veterans/55372>
+- [Veterans in ZIP Code 55404 (Minneapolis, MN): 2.7% Are Veterans](veterans-55404.md) — source: <https://www.aptologia.com/us/studies/veterans/55404>
+- [Veterans in ZIP Code 55406 (Minneapolis, MN): 4.0% Are Veterans](veterans-55406.md) — source: <https://www.aptologia.com/us/studies/veterans/55406>
+- [Veterans in ZIP Code 55407 (Minneapolis, MN): 2.4% Are Veterans](veterans-55407.md) — source: <https://www.aptologia.com/us/studies/veterans/55407>
+- [Veterans in ZIP Code 55408 (Minneapolis, MN): 3.5% Are Veterans](veterans-55408.md) — source: <https://www.aptologia.com/us/studies/veterans/55408>
+- [Veterans in ZIP Code 55428 (Minneapolis, MN): 5.6% Are Veterans](veterans-55428.md) — source: <https://www.aptologia.com/us/studies/veterans/55428>
+- [Veterans in ZIP Code 55448 (Minneapolis, MN): 7.2% Are Veterans](veterans-55448.md) — source: <https://www.aptologia.com/us/studies/veterans/55448>
+- [Veterans in ZIP Code 55811 (Duluth, MN): 7.4% Are Veterans](veterans-55811.md) — source: <https://www.aptologia.com/us/studies/veterans/55811>
+- [Veterans in ZIP Code 55904 (Rochester, MN): 4.9% Are Veterans](veterans-55904.md) — source: <https://www.aptologia.com/us/studies/veterans/55904>
+- [Veterans in ZIP Code 55912 (Austin, MN): 6.8% Are Veterans](veterans-55912.md) — source: <https://www.aptologia.com/us/studies/veterans/55912>
+- [Veterans in ZIP Code 55987 (Winona, MN): 5.3% Are Veterans](veterans-55987.md) — source: <https://www.aptologia.com/us/studies/veterans/55987>
+- [Veterans in ZIP Code 56201 (Willmar, MN): 4.8% Are Veterans](veterans-56201.md) — source: <https://www.aptologia.com/us/studies/veterans/56201>
+- [Veterans in ZIP Code 56560 (Moorhead, MN): 5.3% Are Veterans](veterans-56560.md) — source: <https://www.aptologia.com/us/studies/veterans/56560>
+- [Veterans in ZIP Code 57003 (Baltic, SD): 6.5% Are Veterans](veterans-57003.md) — source: <https://www.aptologia.com/us/studies/veterans/57003>
+- [Veterans in ZIP Code 57013 (Canton, SD): 5.5% Are Veterans](veterans-57013.md) — source: <https://www.aptologia.com/us/studies/veterans/57013>
+- [Veterans in ZIP Code 57022 (Dell Rapids, SD): 11.2% Are Veterans](veterans-57022.md) — source: <https://www.aptologia.com/us/studies/veterans/57022>
+- [Veterans in ZIP Code 57033 (Hartford, SD): 12.5% Are Veterans](veterans-57033.md) — source: <https://www.aptologia.com/us/studies/veterans/57033>
+- [Veterans in ZIP Code 57038 (Jefferson, SD): 4.7% Are Veterans](veterans-57038.md) — source: <https://www.aptologia.com/us/studies/veterans/57038>
+- [Veterans in ZIP Code 57062 (Springfield, SD): 6.4% Are Veterans](veterans-57062.md) — source: <https://www.aptologia.com/us/studies/veterans/57062>
+- [Veterans in ZIP Code 57103 (Sioux Falls, SD): 6.2% Are Veterans](veterans-57103.md) — source: <https://www.aptologia.com/us/studies/veterans/57103>
+- [Veterans in ZIP Code 57104 (Sioux Falls, SD): 4.8% Are Veterans](veterans-57104.md) — source: <https://www.aptologia.com/us/studies/veterans/57104>
+- [Veterans in ZIP Code 57107 (Sioux Falls, SD): 8.0% Are Veterans](veterans-57107.md) — source: <https://www.aptologia.com/us/studies/veterans/57107>
+- [Veterans in ZIP Code 57108 (Sioux Falls, SD): 5.6% Are Veterans](veterans-57108.md) — source: <https://www.aptologia.com/us/studies/veterans/57108>
+- [Veterans in ZIP Code 57212 (Arlington, SD): 4.7% Are Veterans](veterans-57212.md) — source: <https://www.aptologia.com/us/studies/veterans/57212>
+- [Veterans in ZIP Code 57226 (Clear Lake, SD): 8.9% Are Veterans](veterans-57226.md) — source: <https://www.aptologia.com/us/studies/veterans/57226>
+- [Veterans in ZIP Code 57366 (Parkston, SD): 5.8% Are Veterans](veterans-57366.md) — source: <https://www.aptologia.com/us/studies/veterans/57366>
+- [Veterans in ZIP Code 57380 (Wagner, SD): 8.0% Are Veterans](veterans-57380.md) — source: <https://www.aptologia.com/us/studies/veterans/57380>
+- [Veterans in ZIP Code 57445 (Groton, SD): 9.8% Are Veterans](veterans-57445.md) — source: <https://www.aptologia.com/us/studies/veterans/57445>
+- [Veterans in ZIP Code 57555 (Mission, SD): 7.9% Are Veterans](veterans-57555.md) — source: <https://www.aptologia.com/us/studies/veterans/57555>
+- [Veterans in ZIP Code 57570 (Rosebud, SD): 0.1% Are Veterans](veterans-57570.md) — source: <https://www.aptologia.com/us/studies/veterans/57570>
+- [Veterans in ZIP Code 57638 (Lemmon, SD): 7.4% Are Veterans](veterans-57638.md) — source: <https://www.aptologia.com/us/studies/veterans/57638>
+- [Veterans in ZIP Code 57702 (Rapid City, SD): 12.9% Are Veterans](veterans-57702.md) — source: <https://www.aptologia.com/us/studies/veterans/57702>
+- [Veterans in ZIP Code 57703 (Rapid City, SD): 11.8% Are Veterans](veterans-57703.md) — source: <https://www.aptologia.com/us/studies/veterans/57703>
+- [Veterans in ZIP Code 57706 (Ellsworth Afb, SD): 15.2% Are Veterans](veterans-57706.md) — source: <https://www.aptologia.com/us/studies/veterans/57706>
+- [Veterans in ZIP Code 57719 (Box Elder, SD): 20.0% Are Veterans](veterans-57719.md) — source: <https://www.aptologia.com/us/studies/veterans/57719>
+- [Veterans in ZIP Code 57744 (Hermosa, SD): 9.4% Are Veterans](veterans-57744.md) — source: <https://www.aptologia.com/us/studies/veterans/57744>
+- [Veterans in ZIP Code 58027 (Enderlin, ND): 5.6% Are Veterans](veterans-58027.md) — source: <https://www.aptologia.com/us/studies/veterans/58027>
+- [Veterans in ZIP Code 58045 (Hillsboro, ND): 7.8% Are Veterans](veterans-58045.md) — source: <https://www.aptologia.com/us/studies/veterans/58045>
+- [Veterans in ZIP Code 58051 (Kindred, ND): 3.7% Are Veterans](veterans-58051.md) — source: <https://www.aptologia.com/us/studies/veterans/58051>
+- [Veterans in ZIP Code 58103 (Fargo, ND): 6.6% Are Veterans](veterans-58103.md) — source: <https://www.aptologia.com/us/studies/veterans/58103>
+- [Veterans in ZIP Code 58202 (Grand Forks, ND): 0.0% Are Veterans](veterans-58202.md) — source: <https://www.aptologia.com/us/studies/veterans/58202>
+- [Veterans in ZIP Code 58204 (Grand Forks Afb, ND): 15.2% Are Veterans](veterans-58204.md) — source: <https://www.aptologia.com/us/studies/veterans/58204>
+- [Veterans in ZIP Code 58257 (Mayville, ND): 5.5% Are Veterans](veterans-58257.md) — source: <https://www.aptologia.com/us/studies/veterans/58257>
+- [Veterans in ZIP Code 58278 (Thompson, ND): 13.7% Are Veterans](veterans-58278.md) — source: <https://www.aptologia.com/us/studies/veterans/58278>
+- [Veterans in ZIP Code 58367 (Rolla, ND): 3.0% Are Veterans](veterans-58367.md) — source: <https://www.aptologia.com/us/studies/veterans/58367>
+- [Veterans in ZIP Code 58523 (Beulah, ND): 8.9% Are Veterans](veterans-58523.md) — source: <https://www.aptologia.com/us/studies/veterans/58523>
+- [Veterans in ZIP Code 58563 (New Salem, ND): 6.3% Are Veterans](veterans-58563.md) — source: <https://www.aptologia.com/us/studies/veterans/58563>
+- [Veterans in ZIP Code 58601 (Dickinson, ND): 6.7% Are Veterans](veterans-58601.md) — source: <https://www.aptologia.com/us/studies/veterans/58601>
+- [Veterans in ZIP Code 58639 (Hettinger, ND): 8.6% Are Veterans](veterans-58639.md) — source: <https://www.aptologia.com/us/studies/veterans/58639>
+- [Veterans in ZIP Code 58704 (Minot Afb, ND): 28.1% Are Veterans](veterans-58704.md) — source: <https://www.aptologia.com/us/studies/veterans/58704>
+- [Veterans in ZIP Code 58722 (Burlington, ND): 13.6% Are Veterans](veterans-58722.md) — source: <https://www.aptologia.com/us/studies/veterans/58722>
+- [Veterans in ZIP Code 58763 (New Town, ND): 4.1% Are Veterans](veterans-58763.md) — source: <https://www.aptologia.com/us/studies/veterans/58763>
+- [Veterans in ZIP Code 59019 (Columbus, MT): 11.0% Are Veterans](veterans-59019.md) — source: <https://www.aptologia.com/us/studies/veterans/59019>
+- [Veterans in ZIP Code 59044 (Laurel, MT): 9.0% Are Veterans](veterans-59044.md) — source: <https://www.aptologia.com/us/studies/veterans/59044>
+- [Veterans in ZIP Code 59068 (Red Lodge, MT): 9.9% Are Veterans](veterans-59068.md) — source: <https://www.aptologia.com/us/studies/veterans/59068>
+- [Veterans in ZIP Code 59102 (Billings, MT): 9.8% Are Veterans](veterans-59102.md) — source: <https://www.aptologia.com/us/studies/veterans/59102>
+- [Veterans in ZIP Code 59106 (Billings, MT): 9.9% Are Veterans](veterans-59106.md) — source: <https://www.aptologia.com/us/studies/veterans/59106>
+- [Veterans in ZIP Code 59230 (Glasgow, MT): 7.7% Are Veterans](veterans-59230.md) — source: <https://www.aptologia.com/us/studies/veterans/59230>
+- [Veterans in ZIP Code 59255 (Poplar, MT): 7.2% Are Veterans](veterans-59255.md) — source: <https://www.aptologia.com/us/studies/veterans/59255>
+- [Veterans in ZIP Code 59327 (Forsyth, MT): 13.2% Are Veterans](veterans-59327.md) — source: <https://www.aptologia.com/us/studies/veterans/59327>
+- [Veterans in ZIP Code 59330 (Glendive, MT): 6.2% Are Veterans](veterans-59330.md) — source: <https://www.aptologia.com/us/studies/veterans/59330>
+- [Veterans in ZIP Code 59427 (Cut Bank, MT): 7.7% Are Veterans](veterans-59427.md) — source: <https://www.aptologia.com/us/studies/veterans/59427>
+- [Veterans in ZIP Code 59501 (Havre, MT): 7.1% Are Veterans](veterans-59501.md) — source: <https://www.aptologia.com/us/studies/veterans/59501>
+- [Veterans in ZIP Code 59521 (Box Elder, MT): 3.8% Are Veterans](veterans-59521.md) — source: <https://www.aptologia.com/us/studies/veterans/59521>
+- [Veterans in ZIP Code 59523 (Chinook, MT): 4.3% Are Veterans](veterans-59523.md) — source: <https://www.aptologia.com/us/studies/veterans/59523>
+- [Veterans in ZIP Code 59634 (Clancy, MT): 9.9% Are Veterans](veterans-59634.md) — source: <https://www.aptologia.com/us/studies/veterans/59634>
+- [Veterans in ZIP Code 59715 (Bozeman, MT): 3.7% Are Veterans](veterans-59715.md) — source: <https://www.aptologia.com/us/studies/veterans/59715>
+- [Veterans in ZIP Code 59825 (Clinton, MT): 10.9% Are Veterans](veterans-59825.md) — source: <https://www.aptologia.com/us/studies/veterans/59825>
+- [Veterans in ZIP Code 59833 (Florence, MT): 12.4% Are Veterans](veterans-59833.md) — source: <https://www.aptologia.com/us/studies/veterans/59833>
+- [Veterans in ZIP Code 59847 (Lolo, MT): 13.7% Are Veterans](veterans-59847.md) — source: <https://www.aptologia.com/us/studies/veterans/59847>
+- [Veterans in ZIP Code 59860 (Polson, MT): 11.2% Are Veterans](veterans-59860.md) — source: <https://www.aptologia.com/us/studies/veterans/59860>

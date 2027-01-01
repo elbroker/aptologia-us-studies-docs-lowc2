@@ -1,0 +1,110 @@
+---
+title: "Veterans in ZIP Code 22554 (Stafford, VA): 18.7% Are Veterans"
+description: "In ZIP Code 22554 (Stafford, VA), 18.7% of adults are veterans. That is 3 times the U.S. share (6.2%). It also stands out on “Veterans, 35–54”: 7.6%, "
+---
+
+# Veterans in ZIP Code 22554 (Stafford, VA): 18.7% Are Veterans
+
+In ZIP Code 22554 (Stafford, VA), 18.7% of adults are veterans. That is 3 times the U.S. share (6.2%). It also stands out on “Veterans, 35–54”: 7.6%, again
+
+In ZIP Code 22554 (Stafford, VA), 18.7% of adults are veterans. That is 3 times the U.S. share (6.2%). It also stands out on “Veterans, 35–54”: 7.6%, against…
+
+## Veterans in ZIP Code 22554 (Stafford, VA)
+
+In ZIP Code 22554 (Stafford, VA), 18.7% of adults are veterans. That is 3 times the U.S. share (6.2%).
+
+It also stands out on “Veterans, 35–54”: 7.6%, against 1.5% nationwide.
+
+It is higher than in about 99% of U.S. ZIP codes.
+
+It is the highest of the 5 ZIP codes measured in Stafford County.
+
+ZIP 22554 has the 18th highest share of 719 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 22554 18.7% Stafford County 17.1% Virginia 9.4% United States 6.2%
+
+## The full picture in ZIP 22554
+
+The dark line marks the U.S. share.
+
+Not veterans 81.3% Veterans, 18–34 2.6% Veterans, 35–54 7.6% Veterans, 55–64 4.9% Veterans, 65–74 2.4% Veterans, 75 and older 1.1% Group Civilian adults Share Virginia U.S.
+
+Not veterans 36,852 81.3% 90.6% 93.8%
+
+Veterans, 18–34 1,169 2.6% 0.8% 0.5%
+
+Veterans, 35–54 3,452 7.6% 2.9% 1.5%
+
+Veterans, 55–64 2,223 4.9% 2.0% 1.2%
+
+Veterans, 65–74 1,108 2.4% 1.9% 1.4%
+
+Veterans, 75 and older 514 1.1% 1.8% 1.6%
+
+## Where ZIP 22554 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 22554 falls. The ends group the lowest and highest 1%.
+
+## ZIP 22554 breaks a Virginia pattern
+
+Across 648 Virginia ZIP codes with 1,000 or more residents, those with a higher share of residents who came from another state tend to have a higher share of adults who are veterans (correlation 0.42). ZIP 22554's share of residents who came from another state is 4.7%. Going by that alone, you would expect its share of adults who are veterans to be about 10.2%. It is 18.7%, much higher than expected.
+
+↑ Share of adults who are veterans (0.0% to 21.8%) Share of residents who came from another state (0.0% to 21.7%) → Each dot is one of the Virginia ZIP codes; 216 of 648 are drawn. The purple dot is ZIP 22554. Two things moving together does not mean one causes the other.
+
+## ZIP 22554's statistical twins
+
+We compared ZIP 22554 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 22553.
+
+ZIP code Residents Share of adults who are veterans
+
+ZIP 22554 65,494 18.7%
+
+ZIP 22553 17,207 14.9%
+
+ZIP 22405 36,890 13.8%
+
+ZIP 22556 31,785 17.7%
+
+ZIP 22406 27,367 17.2%
+
+ZIP 22408 31,586 11.3%
+
+## What else is unusual about ZIP 22554
+
+Measure ZIP 22554 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 19.1% lower than about 99%
+
+Share of homes with nine or more rooms 40.6% higher than about 99%
+
+Share of commuters traveling an hour or more 24.6% higher than about 97%
+
+Share of residents 65 or older 9.0% lower than about 96%
+
+Median household income $151,480 higher than about 96%
+
+Share of households with only a smartphone 2.3% lower than about 94%
+
+## Highest and lowest in Stafford County
+
+ZIP code Share of adults who are veterans
+
+ZIP 22554 18.7%
+
+ZIP 22556 17.7%
+
+ZIP 22406 17.2%
+
+ZIP 22134 14.4%
+
+ZIP 22405 13.8%
+
+5 ZIP codes in Stafford County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/veterans/22554](https://www.aptologia.com/us/studies/veterans/22554)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
