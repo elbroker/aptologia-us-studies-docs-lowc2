@@ -1,0 +1,84 @@
+---
+title: "The Owner–Renter Income Gap in Missoula, MT: 2.16 times"
+description: "In Missoula, MT, the typical homeowner earns 2.16 times what the typical renter earns. That is 14% above the U.S. figure (1.89 times). Homeowners ther"
+---
+
+# The Owner–Renter Income Gap in Missoula, MT: 2.16 times
+
+In Missoula, MT, the typical homeowner earns 2.16 times what the typical renter earns. That is 14% above the U.S. figure (1.89 times). Homeowners there hav
+
+In Missoula, MT, the typical homeowner earns 2.16 times what the typical renter earns. That is 14% above the U.S. figure (1.89 times). Homeowners there have…
+
+## The Owner–Renter Income Gap in Missoula, MT
+
+In Missoula, MT, the typical homeowner earns 2.16 times what the typical renter earns. That is 14% above the U.S. figure (1.89 times).
+
+Homeowners there have a median household income of $102,732; renters, $47,625.
+
+Missoula has the 16th highest income gap between owners and renters of 69 Montana cities and towns.
+
+## How it compares
+
+Missoula 2.16 times Missoula County 2.03 times Montana 1.78 times United States 1.89 times
+
+## Owners and renters
+
+Group Missoula Montana U.S.
+
+Homeowners $102,732 $85,804 $100,009
+
+Renters $47,625 $48,192 $52,966
+
+## Where Missoula falls among Montana cities and towns
+
+Each bar counts Montana cities and towns. The purple bar is where Missoula falls. The ends group the lowest and highest 1%.
+
+## Missoula's statistical twins
+
+We compared Missoula with 93 other Montana cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Helena.
+
+City or town Residents Income gap between owners and renters
+
+Missoula 76,514 2.16 times
+
+Helena 33,639 1.79 times
+
+Kalispell 28,504 1.89 times
+
+Billings 119,434 2.06 times
+
+Livingston 8,780 1.56 times
+
+Bozeman 56,114 1.90 times
+
+## What else is unusual about Missoula
+
+Measure Missoula Against U.S. cities and towns
+
+Share of households that moved in since 2020 36.7% higher than about 95%
+
+## Highest and lowest in Missoula County
+
+City or town Income gap between owners and renters
+
+Orchard Homes 2.27 times
+
+Missoula 2.16 times
+
+Lolo 2.05 times
+
+Bonner-West Riverside 1.53 times
+
+East Missoula 1.52 times
+
+Frenchtown 1.01 times
+
+Seeley Lake 0.86 times
+
+7 cities and towns in Missoula County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/owner-renter-income-gap/missoula-mt](https://www.aptologia.com/us/studies/owner-renter-income-gap/missoula-mt)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
