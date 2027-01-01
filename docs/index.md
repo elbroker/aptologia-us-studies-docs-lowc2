@@ -35001,3 +35001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [When Residents Moved In in ZIP Code 06040 (Manchester, CT)](when-residents-moved-in-06040.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06040>
 - [When Residents Moved In in ZIP Code 06042 (Manchester, CT)](when-residents-moved-in-06042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06042>
 - [When Residents Moved In in ZIP Code 06106 (Hartford, CT)](when-residents-moved-in-06106.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06106>
+- [When Residents Moved In in ZIP Code 06107 (West Hartford, CT)](when-residents-moved-in-06107.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06107>
+- [When Residents Moved In in ZIP Code 06109 (Wethersfield, CT)](when-residents-moved-in-06109.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06109>
+- [When Residents Moved In in ZIP Code 06111 (Newington, CT)](when-residents-moved-in-06111.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06111>
+- [When Residents Moved In in ZIP Code 06114 (Hartford, CT)](when-residents-moved-in-06114.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06114>
+- [When Residents Moved In in ZIP Code 06340 (Groton, CT)](when-residents-moved-in-06340.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06340>
+- [When Residents Moved In in ZIP Code 06488 (Southbury, CT)](when-residents-moved-in-06488.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06488>
+- [When Residents Moved In in ZIP Code 06513 (New Haven, CT)](when-residents-moved-in-06513.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06513>
+- [When Residents Moved In in ZIP Code 06515 (New Haven, CT)](when-residents-moved-in-06515.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06515>
+- [When Residents Moved In in ZIP Code 06518 (Hamden, CT)](when-residents-moved-in-06518.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06518>
+- [When Residents Moved In in ZIP Code 06611 (Trumbull, CT)](when-residents-moved-in-06611.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06611>
+- [When Residents Moved In in ZIP Code 06708 (Waterbury, CT)](when-residents-moved-in-06708.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06708>
+- [When Residents Moved In in ZIP Code 06770 (Naugatuck, CT)](when-residents-moved-in-06770.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06770>
+- [When Residents Moved In in ZIP Code 06776 (New Milford, CT)](when-residents-moved-in-06776.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06776>
+- [When Residents Moved In in ZIP Code 06810 (Danbury, CT)](when-residents-moved-in-06810.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06810>
+- [When Residents Moved In in ZIP Code 06825 (Fairfield, CT)](when-residents-moved-in-06825.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06825>
+- [When Residents Moved In in ZIP Code 06880 (Westport, CT)](when-residents-moved-in-06880.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06880>
+- [When Residents Moved In in ZIP Code 07003 (Bloomfield, NJ)](when-residents-moved-in-07003.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07003>
+- [When Residents Moved In in ZIP Code 07011 (Clifton, NJ)](when-residents-moved-in-07011.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07011>
+- [When Residents Moved In in ZIP Code 07026 (Garfield, NJ)](when-residents-moved-in-07026.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07026>
+- [When Residents Moved In in ZIP Code 07030 (Hoboken, NJ)](when-residents-moved-in-07030.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07030>
+- [When Residents Moved In in ZIP Code 07047 (North Bergen, NJ)](when-residents-moved-in-07047.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07047>
+- [When Residents Moved In in ZIP Code 07052 (West Orange, NJ)](when-residents-moved-in-07052.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07052>
+- [When Residents Moved In in ZIP Code 07087 (Union City, NJ)](when-residents-moved-in-07087.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07087>
+- [When Residents Moved In in ZIP Code 07103 (Newark, NJ)](when-residents-moved-in-07103.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07103>
+- [When Residents Moved In in ZIP Code 07104 (Newark, NJ)](when-residents-moved-in-07104.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07104>
+- [When Residents Moved In in ZIP Code 07106 (Newark, NJ)](when-residents-moved-in-07106.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07106>
+- [When Residents Moved In in ZIP Code 07109 (Belleville, NJ)](when-residents-moved-in-07109.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07109>
+- [When Residents Moved In in ZIP Code 07302 (Jersey City, NJ)](when-residents-moved-in-07302.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07302>
+- [When Residents Moved In in ZIP Code 07305 (Jersey City, NJ)](when-residents-moved-in-07305.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07305>
+- [When Residents Moved In in ZIP Code 07306 (Jersey City, NJ)](when-residents-moved-in-07306.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07306>
+- [When Residents Moved In in ZIP Code 07410 (Fair Lawn, NJ)](when-residents-moved-in-07410.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07410>
+- [When Residents Moved In in ZIP Code 07728 (Freehold, NJ)](when-residents-moved-in-07728.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07728>
+- [When Residents Moved In in ZIP Code 08012 (Blackwood, NJ)](when-residents-moved-in-08012.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08012>
+- [When Residents Moved In in ZIP Code 08053 (Marlton, NJ)](when-residents-moved-in-08053.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08053>
+- [When Residents Moved In in ZIP Code 08096 (Deptford, NJ)](when-residents-moved-in-08096.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08096>
+- [When Residents Moved In in ZIP Code 08701 (Lakewood, NJ)](when-residents-moved-in-08701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08701>
+- [When Residents Moved In in ZIP Code 08816 (East Brunswick, NJ)](when-residents-moved-in-08816.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08816>
+- [When Residents Moved In in ZIP Code 08822 (Flemington, NJ)](when-residents-moved-in-08822.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08822>
+- [When Residents Moved In in ZIP Code 08844 (Hillsborough, NJ)](when-residents-moved-in-08844.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08844>
+- [When Residents Moved In in ZIP Code 08861 (Perth Amboy, NJ)](when-residents-moved-in-08861.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08861>
+- [When Residents Moved In in ZIP Code 08902 (North Brunswick, NJ)](when-residents-moved-in-08902.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08902>
+- [When Residents Moved In in ZIP Code 10023 (New York, NY)](when-residents-moved-in-10023.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10023>
+- [When Residents Moved In in ZIP Code 10032 (New York, NY)](when-residents-moved-in-10032.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10032>
+- [When Residents Moved In in ZIP Code 10452 (Bronx, NY)](when-residents-moved-in-10452.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10452>
+- [When Residents Moved In in ZIP Code 10456 (Bronx, NY)](when-residents-moved-in-10456.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10456>
+- [When Residents Moved In in ZIP Code 10458 (Bronx, NY)](when-residents-moved-in-10458.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10458>
+- [When Residents Moved In in ZIP Code 10462 (Bronx, NY)](when-residents-moved-in-10462.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10462>
+- [When Residents Moved In in ZIP Code 10463 (Bronx, NY)](when-residents-moved-in-10463.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10463>
+- [When Residents Moved In in ZIP Code 10467 (Bronx, NY)](when-residents-moved-in-10467.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10467>
+- [When Residents Moved In in ZIP Code 10468 (Bronx, NY)](when-residents-moved-in-10468.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10468>
+- [When Residents Moved In in ZIP Code 10469 (Bronx, NY)](when-residents-moved-in-10469.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10469>
+- [When Residents Moved In in ZIP Code 11203 (Brooklyn, NY)](when-residents-moved-in-11203.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11203>
+- [When Residents Moved In in ZIP Code 11208 (Brooklyn, NY)](when-residents-moved-in-11208.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11208>
+- [When Residents Moved In in ZIP Code 11209 (Brooklyn, NY)](when-residents-moved-in-11209.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11209>
+- [When Residents Moved In in ZIP Code 11216 (Brooklyn, NY)](when-residents-moved-in-11216.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11216>
+- [When Residents Moved In in ZIP Code 11372 (Jackson Heights, NY)](when-residents-moved-in-11372.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11372>
+- [When Residents Moved In in ZIP Code 11373 (Elmhurst, NY)](when-residents-moved-in-11373.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11373>
+- [When Residents Moved In in ZIP Code 11434 (Jamaica, NY)](when-residents-moved-in-11434.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11434>
+- [When Residents Moved In in ZIP Code 12550 (Newburgh, NY)](when-residents-moved-in-12550.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/12550>
+- [When Residents Moved In in ZIP Code 14221 (Buffalo, NY)](when-residents-moved-in-14221.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/14221>
+- [When Residents Moved In in ZIP Code 15237 (Pittsburgh, PA)](when-residents-moved-in-15237.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/15237>
+- [When Residents Moved In in ZIP Code 15301 (Washington, PA)](when-residents-moved-in-15301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/15301>
+- [When Residents Moved In in ZIP Code 15317 (Canonsburg, PA)](when-residents-moved-in-15317.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/15317>
+- [When Residents Moved In in ZIP Code 16001 (Butler, PA)](when-residents-moved-in-16001.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/16001>
+- [When Residents Moved In in ZIP Code 16066 (Cranberry Township, PA)](when-residents-moved-in-16066.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/16066>
+- [When Residents Moved In in ZIP Code 17042 (Lebanon, PA)](when-residents-moved-in-17042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/17042>
+- [When Residents Moved In in ZIP Code 17112 (Harrisburg, PA)](when-residents-moved-in-17112.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/17112>
+- [When Residents Moved In in ZIP Code 17522 (Ephrata, PA)](when-residents-moved-in-17522.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/17522>
+- [When Residents Moved In in ZIP Code 17543 (Lititz, PA)](when-residents-moved-in-17543.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/17543>
+- [When Residents Moved In in ZIP Code 17601 (Lancaster, PA)](when-residents-moved-in-17601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/17601>
+- [When Residents Moved In in ZIP Code 17701 (Williamsport, PA)](when-residents-moved-in-17701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/17701>
+- [When Residents Moved In in ZIP Code 18017 (Bethlehem, PA)](when-residents-moved-in-18017.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/18017>
+- [When Residents Moved In in ZIP Code 18042 (Easton, PA)](when-residents-moved-in-18042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/18042>
+- [When Residents Moved In in ZIP Code 18102 (Allentown, PA)](when-residents-moved-in-18102.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/18102>
+- [When Residents Moved In in ZIP Code 18104 (Allentown, PA)](when-residents-moved-in-18104.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/18104>
+- [When Residents Moved In in ZIP Code 18974 (Warminster, PA)](when-residents-moved-in-18974.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/18974>
+- [When Residents Moved In in ZIP Code 19047 (Langhorne, PA)](when-residents-moved-in-19047.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19047>
+- [When Residents Moved In in ZIP Code 19067 (Morrisville, PA)](when-residents-moved-in-19067.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19067>
+- [When Residents Moved In in ZIP Code 19082 (Upper Darby, PA)](when-residents-moved-in-19082.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19082>
+- [When Residents Moved In in ZIP Code 19128 (Philadelphia, PA)](when-residents-moved-in-19128.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19128>
+- [When Residents Moved In in ZIP Code 19131 (Philadelphia, PA)](when-residents-moved-in-19131.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19131>
+- [When Residents Moved In in ZIP Code 19139 (Philadelphia, PA)](when-residents-moved-in-19139.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19139>
+- [When Residents Moved In in ZIP Code 19145 (Philadelphia, PA)](when-residents-moved-in-19145.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19145>
+- [When Residents Moved In in ZIP Code 19401 (Norristown, PA)](when-residents-moved-in-19401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19401>
+- [When Residents Moved In in ZIP Code 19426 (Collegeville, PA)](when-residents-moved-in-19426.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19426>
+- [When Residents Moved In in ZIP Code 19446 (Lansdale, PA)](when-residents-moved-in-19446.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19446>
+- [When Residents Moved In in ZIP Code 19460 (Phoenixville, PA)](when-residents-moved-in-19460.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19460>
+- [When Residents Moved In in ZIP Code 19606 (Reading, PA)](when-residents-moved-in-19606.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19606>
+- [When Residents Moved In in ZIP Code 19701 (Bear, DE)](when-residents-moved-in-19701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19701>
+- [When Residents Moved In in ZIP Code 19707 (Hockessin, DE)](when-residents-moved-in-19707.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19707>
+- [When Residents Moved In in ZIP Code 19709 (Middletown, DE)](when-residents-moved-in-19709.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19709>
+- [When Residents Moved In in ZIP Code 19711 (Newark, DE)](when-residents-moved-in-19711.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19711>
+- [When Residents Moved In in ZIP Code 19713 (Newark, DE)](when-residents-moved-in-19713.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19713>
+- [When Residents Moved In in ZIP Code 19801 (Wilmington, DE)](when-residents-moved-in-19801.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19801>
+- [When Residents Moved In in ZIP Code 19808 (Wilmington, DE)](when-residents-moved-in-19808.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19808>
+- [When Residents Moved In in ZIP Code 19933 (Bridgeville, DE)](when-residents-moved-in-19933.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19933>
+- [When Residents Moved In in ZIP Code 19943 (Felton, DE)](when-residents-moved-in-19943.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19943>
+- [When Residents Moved In in ZIP Code 19945 (Frankford, DE)](when-residents-moved-in-19945.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19945>
+- [When Residents Moved In in ZIP Code 19946 (Frederica, DE)](when-residents-moved-in-19946.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19946>
+- [When Residents Moved In in ZIP Code 19952 (Harrington, DE)](when-residents-moved-in-19952.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19952>
+- [When Residents Moved In in ZIP Code 19958 (Lewes, DE)](when-residents-moved-in-19958.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19958>
+- [When Residents Moved In in ZIP Code 19960 (Lincoln, DE)](when-residents-moved-in-19960.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19960>
+- [When Residents Moved In in ZIP Code 19964 (Marydel, DE)](when-residents-moved-in-19964.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19964>
+- [When Residents Moved In in ZIP Code 19970 (Ocean View, DE)](when-residents-moved-in-19970.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19970>
+- [When Residents Moved In in ZIP Code 20003 (Washington, DC)](when-residents-moved-in-20003.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20003>
+- [When Residents Moved In in ZIP Code 20004 (Washington, DC)](when-residents-moved-in-20004.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20004>
+- [When Residents Moved In in ZIP Code 20006 (Washington, DC)](when-residents-moved-in-20006.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20006>
+- [When Residents Moved In in ZIP Code 20009 (Washington, DC)](when-residents-moved-in-20009.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20009>
+- [When Residents Moved In in ZIP Code 20020 (Washington, DC)](when-residents-moved-in-20020.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20020>
+- [When Residents Moved In in ZIP Code 20036 (Washington, DC)](when-residents-moved-in-20036.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20036>
+- [When Residents Moved In in ZIP Code 20111 (Manassas, VA)](when-residents-moved-in-20111.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20111>
+- [When Residents Moved In in ZIP Code 20120 (Centreville, VA)](when-residents-moved-in-20120.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20120>
+- [When Residents Moved In in ZIP Code 20147 (Ashburn, VA)](when-residents-moved-in-20147.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20147>
+- [When Residents Moved In in ZIP Code 20170 (Herndon, VA)](when-residents-moved-in-20170.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20170>
+- [When Residents Moved In in ZIP Code 20723 (Laurel, MD)](when-residents-moved-in-20723.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20723>
+- [When Residents Moved In in ZIP Code 20740 (College Park, MD)](when-residents-moved-in-20740.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20740>
+- [When Residents Moved In in ZIP Code 20743 (Capitol Heights, MD)](when-residents-moved-in-20743.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20743>
+- [When Residents Moved In in ZIP Code 20744 (Fort Washington, MD)](when-residents-moved-in-20744.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20744>
+- [When Residents Moved In in ZIP Code 20748 (Temple Hills, MD)](when-residents-moved-in-20748.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20748>
+- [When Residents Moved In in ZIP Code 20814 (Bethesda, MD)](when-residents-moved-in-20814.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20814>
+- [When Residents Moved In in ZIP Code 20850 (Rockville, MD)](when-residents-moved-in-20850.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20850>
+- [When Residents Moved In in ZIP Code 20877 (Gaithersburg, MD)](when-residents-moved-in-20877.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20877>
+- [When Residents Moved In in ZIP Code 20910 (Silver Spring, MD)](when-residents-moved-in-20910.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20910>
+- [When Residents Moved In in ZIP Code 21014 (Bel Air, MD)](when-residents-moved-in-21014.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21014>
+- [When Residents Moved In in ZIP Code 21042 (Ellicott City, MD)](when-residents-moved-in-21042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21042>
+- [When Residents Moved In in ZIP Code 21045 (Columbia, MD)](when-residents-moved-in-21045.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21045>
+- [When Residents Moved In in ZIP Code 21117 (Owings Mills, MD)](when-residents-moved-in-21117.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21117>
+- [When Residents Moved In in ZIP Code 21157 (Westminster, MD)](when-residents-moved-in-21157.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21157>
+- [When Residents Moved In in ZIP Code 21207 (Gwynn Oak, MD)](when-residents-moved-in-21207.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21207>
+- [When Residents Moved In in ZIP Code 21208 (Pikesville, MD)](when-residents-moved-in-21208.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21208>
+- [When Residents Moved In in ZIP Code 21212 (Baltimore, MD)](when-residents-moved-in-21212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21212>
+- [When Residents Moved In in ZIP Code 21218 (Baltimore, MD)](when-residents-moved-in-21218.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21218>
+- [When Residents Moved In in ZIP Code 21221 (Essex, MD)](when-residents-moved-in-21221.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21221>
+- [When Residents Moved In in ZIP Code 21230 (Baltimore, MD)](when-residents-moved-in-21230.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21230>
+- [When Residents Moved In in ZIP Code 21237 (Rosedale, MD)](when-residents-moved-in-21237.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21237>
+- [When Residents Moved In in ZIP Code 21702 (Frederick, MD)](when-residents-moved-in-21702.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21702>
+- [When Residents Moved In in ZIP Code 21703 (Frederick, MD)](when-residents-moved-in-21703.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21703>
+- [When Residents Moved In in ZIP Code 21740 (Hagerstown, MD)](when-residents-moved-in-21740.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21740>
+- [When Residents Moved In in ZIP Code 21771 (Mount Airy, MD)](when-residents-moved-in-21771.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21771>
+- [When Residents Moved In in ZIP Code 21804 (Salisbury, MD)](when-residents-moved-in-21804.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21804>
+- [When Residents Moved In in ZIP Code 22030 (Fairfax, VA)](when-residents-moved-in-22030.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22030>
+- [When Residents Moved In in ZIP Code 22031 (Fairfax, VA)](when-residents-moved-in-22031.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22031>
+- [When Residents Moved In in ZIP Code 22033 (Fairfax, VA)](when-residents-moved-in-22033.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22033>
+- [When Residents Moved In in ZIP Code 22191 (Woodbridge, VA)](when-residents-moved-in-22191.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22191>
+- [When Residents Moved In in ZIP Code 22204 (Arlington, VA)](when-residents-moved-in-22204.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22204>
+- [When Residents Moved In in ZIP Code 22309 (Alexandria, VA)](when-residents-moved-in-22309.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22309>
+- [When Residents Moved In in ZIP Code 22314 (Alexandria, VA)](when-residents-moved-in-22314.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22314>
+- [When Residents Moved In in ZIP Code 22405 (Fredericksburg, VA)](when-residents-moved-in-22405.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22405>
+- [When Residents Moved In in ZIP Code 22801 (Harrisonburg, VA)](when-residents-moved-in-22801.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/22801>
+- [When Residents Moved In in ZIP Code 23111 (Mechanicsville, VA)](when-residents-moved-in-23111.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23111>
+- [When Residents Moved In in ZIP Code 23116 (Mechanicsville, VA)](when-residents-moved-in-23116.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23116>
+- [When Residents Moved In in ZIP Code 23185 (Williamsburg, VA)](when-residents-moved-in-23185.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23185>
+- [When Residents Moved In in ZIP Code 23320 (Chesapeake, VA)](when-residents-moved-in-23320.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23320>
+- [When Residents Moved In in ZIP Code 23321 (Chesapeake, VA)](when-residents-moved-in-23321.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23321>
+- [When Residents Moved In in ZIP Code 23454 (Virginia Beach, VA)](when-residents-moved-in-23454.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23454>
+- [When Residents Moved In in ZIP Code 23464 (Virginia Beach, VA)](when-residents-moved-in-23464.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23464>
+- [When Residents Moved In in ZIP Code 23602 (Newport News, VA)](when-residents-moved-in-23602.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23602>
+- [When Residents Moved In in ZIP Code 23669 (Hampton, VA)](when-residents-moved-in-23669.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23669>
+- [When Residents Moved In in ZIP Code 23831 (Chester, VA)](when-residents-moved-in-23831.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23831>
+- [When Residents Moved In in ZIP Code 24502 (Lynchburg, VA)](when-residents-moved-in-24502.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/24502>
+- [When Residents Moved In in ZIP Code 24739 (Princeton, WV)](when-residents-moved-in-24739.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/24739>
+- [When Residents Moved In in ZIP Code 25064 (Dunbar, WV)](when-residents-moved-in-25064.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25064>
+- [When Residents Moved In in ZIP Code 25302 (Charleston, WV)](when-residents-moved-in-25302.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25302>
+- [When Residents Moved In in ZIP Code 25303 (South Charleston, WV)](when-residents-moved-in-25303.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25303>
+- [When Residents Moved In in ZIP Code 25304 (Charleston, WV)](when-residents-moved-in-25304.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25304>
+- [When Residents Moved In in ZIP Code 25311 (Charleston, WV)](when-residents-moved-in-25311.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25311>
+- [When Residents Moved In in ZIP Code 25314 (Charleston, WV)](when-residents-moved-in-25314.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25314>
+- [When Residents Moved In in ZIP Code 25405 (Martinsburg, WV)](when-residents-moved-in-25405.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25405>
+- [When Residents Moved In in ZIP Code 25414 (Charles Town, WV)](when-residents-moved-in-25414.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25414>
+- [When Residents Moved In in ZIP Code 25560 (Scott Depot, WV)](when-residents-moved-in-25560.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25560>
+- [When Residents Moved In in ZIP Code 25701 (Huntington, WV)](when-residents-moved-in-25701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25701>
+- [When Residents Moved In in ZIP Code 25702 (Huntington, WV)](when-residents-moved-in-25702.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25702>
+- [When Residents Moved In in ZIP Code 25801 (Beckley, WV)](when-residents-moved-in-25801.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25801>
+- [When Residents Moved In in ZIP Code 25813 (Beaver, WV)](when-residents-moved-in-25813.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25813>
+- [When Residents Moved In in ZIP Code 26070 (Wellsburg, WV)](when-residents-moved-in-26070.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26070>
+- [When Residents Moved In in ZIP Code 26101 (Parkersburg, WV)](when-residents-moved-in-26101.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26101>
+- [When Residents Moved In in ZIP Code 26155 (New Martinsville, WV)](when-residents-moved-in-26155.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26155>
+- [When Residents Moved In in ZIP Code 26187 (Williamstown, WV)](when-residents-moved-in-26187.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26187>
+- [When Residents Moved In in ZIP Code 26330 (Bridgeport, WV)](when-residents-moved-in-26330.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26330>
+- [When Residents Moved In in ZIP Code 26431 (Shinnston, WV)](when-residents-moved-in-26431.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26431>
+- [When Residents Moved In in ZIP Code 26452 (Weston, WV)](when-residents-moved-in-26452.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26452>
+- [When Residents Moved In in ZIP Code 26757 (Romney, WV)](when-residents-moved-in-26757.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26757>
+- [When Residents Moved In in ZIP Code 27215 (Burlington, NC)](when-residents-moved-in-27215.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27215>
+- [When Residents Moved In in ZIP Code 27265 (High Point, NC)](when-residents-moved-in-27265.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27265>
+- [When Residents Moved In in ZIP Code 27284 (Kernersville, NC)](when-residents-moved-in-27284.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27284>
+- [When Residents Moved In in ZIP Code 27295 (Lexington, NC)](when-residents-moved-in-27295.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27295>
+- [When Residents Moved In in ZIP Code 27407 (Greensboro, NC)](when-residents-moved-in-27407.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27407>
+- [When Residents Moved In in ZIP Code 27410 (Greensboro, NC)](when-residents-moved-in-27410.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27410>
+- [When Residents Moved In in ZIP Code 27513 (Cary, NC)](when-residents-moved-in-27513.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27513>
+- [When Residents Moved In in ZIP Code 27516 (Chapel Hill, NC)](when-residents-moved-in-27516.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27516>
+- [When Residents Moved In in ZIP Code 27529 (Garner, NC)](when-residents-moved-in-27529.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27529>
+- [When Residents Moved In in ZIP Code 27613 (Raleigh, NC)](when-residents-moved-in-27613.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27613>
+- [When Residents Moved In in ZIP Code 27707 (Durham, NC)](when-residents-moved-in-27707.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27707>
+- [When Residents Moved In in ZIP Code 27834 (Greenville, NC)](when-residents-moved-in-27834.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27834>
+- [When Residents Moved In in ZIP Code 27909 (Elizabeth City, NC)](when-residents-moved-in-27909.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27909>
+- [When Residents Moved In in ZIP Code 28025 (Concord, NC)](when-residents-moved-in-28025.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28025>
+- [When Residents Moved In in ZIP Code 28054 (Gastonia, NC)](when-residents-moved-in-28054.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28054>
+- [When Residents Moved In in ZIP Code 28079 (Indian Trail, NC)](when-residents-moved-in-28079.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28079>
+- [When Residents Moved In in ZIP Code 28092 (Lincolnton, NC)](when-residents-moved-in-28092.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28092>
+- [When Residents Moved In in ZIP Code 28110 (Monroe, NC)](when-residents-moved-in-28110.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28110>
+- [When Residents Moved In in ZIP Code 28117 (Mooresville, NC)](when-residents-moved-in-28117.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28117>
+- [When Residents Moved In in ZIP Code 28173 (Waxhaw, NC)](when-residents-moved-in-28173.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28173>
+- [When Residents Moved In in ZIP Code 28212 (Charlotte, NC)](when-residents-moved-in-28212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28212>
+- [When Residents Moved In in ZIP Code 28214 (Charlotte, NC)](when-residents-moved-in-28214.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28214>
+- [When Residents Moved In in ZIP Code 28216 (Charlotte, NC)](when-residents-moved-in-28216.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28216>
+- [When Residents Moved In in ZIP Code 28226 (Charlotte, NC)](when-residents-moved-in-28226.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28226>
+- [When Residents Moved In in ZIP Code 28227 (Charlotte, NC)](when-residents-moved-in-28227.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28227>
+- [When Residents Moved In in ZIP Code 28273 (Charlotte, NC)](when-residents-moved-in-28273.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28273>
+- [When Residents Moved In in ZIP Code 28314 (Fayetteville, NC)](when-residents-moved-in-28314.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28314>
+- [When Residents Moved In in ZIP Code 28403 (Wilmington, NC)](when-residents-moved-in-28403.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28403>
+- [When Residents Moved In in ZIP Code 28601 (Hickory, NC)](when-residents-moved-in-28601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28601>
+- [When Residents Moved In in ZIP Code 28806 (Asheville, NC)](when-residents-moved-in-28806.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28806>
+- [When Residents Moved In in ZIP Code 29016 (Blythewood, SC)](when-residents-moved-in-29016.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29016>
+- [When Residents Moved In in ZIP Code 29045 (Elgin, SC)](when-residents-moved-in-29045.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29045>
+- [When Residents Moved In in ZIP Code 29073 (Lexington, SC)](when-residents-moved-in-29073.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29073>
+- [When Residents Moved In in ZIP Code 29203 (Columbia, SC)](when-residents-moved-in-29203.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29203>
+- [When Residents Moved In in ZIP Code 29210 (Columbia, SC)](when-residents-moved-in-29210.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29210>
+- [When Residents Moved In in ZIP Code 29212 (Columbia, SC)](when-residents-moved-in-29212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29212>
+- [When Residents Moved In in ZIP Code 29223 (Columbia, SC)](when-residents-moved-in-29223.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29223>
+- [When Residents Moved In in ZIP Code 29303 (Spartanburg, SC)](when-residents-moved-in-29303.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29303>
+- [When Residents Moved In in ZIP Code 29316 (Boiling Springs, SC)](when-residents-moved-in-29316.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29316>
+- [When Residents Moved In in ZIP Code 29349 (Inman, SC)](when-residents-moved-in-29349.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29349>
+- [When Residents Moved In in ZIP Code 29406 (Charleston, SC)](when-residents-moved-in-29406.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29406>
+- [When Residents Moved In in ZIP Code 29418 (North Charleston, SC)](when-residents-moved-in-29418.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29418>
+- [When Residents Moved In in ZIP Code 29420 (North Charleston, SC)](when-residents-moved-in-29420.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29420>
+- [When Residents Moved In in ZIP Code 29440 (Georgetown, SC)](when-residents-moved-in-29440.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29440>
+- [When Residents Moved In in ZIP Code 29455 (Johns Island, SC)](when-residents-moved-in-29455.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29455>
+- [When Residents Moved In in ZIP Code 29576 (Murrells Inlet, SC)](when-residents-moved-in-29576.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29576>
+- [When Residents Moved In in ZIP Code 29579 (Myrtle Beach, SC)](when-residents-moved-in-29579.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29579>
+- [When Residents Moved In in ZIP Code 29609 (Greenville, SC)](when-residents-moved-in-29609.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29609>
+- [When Residents Moved In in ZIP Code 29621 (Anderson, SC)](when-residents-moved-in-29621.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29621>
+- [When Residents Moved In in ZIP Code 29625 (Anderson, SC)](when-residents-moved-in-29625.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29625>
+- [When Residents Moved In in ZIP Code 29673 (Piedmont, SC)](when-residents-moved-in-29673.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29673>
+- [When Residents Moved In in ZIP Code 29707 (Fort Mill, SC)](when-residents-moved-in-29707.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29707>
+- [When Residents Moved In in ZIP Code 29708 (Fort Mill, SC)](when-residents-moved-in-29708.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29708>
+- [When Residents Moved In in ZIP Code 29909 (Okatie, SC)](when-residents-moved-in-29909.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29909>
+- [When Residents Moved In in ZIP Code 29910 (Bluffton, SC)](when-residents-moved-in-29910.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29910>
+- [When Residents Moved In in ZIP Code 30034 (Decatur, GA)](when-residents-moved-in-30034.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30034>
+- [When Residents Moved In in ZIP Code 30038 (Lithonia, GA)](when-residents-moved-in-30038.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30038>
+- [When Residents Moved In in ZIP Code 30044 (Lawrenceville, GA)](when-residents-moved-in-30044.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30044>
+- [When Residents Moved In in ZIP Code 30046 (Lawrenceville, GA)](when-residents-moved-in-30046.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30046>
+- [When Residents Moved In in ZIP Code 30052 (Loganville, GA)](when-residents-moved-in-30052.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30052>
+- [When Residents Moved In in ZIP Code 30062 (Marietta, GA)](when-residents-moved-in-30062.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30062>
+- [When Residents Moved In in ZIP Code 30066 (Marietta, GA)](when-residents-moved-in-30066.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30066>
+- [When Residents Moved In in ZIP Code 30075 (Roswell, GA)](when-residents-moved-in-30075.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30075>
+- [When Residents Moved In in ZIP Code 30076 (Roswell, GA)](when-residents-moved-in-30076.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30076>
+- [When Residents Moved In in ZIP Code 30078 (Snellville, GA)](when-residents-moved-in-30078.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30078>
+- [When Residents Moved In in ZIP Code 30093 (Norcross, GA)](when-residents-moved-in-30093.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30093>
+- [When Residents Moved In in ZIP Code 30096 (Duluth, GA)](when-residents-moved-in-30096.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30096>
+- [When Residents Moved In in ZIP Code 30115 (Canton, GA)](when-residents-moved-in-30115.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30115>
+- [When Residents Moved In in ZIP Code 30120 (Cartersville, GA)](when-residents-moved-in-30120.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30120>
+- [When Residents Moved In in ZIP Code 30127 (Powder Springs, GA)](when-residents-moved-in-30127.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30127>
+- [When Residents Moved In in ZIP Code 30132 (Dallas, GA)](when-residents-moved-in-30132.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30132>
+- [When Residents Moved In in ZIP Code 30135 (Douglasville, GA)](when-residents-moved-in-30135.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30135>
+- [When Residents Moved In in ZIP Code 30157 (Dallas, GA)](when-residents-moved-in-30157.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30157>
+- [When Residents Moved In in ZIP Code 30188 (Woodstock, GA)](when-residents-moved-in-30188.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30188>
+- [When Residents Moved In in ZIP Code 30228 (Hampton, GA)](when-residents-moved-in-30228.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30228>
+- [When Residents Moved In in ZIP Code 30349 (Atlanta, GA)](when-residents-moved-in-30349.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30349>
+- [When Residents Moved In in ZIP Code 30458 (Statesboro, GA)](when-residents-moved-in-30458.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30458>
+- [When Residents Moved In in ZIP Code 30518 (Buford, GA)](when-residents-moved-in-30518.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30518>
+- [When Residents Moved In in ZIP Code 30909 (Augusta, GA)](when-residents-moved-in-30909.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30909>
+- [When Residents Moved In in ZIP Code 31313 (Hinesville, GA)](when-residents-moved-in-31313.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/31313>
+- [When Residents Moved In in ZIP Code 32164 (Palm Coast, FL)](when-residents-moved-in-32164.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32164>
+- [When Residents Moved In in ZIP Code 32174 (Ormond Beach, FL)](when-residents-moved-in-32174.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32174>
+- [When Residents Moved In in ZIP Code 32259 (Saint Johns, FL)](when-residents-moved-in-32259.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32259>
+- [When Residents Moved In in ZIP Code 32703 (Apopka, FL)](when-residents-moved-in-32703.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32703>
+- [When Residents Moved In in ZIP Code 32771 (Sanford, FL)](when-residents-moved-in-32771.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32771>
+- [When Residents Moved In in ZIP Code 32792 (Winter Park, FL)](when-residents-moved-in-32792.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32792>
+- [When Residents Moved In in ZIP Code 32822 (Orlando, FL)](when-residents-moved-in-32822.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32822>
+- [When Residents Moved In in ZIP Code 32828 (Orlando, FL)](when-residents-moved-in-32828.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32828>
+- [When Residents Moved In in ZIP Code 32837 (Orlando, FL)](when-residents-moved-in-32837.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32837>
+- [When Residents Moved In in ZIP Code 33064 (Pompano Beach, FL)](when-residents-moved-in-33064.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33064>
+- [When Residents Moved In in ZIP Code 33125 (Miami, FL)](when-residents-moved-in-33125.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33125>
+- [When Residents Moved In in ZIP Code 33157 (Miami, FL)](when-residents-moved-in-33157.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33157>
+- [When Residents Moved In in ZIP Code 33311 (Fort Lauderdale, FL)](when-residents-moved-in-33311.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33311>
+- [When Residents Moved In in ZIP Code 33312 (Fort Lauderdale, FL)](when-residents-moved-in-33312.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33312>
+- [When Residents Moved In in ZIP Code 33313 (Fort Lauderdale, FL)](when-residents-moved-in-33313.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33313>
+- [When Residents Moved In in ZIP Code 33467 (Lake Worth, FL)](when-residents-moved-in-33467.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33467>
+- [When Residents Moved In in ZIP Code 33647 (Tampa, FL)](when-residents-moved-in-33647.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33647>
+- [When Residents Moved In in ZIP Code 33844 (Haines City, FL)](when-residents-moved-in-33844.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33844>
+- [When Residents Moved In in ZIP Code 34221 (Palmetto, FL)](when-residents-moved-in-34221.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/34221>
+- [When Residents Moved In in ZIP Code 34744 (Kissimmee, FL)](when-residents-moved-in-34744.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/34744>
+- [When Residents Moved In in ZIP Code 34953 (Port Saint Lucie, FL)](when-residents-moved-in-34953.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/34953>
+- [When Residents Moved In in ZIP Code 35040 (Calera, AL)](when-residents-moved-in-35040.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35040>
+- [When Residents Moved In in ZIP Code 35055 (Cullman, AL)](when-residents-moved-in-35055.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35055>
+- [When Residents Moved In in ZIP Code 35080 (Helena, AL)](when-residents-moved-in-35080.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35080>
+- [When Residents Moved In in ZIP Code 35205 (Birmingham, AL)](when-residents-moved-in-35205.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35205>
+- [When Residents Moved In in ZIP Code 35216 (Birmingham, AL)](when-residents-moved-in-35216.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35216>
+- [When Residents Moved In in ZIP Code 35226 (Birmingham, AL)](when-residents-moved-in-35226.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35226>
+- [When Residents Moved In in ZIP Code 35244 (Birmingham, AL)](when-residents-moved-in-35244.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35244>
+- [When Residents Moved In in ZIP Code 35404 (Tuscaloosa, AL)](when-residents-moved-in-35404.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35404>
+- [When Residents Moved In in ZIP Code 35405 (Tuscaloosa, AL)](when-residents-moved-in-35405.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35405>
+- [When Residents Moved In in ZIP Code 35613 (Athens, AL)](when-residents-moved-in-35613.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35613>
+- [When Residents Moved In in ZIP Code 35633 (Florence, AL)](when-residents-moved-in-35633.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35633>
+- [When Residents Moved In in ZIP Code 35640 (Hartselle, AL)](when-residents-moved-in-35640.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35640>
+- [When Residents Moved In in ZIP Code 35763 (Owens Cross Roads, AL)](when-residents-moved-in-35763.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35763>
+- [When Residents Moved In in ZIP Code 35803 (Huntsville, AL)](when-residents-moved-in-35803.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35803>
+- [When Residents Moved In in ZIP Code 35806 (Huntsville, AL)](when-residents-moved-in-35806.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35806>
+- [When Residents Moved In in ZIP Code 35950 (Albertville, AL)](when-residents-moved-in-35950.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35950>
+- [When Residents Moved In in ZIP Code 36067 (Prattville, AL)](when-residents-moved-in-36067.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36067>
+- [When Residents Moved In in ZIP Code 36109 (Montgomery, AL)](when-residents-moved-in-36109.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36109>
+- [When Residents Moved In in ZIP Code 36117 (Montgomery, AL)](when-residents-moved-in-36117.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36117>
+- [When Residents Moved In in ZIP Code 36203 (Oxford, AL)](when-residents-moved-in-36203.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36203>
+- [When Residents Moved In in ZIP Code 36527 (Spanish Fort, AL)](when-residents-moved-in-36527.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36527>
+- [When Residents Moved In in ZIP Code 36535 (Foley, AL)](when-residents-moved-in-36535.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36535>
+- [When Residents Moved In in ZIP Code 36575 (Semmes, AL)](when-residents-moved-in-36575.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36575>
+- [When Residents Moved In in ZIP Code 36609 (Mobile, AL)](when-residents-moved-in-36609.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36609>
+- [When Residents Moved In in ZIP Code 37013 (Antioch, TN)](when-residents-moved-in-37013.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37013>
+- [When Residents Moved In in ZIP Code 37040 (Clarksville, TN)](when-residents-moved-in-37040.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37040>
+- [When Residents Moved In in ZIP Code 37042 (Clarksville, TN)](when-residents-moved-in-37042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37042>
+- [When Residents Moved In in ZIP Code 37064 (Franklin, TN)](when-residents-moved-in-37064.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37064>
+- [When Residents Moved In in ZIP Code 37075 (Hendersonville, TN)](when-residents-moved-in-37075.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37075>
+- [When Residents Moved In in ZIP Code 37076 (Hermitage, TN)](when-residents-moved-in-37076.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37076>
+- [When Residents Moved In in ZIP Code 37110 (Mcminnville, TN)](when-residents-moved-in-37110.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37110>
+- [When Residents Moved In in ZIP Code 37115 (Madison, TN)](when-residents-moved-in-37115.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37115>
+- [When Residents Moved In in ZIP Code 37129 (Murfreesboro, TN)](when-residents-moved-in-37129.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37129>
+- [When Residents Moved In in ZIP Code 37160 (Shelbyville, TN)](when-residents-moved-in-37160.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37160>
+- [When Residents Moved In in ZIP Code 37172 (Springfield, TN)](when-residents-moved-in-37172.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37172>
+- [When Residents Moved In in ZIP Code 37174 (Spring Hill, TN)](when-residents-moved-in-37174.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37174>
+- [When Residents Moved In in ZIP Code 37214 (Nashville, TN)](when-residents-moved-in-37214.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37214>
+- [When Residents Moved In in ZIP Code 37221 (Nashville, TN)](when-residents-moved-in-37221.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37221>
+- [When Residents Moved In in ZIP Code 37311 (Cleveland, TN)](when-residents-moved-in-37311.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37311>
+- [When Residents Moved In in ZIP Code 37421 (Chattanooga, TN)](when-residents-moved-in-37421.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37421>
+- [When Residents Moved In in ZIP Code 37814 (Morristown, TN)](when-residents-moved-in-37814.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37814>
+- [When Residents Moved In in ZIP Code 37876 (Sevierville, TN)](when-residents-moved-in-37876.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37876>
+- [When Residents Moved In in ZIP Code 37934 (Knoxville, TN)](when-residents-moved-in-37934.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37934>
+- [When Residents Moved In in ZIP Code 38017 (Collierville, TN)](when-residents-moved-in-38017.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38017>
+- [When Residents Moved In in ZIP Code 38125 (Memphis, TN)](when-residents-moved-in-38125.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38125>
+- [When Residents Moved In in ZIP Code 38128 (Memphis, TN)](when-residents-moved-in-38128.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38128>
+- [When Residents Moved In in ZIP Code 38135 (Memphis, TN)](when-residents-moved-in-38135.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38135>
+- [When Residents Moved In in ZIP Code 38501 (Cookeville, TN)](when-residents-moved-in-38501.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38501>
+- [When Residents Moved In in ZIP Code 38654 (Olive Branch, MS)](when-residents-moved-in-38654.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38654>
+- [When Residents Moved In in ZIP Code 38668 (Senatobia, MS)](when-residents-moved-in-38668.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38668>
+- [When Residents Moved In in ZIP Code 38829 (Booneville, MS)](when-residents-moved-in-38829.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38829>
+- [When Residents Moved In in ZIP Code 39042 (Brandon, MS)](when-residents-moved-in-39042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39042>
+- [When Residents Moved In in ZIP Code 39046 (Canton, MS)](when-residents-moved-in-39046.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39046>
+- [When Residents Moved In in ZIP Code 39180 (Vicksburg, MS)](when-residents-moved-in-39180.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39180>
+- [When Residents Moved In in ZIP Code 39206 (Jackson, MS)](when-residents-moved-in-39206.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39206>
+- [When Residents Moved In in ZIP Code 39211 (Jackson, MS)](when-residents-moved-in-39211.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39211>
+- [When Residents Moved In in ZIP Code 39212 (Jackson, MS)](when-residents-moved-in-39212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39212>
+- [When Residents Moved In in ZIP Code 39213 (Jackson, MS)](when-residents-moved-in-39213.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39213>
+- [When Residents Moved In in ZIP Code 39301 (Meridian, MS)](when-residents-moved-in-39301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39301>
+- [When Residents Moved In in ZIP Code 39305 (Meridian, MS)](when-residents-moved-in-39305.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39305>
+- [When Residents Moved In in ZIP Code 39339 (Louisville, MS)](when-residents-moved-in-39339.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39339>
+- [When Residents Moved In in ZIP Code 39350 (Philadelphia, MS)](when-residents-moved-in-39350.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39350>
+- [When Residents Moved In in ZIP Code 39426 (Carriere, MS)](when-residents-moved-in-39426.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39426>
+- [When Residents Moved In in ZIP Code 39429 (Columbia, MS)](when-residents-moved-in-39429.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39429>
+- [When Residents Moved In in ZIP Code 39475 (Purvis, MS)](when-residents-moved-in-39475.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39475>
+- [When Residents Moved In in ZIP Code 39503 (Gulfport, MS)](when-residents-moved-in-39503.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39503>
+- [When Residents Moved In in ZIP Code 39532 (Biloxi, MS)](when-residents-moved-in-39532.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39532>
+- [When Residents Moved In in ZIP Code 39553 (Gautier, MS)](when-residents-moved-in-39553.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39553>
+- [When Residents Moved In in ZIP Code 39565 (Vancleave, MS)](when-residents-moved-in-39565.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39565>
+- [When Residents Moved In in ZIP Code 39601 (Brookhaven, MS)](when-residents-moved-in-39601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39601>
+- [When Residents Moved In in ZIP Code 39648 (Mccomb, MS)](when-residents-moved-in-39648.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39648>
+- [When Residents Moved In in ZIP Code 39702 (Columbus, MS)](when-residents-moved-in-39702.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39702>
+- [When Residents Moved In in ZIP Code 39759 (Starkville, MS)](when-residents-moved-in-39759.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39759>
+- [When Residents Moved In in ZIP Code 39773 (West Point, MS)](when-residents-moved-in-39773.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39773>
+- [When Residents Moved In in ZIP Code 40004 (Bardstown, KY)](when-residents-moved-in-40004.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40004>
+- [When Residents Moved In in ZIP Code 40014 (Crestwood, KY)](when-residents-moved-in-40014.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40014>
+- [When Residents Moved In in ZIP Code 40031 (La Grange, KY)](when-residents-moved-in-40031.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40031>
+- [When Residents Moved In in ZIP Code 40059 (Prospect, KY)](when-residents-moved-in-40059.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40059>
+- [When Residents Moved In in ZIP Code 40165 (Shepherdsville, KY)](when-residents-moved-in-40165.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40165>
+- [When Residents Moved In in ZIP Code 40206 (Louisville, KY)](when-residents-moved-in-40206.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40206>
+- [When Residents Moved In in ZIP Code 40211 (Louisville, KY)](when-residents-moved-in-40211.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40211>
+- [When Residents Moved In in ZIP Code 40216 (Louisville, KY)](when-residents-moved-in-40216.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40216>
+- [When Residents Moved In in ZIP Code 40223 (Louisville, KY)](when-residents-moved-in-40223.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40223>
+- [When Residents Moved In in ZIP Code 40258 (Louisville, KY)](when-residents-moved-in-40258.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40258>
+- [When Residents Moved In in ZIP Code 40291 (Louisville, KY)](when-residents-moved-in-40291.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40291>
+- [When Residents Moved In in ZIP Code 40353 (Mount Sterling, KY)](when-residents-moved-in-40353.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40353>
+- [When Residents Moved In in ZIP Code 40356 (Nicholasville, KY)](when-residents-moved-in-40356.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40356>
+- [When Residents Moved In in ZIP Code 40391 (Winchester, KY)](when-residents-moved-in-40391.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40391>
+- [When Residents Moved In in ZIP Code 40403 (Berea, KY)](when-residents-moved-in-40403.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40403>
+- [When Residents Moved In in ZIP Code 40508 (Lexington, KY)](when-residents-moved-in-40508.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40508>
+- [When Residents Moved In in ZIP Code 40509 (Lexington, KY)](when-residents-moved-in-40509.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40509>
+- [When Residents Moved In in ZIP Code 40701 (Corbin, KY)](when-residents-moved-in-40701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40701>
+- [When Residents Moved In in ZIP Code 41018 (Erlanger, KY)](when-residents-moved-in-41018.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/41018>
+- [When Residents Moved In in ZIP Code 41042 (Florence, KY)](when-residents-moved-in-41042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/41042>
+- [When Residents Moved In in ZIP Code 41051 (Independence, KY)](when-residents-moved-in-41051.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/41051>
+- [When Residents Moved In in ZIP Code 41091 (Union, KY)](when-residents-moved-in-41091.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/41091>
+- [When Residents Moved In in ZIP Code 41102 (Ashland, KY)](when-residents-moved-in-41102.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/41102>
+- [When Residents Moved In in ZIP Code 42101 (Bowling Green, KY)](when-residents-moved-in-42101.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/42101>
+- [When Residents Moved In in ZIP Code 42104 (Bowling Green, KY)](when-residents-moved-in-42104.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/42104>
+- [When Residents Moved In in ZIP Code 42141 (Glasgow, KY)](when-residents-moved-in-42141.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/42141>
+- [When Residents Moved In in ZIP Code 42240 (Hopkinsville, KY)](when-residents-moved-in-42240.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/42240>
+- [When Residents Moved In in ZIP Code 42718 (Campbellsville, KY)](when-residents-moved-in-42718.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/42718>
+- [When Residents Moved In in ZIP Code 43015 (Delaware, OH)](when-residents-moved-in-43015.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/43015>
+- [When Residents Moved In in ZIP Code 43035 (Lewis Center, OH)](when-residents-moved-in-43035.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/43035>
+- [When Residents Moved In in ZIP Code 43130 (Lancaster, OH)](when-residents-moved-in-43130.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/43130>
+- [When Residents Moved In in ZIP Code 43228 (Columbus, OH)](when-residents-moved-in-43228.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/43228>
+- [When Residents Moved In in ZIP Code 44035 (Elyria, OH)](when-residents-moved-in-44035.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44035>
+- [When Residents Moved In in ZIP Code 44039 (North Ridgeville, OH)](when-residents-moved-in-44039.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44039>
+- [When Residents Moved In in ZIP Code 44077 (Painesville, OH)](when-residents-moved-in-44077.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44077>
+- [When Residents Moved In in ZIP Code 44111 (Cleveland, OH)](when-residents-moved-in-44111.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44111>
+- [When Residents Moved In in ZIP Code 44212 (Brunswick, OH)](when-residents-moved-in-44212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44212>
+- [When Residents Moved In in ZIP Code 44256 (Medina, OH)](when-residents-moved-in-44256.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44256>
+- [When Residents Moved In in ZIP Code 44281 (Wadsworth, OH)](when-residents-moved-in-44281.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44281>
+- [When Residents Moved In in ZIP Code 44601 (Alliance, OH)](when-residents-moved-in-44601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44601>
+- [When Residents Moved In in ZIP Code 44870 (Sandusky, OH)](when-residents-moved-in-44870.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44870>
+- [When Residents Moved In in ZIP Code 45014 (Fairfield, OH)](when-residents-moved-in-45014.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/45014>
+- [When Residents Moved In in ZIP Code 45044 (Middletown, OH)](when-residents-moved-in-45044.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/45044>
+- [When Residents Moved In in ZIP Code 45103 (Batavia, OH)](when-residents-moved-in-45103.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/45103>
+- [When Residents Moved In in ZIP Code 45211 (Cincinnati, OH)](when-residents-moved-in-45211.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/45211>
+- [When Residents Moved In in ZIP Code 45701 (Athens, OH)](when-residents-moved-in-45701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/45701>
+- [When Residents Moved In in ZIP Code 45840 (Findlay, OH)](when-residents-moved-in-45840.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/45840>
+- [When Residents Moved In in ZIP Code 46037 (Fishers, IN)](when-residents-moved-in-46037.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46037>
+- [When Residents Moved In in ZIP Code 46060 (Noblesville, IN)](when-residents-moved-in-46060.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46060>
+- [When Residents Moved In in ZIP Code 46062 (Noblesville, IN)](when-residents-moved-in-46062.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46062>
+- [When Residents Moved In in ZIP Code 46143 (Greenwood, IN)](when-residents-moved-in-46143.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46143>
+- [When Residents Moved In in ZIP Code 46151 (Martinsville, IN)](when-residents-moved-in-46151.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46151>
+- [When Residents Moved In in ZIP Code 46219 (Indianapolis, IN)](when-residents-moved-in-46219.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46219>
+- [When Residents Moved In in ZIP Code 46220 (Indianapolis, IN)](when-residents-moved-in-46220.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46220>
+- [When Residents Moved In in ZIP Code 46222 (Indianapolis, IN)](when-residents-moved-in-46222.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46222>
+- [When Residents Moved In in ZIP Code 46224 (Indianapolis, IN)](when-residents-moved-in-46224.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46224>
+- [When Residents Moved In in ZIP Code 46239 (Indianapolis, IN)](when-residents-moved-in-46239.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46239>
+- [When Residents Moved In in ZIP Code 46350 (La Porte, IN)](when-residents-moved-in-46350.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46350>
+- [When Residents Moved In in ZIP Code 46383 (Valparaiso, IN)](when-residents-moved-in-46383.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46383>
+- [When Residents Moved In in ZIP Code 46385 (Valparaiso, IN)](when-residents-moved-in-46385.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46385>
+- [When Residents Moved In in ZIP Code 46410 (Merrillville, IN)](when-residents-moved-in-46410.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46410>
+- [When Residents Moved In in ZIP Code 46628 (South Bend, IN)](when-residents-moved-in-46628.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46628>
+- [When Residents Moved In in ZIP Code 46750 (Huntington, IN)](when-residents-moved-in-46750.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46750>
+- [When Residents Moved In in ZIP Code 46815 (Fort Wayne, IN)](when-residents-moved-in-46815.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46815>
+- [When Residents Moved In in ZIP Code 46825 (Fort Wayne, IN)](when-residents-moved-in-46825.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46825>
+- [When Residents Moved In in ZIP Code 46845 (Fort Wayne, IN)](when-residents-moved-in-46845.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46845>
+- [When Residents Moved In in ZIP Code 47201 (Columbus, IN)](when-residents-moved-in-47201.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/47201>
+- [When Residents Moved In in ZIP Code 47274 (Seymour, IN)](when-residents-moved-in-47274.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/47274>
+- [When Residents Moved In in ZIP Code 47401 (Bloomington, IN)](when-residents-moved-in-47401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/47401>
+- [When Residents Moved In in ZIP Code 47421 (Bedford, IN)](when-residents-moved-in-47421.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/47421>
+- [When Residents Moved In in ZIP Code 47909 (Lafayette, IN)](when-residents-moved-in-47909.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/47909>
+- [When Residents Moved In in ZIP Code 47933 (Crawfordsville, IN)](when-residents-moved-in-47933.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/47933>
+- [When Residents Moved In in ZIP Code 48021 (Eastpointe, MI)](when-residents-moved-in-48021.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48021>
+- [When Residents Moved In in ZIP Code 48035 (Clinton Township, MI)](when-residents-moved-in-48035.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48035>
+- [When Residents Moved In in ZIP Code 48105 (Ann Arbor, MI)](when-residents-moved-in-48105.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48105>
+- [When Residents Moved In in ZIP Code 48111 (Belleville, MI)](when-residents-moved-in-48111.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48111>
+- [When Residents Moved In in ZIP Code 48126 (Dearborn, MI)](when-residents-moved-in-48126.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48126>
+- [When Residents Moved In in ZIP Code 48146 (Lincoln Park, MI)](when-residents-moved-in-48146.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48146>
+- [When Residents Moved In in ZIP Code 48174 (Romulus, MI)](when-residents-moved-in-48174.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48174>
+- [When Residents Moved In in ZIP Code 48188 (Canton, MI)](when-residents-moved-in-48188.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48188>
+- [When Residents Moved In in ZIP Code 48198 (Ypsilanti, MI)](when-residents-moved-in-48198.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48198>
+- [When Residents Moved In in ZIP Code 48219 (Detroit, MI)](when-residents-moved-in-48219.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48219>
+- [When Residents Moved In in ZIP Code 48221 (Detroit, MI)](when-residents-moved-in-48221.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48221>
+- [When Residents Moved In in ZIP Code 48228 (Detroit, MI)](when-residents-moved-in-48228.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48228>
+- [When Residents Moved In in ZIP Code 48239 (Redford, MI)](when-residents-moved-in-48239.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48239>
+- [When Residents Moved In in ZIP Code 48312 (Sterling Heights, MI)](when-residents-moved-in-48312.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48312>
+- [When Residents Moved In in ZIP Code 48322 (West Bloomfield, MI)](when-residents-moved-in-48322.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48322>
+- [When Residents Moved In in ZIP Code 48430 (Fenton, MI)](when-residents-moved-in-48430.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48430>
+- [When Residents Moved In in ZIP Code 48439 (Grand Blanc, MI)](when-residents-moved-in-48439.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48439>
+- [When Residents Moved In in ZIP Code 48706 (Bay City, MI)](when-residents-moved-in-48706.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48706>
+- [When Residents Moved In in ZIP Code 48843 (Howell, MI)](when-residents-moved-in-48843.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48843>
+- [When Residents Moved In in ZIP Code 48911 (Lansing, MI)](when-residents-moved-in-48911.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48911>
+- [When Residents Moved In in ZIP Code 49341 (Rockford, MI)](when-residents-moved-in-49341.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49341>
+- [When Residents Moved In in ZIP Code 49423 (Holland, MI)](when-residents-moved-in-49423.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49423>
+- [When Residents Moved In in ZIP Code 49424 (Holland, MI)](when-residents-moved-in-49424.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49424>
+- [When Residents Moved In in ZIP Code 49426 (Hudsonville, MI)](when-residents-moved-in-49426.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49426>
+- [When Residents Moved In in ZIP Code 49442 (Muskegon, MI)](when-residents-moved-in-49442.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49442>
+- [When Residents Moved In in ZIP Code 49505 (Grand Rapids, MI)](when-residents-moved-in-49505.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49505>
+- [When Residents Moved In in ZIP Code 49507 (Grand Rapids, MI)](when-residents-moved-in-49507.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49507>
+- [When Residents Moved In in ZIP Code 49546 (Grand Rapids, MI)](when-residents-moved-in-49546.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49546>
+- [When Residents Moved In in ZIP Code 49548 (Grand Rapids, MI)](when-residents-moved-in-49548.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49548>
+- [When Residents Moved In in ZIP Code 49855 (Marquette, MI)](when-residents-moved-in-49855.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49855>
+- [When Residents Moved In in ZIP Code 50009 (Altoona, IA)](when-residents-moved-in-50009.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50009>
+- [When Residents Moved In in ZIP Code 50014 (Ames, IA)](when-residents-moved-in-50014.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50014>
+- [When Residents Moved In in ZIP Code 50035 (Bondurant, IA)](when-residents-moved-in-50035.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50035>
+- [When Residents Moved In in ZIP Code 50036 (Boone, IA)](when-residents-moved-in-50036.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50036>
+- [When Residents Moved In in ZIP Code 50111 (Grimes, IA)](when-residents-moved-in-50111.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50111>
+- [When Residents Moved In in ZIP Code 50158 (Marshalltown, IA)](when-residents-moved-in-50158.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50158>
+- [When Residents Moved In in ZIP Code 50219 (Pella, IA)](when-residents-moved-in-50219.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50219>
+- [When Residents Moved In in ZIP Code 50263 (Waukee, IA)](when-residents-moved-in-50263.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50263>
+- [When Residents Moved In in ZIP Code 50310 (Des Moines, IA)](when-residents-moved-in-50310.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50310>
+- [When Residents Moved In in ZIP Code 50311 (Des Moines, IA)](when-residents-moved-in-50311.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50311>
+- [When Residents Moved In in ZIP Code 50313 (Des Moines, IA)](when-residents-moved-in-50313.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50313>
+- [When Residents Moved In in ZIP Code 50315 (Des Moines, IA)](when-residents-moved-in-50315.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50315>
+- [When Residents Moved In in ZIP Code 50401 (Mason City, IA)](when-residents-moved-in-50401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50401>
+- [When Residents Moved In in ZIP Code 50501 (Fort Dodge, IA)](when-residents-moved-in-50501.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50501>
+- [When Residents Moved In in ZIP Code 50588 (Storm Lake, IA)](when-residents-moved-in-50588.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50588>
+- [When Residents Moved In in ZIP Code 51103 (Sioux City, IA)](when-residents-moved-in-51103.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/51103>
+- [When Residents Moved In in ZIP Code 51105 (Sioux City, IA)](when-residents-moved-in-51105.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/51105>
+- [When Residents Moved In in ZIP Code 51106 (Sioux City, IA)](when-residents-moved-in-51106.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/51106>
+- [When Residents Moved In in ZIP Code 51301 (Spencer, IA)](when-residents-moved-in-51301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/51301>
+- [When Residents Moved In in ZIP Code 51503 (Council Bluffs, IA)](when-residents-moved-in-51503.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/51503>
+- [When Residents Moved In in ZIP Code 52001 (Dubuque, IA)](when-residents-moved-in-52001.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/52001>
+- [When Residents Moved In in ZIP Code 52003 (Dubuque, IA)](when-residents-moved-in-52003.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/52003>
+- [When Residents Moved In in ZIP Code 52101 (Decorah, IA)](when-residents-moved-in-52101.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/52101>
+- [When Residents Moved In in ZIP Code 52246 (Iowa City, IA)](when-residents-moved-in-52246.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/52246>
+- [When Residents Moved In in ZIP Code 52404 (Cedar Rapids, IA)](when-residents-moved-in-52404.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/52404>
+- [When Residents Moved In in ZIP Code 52405 (Cedar Rapids, IA)](when-residents-moved-in-52405.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/52405>
+- [When Residents Moved In in ZIP Code 52601 (Burlington, IA)](when-residents-moved-in-52601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/52601>
+- [When Residents Moved In in ZIP Code 52732 (Clinton, IA)](when-residents-moved-in-52732.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/52732>
+- [When Residents Moved In in ZIP Code 53081 (Sheboygan, WI)](when-residents-moved-in-53081.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53081>
+- [When Residents Moved In in ZIP Code 53105 (Burlington, WI)](when-residents-moved-in-53105.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53105>
+- [When Residents Moved In in ZIP Code 53144 (Kenosha, WI)](when-residents-moved-in-53144.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53144>
+- [When Residents Moved In in ZIP Code 53150 (Muskego, WI)](when-residents-moved-in-53150.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53150>
+- [When Residents Moved In in ZIP Code 53188 (Waukesha, WI)](when-residents-moved-in-53188.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53188>
+- [When Residents Moved In in ZIP Code 53204 (Milwaukee, WI)](when-residents-moved-in-53204.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53204>
+- [When Residents Moved In in ZIP Code 53208 (Milwaukee, WI)](when-residents-moved-in-53208.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53208>
+- [When Residents Moved In in ZIP Code 53209 (Milwaukee, WI)](when-residents-moved-in-53209.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53209>
+- [When Residents Moved In in ZIP Code 53215 (Milwaukee, WI)](when-residents-moved-in-53215.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53215>
+- [When Residents Moved In in ZIP Code 53223 (Milwaukee, WI)](when-residents-moved-in-53223.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53223>
+- [When Residents Moved In in ZIP Code 53402 (Racine, WI)](when-residents-moved-in-53402.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53402>
+- [When Residents Moved In in ZIP Code 53403 (Racine, WI)](when-residents-moved-in-53403.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53403>
+- [When Residents Moved In in ZIP Code 53546 (Janesville, WI)](when-residents-moved-in-53546.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53546>
+- [When Residents Moved In in ZIP Code 53590 (Sun Prairie, WI)](when-residents-moved-in-53590.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53590>
+- [When Residents Moved In in ZIP Code 53593 (Verona, WI)](when-residents-moved-in-53593.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53593>
+- [When Residents Moved In in ZIP Code 53704 (Madison, WI)](when-residents-moved-in-53704.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53704>
+- [When Residents Moved In in ZIP Code 53719 (Madison, WI)](when-residents-moved-in-53719.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53719>
+- [When Residents Moved In in ZIP Code 54304 (Green Bay, WI)](when-residents-moved-in-54304.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/54304>
+- [When Residents Moved In in ZIP Code 54311 (Green Bay, WI)](when-residents-moved-in-54311.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/54311>
+- [When Residents Moved In in ZIP Code 54313 (Green Bay, WI)](when-residents-moved-in-54313.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/54313>
+- [When Residents Moved In in ZIP Code 54703 (Eau Claire, WI)](when-residents-moved-in-54703.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/54703>
+- [When Residents Moved In in ZIP Code 54729 (Chippewa Falls, WI)](when-residents-moved-in-54729.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/54729>
+- [When Residents Moved In in ZIP Code 54751 (Menomonie, WI)](when-residents-moved-in-54751.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/54751>
+- [When Residents Moved In in ZIP Code 55016 (Cottage Grove, MN)](when-residents-moved-in-55016.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55016>
+- [When Residents Moved In in ZIP Code 55024 (Farmington, MN)](when-residents-moved-in-55024.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55024>
+- [When Residents Moved In in ZIP Code 55038 (Hugo, MN)](when-residents-moved-in-55038.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55038>
+- [When Residents Moved In in ZIP Code 55060 (Owatonna, MN)](when-residents-moved-in-55060.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55060>
+- [When Residents Moved In in ZIP Code 55104 (Saint Paul, MN)](when-residents-moved-in-55104.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55104>
+- [When Residents Moved In in ZIP Code 55109 (Saint Paul, MN)](when-residents-moved-in-55109.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55109>
+- [When Residents Moved In in ZIP Code 55116 (Saint Paul, MN)](when-residents-moved-in-55116.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55116>
+- [When Residents Moved In in ZIP Code 55118 (Saint Paul, MN)](when-residents-moved-in-55118.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55118>
+- [When Residents Moved In in ZIP Code 55122 (Saint Paul, MN)](when-residents-moved-in-55122.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55122>
+- [When Residents Moved In in ZIP Code 55124 (Saint Paul, MN)](when-residents-moved-in-55124.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55124>
+- [When Residents Moved In in ZIP Code 55129 (Saint Paul, MN)](when-residents-moved-in-55129.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55129>
+- [When Residents Moved In in ZIP Code 55343 (Hopkins, MN)](when-residents-moved-in-55343.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55343>
+- [When Residents Moved In in ZIP Code 55347 (Eden Prairie, MN)](when-residents-moved-in-55347.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55347>
+- [When Residents Moved In in ZIP Code 55369 (Osseo, MN)](when-residents-moved-in-55369.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55369>
+- [When Residents Moved In in ZIP Code 55406 (Minneapolis, MN)](when-residents-moved-in-55406.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55406>
+- [When Residents Moved In in ZIP Code 55414 (Minneapolis, MN)](when-residents-moved-in-55414.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55414>
+- [When Residents Moved In in ZIP Code 55416 (Minneapolis, MN)](when-residents-moved-in-55416.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55416>
+- [When Residents Moved In in ZIP Code 55421 (Minneapolis, MN)](when-residents-moved-in-55421.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55421>
+- [When Residents Moved In in ZIP Code 55428 (Minneapolis, MN)](when-residents-moved-in-55428.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55428>
+- [When Residents Moved In in ZIP Code 55429 (Minneapolis, MN)](when-residents-moved-in-55429.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55429>
+- [When Residents Moved In in ZIP Code 55448 (Minneapolis, MN)](when-residents-moved-in-55448.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55448>
+- [When Residents Moved In in ZIP Code 55449 (Minneapolis, MN)](when-residents-moved-in-55449.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55449>
+- [When Residents Moved In in ZIP Code 55901 (Rochester, MN)](when-residents-moved-in-55901.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55901>
+- [When Residents Moved In in ZIP Code 55902 (Rochester, MN)](when-residents-moved-in-55902.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55902>
+- [When Residents Moved In in ZIP Code 56001 (Mankato, MN)](when-residents-moved-in-56001.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/56001>
+- [When Residents Moved In in ZIP Code 56201 (Willmar, MN)](when-residents-moved-in-56201.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/56201>
+- [When Residents Moved In in ZIP Code 57003 (Baltic, SD)](when-residents-moved-in-57003.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57003>
+- [When Residents Moved In in ZIP Code 57006 (Brookings, SD)](when-residents-moved-in-57006.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57006>
+- [When Residents Moved In in ZIP Code 57032 (Harrisburg, SD)](when-residents-moved-in-57032.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57032>
+- [When Residents Moved In in ZIP Code 57038 (Jefferson, SD)](when-residents-moved-in-57038.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57038>
+- [When Residents Moved In in ZIP Code 57042 (Madison, SD)](when-residents-moved-in-57042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57042>
+- [When Residents Moved In in ZIP Code 57064 (Tea, SD): 30.1% Moved In Since 2020](when-residents-moved-in-57064.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57064>
+- [When Residents Moved In in ZIP Code 57071 (Volga, SD)](when-residents-moved-in-57071.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57071>
+- [When Residents Moved In in ZIP Code 57110 (Sioux Falls, SD)](when-residents-moved-in-57110.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57110>
+- [When Residents Moved In in ZIP Code 57212 (Arlington, SD)](when-residents-moved-in-57212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57212>
+- [When Residents Moved In in ZIP Code 57252 (Milbank, SD)](when-residents-moved-in-57252.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57252>
+- [When Residents Moved In in ZIP Code 57301 (Mitchell, SD)](when-residents-moved-in-57301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57301>
+- [When Residents Moved In in ZIP Code 57442 (Gettysburg, SD)](when-residents-moved-in-57442.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57442>
+- [When Residents Moved In in ZIP Code 57551 (Martin, SD)](when-residents-moved-in-57551.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57551>
+- [When Residents Moved In in ZIP Code 57706 (Ellsworth Afb, SD)](when-residents-moved-in-57706.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57706>
+- [When Residents Moved In in ZIP Code 57717 (Belle Fourche, SD)](when-residents-moved-in-57717.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57717>
+- [When Residents Moved In in ZIP Code 57719 (Box Elder, SD)](when-residents-moved-in-57719.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57719>
+- [When Residents Moved In in ZIP Code 57744 (Hermosa, SD)](when-residents-moved-in-57744.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57744>
+- [When Residents Moved In in ZIP Code 57747 (Hot Springs, SD)](when-residents-moved-in-57747.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57747>
+- [When Residents Moved In in ZIP Code 57754 (Lead, SD)](when-residents-moved-in-57754.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57754>
+- [When Residents Moved In in ZIP Code 57769 (Piedmont, SD)](when-residents-moved-in-57769.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57769>
+- [When Residents Moved In in ZIP Code 57783 (Spearfish, SD)](when-residents-moved-in-57783.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57783>
+- [When Residents Moved In in ZIP Code 57785 (Sturgis, SD)](when-residents-moved-in-57785.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57785>
+- [When Residents Moved In in ZIP Code 58041 (Hankinson, ND)](when-residents-moved-in-58041.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58041>
+- [When Residents Moved In in ZIP Code 58059 (Mapleton, ND)](when-residents-moved-in-58059.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58059>
+- [When Residents Moved In in ZIP Code 58072 (Valley City, ND)](when-residents-moved-in-58072.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58072>
+- [When Residents Moved In in ZIP Code 58078 (West Fargo, ND)](when-residents-moved-in-58078.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58078>
+- [When Residents Moved In in ZIP Code 58220 (Cavalier, ND)](when-residents-moved-in-58220.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58220>
+- [When Residents Moved In in ZIP Code 58237 (Grafton, ND)](when-residents-moved-in-58237.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58237>
+- [When Residents Moved In in ZIP Code 58267 (Northwood, ND)](when-residents-moved-in-58267.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58267>
+- [When Residents Moved In in ZIP Code 58270 (Park River, ND)](when-residents-moved-in-58270.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58270>
+- [When Residents Moved In in ZIP Code 58278 (Thompson, ND)](when-residents-moved-in-58278.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58278>
+- [When Residents Moved In in ZIP Code 58282 (Walhalla, ND)](when-residents-moved-in-58282.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58282>
+- [When Residents Moved In in ZIP Code 58301 (Devils Lake, ND)](when-residents-moved-in-58301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58301>
+- [When Residents Moved In in ZIP Code 58318 (Bottineau, ND)](when-residents-moved-in-58318.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58318>
+- [When Residents Moved In in ZIP Code 58324 (Cando, ND)](when-residents-moved-in-58324.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58324>
+- [When Residents Moved In in ZIP Code 58329 (Dunseith, ND)](when-residents-moved-in-58329.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58329>
+- [When Residents Moved In in ZIP Code 58341 (Harvey, ND)](when-residents-moved-in-58341.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58341>
+- [When Residents Moved In in ZIP Code 58401 (Jamestown, ND)](when-residents-moved-in-58401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58401>
+- [When Residents Moved In in ZIP Code 58413 (Ashley, ND)](when-residents-moved-in-58413.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58413>
+- [When Residents Moved In in ZIP Code 58421 (Carrington, ND)](when-residents-moved-in-58421.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58421>
+- [When Residents Moved In in ZIP Code 58504 (Bismarck, ND)](when-residents-moved-in-58504.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58504>
+- [When Residents Moved In in ZIP Code 58538 (Fort Yates, ND)](when-residents-moved-in-58538.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58538>
+- [When Residents Moved In in ZIP Code 58601 (Dickinson, ND)](when-residents-moved-in-58601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58601>
+- [When Residents Moved In in ZIP Code 58621 (Beach, ND)](when-residents-moved-in-58621.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58621>
+- [When Residents Moved In in ZIP Code 58646 (Mott, ND)](when-residents-moved-in-58646.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58646>
+- [When Residents Moved In in ZIP Code 58704 (Minot Afb, ND)](when-residents-moved-in-58704.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58704>
+- [When Residents Moved In in ZIP Code 58722 (Burlington, ND)](when-residents-moved-in-58722.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58722>
+- [When Residents Moved In in ZIP Code 58770 (Parshall, ND)](when-residents-moved-in-58770.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58770>
+- [When Residents Moved In in ZIP Code 58785 (Surrey, ND)](when-residents-moved-in-58785.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58785>
+- [When Residents Moved In in ZIP Code 58801 (Williston, ND)](when-residents-moved-in-58801.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58801>
+- [When Residents Moved In in ZIP Code 58852 (Tioga, ND)](when-residents-moved-in-58852.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58852>
+- [When Residents Moved In in ZIP Code 58854 (Watford City, ND)](when-residents-moved-in-58854.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58854>
+- [When Residents Moved In in ZIP Code 59011 (Big Timber, MT)](when-residents-moved-in-59011.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59011>
+- [When Residents Moved In in ZIP Code 59034 (Hardin, MT)](when-residents-moved-in-59034.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59034>
+- [When Residents Moved In in ZIP Code 59037 (Huntley, MT)](when-residents-moved-in-59037.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59037>
+- [When Residents Moved In in ZIP Code 59043 (Lame Deer, MT)](when-residents-moved-in-59043.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59043>
+- [When Residents Moved In in ZIP Code 59072 (Roundup, MT)](when-residents-moved-in-59072.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59072>
+- [When Residents Moved In in ZIP Code 59079 (Shepherd, MT)](when-residents-moved-in-59079.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59079>
+- [When Residents Moved In in ZIP Code 59106 (Billings, MT)](when-residents-moved-in-59106.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59106>
+- [When Residents Moved In in ZIP Code 59201 (Wolf Point, MT)](when-residents-moved-in-59201.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59201>
+- [When Residents Moved In in ZIP Code 59230 (Glasgow, MT)](when-residents-moved-in-59230.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59230>
+- [When Residents Moved In in ZIP Code 59255 (Poplar, MT)](when-residents-moved-in-59255.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59255>
+- [When Residents Moved In in ZIP Code 59327 (Forsyth, MT)](when-residents-moved-in-59327.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59327>
+- [When Residents Moved In in ZIP Code 59330 (Glendive, MT)](when-residents-moved-in-59330.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59330>
+- [When Residents Moved In in ZIP Code 59404 (Great Falls, MT)](when-residents-moved-in-59404.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59404>
+- [When Residents Moved In in ZIP Code 59405 (Great Falls, MT)](when-residents-moved-in-59405.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59405>
+- [When Residents Moved In in ZIP Code 59422 (Choteau, MT)](when-residents-moved-in-59422.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59422>
+- [When Residents Moved In in ZIP Code 59538 (Malta, MT)](when-residents-moved-in-59538.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59538>
+- [When Residents Moved In in ZIP Code 59632 (Boulder, MT)](when-residents-moved-in-59632.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59632>
+- [When Residents Moved In in ZIP Code 59701 (Butte, MT)](when-residents-moved-in-59701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59701>
+- [When Residents Moved In in ZIP Code 59729 (Ennis, MT)](when-residents-moved-in-59729.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59729>
+- [When Residents Moved In in ZIP Code 59802 (Missoula, MT)](when-residents-moved-in-59802.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59802>
+- [When Residents Moved In in ZIP Code 59808 (Missoula, MT)](when-residents-moved-in-59808.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59808>
+- [When Residents Moved In in ZIP Code 59825 (Clinton, MT)](when-residents-moved-in-59825.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59825>
+- [When Residents Moved In in ZIP Code 59833 (Florence, MT)](when-residents-moved-in-59833.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59833>
+- [When Residents Moved In in ZIP Code 59865 (Saint Ignatius, MT)](when-residents-moved-in-59865.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59865>
+- [When Residents Moved In in ZIP Code 59875 (Victor, MT)](when-residents-moved-in-59875.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59875>
+- [When Residents Moved In in ZIP Code 59912 (Columbia Falls, MT)](when-residents-moved-in-59912.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59912>
+- [When Residents Moved In in ZIP Code 59917 (Eureka, MT)](when-residents-moved-in-59917.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59917>
+- [When Residents Moved In in ZIP Code 59922 (Lakeside, MT)](when-residents-moved-in-59922.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59922>
+- [When Residents Moved In in ZIP Code 60004 (Arlington Heights, IL)](when-residents-moved-in-60004.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60004>
+- [When Residents Moved In in ZIP Code 60010 (Barrington, IL)](when-residents-moved-in-60010.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60010>
+- [When Residents Moved In in ZIP Code 60016 (Des Plaines, IL)](when-residents-moved-in-60016.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60016>
+- [When Residents Moved In in ZIP Code 60056 (Mount Prospect, IL)](when-residents-moved-in-60056.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60056>
+- [When Residents Moved In in ZIP Code 60120 (Elgin, IL)](when-residents-moved-in-60120.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60120>
+- [When Residents Moved In in ZIP Code 60126 (Elmhurst, IL)](when-residents-moved-in-60126.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60126>
+- [When Residents Moved In in ZIP Code 60148 (Lombard, IL)](when-residents-moved-in-60148.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60148>
+- [When Residents Moved In in ZIP Code 60188 (Carol Stream, IL)](when-residents-moved-in-60188.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60188>
+- [When Residents Moved In in ZIP Code 60193 (Schaumburg, IL)](when-residents-moved-in-60193.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60193>
+- [When Residents Moved In in ZIP Code 60402 (Berwyn, IL)](when-residents-moved-in-60402.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60402>
+- [When Residents Moved In in ZIP Code 60440 (Bolingbrook, IL)](when-residents-moved-in-60440.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60440>
+- [When Residents Moved In in ZIP Code 60504 (Aurora, IL)](when-residents-moved-in-60504.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60504>
+- [When Residents Moved In in ZIP Code 60505 (Aurora, IL)](when-residents-moved-in-60505.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60505>
+- [When Residents Moved In in ZIP Code 60563 (Naperville, IL)](when-residents-moved-in-60563.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60563>
+- [When Residents Moved In in ZIP Code 60564 (Naperville, IL)](when-residents-moved-in-60564.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60564>
+- [When Residents Moved In in ZIP Code 60565 (Naperville, IL)](when-residents-moved-in-60565.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60565>
+- [When Residents Moved In in ZIP Code 60609 (Chicago, IL)](when-residents-moved-in-60609.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60609>
+- [When Residents Moved In in ZIP Code 60615 (Chicago, IL)](when-residents-moved-in-60615.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60615>
+- [When Residents Moved In in ZIP Code 60618 (Chicago, IL)](when-residents-moved-in-60618.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60618>
+- [When Residents Moved In in ZIP Code 60623 (Chicago, IL)](when-residents-moved-in-60623.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60623>
+- [When Residents Moved In in ZIP Code 60628 (Chicago, IL)](when-residents-moved-in-60628.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60628>
+- [When Residents Moved In in ZIP Code 60629 (Chicago, IL)](when-residents-moved-in-60629.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60629>
+- [When Residents Moved In in ZIP Code 60630 (Chicago, IL)](when-residents-moved-in-60630.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60630>
+- [When Residents Moved In in ZIP Code 60632 (Chicago, IL)](when-residents-moved-in-60632.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60632>
+- [When Residents Moved In in ZIP Code 60634 (Chicago, IL)](when-residents-moved-in-60634.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60634>
+- [When Residents Moved In in ZIP Code 60637 (Chicago, IL)](when-residents-moved-in-60637.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60637>
+- [When Residents Moved In in ZIP Code 60639 (Chicago, IL)](when-residents-moved-in-60639.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60639>
+- [When Residents Moved In in ZIP Code 60640 (Chicago, IL)](when-residents-moved-in-60640.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60640>
+- [When Residents Moved In in ZIP Code 60651 (Chicago, IL)](when-residents-moved-in-60651.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60651>
+- [When Residents Moved In in ZIP Code 60659 (Chicago, IL)](when-residents-moved-in-60659.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60659>
+- [When Residents Moved In in ZIP Code 61265 (Moline, IL)](when-residents-moved-in-61265.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/61265>
+- [When Residents Moved In in ZIP Code 61554 (Pekin, IL)](when-residents-moved-in-61554.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/61554>
+- [When Residents Moved In in ZIP Code 61820 (Champaign, IL)](when-residents-moved-in-61820.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/61820>
+- [When Residents Moved In in ZIP Code 62704 (Springfield, IL)](when-residents-moved-in-62704.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/62704>
+- [When Residents Moved In in ZIP Code 63031 (Florissant, MO)](when-residents-moved-in-63031.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63031>
+- [When Residents Moved In in ZIP Code 63033 (Florissant, MO)](when-residents-moved-in-63033.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63033>
+- [When Residents Moved In in ZIP Code 63116 (Saint Louis, MO)](when-residents-moved-in-63116.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63116>
+- [When Residents Moved In in ZIP Code 63128 (Saint Louis, MO)](when-residents-moved-in-63128.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63128>
+- [When Residents Moved In in ZIP Code 63129 (Saint Louis, MO)](when-residents-moved-in-63129.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63129>
+- [When Residents Moved In in ZIP Code 63136 (Saint Louis, MO)](when-residents-moved-in-63136.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63136>
+- [When Residents Moved In in ZIP Code 63146 (Saint Louis, MO)](when-residents-moved-in-63146.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63146>
+- [When Residents Moved In in ZIP Code 63303 (Saint Charles, MO)](when-residents-moved-in-63303.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63303>
+- [When Residents Moved In in ZIP Code 63304 (Saint Charles, MO)](when-residents-moved-in-63304.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63304>
+- [When Residents Moved In in ZIP Code 63367 (Lake Saint Louis, MO)](when-residents-moved-in-63367.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63367>
+- [When Residents Moved In in ZIP Code 63368 (O Fallon, MO)](when-residents-moved-in-63368.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63368>
+- [When Residents Moved In in ZIP Code 63376 (Saint Peters, MO)](when-residents-moved-in-63376.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63376>
+- [When Residents Moved In in ZIP Code 63379 (Troy, MO)](when-residents-moved-in-63379.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63379>
+- [When Residents Moved In in ZIP Code 64055 (Independence, MO)](when-residents-moved-in-64055.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/64055>
+- [When Residents Moved In in ZIP Code 64068 (Liberty, MO)](when-residents-moved-in-64068.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/64068>
+- [When Residents Moved In in ZIP Code 64114 (Kansas City, MO)](when-residents-moved-in-64114.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/64114>
+- [When Residents Moved In in ZIP Code 64118 (Kansas City, MO)](when-residents-moved-in-64118.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/64118>
+- [When Residents Moved In in ZIP Code 64133 (Kansas City, MO)](when-residents-moved-in-64133.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/64133>
+- [When Residents Moved In in ZIP Code 64134 (Kansas City, MO)](when-residents-moved-in-64134.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/64134>
+- [When Residents Moved In in ZIP Code 64801 (Joplin, MO)](when-residents-moved-in-64801.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/64801>
+- [When Residents Moved In in ZIP Code 64804 (Joplin, MO)](when-residents-moved-in-64804.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/64804>
+- [When Residents Moved In in ZIP Code 65101 (Jefferson City, MO)](when-residents-moved-in-65101.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/65101>
+- [When Residents Moved In in ZIP Code 65109 (Jefferson City, MO)](when-residents-moved-in-65109.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/65109>
+- [When Residents Moved In in ZIP Code 65401 (Rolla, MO)](when-residents-moved-in-65401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/65401>
+- [When Residents Moved In in ZIP Code 65616 (Branson, MO)](when-residents-moved-in-65616.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/65616>
+- [When Residents Moved In in ZIP Code 65803 (Springfield, MO)](when-residents-moved-in-65803.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/65803>
+- [When Residents Moved In in ZIP Code 65810 (Springfield, MO)](when-residents-moved-in-65810.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/65810>
+- [When Residents Moved In in ZIP Code 66002 (Atchison, KS)](when-residents-moved-in-66002.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66002>
+- [When Residents Moved In in ZIP Code 66101 (Kansas City, KS)](when-residents-moved-in-66101.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66101>
+- [When Residents Moved In in ZIP Code 66202 (Mission, KS)](when-residents-moved-in-66202.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66202>
+- [When Residents Moved In in ZIP Code 66204 (Overland Park, KS)](when-residents-moved-in-66204.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66204>
+- [When Residents Moved In in ZIP Code 66212 (Overland Park, KS)](when-residents-moved-in-66212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66212>
+- [When Residents Moved In in ZIP Code 66213 (Overland Park, KS)](when-residents-moved-in-66213.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66213>
+- [When Residents Moved In in ZIP Code 66221 (Overland Park, KS)](when-residents-moved-in-66221.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66221>
+- [When Residents Moved In in ZIP Code 66226 (Shawnee, KS)](when-residents-moved-in-66226.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66226>
+- [When Residents Moved In in ZIP Code 66604 (Topeka, KS)](when-residents-moved-in-66604.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66604>
+- [When Residents Moved In in ZIP Code 66605 (Topeka, KS)](when-residents-moved-in-66605.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66605>
+- [When Residents Moved In in ZIP Code 66614 (Topeka, KS)](when-residents-moved-in-66614.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66614>
+- [When Residents Moved In in ZIP Code 67010 (Augusta, KS)](when-residents-moved-in-67010.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67010>
+- [When Residents Moved In in ZIP Code 67037 (Derby, KS)](when-residents-moved-in-67037.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67037>
+- [When Residents Moved In in ZIP Code 67042 (El Dorado, KS)](when-residents-moved-in-67042.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67042>
+- [When Residents Moved In in ZIP Code 67060 (Haysville, KS)](when-residents-moved-in-67060.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67060>
+- [When Residents Moved In in ZIP Code 67203 (Wichita, KS)](when-residents-moved-in-67203.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67203>
+- [When Residents Moved In in ZIP Code 67207 (Wichita, KS)](when-residents-moved-in-67207.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67207>
+- [When Residents Moved In in ZIP Code 67209 (Wichita, KS)](when-residents-moved-in-67209.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67209>
+- [When Residents Moved In in ZIP Code 67213 (Wichita, KS)](when-residents-moved-in-67213.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67213>
+- [When Residents Moved In in ZIP Code 67214 (Wichita, KS)](when-residents-moved-in-67214.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67214>
+- [When Residents Moved In in ZIP Code 67217 (Wichita, KS)](when-residents-moved-in-67217.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67217>
+- [When Residents Moved In in ZIP Code 67301 (Independence, KS)](when-residents-moved-in-67301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67301>
+- [When Residents Moved In in ZIP Code 67401 (Salina, KS)](when-residents-moved-in-67401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67401>
+- [When Residents Moved In in ZIP Code 67501 (Hutchinson, KS)](when-residents-moved-in-67501.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67501>
+- [When Residents Moved In in ZIP Code 67502 (Hutchinson, KS)](when-residents-moved-in-67502.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67502>
+- [When Residents Moved In in ZIP Code 67601 (Hays, KS)](when-residents-moved-in-67601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67601>
+- [When Residents Moved In in ZIP Code 67801 (Dodge City, KS)](when-residents-moved-in-67801.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67801>
+- [When Residents Moved In in ZIP Code 68005 (Bellevue, NE)](when-residents-moved-in-68005.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68005>
+- [When Residents Moved In in ZIP Code 68008 (Blair, NE)](when-residents-moved-in-68008.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68008>
+- [When Residents Moved In in ZIP Code 68025 (Fremont, NE)](when-residents-moved-in-68025.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68025>
+- [When Residents Moved In in ZIP Code 68106 (Omaha, NE)](when-residents-moved-in-68106.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68106>
+- [When Residents Moved In in ZIP Code 68133 (Papillion, NE)](when-residents-moved-in-68133.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68133>
+- [When Residents Moved In in ZIP Code 68138 (Omaha, NE)](when-residents-moved-in-68138.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68138>
+- [When Residents Moved In in ZIP Code 68144 (Omaha, NE)](when-residents-moved-in-68144.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68144>
+- [When Residents Moved In in ZIP Code 68152 (Omaha, NE)](when-residents-moved-in-68152.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68152>
+- [When Residents Moved In in ZIP Code 68154 (Omaha, NE)](when-residents-moved-in-68154.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68154>
+- [When Residents Moved In in ZIP Code 68164 (Omaha, NE)](when-residents-moved-in-68164.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68164>
+- [When Residents Moved In in ZIP Code 68434 (Seward, NE)](when-residents-moved-in-68434.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68434>
+- [When Residents Moved In in ZIP Code 68506 (Lincoln, NE)](when-residents-moved-in-68506.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68506>
+- [When Residents Moved In in ZIP Code 68507 (Lincoln, NE)](when-residents-moved-in-68507.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68507>
+- [When Residents Moved In in ZIP Code 68510 (Lincoln, NE)](when-residents-moved-in-68510.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68510>
+- [When Residents Moved In in ZIP Code 68512 (Lincoln, NE)](when-residents-moved-in-68512.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68512>
+- [When Residents Moved In in ZIP Code 68516 (Lincoln, NE)](when-residents-moved-in-68516.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68516>
+- [When Residents Moved In in ZIP Code 68528 (Lincoln, NE)](when-residents-moved-in-68528.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68528>
+- [When Residents Moved In in ZIP Code 68601 (Columbus, NE)](when-residents-moved-in-68601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68601>
+- [When Residents Moved In in ZIP Code 68661 (Schuyler, NE)](when-residents-moved-in-68661.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68661>
+- [When Residents Moved In in ZIP Code 68701 (Norfolk, NE)](when-residents-moved-in-68701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68701>
+- [When Residents Moved In in ZIP Code 68776 (South Sioux City, NE)](when-residents-moved-in-68776.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68776>
+- [When Residents Moved In in ZIP Code 69001 (Mc Cook, NE)](when-residents-moved-in-69001.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/69001>
+- [When Residents Moved In in ZIP Code 69361 (Scottsbluff, NE)](when-residents-moved-in-69361.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/69361>
+- [When Residents Moved In in ZIP Code 70001 (Metairie, LA)](when-residents-moved-in-70001.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70001>
+- [When Residents Moved In in ZIP Code 70005 (Metairie, LA)](when-residents-moved-in-70005.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70005>
+- [When Residents Moved In in ZIP Code 70094 (Westwego, LA)](when-residents-moved-in-70094.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70094>
+- [When Residents Moved In in ZIP Code 70131 (New Orleans, LA)](when-residents-moved-in-70131.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70131>
+- [When Residents Moved In in ZIP Code 70301 (Thibodaux, LA)](when-residents-moved-in-70301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70301>
+- [When Residents Moved In in ZIP Code 70360 (Houma, LA)](when-residents-moved-in-70360.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70360>
+- [When Residents Moved In in ZIP Code 70363 (Houma, LA)](when-residents-moved-in-70363.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70363>
+- [When Residents Moved In in ZIP Code 70364 (Houma, LA)](when-residents-moved-in-70364.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70364>
+- [When Residents Moved In in ZIP Code 70433 (Covington, LA)](when-residents-moved-in-70433.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70433>
+- [When Residents Moved In in ZIP Code 70435 (Covington, LA)](when-residents-moved-in-70435.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70435>
+- [When Residents Moved In in ZIP Code 70461 (Slidell, LA)](when-residents-moved-in-70461.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70461>
+- [When Residents Moved In in ZIP Code 70506 (Lafayette, LA)](when-residents-moved-in-70506.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70506>
+- [When Residents Moved In in ZIP Code 70508 (Lafayette, LA)](when-residents-moved-in-70508.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70508>
+- [When Residents Moved In in ZIP Code 70510 (Abbeville, LA)](when-residents-moved-in-70510.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70510>
+- [When Residents Moved In in ZIP Code 70517 (Breaux Bridge, LA)](when-residents-moved-in-70517.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70517>
+- [When Residents Moved In in ZIP Code 70611 (Lake Charles, LA)](when-residents-moved-in-70611.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70611>
+- [When Residents Moved In in ZIP Code 70634 (Deridder, LA)](when-residents-moved-in-70634.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70634>
+- [When Residents Moved In in ZIP Code 70663 (Sulphur, LA)](when-residents-moved-in-70663.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70663>
+- [When Residents Moved In in ZIP Code 70726 (Denham Springs, LA)](when-residents-moved-in-70726.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70726>
+- [When Residents Moved In in ZIP Code 70737 (Gonzales, LA)](when-residents-moved-in-70737.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70737>
+- [When Residents Moved In in ZIP Code 70809 (Baton Rouge, LA)](when-residents-moved-in-70809.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70809>
+- [When Residents Moved In in ZIP Code 70816 (Baton Rouge, LA)](when-residents-moved-in-70816.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70816>
+- [When Residents Moved In in ZIP Code 70820 (Baton Rouge, LA)](when-residents-moved-in-70820.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70820>
+- [When Residents Moved In in ZIP Code 71107 (Shreveport, LA)](when-residents-moved-in-71107.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/71107>
+- [When Residents Moved In in ZIP Code 71203 (Monroe, LA)](when-residents-moved-in-71203.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/71203>
+- [When Residents Moved In in ZIP Code 71602 (White Hall, AR)](when-residents-moved-in-71602.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/71602>
+- [When Residents Moved In in ZIP Code 71603 (Pine Bluff, AR)](when-residents-moved-in-71603.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/71603>
+- [When Residents Moved In in ZIP Code 71901 (Hot Springs National Park, AR)](when-residents-moved-in-71901.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/71901>
+- [When Residents Moved In in ZIP Code 71909 (Hot Springs Village, AR)](when-residents-moved-in-71909.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/71909>
+- [When Residents Moved In in ZIP Code 72002 (Alexander, AR)](when-residents-moved-in-72002.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72002>
+- [When Residents Moved In in ZIP Code 72015 (Benton, AR)](when-residents-moved-in-72015.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72015>
+- [When Residents Moved In in ZIP Code 72019 (Benton, AR)](when-residents-moved-in-72019.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72019>
+- [When Residents Moved In in ZIP Code 72032 (Conway, AR)](when-residents-moved-in-72032.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72032>
+- [When Residents Moved In in ZIP Code 72116 (North Little Rock, AR)](when-residents-moved-in-72116.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72116>
+- [When Residents Moved In in ZIP Code 72117 (North Little Rock, AR)](when-residents-moved-in-72117.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72117>
+- [When Residents Moved In in ZIP Code 72118 (North Little Rock, AR)](when-residents-moved-in-72118.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72118>
+- [When Residents Moved In in ZIP Code 72120 (Sherwood, AR)](when-residents-moved-in-72120.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72120>
+- [When Residents Moved In in ZIP Code 72150 (Sheridan, AR)](when-residents-moved-in-72150.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72150>
+- [When Residents Moved In in ZIP Code 72205 (Little Rock, AR)](when-residents-moved-in-72205.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72205>
+- [When Residents Moved In in ZIP Code 72212 (Little Rock, AR)](when-residents-moved-in-72212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72212>
+- [When Residents Moved In in ZIP Code 72364 (Marion, AR)](when-residents-moved-in-72364.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72364>
+- [When Residents Moved In in ZIP Code 72405 (Jonesboro, AR)](when-residents-moved-in-72405.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72405>
+- [When Residents Moved In in ZIP Code 72455 (Pocahontas, AR)](when-residents-moved-in-72455.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72455>
+- [When Residents Moved In in ZIP Code 72543 (Heber Springs, AR)](when-residents-moved-in-72543.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72543>
+- [When Residents Moved In in ZIP Code 72703 (Fayetteville, AR)](when-residents-moved-in-72703.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72703>
+- [When Residents Moved In in ZIP Code 72704 (Fayetteville, AR)](when-residents-moved-in-72704.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72704>
+- [When Residents Moved In in ZIP Code 72712 (Bentonville, AR)](when-residents-moved-in-72712.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72712>
+- [When Residents Moved In in ZIP Code 72719 (Centerton, AR)](when-residents-moved-in-72719.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72719>
+- [When Residents Moved In in ZIP Code 72745 (Lowell, AR)](when-residents-moved-in-72745.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72745>
+- [When Residents Moved In in ZIP Code 72802 (Russellville, AR)](when-residents-moved-in-72802.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72802>
+- [When Residents Moved In in ZIP Code 72901 (Fort Smith, AR)](when-residents-moved-in-72901.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72901>
+- [When Residents Moved In in ZIP Code 72903 (Fort Smith, AR)](when-residents-moved-in-72903.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72903>
+- [When Residents Moved In in ZIP Code 72908 (Fort Smith, AR)](when-residents-moved-in-72908.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72908>
+- [When Residents Moved In in ZIP Code 73003 (Edmond, OK)](when-residents-moved-in-73003.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73003>
+- [When Residents Moved In in ZIP Code 73008 (Bethany, OK)](when-residents-moved-in-73008.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73008>
+- [When Residents Moved In in ZIP Code 73012 (Edmond, OK)](when-residents-moved-in-73012.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73012>
+- [When Residents Moved In in ZIP Code 73020 (Choctaw, OK)](when-residents-moved-in-73020.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73020>
+- [When Residents Moved In in ZIP Code 73071 (Norman, OK)](when-residents-moved-in-73071.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73071>
+- [When Residents Moved In in ZIP Code 73119 (Oklahoma City, OK)](when-residents-moved-in-73119.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73119>
+- [When Residents Moved In in ZIP Code 73127 (Oklahoma City, OK)](when-residents-moved-in-73127.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73127>
+- [When Residents Moved In in ZIP Code 73139 (Oklahoma City, OK)](when-residents-moved-in-73139.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73139>
+- [When Residents Moved In in ZIP Code 73142 (Oklahoma City, OK)](when-residents-moved-in-73142.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73142>
+- [When Residents Moved In in ZIP Code 73160 (Oklahoma City, OK)](when-residents-moved-in-73160.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73160>
+- [When Residents Moved In in ZIP Code 73401 (Ardmore, OK)](when-residents-moved-in-73401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73401>
+- [When Residents Moved In in ZIP Code 74011 (Broken Arrow, OK)](when-residents-moved-in-74011.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74011>
+- [When Residents Moved In in ZIP Code 74019 (Claremore, OK)](when-residents-moved-in-74019.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74019>
+- [When Residents Moved In in ZIP Code 74066 (Sapulpa, OK)](when-residents-moved-in-74066.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74066>
+- [When Residents Moved In in ZIP Code 74075 (Stillwater, OK)](when-residents-moved-in-74075.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74075>
+- [When Residents Moved In in ZIP Code 74105 (Tulsa, OK)](when-residents-moved-in-74105.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74105>
+- [When Residents Moved In in ZIP Code 74129 (Tulsa, OK)](when-residents-moved-in-74129.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74129>
+- [When Residents Moved In in ZIP Code 74134 (Tulsa, OK)](when-residents-moved-in-74134.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74134>
+- [When Residents Moved In in ZIP Code 74145 (Tulsa, OK)](when-residents-moved-in-74145.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74145>
+- [When Residents Moved In in ZIP Code 74146 (Tulsa, OK)](when-residents-moved-in-74146.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74146>
+- [When Residents Moved In in ZIP Code 74601 (Ponca City, OK)](when-residents-moved-in-74601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74601>
+- [When Residents Moved In in ZIP Code 74801 (Shawnee, OK)](when-residents-moved-in-74801.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74801>
+- [When Residents Moved In in ZIP Code 75043 (Garland, TX)](when-residents-moved-in-75043.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/75043>
+- [When Residents Moved In in ZIP Code 75052 (Grand Prairie, TX)](when-residents-moved-in-75052.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/75052>
+- [When Residents Moved In in ZIP Code 75056 (The Colony, TX)](when-residents-moved-in-75056.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/75056>
+- [When Residents Moved In in ZIP Code 75067 (Lewisville, TX)](when-residents-moved-in-75067.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/75067>
+- [When Residents Moved In in ZIP Code 75070 (Mckinney, TX)](when-residents-moved-in-75070.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/75070>
+- [When Residents Moved In in ZIP Code 75217 (Dallas, TX)](when-residents-moved-in-75217.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/75217>
+- [When Residents Moved In in ZIP Code 75243 (Dallas, TX)](when-residents-moved-in-75243.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/75243>
+- [When Residents Moved In in ZIP Code 76137 (Fort Worth, TX)](when-residents-moved-in-76137.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/76137>
+- [When Residents Moved In in ZIP Code 77036 (Houston, TX)](when-residents-moved-in-77036.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77036>
+- [When Residents Moved In in ZIP Code 77084 (Houston, TX)](when-residents-moved-in-77084.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77084>
+- [When Residents Moved In in ZIP Code 77346 (Humble, TX)](when-residents-moved-in-77346.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77346>
+- [When Residents Moved In in ZIP Code 77375 (Tomball, TX)](when-residents-moved-in-77375.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77375>
+- [When Residents Moved In in ZIP Code 77396 (Humble, TX)](when-residents-moved-in-77396.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77396>
+- [When Residents Moved In in ZIP Code 77429 (Cypress, TX)](when-residents-moved-in-77429.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77429>
+- [When Residents Moved In in ZIP Code 77479 (Sugar Land, TX)](when-residents-moved-in-77479.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77479>
+- [When Residents Moved In in ZIP Code 77493 (Katy, TX)](when-residents-moved-in-77493.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77493>
+- [When Residents Moved In in ZIP Code 77584 (Pearland, TX)](when-residents-moved-in-77584.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/77584>
+- [When Residents Moved In in ZIP Code 78045 (Laredo, TX)](when-residents-moved-in-78045.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78045>
+- [When Residents Moved In in ZIP Code 78249 (San Antonio, TX)](when-residents-moved-in-78249.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78249>
+- [When Residents Moved In in ZIP Code 78520 (Brownsville, TX)](when-residents-moved-in-78520.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78520>
+- [When Residents Moved In in ZIP Code 78521 (Brownsville, TX)](when-residents-moved-in-78521.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78521>
+- [When Residents Moved In in ZIP Code 78613 (Cedar Park, TX)](when-residents-moved-in-78613.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78613>
+- [When Residents Moved In in ZIP Code 78640 (Kyle, TX)](when-residents-moved-in-78640.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78640>
+- [When Residents Moved In in ZIP Code 78641 (Leander, TX)](when-residents-moved-in-78641.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78641>
+- [When Residents Moved In in ZIP Code 78665 (Round Rock, TX)](when-residents-moved-in-78665.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78665>
+- [When Residents Moved In in ZIP Code 78666 (San Marcos, TX)](when-residents-moved-in-78666.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78666>
+- [When Residents Moved In in ZIP Code 79936 (El Paso, TX)](when-residents-moved-in-79936.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/79936>
+- [When Residents Moved In in ZIP Code 79938 (El Paso, TX)](when-residents-moved-in-79938.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/79938>
+- [When Residents Moved In in ZIP Code 80003 (Arvada, CO)](when-residents-moved-in-80003.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80003>
+- [When Residents Moved In in ZIP Code 80004 (Arvada, CO)](when-residents-moved-in-80004.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80004>
+- [When Residents Moved In in ZIP Code 80015 (Aurora, CO)](when-residents-moved-in-80015.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80015>
+- [When Residents Moved In in ZIP Code 80031 (Westminster, CO)](when-residents-moved-in-80031.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80031>
+- [When Residents Moved In in ZIP Code 80112 (Englewood, CO)](when-residents-moved-in-80112.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80112>
+- [When Residents Moved In in ZIP Code 80123 (Littleton, CO)](when-residents-moved-in-80123.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80123>
+- [When Residents Moved In in ZIP Code 80126 (Littleton, CO)](when-residents-moved-in-80126.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80126>
+- [When Residents Moved In in ZIP Code 80132 (Monument, CO)](when-residents-moved-in-80132.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80132>
+- [When Residents Moved In in ZIP Code 80134 (Parker, CO)](when-residents-moved-in-80134.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80134>
+- [When Residents Moved In in ZIP Code 80221 (Denver, CO)](when-residents-moved-in-80221.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80221>
+- [When Residents Moved In in ZIP Code 80226 (Denver, CO)](when-residents-moved-in-80226.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80226>
+- [When Residents Moved In in ZIP Code 80231 (Denver, CO)](when-residents-moved-in-80231.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80231>
+- [When Residents Moved In in ZIP Code 80238 (Denver, CO)](when-residents-moved-in-80238.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80238>
+- [When Residents Moved In in ZIP Code 80239 (Denver, CO)](when-residents-moved-in-80239.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80239>
+- [When Residents Moved In in ZIP Code 80241 (Thornton, CO)](when-residents-moved-in-80241.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80241>
+- [When Residents Moved In in ZIP Code 80260 (Denver, CO)](when-residents-moved-in-80260.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80260>
+- [When Residents Moved In in ZIP Code 80503 (Longmont, CO)](when-residents-moved-in-80503.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80503>
+- [When Residents Moved In in ZIP Code 80516 (Erie, CO)](when-residents-moved-in-80516.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80516>
+- [When Residents Moved In in ZIP Code 80524 (Fort Collins, CO)](when-residents-moved-in-80524.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80524>
+- [When Residents Moved In in ZIP Code 80537 (Loveland, CO)](when-residents-moved-in-80537.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80537>
+- [When Residents Moved In in ZIP Code 80601 (Brighton, CO)](when-residents-moved-in-80601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80601>
+- [When Residents Moved In in ZIP Code 80602 (Brighton, CO)](when-residents-moved-in-80602.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80602>
+- [When Residents Moved In in ZIP Code 80817 (Fountain, CO)](when-residents-moved-in-80817.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80817>
+- [When Residents Moved In in ZIP Code 80920 (Colorado Springs, CO)](when-residents-moved-in-80920.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80920>
+- [When Residents Moved In in ZIP Code 82331 (Saratoga, WY)](when-residents-moved-in-82331.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82331>
+- [When Residents Moved In in ZIP Code 82401 (Worland, WY)](when-residents-moved-in-82401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82401>
+- [When Residents Moved In in ZIP Code 82426 (Greybull, WY)](when-residents-moved-in-82426.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82426>
+- [When Residents Moved In in ZIP Code 82443 (Thermopolis, WY)](when-residents-moved-in-82443.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82443>
+- [When Residents Moved In in ZIP Code 82604 (Casper, WY)](when-residents-moved-in-82604.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82604>
+- [When Residents Moved In in ZIP Code 82609 (Casper, WY)](when-residents-moved-in-82609.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82609>
+- [When Residents Moved In in ZIP Code 82644 (Mills, WY)](when-residents-moved-in-82644.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82644>
+- [When Residents Moved In in ZIP Code 82701 (Newcastle, WY)](when-residents-moved-in-82701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82701>
+- [When Residents Moved In in ZIP Code 82718 (Gillette, WY)](when-residents-moved-in-82718.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82718>
+- [When Residents Moved In in ZIP Code 82727 (Rozet, WY)](when-residents-moved-in-82727.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82727>
+- [When Residents Moved In in ZIP Code 82832 (Banner, WY)](when-residents-moved-in-82832.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82832>
+- [When Residents Moved In in ZIP Code 83001 (Jackson, WY)](when-residents-moved-in-83001.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83001>
+- [When Residents Moved In in ZIP Code 83014 (Wilson, WY)](when-residents-moved-in-83014.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83014>
+- [When Residents Moved In in ZIP Code 83101 (Kemmerer, WY)](when-residents-moved-in-83101.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83101>
+- [When Residents Moved In in ZIP Code 83110 (Afton, WY)](when-residents-moved-in-83110.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83110>
+- [When Residents Moved In in ZIP Code 83127 (Thayne, WY)](when-residents-moved-in-83127.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83127>
+- [When Residents Moved In in ZIP Code 83128 (Alpine, WY)](when-residents-moved-in-83128.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83128>
+- [When Residents Moved In in ZIP Code 83211 (American Falls, ID)](when-residents-moved-in-83211.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83211>
+- [When Residents Moved In in ZIP Code 83274 (Shelley, ID)](when-residents-moved-in-83274.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83274>
+- [When Residents Moved In in ZIP Code 83301 (Twin Falls, ID)](when-residents-moved-in-83301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83301>
+- [When Residents Moved In in ZIP Code 83316 (Buhl, ID)](when-residents-moved-in-83316.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83316>
+- [When Residents Moved In in ZIP Code 83440 (Rexburg, ID)](when-residents-moved-in-83440.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83440>
+- [When Residents Moved In in ZIP Code 83442 (Rigby, ID)](when-residents-moved-in-83442.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83442>
+- [When Residents Moved In in ZIP Code 83455 (Victor, ID)](when-residents-moved-in-83455.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83455>
+- [When Residents Moved In in ZIP Code 83467 (Salmon, ID)](when-residents-moved-in-83467.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83467>
+- [When Residents Moved In in ZIP Code 83544 (Orofino, ID)](when-residents-moved-in-83544.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83544>
+- [When Residents Moved In in ZIP Code 83616 (Eagle, ID)](when-residents-moved-in-83616.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83616>
+- [When Residents Moved In in ZIP Code 83638 (McCall, ID)](when-residents-moved-in-83638.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83638>
+- [When Residents Moved In in ZIP Code 83655 (New Plymouth, ID)](when-residents-moved-in-83655.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83655>
+- [When Residents Moved In in ZIP Code 83660 (Parma, ID)](when-residents-moved-in-83660.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83660>
+- [When Residents Moved In in ZIP Code 83704 (Boise, ID)](when-residents-moved-in-83704.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83704>
+- [When Residents Moved In in ZIP Code 83706 (Boise, ID)](when-residents-moved-in-83706.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83706>
+- [When Residents Moved In in ZIP Code 83814 (Coeur d'Alene, ID)](when-residents-moved-in-83814.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83814>
+- [When Residents Moved In in ZIP Code 83835 (Hayden, ID)](when-residents-moved-in-83835.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83835>
+- [When Residents Moved In in ZIP Code 84003 (American Fork, UT)](when-residents-moved-in-84003.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84003>
+- [When Residents Moved In in ZIP Code 84005 (Eagle Mountain, UT)](when-residents-moved-in-84005.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84005>
+- [When Residents Moved In in ZIP Code 84010 (Bountiful, UT)](when-residents-moved-in-84010.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84010>
+- [When Residents Moved In in ZIP Code 84015 (Clearfield, UT)](when-residents-moved-in-84015.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84015>
+- [When Residents Moved In in ZIP Code 84032 (Heber City, UT)](when-residents-moved-in-84032.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84032>
+- [When Residents Moved In in ZIP Code 84043 (Lehi, UT)](when-residents-moved-in-84043.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84043>
+- [When Residents Moved In in ZIP Code 84054 (North Salt Lake, UT)](when-residents-moved-in-84054.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84054>
+- [When Residents Moved In in ZIP Code 84057 (Orem, UT)](when-residents-moved-in-84057.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84057>
+- [When Residents Moved In in ZIP Code 84059 (Orem, UT)](when-residents-moved-in-84059.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84059>
+- [When Residents Moved In in ZIP Code 84067 (Roy, UT): 23.3% Moved In Since 2020](when-residents-moved-in-84067.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84067>
+- [When Residents Moved In in ZIP Code 84084 (West Jordan, UT)](when-residents-moved-in-84084.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84084>
+- [When Residents Moved In in ZIP Code 84094 (Sandy, UT)](when-residents-moved-in-84094.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84094>
+- [When Residents Moved In in ZIP Code 84103 (Salt Lake City, UT)](when-residents-moved-in-84103.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84103>
+- [When Residents Moved In in ZIP Code 84105 (Salt Lake City, UT)](when-residents-moved-in-84105.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84105>
+- [When Residents Moved In in ZIP Code 84108 (Salt Lake City, UT)](when-residents-moved-in-84108.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84108>
+- [When Residents Moved In in ZIP Code 84109 (Salt Lake City, UT)](when-residents-moved-in-84109.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84109>
+- [When Residents Moved In in ZIP Code 84116 (Salt Lake City, UT)](when-residents-moved-in-84116.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84116>
+- [When Residents Moved In in ZIP Code 84128 (West Valley City, UT)](when-residents-moved-in-84128.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84128>
+- [When Residents Moved In in ZIP Code 84302 (Brigham City, UT)](when-residents-moved-in-84302.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84302>
+- [When Residents Moved In in ZIP Code 84337 (Tremonton, UT)](when-residents-moved-in-84337.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84337>
+- [When Residents Moved In in ZIP Code 84414 (Ogden, UT)](when-residents-moved-in-84414.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84414>
+- [When Residents Moved In in ZIP Code 84601 (Provo, UT)](when-residents-moved-in-84601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84601>
+- [When Residents Moved In in ZIP Code 84655 (Santaquin, UT)](when-residents-moved-in-84655.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84655>
+- [When Residents Moved In in ZIP Code 84737 (Hurricane, UT)](when-residents-moved-in-84737.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84737>
+- [When Residents Moved In in ZIP Code 85022 (Phoenix, AZ)](when-residents-moved-in-85022.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85022>
+- [When Residents Moved In in ZIP Code 85037 (Phoenix, AZ)](when-residents-moved-in-85037.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85037>
+- [When Residents Moved In in ZIP Code 85044 (Phoenix, AZ)](when-residents-moved-in-85044.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85044>
+- [When Residents Moved In in ZIP Code 85138 (Maricopa, AZ)](when-residents-moved-in-85138.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85138>
+- [When Residents Moved In in ZIP Code 85142 (Queen Creek, AZ)](when-residents-moved-in-85142.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85142>
+- [When Residents Moved In in ZIP Code 85202 (Mesa, AZ)](when-residents-moved-in-85202.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85202>
+- [When Residents Moved In in ZIP Code 85203 (Mesa, AZ)](when-residents-moved-in-85203.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85203>
+- [When Residents Moved In in ZIP Code 85207 (Mesa, AZ)](when-residents-moved-in-85207.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85207>
+- [When Residents Moved In in ZIP Code 85212 (Mesa, AZ)](when-residents-moved-in-85212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85212>
+- [When Residents Moved In in ZIP Code 85224 (Chandler, AZ)](when-residents-moved-in-85224.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85224>
+- [When Residents Moved In in ZIP Code 85233 (Gilbert, AZ)](when-residents-moved-in-85233.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85233>
+- [When Residents Moved In in ZIP Code 85251 (Scottsdale, AZ)](when-residents-moved-in-85251.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85251>
+- [When Residents Moved In in ZIP Code 85254 (Scottsdale, AZ)](when-residents-moved-in-85254.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85254>
+- [When Residents Moved In in ZIP Code 85255 (Scottsdale, AZ)](when-residents-moved-in-85255.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85255>
+- [When Residents Moved In in ZIP Code 85282 (Tempe, AZ)](when-residents-moved-in-85282.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85282>
+- [When Residents Moved In in ZIP Code 85283 (Tempe, AZ)](when-residents-moved-in-85283.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85283>
+- [When Residents Moved In in ZIP Code 85297 (Gilbert, AZ)](when-residents-moved-in-85297.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85297>
+- [When Residents Moved In in ZIP Code 85298 (Gilbert, AZ)](when-residents-moved-in-85298.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85298>
+- [When Residents Moved In in ZIP Code 85301 (Glendale, AZ)](when-residents-moved-in-85301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85301>
+- [When Residents Moved In in ZIP Code 85345 (Peoria, AZ)](when-residents-moved-in-85345.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85345>
+- [When Residents Moved In in ZIP Code 85379 (Surprise, AZ)](when-residents-moved-in-85379.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85379>
+- [When Residents Moved In in ZIP Code 85395 (Goodyear, AZ)](when-residents-moved-in-85395.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85395>
+- [When Residents Moved In in ZIP Code 85711 (Tucson, AZ)](when-residents-moved-in-85711.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85711>
+- [When Residents Moved In in ZIP Code 87004 (Bernalillo, NM)](when-residents-moved-in-87004.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87004>
+- [When Residents Moved In in ZIP Code 87035 (Moriarty, NM)](when-residents-moved-in-87035.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87035>
+- [When Residents Moved In in ZIP Code 87048 (Corrales, NM)](when-residents-moved-in-87048.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87048>
+- [When Residents Moved In in ZIP Code 87059 (Tijeras, NM)](when-residents-moved-in-87059.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87059>
+- [When Residents Moved In in ZIP Code 87068 (Bosque Farms, NM)](when-residents-moved-in-87068.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87068>
+- [When Residents Moved In in ZIP Code 87106 (Albuquerque, NM)](when-residents-moved-in-87106.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87106>
+- [When Residents Moved In in ZIP Code 87121 (Albuquerque, NM)](when-residents-moved-in-87121.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87121>
+- [When Residents Moved In in ZIP Code 87124 (Rio Rancho, NM)](when-residents-moved-in-87124.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87124>
+- [When Residents Moved In in ZIP Code 87301 (Gallup, NM)](when-residents-moved-in-87301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87301>
+- [When Residents Moved In in ZIP Code 87327 (Zuni, NM)](when-residents-moved-in-87327.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87327>
+- [When Residents Moved In in ZIP Code 87413 (Bloomfield, NM)](when-residents-moved-in-87413.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87413>
+- [When Residents Moved In in ZIP Code 87506 (Santa Fe, NM)](when-residents-moved-in-87506.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87506>
+- [When Residents Moved In in ZIP Code 87557 (Ranchos De Taos, NM)](when-residents-moved-in-87557.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87557>
+- [When Residents Moved In in ZIP Code 87571 (Taos, NM)](when-residents-moved-in-87571.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87571>
+- [When Residents Moved In in ZIP Code 88001 (Las Cruces, NM)](when-residents-moved-in-88001.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88001>
+- [When Residents Moved In in ZIP Code 88008 (Santa Teresa, NM)](when-residents-moved-in-88008.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88008>
+- [When Residents Moved In in ZIP Code 88011 (Las Cruces, NM)](when-residents-moved-in-88011.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88011>
+- [When Residents Moved In in ZIP Code 88030 (Deming, NM)](when-residents-moved-in-88030.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88030>
+- [When Residents Moved In in ZIP Code 88101 (Clovis, NM)](when-residents-moved-in-88101.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88101>
+- [When Residents Moved In in ZIP Code 88130 (Portales, NM)](when-residents-moved-in-88130.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88130>
+- [When Residents Moved In in ZIP Code 88242 (Hobbs, NM)](when-residents-moved-in-88242.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88242>
+- [When Residents Moved In in ZIP Code 88330 (Holloman Air Force Base, NM)](when-residents-moved-in-88330.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88330>
+- [When Residents Moved In in ZIP Code 88401 (Tucumcari, NM)](when-residents-moved-in-88401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88401>
+- [When Residents Moved In in ZIP Code 89005 (Boulder City, NV)](when-residents-moved-in-89005.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89005>
+- [When Residents Moved In in ZIP Code 89011 (Henderson, NV)](when-residents-moved-in-89011.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89011>
+- [When Residents Moved In in ZIP Code 89014 (Henderson, NV)](when-residents-moved-in-89014.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89014>
+- [When Residents Moved In in ZIP Code 89015 (Henderson, NV)](when-residents-moved-in-89015.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89015>
+- [When Residents Moved In in ZIP Code 89048 (Pahrump, NV)](when-residents-moved-in-89048.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89048>
+- [When Residents Moved In in ZIP Code 89074 (Henderson, NV)](when-residents-moved-in-89074.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89074>
+- [When Residents Moved In in ZIP Code 89101 (Las Vegas, NV)](when-residents-moved-in-89101.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89101>
+- [When Residents Moved In in ZIP Code 89104 (Las Vegas, NV)](when-residents-moved-in-89104.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89104>
+- [When Residents Moved In in ZIP Code 89107 (Las Vegas, NV)](when-residents-moved-in-89107.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89107>
+- [When Residents Moved In in ZIP Code 89118 (Las Vegas, NV)](when-residents-moved-in-89118.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89118>
+- [When Residents Moved In in ZIP Code 89121 (Las Vegas, NV)](when-residents-moved-in-89121.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89121>
+- [When Residents Moved In in ZIP Code 89123 (Las Vegas, NV)](when-residents-moved-in-89123.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89123>
+- [When Residents Moved In in ZIP Code 89131 (Las Vegas, NV)](when-residents-moved-in-89131.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89131>
+- [When Residents Moved In in ZIP Code 89134 (Las Vegas, NV)](when-residents-moved-in-89134.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89134>
+- [When Residents Moved In in ZIP Code 89138 (Las Vegas, NV)](when-residents-moved-in-89138.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89138>
+- [When Residents Moved In in ZIP Code 89139 (Las Vegas, NV)](when-residents-moved-in-89139.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89139>
+- [When Residents Moved In in ZIP Code 89142 (Las Vegas, NV)](when-residents-moved-in-89142.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89142>
+- [When Residents Moved In in ZIP Code 89145 (Las Vegas, NV)](when-residents-moved-in-89145.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89145>
+- [When Residents Moved In in ZIP Code 89148 (Las Vegas, NV)](when-residents-moved-in-89148.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89148>
+- [When Residents Moved In in ZIP Code 89156 (Las Vegas, NV)](when-residents-moved-in-89156.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89156>
+- [When Residents Moved In in ZIP Code 89169 (Las Vegas, NV)](when-residents-moved-in-89169.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89169>
+- [When Residents Moved In in ZIP Code 89178 (Las Vegas, NV)](when-residents-moved-in-89178.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89178>
+- [When Residents Moved In in ZIP Code 89506 (Reno, NV)](when-residents-moved-in-89506.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89506>
+- [When Residents Moved In in ZIP Code 89511 (Reno, NV)](when-residents-moved-in-89511.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89511>
+- [When Residents Moved In in ZIP Code 89701 (Carson City, NV)](when-residents-moved-in-89701.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89701>
+- [When Residents Moved In in ZIP Code 90044 (Los Angeles, CA)](when-residents-moved-in-90044.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/90044>
+- [When Residents Moved In in ZIP Code 90255 (Huntington Park, CA)](when-residents-moved-in-90255.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/90255>
+- [When Residents Moved In in ZIP Code 90650 (Norwalk, CA)](when-residents-moved-in-90650.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/90650>
+- [When Residents Moved In in ZIP Code 91342 (Sylmar, CA)](when-residents-moved-in-91342.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/91342>
+- [When Residents Moved In in ZIP Code 91730 (Rancho Cucamonga, CA)](when-residents-moved-in-91730.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/91730>
+- [When Residents Moved In in ZIP Code 91911 (Chula Vista, CA)](when-residents-moved-in-91911.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/91911>
+- [When Residents Moved In in ZIP Code 92154 (San Diego, CA)](when-residents-moved-in-92154.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/92154>
+- [When Residents Moved In in ZIP Code 92335 (Fontana, CA)](when-residents-moved-in-92335.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/92335>
+- [When Residents Moved In in ZIP Code 92345 (Hesperia, CA)](when-residents-moved-in-92345.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/92345>
+- [When Residents Moved In in ZIP Code 92407 (San Bernardino, CA)](when-residents-moved-in-92407.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/92407>
+- [When Residents Moved In in ZIP Code 92503 (Riverside, CA)](when-residents-moved-in-92503.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/92503>
+- [When Residents Moved In in ZIP Code 92683 (Westminster, CA)](when-residents-moved-in-92683.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/92683>
+- [When Residents Moved In in ZIP Code 92704 (Santa Ana, CA)](when-residents-moved-in-92704.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/92704>
+- [When Residents Moved In in ZIP Code 92804 (Anaheim, CA)](when-residents-moved-in-92804.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/92804>
+- [When Residents Moved In in ZIP Code 93033 (Oxnard, CA)](when-residents-moved-in-93033.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/93033>
+- [When Residents Moved In in ZIP Code 93065 (Simi Valley, CA)](when-residents-moved-in-93065.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/93065>
+- [When Residents Moved In in ZIP Code 93274 (Tulare, CA)](when-residents-moved-in-93274.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/93274>

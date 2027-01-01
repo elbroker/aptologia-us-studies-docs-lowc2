@@ -1,0 +1,98 @@
+---
+title: "When Residents Moved In in ZIP Code 24739 (Princeton, WV)"
+description: "In ZIP Code 24739 (Princeton, WV), 14.5% of households moved in since 2020. That is 10.3 percentage points below the U.S. share (24.8%). It also stand"
+---
+
+# When Residents Moved In in ZIP Code 24739 (Princeton, WV)
+
+In ZIP Code 24739 (Princeton, WV), 14.5% of households moved in since 2020. That is 10.3 percentage points below the U.S. share (24.8%). It also stands out
+
+In ZIP Code 24739 (Princeton, WV), 14.5% of households moved in since 2020. That is 10.3 percentage points below the U.S. share (24.8%).
+
+It also stands out on “1990–1999”: 16.5%, against 9.6% nationwide.
+
+ZIP 24739 has the 91st lowest share of 250 West Virginia ZIP codes.
+
+## How it compares
+
+ZIP 24739 14.5% Mercer County 18.5% West Virginia 19.6% United States 24.8%
+
+## The full picture in ZIP 24739
+
+The dark line marks the U.S. share.
+
+2023 or later 1.9% 2020–2022 12.6% 2010–2019 36.5% 2000–2009 16.6% 1990–1999 16.5% 1989 or earlier 15.8% Group Occupied homes Share West Virginia U.S.
+
+2023 or later 111 1.9% 3.6% 4.6%
+
+2020–2022 741 12.6% 16.0% 20.2%
+
+2010–2019 2,140 36.5% 34.3% 39.6%
+
+2000–2009 976 16.6% 17.7% 16.4%
+
+1990–1999 970 16.5% 11.9% 9.6%
+
+1989 or earlier 928 15.8% 16.5% 9.5%
+
+## Where ZIP 24739 falls among West Virginia ZIP codes
+
+Each bar counts West Virginia ZIP codes. The purple bar is where ZIP 24739 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 294 West Virginia ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.52). ZIP 24739's share of households that rent is 17.1%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 15.1%. It is 14.5%, close to what you would expect.
+
+↑ Share of households that moved in since 2020 (0.0% to 38.5%) Share of households that rent (0.0% to 67.5%) → Each dot is one of the West Virginia ZIP codes; 147 of 294 are drawn. The purple dot is ZIP 24739. Two things moving together does not mean one causes the other.
+
+## ZIP 24739's statistical twins
+
+We compared ZIP 24739 with 295 other West Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 26041.
+
+ZIP code Residents Share of households that moved in since 2020
+
+ZIP 24739 13,981 14.5%
+
+ZIP 26041 15,254 21.1%
+
+ZIP 25177 22,665 21.2%
+
+ZIP 25570 6,445 15.5%
+
+ZIP 25508 8,028 17.5%
+
+ZIP 25265 1,285 20.0%
+
+## What else is unusual about ZIP 24739
+
+Measure ZIP 24739 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 8.3% lower than about 99%
+
+Share of homeowners with no mortgage 66.4% higher than about 95%
+
+## Highest and lowest in Mercer County
+
+ZIP code Share of households that moved in since 2020
+
+ZIP 24740 25.3%
+
+ZIP 24701 19.8%
+
+ZIP 24739 14.5%
+
+ZIP 25971 10.0%
+
+ZIP 24737 9.3%
+
+ZIP 24747 8.3%
+
+ZIP 24712 6.3%
+
+7 ZIP codes in Mercer County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/24739](https://www.aptologia.com/us/studies/when-residents-moved-in/24739)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

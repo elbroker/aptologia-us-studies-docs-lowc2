@@ -1,0 +1,106 @@
+---
+title: "When Residents Moved In in ZIP Code 19082 (Upper Darby, PA)"
+description: "In ZIP Code 19082 (Upper Darby, PA), 22.3% of households moved in since 2020. That is 2.5 percentage points below the U.S. share (24.8%). It also stan"
+---
+
+# When Residents Moved In in ZIP Code 19082 (Upper Darby, PA)
+
+In ZIP Code 19082 (Upper Darby, PA), 22.3% of households moved in since 2020. That is 2.5 percentage points below the U.S. share (24.8%). It also stands ou
+
+In ZIP Code 19082 (Upper Darby, PA), 22.3% of households moved in since 2020. That is 2.5 percentage points below the U.S. share (24.8%). It also stands out…
+
+In ZIP Code 19082 (Upper Darby, PA), 22.3% of households moved in since 2020. That is 2.5 percentage points below the U.S. share (24.8%).
+
+It also stands out on “2010–2019”: 44.1%, against 39.6% nationwide.
+
+ZIP 19082 has the 187th highest share of 1,090 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 19082 22.3% Delaware County 19.6% Pennsylvania 20.2% United States 24.8%
+
+## The full picture in ZIP 19082
+
+The dark line marks the U.S. share.
+
+2023 or later 4.5% 2020–2022 17.8% 2010–2019 44.1% 2000–2009 18.3% 1990–1999 7.2% 1989 or earlier 8.2% Group Occupied homes Share Pennsylvania U.S.
+
+2023 or later 691 4.5% 3.7% 4.6%
+
+2020–2022 2,743 17.8% 16.5% 20.2%
+
+2010–2019 6,788 44.1% 36.1% 39.6%
+
+2000–2009 2,811 18.3% 17.5% 16.4%
+
+1990–1999 1,101 7.2% 11.3% 9.6%
+
+1989 or earlier 1,259 8.2% 14.9% 9.5%
+
+## Where ZIP 19082 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 19082 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,146 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.77). ZIP 19082's share of households that rent is 50.7%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 27.9%. It is 22.3%.
+
+↑ Share of households that moved in since 2020 (4.3% to 45.8%) Share of households that rent (3.4% to 73.5%) → Each dot is one of the Pennsylvania ZIP codes; 230 of 1,146 are drawn. The purple dot is ZIP 19082. Two things moving together does not mean one causes the other.
+
+## ZIP 19082's statistical twins
+
+We compared ZIP 19082 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 19124.
+
+ZIP code Residents Share of households that moved in since 2020
+
+ZIP 19082 41,541 22.3%
+
+ZIP 19124 71,004 20.0%
+
+ZIP 19111 66,283 19.3%
+
+ZIP 19134 53,594 23.1%
+
+ZIP 19023 22,247 21.9%
+
+ZIP 18109 18,446 21.7%
+
+## What else is unusual about ZIP 19082
+
+Measure ZIP 19082 Against U.S. ZIP codes
+
+Share of households without a car 21.6% higher than about 97%
+
+Share of remote workers aged 25 to 44 66.9% higher than about 96%
+
+## Highest and lowest in Delaware County
+
+ZIP code Share of households that moved in since 2020
+
+ZIP 19043 30.3%
+
+ZIP 19022 28.3%
+
+ZIP 19041 25.9%
+
+ZIP 19018 24.6%
+
+ZIP 19026 24.3%
+
+ZIP 19008 12.5%
+
+ZIP 19373 12.0%
+
+ZIP 19081 9.4%
+
+ZIP 19085 8.5%
+
+ZIP 19060 6.9%
+
+35 ZIP codes in Delaware County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/19082](https://www.aptologia.com/us/studies/when-residents-moved-in/19082)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

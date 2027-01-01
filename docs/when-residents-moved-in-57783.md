@@ -1,0 +1,88 @@
+---
+title: "When Residents Moved In in ZIP Code 57783 (Spearfish, SD)"
+description: "In ZIP Code 57783 (Spearfish, SD), 33.6% of households moved in since 2020. That is 8.8 percentage points above the U.S. share (24.8%). ZIP 57783 has "
+---
+
+# When Residents Moved In in ZIP Code 57783 (Spearfish, SD)
+
+In ZIP Code 57783 (Spearfish, SD), 33.6% of households moved in since 2020. That is 8.8 percentage points above the U.S. share (24.8%). ZIP 57783 has the 9
+
+In ZIP Code 57783 (Spearfish, SD), 33.6% of households moved in since 2020. That is 8.8 percentage points above the U.S. share (24.8%). ZIP 57783 has the 9th…
+
+In ZIP Code 57783 (Spearfish, SD), 33.6% of households moved in since 2020. That is 8.8 percentage points above the U.S. share (24.8%).
+
+ZIP 57783 has the 9th highest share of 104 South Dakota ZIP codes.
+
+It is higher than in about 93% of U.S. ZIP codes.
+
+It also stands out on “2023 or later”: 8.9%, against 4.6% nationwide.
+
+## How it compares
+
+ZIP 57783 33.6% Lawrence County 27.4% South Dakota 25.5% United States 24.8%
+
+## The full picture in ZIP 57783
+
+The dark line marks the U.S. share.
+
+2023 or later 8.9% 2020–2022 24.7% 2010–2019 35.6% 2000–2009 17.5% 1990–1999 7.1% 1989 or earlier 6.2% Group Occupied homes Share South Dakota U.S.
+
+2023 or later 700 8.9% 4.5% 4.6%
+
+2020–2022 1,936 24.7% 20.9% 20.2%
+
+2010–2019 2,794 35.6% 39.7% 39.6%
+
+2000–2009 1,374 17.5% 16.2% 16.4%
+
+1990–1999 558 7.1% 9.3% 9.6%
+
+1989 or earlier 487 6.2% 9.4% 9.5%
+
+## Where ZIP 57783 falls among South Dakota ZIP codes
+
+Each bar counts South Dakota ZIP codes. The purple bar is where ZIP 57783 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 104 South Dakota ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a higher share of households that moved in since 2020 (correlation 0.64). ZIP 57783's median rent is $965. Going by that alone, you would expect its share of households that moved in since 2020 to be about 24.0%. It is 33.6%.
+
+↑ Share of households that moved in since 2020 (6.0% to 44.5%) Median rent ($504 to $1,591) → Each dot is one of the South Dakota ZIP codes. The purple dot is ZIP 57783. Two things moving together does not mean one causes the other.
+
+## ZIP 57783's statistical twins
+
+We compared ZIP 57783 with 139 other South Dakota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 57106.
+
+ZIP code Residents Share of households that moved in since 2020
+
+ZIP 57783 17,248 33.6%
+
+ZIP 57106 51,907 31.0%
+
+ZIP 57701 45,795 30.6%
+
+ZIP 57401 31,939 26.5%
+
+ZIP 57103 35,582 27.1%
+
+ZIP 57078 20,383 27.8%
+
+## Highest and lowest in Lawrence County
+
+ZIP code Share of households that moved in since 2020
+
+ZIP 57783 33.6%
+
+ZIP 57793 22.9%
+
+ZIP 57732 18.5%
+
+ZIP 57754 14.0%
+
+4 ZIP codes in Lawrence County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/57783](https://www.aptologia.com/us/studies/when-residents-moved-in/57783)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
