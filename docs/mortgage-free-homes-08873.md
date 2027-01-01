@@ -1,0 +1,98 @@
+---
+title: "Mortgage-Free Homes in ZIP Code 08873 (Somerset, NJ): 38.1% Have No Mortgage"
+description: "In ZIP Code 08873 (Somerset, NJ), 38.1% of owner-occupied homes have no mortgage. That is about the same as the U.S. share (39.4%). ZIP 08873 has the "
+---
+
+# Mortgage-Free Homes in ZIP Code 08873 (Somerset, NJ): 38.1% Have No Mortgage
+
+In ZIP Code 08873 (Somerset, NJ), 38.1% of owner-occupied homes have no mortgage. That is about the same as the U.S. share (39.4%). ZIP 08873 has the 181st
+
+## Mortgage-Free Homes in ZIP Code 08873 (Somerset, NJ)
+
+In ZIP Code 08873 (Somerset, NJ), 38.1% of owner-occupied homes have no mortgage. That is about the same as the U.S. share (39.4%).
+
+ZIP 08873 has the 181st highest share of 505 New Jersey ZIP codes.
+
+## How it compares
+
+ZIP 08873 38.1% Somerset County 35.9% New Jersey 36.1% United States 39.4%
+
+## The full picture in ZIP 08873
+
+The dark line marks the U.S. share.
+
+No mortgage 38.1% One mortgage only 56.5% Mortgage plus second loan 3.5% Home equity loan only 1.9% Group Owner-occupied homes Share New Jersey U.S.
+
+No mortgage 5,624 38.1% 36.1% 39.4%
+
+One mortgage only 8,349 56.5% 54.1% 52.8%
+
+Mortgage plus second loan 514 3.5% 7.0% 6.1%
+
+Home equity loan only 279 1.9% 2.7% 1.7%
+
+## Where ZIP 08873 falls among New Jersey ZIP codes
+
+Each bar counts New Jersey ZIP codes. The purple bar is where ZIP 08873 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 522 New Jersey ZIP codes with 1,000 or more residents, those with a higher share of residents 65 or older tend to have a higher share of homeowners with no mortgage (correlation 0.47). ZIP 08873's share of residents 65 or older is 19.1%. Going by that alone, you would expect its share of homeowners with no mortgage to be about 36.8%. It is 38.1%, close to what you would expect.
+
+↑ Share of homeowners with no mortgage (21.9% to 61.4%) Share of residents 65 or older (7.8% to 45.7%) → Each dot is one of the New Jersey ZIP codes; 174 of 522 are drawn. The purple dot is ZIP 08873. Two things moving together does not mean one causes the other.
+
+## ZIP 08873's statistical twins
+
+We compared ZIP 08873 with 528 other New Jersey ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 07747.
+
+ZIP code Residents Share of homeowners with no mortgage
+
+ZIP 08873 56,327 38.1%
+
+ZIP 07747 32,330 34.6%
+
+ZIP 08876 23,380 31.2%
+
+ZIP 08054 46,026 34.5%
+
+ZIP 07083 58,170 31.8%
+
+ZIP 08816 49,360 36.1%
+
+## What else is unusual about ZIP 08873
+
+Measure ZIP 08873 Against U.S. ZIP codes
+
+Share of households without internet 1.5% lower than about 94%
+
+## Highest and lowest in Somerset County
+
+ZIP code Share of homeowners with no mortgage
+
+ZIP 07069 55.9%
+
+ZIP 08835 45.4%
+
+ZIP 07931 44.1%
+
+ZIP 07059 42.6%
+
+ZIP 07921 41.0%
+
+ZIP 08844 31.4%
+
+ZIP 08876 31.2%
+
+ZIP 08880 27.2%
+
+ZIP 08853 25.9%
+
+ZIP 08502 24.5%
+
+20 ZIP codes in Somerset County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/mortgage-free-homes/08873](https://www.aptologia.com/us/studies/mortgage-free-homes/08873)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
