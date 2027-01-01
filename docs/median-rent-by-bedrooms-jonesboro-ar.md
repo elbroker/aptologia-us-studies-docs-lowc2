@@ -1,0 +1,70 @@
+---
+title: "Median Rent by Number of Bedrooms in Jonesboro, AR: $956"
+description: "The median rent in Jonesboro, AR is $956. That is 32% below the U.S. figure ($1,413). Going from one bedroom to three adds $461 a month at the median."
+---
+
+# Median Rent by Number of Bedrooms in Jonesboro, AR: $956
+
+The median rent in Jonesboro, AR is $956. That is 32% below the U.S. figure ($1,413). Going from one bedroom to three adds $461 a month at the median.
+
+## Median Rent by Number of Bedrooms in Jonesboro, AR
+
+The median rent in Jonesboro, AR is $956. That is 32% below the U.S. figure ($1,413).
+
+Going from one bedroom to three adds $461 a month at the median.
+
+Jonesboro has the 34th highest median rent of 88 Arkansas cities and towns.
+
+## How it compares
+
+Jonesboro $956 Craighead County $958 Arkansas $947 United States $1,413
+
+## Rent by bedrooms
+
+Group Jonesboro Arkansas U.S.
+
+Studio $818 $754 $1,248
+
+1 bedroom $761 $757 $1,235
+
+2 bedrooms $949 $907 $1,407
+
+3 bedrooms $1,222 $1,134 $1,584
+
+4 bedrooms $1,088 $1,360 $1,957
+
+5 or more $1,327 $1,237 $2,074
+
+## Where Jonesboro falls among Arkansas cities and towns
+
+Each bar counts Arkansas cities and towns. The purple bar is where Jonesboro falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 198 Arkansas cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher median rent (correlation 0.79). Jonesboro's median household income is $55,424. Going by that alone, you would expect its median rent to be about $868. It is $956.
+
+↑ Median rent ($405 to $1,818) Median household income ($26,655 to $115,713) → Each dot is one of the Arkansas cities and towns. The purple dot is Jonesboro. Two things moving together does not mean one causes the other.
+
+## Jonesboro's statistical twins
+
+We compared Jonesboro with 217 other Arkansas cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Russellville.
+
+City or town Residents Median rent
+
+Jonesboro 80,137 $956
+
+Russellville 29,162 $842
+
+Fort Smith 89,805 $884
+
+Searcy 23,340 $905
+
+Benton 36,595 $1,072
+
+Conway 67,642 $1,011
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jonesboro-ar](https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jonesboro-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
