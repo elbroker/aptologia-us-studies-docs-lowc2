@@ -1,0 +1,86 @@
+---
+title: "What People Do for Work in Jefferson County, AR"
+description: "In Jefferson County, AR, 29.7% of workers are in management, business, science or arts jobs. That is 13.0 percentage points below the U.S. share (42.6"
+---
+
+# What People Do for Work in Jefferson County, AR
+
+In Jefferson County, AR, 29.7% of workers are in management, business, science or arts jobs. That is 13.0 percentage points below the U.S. share (42.6%). I
+
+In Jefferson County, AR, 29.7% of workers are in management, business, science or arts jobs. That is 13.0 percentage points below the U.S. share (42.6%). It…
+
+In Jefferson County, AR, 29.7% of workers are in management, business, science or arts jobs. That is 13.0 percentage points below the U.S. share (42.6%).
+
+It also stands out on “Production and transportation”: 23.1%, against 12.9% nationwide.
+
+Jefferson County has the 24th lowest share of 75 Arkansas counties.
+
+## How it compares
+
+Jefferson County 29.7% Arkansas 37.2% United States 42.6%
+
+## The full picture in Jefferson County
+
+The dark line marks the U.S. share.
+
+Management, science and arts 29.7% Service 20.2% Sales and office 20.3% Construction, farming, repair 6.8% Production and transportation 23.1% Group Workers Share Arkansas U.S.
+
+Management, science and arts 7,350 29.7% 37.2% 42.6%
+
+Service 5,001 20.2% 15.9% 16.3%
+
+Sales and office 5,018 20.3% 20.4% 19.7%
+
+Construction, farming, repair 1,678 6.8% 10.1% 8.5%
+
+Production and transportation 5,726 23.1% 16.4% 12.9%
+
+## Where Jefferson County falls among Arkansas counties
+
+Each bar counts Arkansas counties. The purple bar is where Jefferson County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 75 Arkansas counties with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers in management, science and arts (correlation 0.75). Jefferson County's share of adults with a bachelor's degree is 20.1%. Going by that alone, you would expect its share of workers in management, science and arts to be about 32.8%. It is 29.7%.
+
+↑ Share of workers in management, science and arts (20.6% to 46.0%) Share of adults with a bachelor's degree (7.2% to 37.9%) → Each dot is one of the Arkansas counties. The purple dot is Jefferson County. Two things moving together does not mean one causes the other.
+
+## Jefferson County's statistical twins
+
+We compared Jefferson County with 74 other Arkansas counties across up to 35 measures of housing, income, work and daily life. The closest match is Crittenden County.
+
+County Residents Share of workers in management, science and arts
+
+Jefferson County 64,802 29.7%
+
+Crittenden County 47,266 29.6%
+
+Union County 37,900 31.1%
+
+Jackson County 16,712 26.8%
+
+Hempstead County 19,508 29.6%
+
+St. Francis County 22,400 29.8%
+
+## Cities and towns in Jefferson County
+
+City or town Residents Share of workers in management, science and arts
+
+Pine Bluff 39,743 27.7%
+
+White Hall 5,512 39.9%
+
+Redfield 1,734 33.6%
+
+Altheimer 517 38.1%
+
+Sulphur Springs 499 22.2%
+
+Wabbaseka 360 51.9%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/occupations/jefferson-county-ar](https://www.aptologia.com/us/studies/occupations/jefferson-county-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
